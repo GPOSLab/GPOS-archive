@@ -1,0 +1,9 @@
+# MediaPlayerAnarchy — Owner intent / future return — 2026-12-03
+
+Existing Blue Dragon / Icon Maker workstream. Owner expressed desire to finish the original MediaPlayerAnarchy icon one day, in the manner originally intended, retaining green, black and the anarchy sign. This is a future design intention, not a GO to edit, generate, build, or release. Keep the recovered V05 specimen and all original/rollback evidence unchanged; recover the original artistic brief and references before any later redesign. No new design freeze, final aesthetic acceptance or product decision inferred. Status: PURPLE — PARKED, await Owner reopening.
+
+Provenance: Owner's statement in the GPOS v2 continuation, 2026-12-03; prior Phase 02 follow-up CURRENT at `/GPOS/Tool Room/TOOL-006 Mission Control/GPOS_2_0_Phase02_Shared_Intelligence_FOLLOWUP_2026-12-03.md` (file_0000000070b881f5a911aaca0d9db39c), evidence at `/GPOS/Donkeys_Laboratory/GPOS_2_0_Phase02_Followup_Evidence_2026-12-03.zip` (file_00000000729081f5a3d3afb637d35562). Historical SVG checksum matched on regeneration; companion JSON independent historical checksum not established. Do not equate recovered QA specimen with final Owner design.
+
+Owner also values unified GPOS v2 roadmap coordination and larger bounded work packages with fewer repetitive GO requests. Existing six-phase campaign, specific approval boundaries, canonical sources and durable handoffs remain unchanged. No assumption of continuous execution between turns or automatic cross-chat synchronization.
+
+NEXT: continue existing GPOS v2 campaign independently of parked icon. On explicit icon reopening, Marge/Jenny and Blue Dragon recover original artistic intent and work on a disposable candidate; Owner accepts visual direction. No image-generation fallback or original overwrite. No new Bone/XP.

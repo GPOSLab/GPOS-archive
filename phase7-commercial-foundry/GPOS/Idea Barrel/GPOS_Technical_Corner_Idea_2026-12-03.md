@@ -1,0 +1,15 @@
+# GPOS Idea Barrel — Technical Corner (working name)
+Date: 2026-12-03 Toronto. Owner wants to collect useful MRO reference ideas and pictures, explicitly not today's build. PURPLE PARK / intake only. CDU Tools Phase06 unchanged; no decision yet whether future companion application, separate reference tab, or integration. No new department or spending.
+
+## Owner problem / scope
+Technicians need a quick way to identify and select connectors from part numbers and reference tables; currently Owner reports only one colleague has the connector table. Looking up material alternatives also takes effort. Collect practical examples first.
+- Loctite grades/numbers: purpose, product type, materials, application limitations, manufacturer documentation.
+- Connectors: identify family/series, male/female (body and contact distinction), ends, sizes, threads, keying, colour codes, specifications and exact part-number interpretation. Photos and part numbers may help find relevant manufacturer tables; colours are family-specific, never universal evidence of compatibility.
+- “MOLLE codes”: Owner's exact term, meaning/product family not yet confirmed. Await photographs, do not assume Moly, Molykote, Molex or other spelling.
+- Cross-reference alternatives: identify original item, candidate equivalent, differences, exact cited manufacturer/spec source/revision, compatibility and approval status. Search aid, not automatic substitution. For aircraft work a candidate is not permission to substitute: use applicable approved maintenance data, authorized engineering/quality/procurement procedures and traceability. Never imply equivalent based only on matching colour, thread, chemistry or number.
+
+## Proposed intake (not product design freeze)
+Source image / public authorized reference -> identify exact family and literal markings -> record unknowns -> source-verified reference entry -> cross-reference candidates -> approval boundary. Possible searchable tabs: adhesives/sealants, connectors/fittings, materials/specifications, alternatives. Keep source revisions and distinction between generic reference and approved aircraft use. Offline access/search desirable proposal only. No data collection or transfer from workplace without permission; use public manufacturer charts or sanitized authorized photos, exclude customer/aircraft identifiers, work orders, proprietary manuals/tables, internal labels and confidential details. Existing Shuttle Bus policy (Phase01 CURRENT file_00000000922c81f5984fdc4366ec6571) applies; no actual crossing or RWOB permission presumed. Tom/Jerry/Spike boundaries retained. No image stored by this note.
+
+## Return
+Marusya: additive Idea Barrel note; no code, app build, deployment or canonical DB modification. Owner will send examples over time; capture individually only when authorized and legible. GPOS GREEN idea intake, YELLOW source/alternative qualification, PURPLE implementation parked. DM agrees: start with connector search because it removes a real single-person reference bottleneck, then expand from verified needs. No new Bone/XP.
