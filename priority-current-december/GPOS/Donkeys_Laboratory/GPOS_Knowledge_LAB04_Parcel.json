@@ -1,0 +1,25 @@
+{
+  "asset": {
+    "asset_id": "knowledge",
+    "name": "GPOS Knowledge Registration"
+  },
+  "source": {
+    "source_id": "file_00000000808481f5800b229c23c27959",
+    "filename": "GPOS_Knowledge_LAB03_FIELD_PASS_CURRENT_2026-12-01.md",
+    "sha256": "a11d2425a023fb41c87b7573d7f94315de8898dc4e53a0a27141bf6b8a21303f",
+    "bytes_count": 2779
+  },
+  "event": {
+    "event_id": "KNOWLEDGE-LAB03",
+    "asset_id": "knowledge",
+    "sequence_no": 2,
+    "event_date": "2026-12-01",
+    "evidence_scope": "FIELD_FIXTURE_PASS",
+    "release_gate": "HOLD",
+    "finding": "6/6 native field groups; real checkpoint committed in existing private PG17 lab; replay, conflict and restart checks passed.",
+    "limitations": "Owner screenshot and pinned recipe; raw receipt and backup not yet retrieved externally; generic intake, backup restoration and authenticated automation not proven.",
+    "next_action": "Qualify reusable source-pinned registration and inspect prior device receipt and backup.",
+    "source_id": "file_00000000808481f5800b229c23c27959"
+  },
+  "prior_event_id": "KNOWLEDGE-LAB02"
+}

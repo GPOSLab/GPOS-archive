@@ -1,0 +1,77 @@
+{
+  "scope": "source reconciliation; no cloud schema deployed; no native database export",
+  "source_checks": [
+    {
+      "source_id": "file_00000000124481f591be94171ad34365",
+      "filename": "GPOS_CHARM_v05_LAB02_Engine_History_2026-12-02.md",
+      "bytes": 1460,
+      "sha256": "d0fd55ac1b1a84e50ae2714ac38523d8af4da32c35020f5a9baa97c822182d22",
+      "match": true
+    },
+    {
+      "source_id": "file_0000000018dc81f5bdd3426bf9b63233",
+      "filename": "GPOS_WK_Engine_Cauldron_Surface01_CURRENT_2026-12-01.md",
+      "bytes": 1521,
+      "sha256": "6315eb31492a6ca2e1a353f572eb3b222ab28422bc536b8142899dec614bf530",
+      "match": true
+    },
+    {
+      "source_id": "file_00000000290081f59c4119d5edfcf05c",
+      "filename": "GPOS_Job003_H2_LAB08_FIELD_PASS_CURRENT_2026-12-01.md",
+      "bytes": 2029,
+      "sha256": "304e1eca129f6f98ac857a4c0dc25f2c1d9fbba28ec7517258fe0f77507b6ccf",
+      "match": true
+    },
+    {
+      "source_id": "file_0000000043ac81f5b43a1b28b4bf1b84",
+      "filename": "GPOS_LilBaker_Upgrade06F_FIX05_Integrated_Field_PASS_CURRENT_2026-11-30.md",
+      "bytes": 3733,
+      "sha256": "1b1d675e2e4edb9b049aaf2128aeb2b10a016568e49391207bedf336c1021eb3",
+      "match": true
+    },
+    {
+      "source_id": "file_00000000760881f5a1c4aa8e2070879e",
+      "filename": "GPOS_DataSteward_FIX19_PostrigiSQL_FIELD_PASS_CURRENT_2026-11-30.md",
+      "bytes": 2866,
+      "sha256": "fb256ee82cae877f2ed810cd682490bb85bd99481eaa71ce63207192eeebe505",
+      "match": true
+    },
+    {
+      "source_id": "file_00000000788881f5af89ace3e799df92",
+      "filename": "GPOS_Job003_H2_LAB06_FIELD_PASS_CURRENT_2026-12-01.md",
+      "bytes": 2014,
+      "sha256": "d6ceed25c194596f66a1288127412e6006d73efbdd1c672ee7cfdb0f9ac3eeb4",
+      "match": true
+    },
+    {
+      "source_id": "file_00000000808481f5800b229c23c27959",
+      "filename": "GPOS_Knowledge_LAB03_FIELD_PASS_CURRENT_2026-12-01.md",
+      "bytes": 2779,
+      "sha256": "a11d2425a023fb41c87b7573d7f94315de8898dc4e53a0a27141bf6b8a21303f",
+      "match": true
+    },
+    {
+      "source_id": "file_00000000864081f5a302ce223067bfd0",
+      "filename": "GPOS_LilBaker_Upgrade06F_Custody_Route_Decision_CURRENT_2026-11-30.md",
+      "bytes": 1917,
+      "sha256": "19e1f195b2cdfb26d8b6176b3cbc9fc657f37cca44c96d1e5cfad915de9c21a8",
+      "match": true
+    },
+    {
+      "source_id": "file_00000000b9a881f5a5288a2aaa7c550a",
+      "filename": "GPOS_Knowledge_LAB02_FIELD_PASS_CURRENT_2026-12-01.md",
+      "bytes": 2678,
+      "sha256": "7c1c1cccc67db2011fb5119c70786db5f750e529f23d5adc2876eefaa55bdf35",
+      "match": true
+    }
+  ],
+  "count": 9,
+  "expected_events": 9,
+  "expected_assets": 6,
+  "release_gates": "HOLD",
+  "seed_sha256": "e5e2592c78958be4aa1c059209aab443e3dd963684495b35d41b27ee745af98f",
+  "original_schema_sha256": "08c2508760e382a66bbbada7ae0f93401eb484d57b92c1ebac52cf563b2b7072",
+  "migration_draft_sha256": "37d50afce3089640c8d8d1cc93b78881cc83f8e0a4300f56be65c570ea5dd8e8",
+  "migration_executable": false,
+  "note": "Deliberate unconditional HOLD; future explicit deployment gate, separately reviewed artifact. No native parity claim."
+}

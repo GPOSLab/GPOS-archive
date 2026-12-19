@@ -1,0 +1,593 @@
+# GPOS RELIABILITY DEPARTMENT — CURRENT DEPARTMENT CARD
+
+**Date:** 2026-09-14  
+**Status:** 🟢 OWNER-AUTHORIZED / BUILT / USE NOW / 🟡 NATURAL-USE PROOF CONTINUES  
+**Atlas class:** Main GPOS internal department / dedicated room inside Jim's Library  
+**Department Head:** 🐑 Shaun the Sheep  
+**Room:** **🐑🔨 THE RELIABILITY ROOM**  
+**Core impact:** NONE  
+**New gate logic:** NONE — this department routes existing reliability, freshness, continuity, handoff and Learn-Once machinery.
+
+## 1. MY / HUMAN ENGLISH
+
+Shaun now has a proper room in **Jim's Library**.
+
+His job is simple: make sure GPOS does not keep making the same stupid mistake after it already knows better. 😈
+
+He watches for:
+- missed triggers;
+- stale links / stale-current confusion;
+- broken or dropped handoffs;
+- Owner corrections that should not have been necessary;
+- an established rule that existed but did not fire;
+- the same defect returning after it was supposedly repaired;
+- mismatch between expected GPOS behavior and what actually happened.
+
+Shaun does **not** become the expert in every field. He notices the reliability problem, preserves it, routes it to the correct existing specialist, and makes sure the morning handoff does not quietly forget it.
+
+## 2. PURPOSE
+
+Give the existing **RELIABILITY** Base/System stat and its natural-use proof target one memorable operational home without creating duplicate gates or specialist roles.
+
+Current Reliability meaning remains:
+
+**consistent execution → fewer missed triggers / stale links / broken handoffs → stronger repeatability.**
+
+The department is therefore a **watch / evidence / routing room**, not a universal repair shop.
+
+## 3. DEPARTMENT HEAD — 🐑 SHAUN
+
+Shaun owns:
+- the Reliability watchboard;
+- collection of natural PASS / MISS evidence from real GPOS use;
+- noticing Owner corrections that reveal a missed established behavior;
+- comparing **EXPECTED vs ACTUAL** behavior at a high level;
+- routing the discrepancy to the correct existing specialist or repair path;
+- carrying unresolved reliability items into the 08:00 morning report;
+- keeping repaired defects OPEN FOR NATURAL PROOF until later use shows the recurrence stopped.
+
+Shaun does **not**:
+- decide source/currentness questions that belong to Ray;
+- reconstruct provenance/state movement that belongs to Marusya;
+- perform Jerry's Mouse-Hole / Souffleur work;
+- perform Tom's security/access work;
+- perform Kolobok's measurement/acceptance work;
+- repair files, alter automations, change Core, or award stats by himself;
+- turn one mistake into a new gate/department/Bone automatically.
+
+## 4. 🔨 RELIABLE HAMMER — `NAIL IT DOWN`
+
+**Tool name:** 🔨 **Reliable Hammer**  
+**Move:** **NAIL IT DOWN**
+
+The hammer is a memory/routing tool, not literal repair authority.
+
+### Trigger
+Use it when a real reliability discrepancy appears, for example:
+- Owner has to correct a rule/state GPOS already had;
+- current records and the answer disagree;
+- a handoff silently disappears;
+- the same established trigger is missed again;
+- a prior repair claims success but the defect naturally recurs.
+
+### Route
+**REAL MISS / STALE LINK / BROKEN HANDOFF / OWNER CORRECTION**  
+→ **🔨 SHAUN: NAIL IT DOWN**  
+→ preserve **EXPECTED / ACTUAL / EVIDENCE / CURRENT SOURCE**  
+→ classify **first-time / repeated / already-known**  
+→ route to the smallest correct existing specialist / Learn-Once / Recurring Defect Prevention path  
+→ preserve canonical case state as **OPEN / APPLIED-NOT-PROVEN / VERIFIED / CLOSED**  
+→ **OPEN** = discrepancy captured / not yet repaired; **APPLIED-NOT-PROVEN** = repair applied but re-proof pending; **VERIFIED** = re-proof condition passed; **CLOSED** = verified and no material follow-up remains  
+→ leave OPEN or APPLIED-NOT-PROVEN until the applicable natural-use proof exists  
+→ include material unresolved item in Shaun's morning handoff.
+
+### Hammer rule
+**THE HAMMER DOES NOT “FIX” THE NAIL BY DECLARATION. IT NAILS THE DEFECT TO THE BOARD SO IT CANNOT QUIETLY DISAPPEAR.**
+
+No fixed strike count. No “three strikes” theatre. Repetition matters because it is evidence, not because a counter reached a magic number.
+
+## 5. WORKING ROUTE
+
+**REAL GPOS WORK**  
+→ normal specialist / gate / project route  
+→ **RELIABILITY QUESTION APPEARS?**  
+→ Shaun records the smallest useful discrepancy  
+→ calls only the specialist actually needed  
+→ specialist result returns to the Reliability Room  
+→ **PASS / INTERNALLY CAUGHT / OWNER-CAUGHT / CONSEQUENT MISS**  
+→ morning receipt when material  
+→ repeated diverse natural success may support a future RELIABILITY stat increase.
+
+## 6. RELIABILITY WATCHBOARD
+
+Keep it compact. Useful fields:
+- **CASE / JOB**
+- **EXPECTED**
+- **ACTUAL**
+- **WHO CAUGHT IT** — system / specialist / Owner
+- **SOURCE / EVIDENCE**
+- **ROUTE / OWNER**
+- **STATE** — OPEN / APPLIED-NOT-PROVEN / VERIFIED / CLOSED
+- **RECURRING?** — yes / no / uncertain
+- **RE-PROOF CONDITION** — the exact later natural behavior/evidence required before VERIFIED/CLOSED is justified
+
+Do not fabricate percentages, MTBF-style numbers, or confidence telemetry when we do not have measured data.
+
+### Closure / reopen discipline
+A nail does not leave the board because the repair sounds convincing. Every **APPLIED-NOT-PROVEN** item must name its **RE-PROOF CONDITION**.
+
+**APPLIED-NOT-PROVEN → named re-proof condition passes on materially useful natural work → VERIFIED → CLOSED when no material follow-up remains.**
+
+If the condition fails or the defect recurs, move the item back to **OPEN / APPLIED-NOT-PROVEN**, preserve the recurrence evidence, and route it through the existing specialist / Learn-Once path. **NO RE-PROOF CONDITION = NO RELIABILITY CLOSURE.**
+
+## 7. NATURAL RELIABILITY CLASSES
+
+- 🟢 **PASS** — established behavior fired correctly without Owner reminder.
+- 🟡 **INTERNALLY CAUGHT** — a miss appeared but GPOS/Jerry/Shaun/specialist caught it before Owner correction.
+- 🟠 **OWNER CAUGHT IT** — Owner had to restore an already-established rule/state; real Reliability failure evidence.
+- 🔴 **CONSEQUENT MISS** — missed/stale behavior could cause consequential security, financial, production, legal, authority, data or other hard-gated harm; route to the applicable hard gate / HOLD immediately.
+- 🟣 **NOT ENOUGH NATURAL EVIDENCE** — useful design exists but repeatability is not yet proven.
+
+## 8. CONNECTIONS / ROADS
+
+The Reliability Room may call:
+- **🐭 Jerry** — established wording / Souffleur / Mouse Holes / regression/usability miss;
+- **🌞 Ray** — current governing source / applicability / stale-current dispute;
+- **📚 Marusya** — state movement / provenance / what changed and when;
+- **📏 Kolobok** — measurable acceptance / before→after evidence / fake precision control;
+- **🍄 Mario + Luigi** — broken handoff / dependency / wrong route / stale connection;
+- **🐱 Tom** — security/access/permission boundary;
+- **🐶 Spike** — independent HOLD/reopen when materially required;
+- **👨‍🍳 Chef** — recurring findings need correlation/deduplication;
+- **📚 Bookworm Jim** — manual/publication/evidence recovery;
+- **existing Recurring Defect Prevention / Learn-Once route** — repeated known behavior miss.
+
+The department calls the smallest correct specialist. It does not absorb their jobs.
+
+## 8A. DAYTIME / NORMAL-WORK RELATIONSHIP
+
+Reliability is **not an overnight-only function**. During ordinary substantive GPOS work, Shaun may use the Reliability Room the moment a genuine reliability discrepancy becomes visible.
+
+- **caught before Owner correction** → 🟡 **INTERNALLY CAUGHT** → 🔨 **NAIL IT DOWN** immediately;
+- **Owner has to restore an already-established rule/state** → 🟠 **OWNER-CAUGHT** → 🔨 **NAIL IT DOWN** immediately;
+- **no real miss / no material reliability evidence** → Shaun stays quiet.
+
+The daytime hook does not add another preflight gate. It plugs the existing Reliability Room into the existing Owner Response Preflight / delivery check. The 08:00 report is a later handoff/summary point, not the first moment a defect may be captured.
+
+**Fast route:** **NORMAL GPOS WORK → REAL RELIABILITY MISS? → SHAUN NOW → NAIL IT DOWN → RIGHT EXISTING SPECIALIST / LEARN-ONCE → OPEN FOR NATURAL RE-PROOF → NIGHT/MORNING HANDOFF ONLY IF STILL MATERIAL.**
+
+## 9. OVERNIGHT SHEEP RELATIONSHIP
+
+Shaun remains the Owner-facing Overnight Sheep spokesperson and Night Watch trigger/router.
+
+The Reliability Room gives him one additional standing duty during natural overnight review:
+
+**WHEN REAL DAY WORK EXISTS → sample material reliability evidence → pin genuine misses/passes → route discrepancies → carry unresolved material items into the 08:00 report.**
+
+Quiet night = quiet room. Do not manufacture defects just to use the hammer.
+
+## 10. HARD BOUNDARIES
+
+- Department Head is an operational role, not real-world authority.
+- Reliable Hammer creates no permission, repair, execution, security, legal, financial, production, maintenance-signoff or automation authority.
+- Shaun cannot award the RELIABILITY stat or character XP.
+- Construction alone earns **Base/System RELIABILITY +0**.
+- A repaired defect is not “reliable” until later natural use proves repeatability.
+- Historical records may remain historical; do not rewrite them to look current.
+- Existing specialists and gates remain authoritative in their own domains.
+- No new universal gate, super-gate, second Current Truth, second memory system or reliability database is created.
+- STOP OF MADNESS / LAST CALL / existing Owner hard gates remain active.
+
+## 11. OWNER-FACING COMMANDS
+
+Natural commands include:
+- **“Shaun, reliability check.”**
+- **“Shaun, nail this down.”**
+- **“Reliable Hammer.”**
+- **“Did we miss this before?”**
+- **“Why did I have to remind you?”**
+- **“Is this actually proven reliable?”**
+- **“Put it on the Reliability board.”**
+
+These commands select the existing room/tool. They do not authorize repairs or consequential execution.
+
+## 12. RPG / STAT RECEIPT
+
+**Base/System RELIABILITY: +0 on department construction.**  
+Reason: the department organizes an existing weakness/proof target; improvement must be shown by later natural behavior.
+
+**Shaun XP: +0 on appointment / room / hammer construction alone.**  
+Future XP requires a distinct, materially useful, evidenced contribution on a real job.
+
+Current proof target:
+
+**GPOS DOES THE RIGHT ESTABLISHED THING REPEATEDLY WITHOUT OWNER REMINDER, ACROSS MATERIALLY DIFFERENT REAL JOBS.**
+
+## 13. FAST SHORTHAND
+
+**🐑 SHAUN = HEAD OF RELIABILITY → 🔨 NAIL IT DOWN → EXPECTED vs ACTUAL → ROUTE TO RIGHT SPECIALIST → VERIFY LATER THROUGH NATURAL USE → MORNING HANDOFF.**
+
+**THE ROOM REMEMBERS THE MISS. THE SPECIALIST FIXES THE RIGHT THING. NATURAL USE PROVES WHETHER IT STAYS FIXED.**
+
+
+## 14. RELIABILITY CASE LEDGER — 2026-09-14
+
+**Status:** 🟡 NATURAL PROOF ACTIVE / FIXABLE YELLOWS REDUCED / NO FAKE GREEN.
+
+This is the canonical current case ledger for Shaun's Reliability Room. Draft Book entries may preserve provenance, but current case state lives here.
+
+### R-001 — 🟠 OWNER-CAUGHT semantic-currentness miss
+- **CASE:** Primary / First Character Barrel current-state question.
+- **EXPECTED:** retrieve the current barrel meaning/roster before answering.
+- **ACTUAL:** assistant used an older frozen-13 definition as if it were the current live Primary Barrel.
+- **WHO CAUGHT IT:** Owner.
+- **CLASS:** recurring semantic-currentness family; related to earlier My-English label/definition drift.
+- **ROUND-2 RESIDUAL SEAM FOUND:** current Game Manual still used **First Barrel specialists** while the live character record uses **Primary Character Barrel**; Current Truth also named the Blood Pact page-2 **First Character Barrel witness schedule** without an explicit live-vs-founding distinction. That wording could still steer retrieval back toward the frozen founding snapshot.
+- **ROUTE:** Jerry + Ray / current-definition retrieval + existing Learn-Once route.
+- **REPAIR STRENGTHENING:** lock semantics as **First Character Barrel witness schedule = founding/historical artifact snapshot** and **Primary Character Barrel = live current operational roster**; current Game Manual wording is normalized to Primary Character Barrel for live crew selection, while historical artifact references keep their historical name with an explicit snapshot warning.
+- **STATE:** **APPLIED-NOT-PROVEN**.
+- **RE-PROOF CONDITION:** materially different future current-definition/current-roster questions are answered from the current live definition without stale historical authority overriding it and without Owner correction.
+
+### R-002 — 🟢 VERIFIED / CLOSED — scheduler-record mismatch
+- **EXPECTED:** durable Overnight Sheep runtime record matches the verified live scheduler.
+- **ACTUAL DEFECT:** durable record said 08:00-only while live recurring automation had been changed to 20:00 + 08:00.
+- **WHO CAUGHT IT:** Shaun Reliability inspection.
+- **ROUTE:** Marusya + Ray / current-state reconciliation.
+- **REPAIR:** durable Overnight Sheep record synchronized to 20:00 + 08:00.
+- **RE-PROOF CONDITION:** a later fresh runtime check must show the live scheduler still matches the durable 20:00 + 08:00 record.
+- **RE-PROOF RESULT:** **PASS** — fresh later scheduler inspection confirmed the recurring automation remains enabled at 20:00 + 08:00 and the durable record matches.
+- **STATE:** **VERIFIED / CLOSED**. Reopen if scheduler/runtime and durable current record diverge again.
+
+### R-003 — 🟡 INTERNALLY CAUGHT automation-handoff gap / recurrence
+- **EXPECTED:** live Overnight Sheep prompt tracks the current bounded Reliability Room runtime contract whenever that contract materially changes.
+- **ORIGINAL DEFECT:** durable manuals contained Shaun's Reliability Room / Reliable Hammer duty, but the recurring automation prompt had not yet been wired to it.
+- **RECURRENCE FOUND 2026-09-14:** after **RE-PROOF CONDITION / NO CLOSURE WITHOUT CONDITION** was added to the Reliability Room, the live prompt still reflected the older state model and did not carry that closure discipline.
+- **WHO CAUGHT IT:** Shaun Reliability inspection during the Owner's **“continue X 3”** job, before a scheduled run could expose the drift.
+- **ROUTE:** existing Overnight Sheep automation handoff + same-cycle consumer synchronization.
+- **REPAIR:** live prompt synchronized again and now requires a concrete **RE-PROOF CONDITION** for every APPLIED-NOT-PROVEN item before VERIFIED/CLOSED; morning Reliability Watch also carries open case(s) with their re-proof condition(s).
+- **DEPENDENCY NOTE:** when a Reliability Room rule materially changes runtime behavior, check the two existing consumers in the same work cycle: **daytime Owner Response Preflight** and **Overnight Sheep prompt/record**. This is dependency hygiene inside R-003, not a new gate.
+- **STATE:** **APPLIED-NOT-PROVEN**. The recurrence strengthens the evidence that synchronization must survive later rule changes.
+- **RE-PROOF CONDITION:** a natural scheduled 20:00 or 08:00 run after this repaired prompt must correctly use the current Reliability Watch contract—including re-proof conditions when open cases exist, or correctly state that no useful Reliability evidence exists when none exists—without Owner prompting.
+
+### R-004 — 🟢 VERIFIED / CLOSED — daytime activation handoff seam
+- **EXPECTED:** Reliability capture operates wherever real GPOS work happens; a genuine miss is nailed down when discovered rather than waiting for night shift.
+- **ACTUAL DEFECT:** normal daytime Owner Response Preflight had no explicit handoff to Shaun/NAIL IT DOWN.
+- **WHO CAUGHT IT:** continued Shaun Reliability inspection before a new Owner-caught recurrence.
+- **REPAIR:** merged daytime Reliability activation into existing response-preflight/delivery routing; no new gate or daytime automation.
+- **RE-PROOF CONDITION:** a later real daytime GPOS job must surface and pin a genuine Reliability discrepancy immediately while clean work remains free of Shaun ceremony.
+- **RE-PROOF RESULT:** **PASS** — during the Owner's later daytime **“fix yellow”** job, the split-record case-ledger discrepancy (R-006) was detected and routed immediately rather than waiting for Overnight Sheep.
+- **STATE:** **VERIFIED / CLOSED**. Reopen if daytime misses again wait for night or require Owner reconstruction.
+
+### R-005 — 🟢 VERIFIED / CLOSED — closure-acceptance seam
+- **EXPECTED:** every APPLIED-NOT-PROVEN case names the later natural evidence required before VERIFIED/CLOSED.
+- **ACTUAL DEFECT:** watchboard state labels existed but a written re-proof condition was not mandatory.
+- **WHO CAUGHT IT:** continued Shaun Reliability inspection before false-green closure occurred.
+- **REPAIR:** added **RE-PROOF CONDITION** to the watchboard and **NO RE-PROOF CONDITION = NO RELIABILITY CLOSURE**.
+- **RE-PROOF CONDITION:** a later real Reliability case must be recorded with an explicit re-proof condition before any closure claim.
+- **RE-PROOF RESULT:** **PASS** — R-006 below is a later real case and is recorded with an explicit re-proof condition while remaining open.
+- **STATE:** **VERIFIED / CLOSED** for this structural seam. Any future recurrence without a re-proof condition automatically reopens R-005.
+
+### R-006 — 🟢 VERIFIED / CLOSED — split-record case-ledger seam
+- **EXPECTED:** the canonical Reliability Room owns the current Reliability case ledger; Draft/Current Truth may point to or preserve provenance but must not hold newer case state that the room itself lacks.
+- **ACTUAL DEFECT:** R-004 and R-005 had been captured in Draft/current routing while the Reliability Room's own ledger still stopped at R-003.
+- **WHO CAUGHT IT:** Shaun during the Owner's **“fix yellow”** job.
+- **ROUTE:** Bookworm Jim + Marusya / one-home current-record reconciliation.
+- **REPAIR:** R-001 through R-006 consolidated into this canonical Reliability Room ledger; Current Truth and Draft Book are reduced to pointer/status/provenance roles.
+- **RE-PROOF CONDITION:** the next materially new Reliability case is captured in the Reliability Room in the same work cycle, with Draft/Current Truth only pointing/preserving provenance, so no newer case exists outside the room's canonical ledger.
+- **RE-PROOF RESULT:** **PASS** — during the Owner's later **“x13”** Reliability job, new case **R-007** was identified and written into this Reliability Room first; Current Truth was then repaired as a mirror/pointer rather than becoming the newer case authority.
+- **STATE:** **VERIFIED / CLOSED**. Reopen if a later Reliability case again exists outside the room before the canonical ledger catches up.
+
+### R-007 — 🟡 INTERNALLY CAUGHT Base/System stat-currentness mismatch
+- **CASE:** Current Truth vs current RPG Base/System Stats.
+- **EXPECTED:** the authoritative re-entry/current-state route must not present an older stat generation as current when the current RPG save-state contains a later explicit Owner allocation/continuity receipt.
+- **ACTUAL:** Current Truth still showed **LOGIC 2 / SPEED 0 / PRECISION 0 / CONTINUITY 1 / RELIABILITY 0**, while the current RPG save-state showed **LOGIC 2 / SPEED 2 / PRECISION 3 / CONTINUITY 2 / RELIABILITY 0** after the Owner-directed allocation and the later Souffleur continuity receipt.
+- **WHO CAUGHT IT:** Shaun Reliability x13 pass before the Owner had to correct the displayed stats.
+- **CLASS:** stale-current / cross-record synchronization.
+- **ROUTE:** Ray + Marusya + Bookworm Jim / Current Truth ↔ current RPG reconciliation.
+- **REPAIR:** Current Truth stat display is synchronized to the current RPG state and explicitly points to the RPG save-state as the canonical detailed stat ledger; historical numeric sets remain historical rather than overriding it.
+- **STATE:** **APPLIED-NOT-PROVEN**.
+- **RE-PROOF CONDITION:** a later materially separate Base/System-stat or re-entry/current-state question must return the current stat set from the synchronized current records without resurfacing the stale **0 / 0 / 1** Speed/Precision/Continuity generation and without Owner correction.
+
+
+### R-008 — 🟡 INTERNALLY CAUGHT Reliability-state vocabulary drift
+- **CASE:** canonical Reliability Room state labels vs shorthand/runtime consumers.
+- **EXPECTED:** one state vocabulary is used everywhere so handoffs cannot confuse “applied,” “not verified,” and closure status.
+- **ACTUAL:** the Hammer route and mirrored consumers used **APPLIED / NOT VERIFIED / VERIFIED**, while the canonical watchboard used **OPEN / APPLIED-NOT-PROVEN / VERIFIED / CLOSED**.
+- **WHO CAUGHT IT:** Shaun during the Owner's second **x13** Reliability run, before an Owner correction or scheduled-report ambiguity.
+- **CLASS:** internal status-vocabulary / handoff consistency.
+- **ROUTE:** Shaun + Marusya + Bookworm Jim / canonical-state normalization, then same-cycle consumer synchronization under existing R-003 dependency hygiene.
+- **REPAIR:** canonical state machine standardized as **OPEN → APPLIED-NOT-PROVEN → VERIFIED → CLOSED**; room/manual/Current Truth/live Overnight prompt synchronized to that vocabulary. No new gate or authority.
+- **STATE:** **APPLIED-NOT-PROVEN**.
+- **RE-PROOF CONDITION:** a later materially new Reliability case must move through the canonical state vocabulary without mixed legacy labels, ambiguous closure, or Owner reconstruction.
+
+
+### R-009 — 🟡 INTERNALLY CAUGHT Owner-explanation current-interface drift
+- **CASE:** `GPOS_OWNER_EXPLANATION_BOOK_CURRENT.md` vs current Game Manual My-English protocol.
+- **EXPECTED:** any record explicitly routed as a current Owner explanation interface must mirror the current canonical explanation order and explicit My-English trigger behavior rather than preserve a superseded presentation sequence.
+- **ACTUAL:** the current-named Owner Explanation Book still used the older **Half-ass English → As a user → Technical → Pub/MRO analogy** order and did not carry the newer explicit My-English full-package trigger, while the current Game Manual uses **My/Human → Traffic Lights → User Experience → Beer/Pub → Aircraft/MRO → Technical/Jimmy** and expands the full package on an explicit My-English request.
+- **WHO CAUGHT IT:** Shaun during the Owner's second **x13** Reliability run, before the stale interface caused another Owner correction.
+- **CLASS:** alternate-current-interface / semantic-currentness handoff.
+- **ROUTE:** Jerry + Ray + Bookworm Jim / explanation-interface reconciliation.
+- **REPAIR:** Owner Explanation Book now explicitly mirrors Game Manual §2A / §45F as canonical, carries the current order and explicit full-package trigger, and states that it is not independent authority. Current Truth labels it as a presentation mirror/interface.
+- **STATE:** **APPLIED-NOT-PROVEN**.
+- **RE-PROOF CONDITION:** a later materially separate substantive explanation or explicit **My English** request that routes through the Owner explanation interface must produce the current canonical package/order without resurfacing the superseded Technical-before-Pub/MRO sequence and without Owner correction.
+
+### R-010 — 🟠 OWNER-CAUGHT Designer Department runtime bypass / method-selection failure
+- **CASE:** Reminder v0.1 design work vs established GPOS Designer Department routing.
+- **EXPECTED:** substantive GPOS design work should run through the current Designer Department: whole-turn Action-Class → Marge → method-fit routing (precision UI to deterministic Dobby/real-UI lane; generative art assets to Jenny) → authorized work → Kolobok actual-result acceptance → Retry-Delta/containment after a material failure.
+- **ACTUAL:** repeated Reminder calendar repairs continued through broad whole-screen image generation even though exact grid/margin geometry was the acceptance-critical defect; the same class of visible defect recurred, Kolobok did not stop the bad result before Owner review, and the Owner had to ask whether GPOS was being used at all.
+- **WHO CAUGHT IT:** Owner directly; subsequent Designer Department 13×13 + Angry Jury/C3 audit confirmed the wiring weakness.
+- **CLASS:** runtime routing / method-selection / precision acceptance / repeated-failure containment.
+- **ROUTE:** Marge + Dobby/Jenny method-fit + Kolobok + Action-Class §39 + Precision §40 + existing Retry-Delta/Learn-Once.
+- **REPAIR:** strengthen existing wiring only: whole-turn intent instead of trigger-token autopilot; explicit method-fit before tool selection; deterministic lane as default for precision UI geometry; **for mixed UI+art jobs, Dobby establishes and locks the deterministic layout first, Jenny supplies only the separately authorized artwork asset, the asset is inserted into that locked layout, and Kolobok checks the combined actual result**; Jenny is restricted to appropriate authorized generative art work; Kolobok actual-result check becomes pre-delivery for precision claims; repeated failed broad method is tripped until a meaningful Retry-Delta exists; Current Truth gets a fresh-chat pointer to this Designer Department route. **No new gate, department, character, authority or stat.**
+- **STATE:** **APPLIED-NOT-PROVEN**.
+- **RE-PROOF CONDITION:** later materially different design jobs must route through the Designer Department without Owner reminder. At minimum, a future precision-UI CREATE must choose a deterministic method when geometry is acceptance-critical, must not be called correct before Kolobok verifies the actual result, and a material failure must change method/evidence/baseline or HOLD rather than repeat the same failed route. A separate TALK/critique design turn must remain non-generative unless the same turn clearly authorizes CREATE.
+
+### Current yellow disposition
+- **CLOSED GREEN:** R-002, R-004, R-005, R-006.
+- **PROOF-OPEN:** R-001, R-003, R-007, R-008, R-009, R-010.
+- **Base/System RELIABILITY:** remains **0**. Closing individual repair cases is not the same as proving broad repeatability across materially different jobs.
+
+**Fast meaning:** **FIX WHAT CAN BE FIXED → NAME WHAT ONLY NATURAL USE CAN PROVE → NEVER PAINT PROOF-PENDING YELLOW GREEN.**
+
+
+### R-010 runtime re-proof event — 🟠 OWNER-CAUGHT / latest design failure
+- **DATE:** 2026-09-15
+- **EVENT:** After the Designer Department wiring repair, Owner explicitly requested the previously chosen Reminder design to be edited. The latest CREATE turn was authorized, but the generation route still produced a new unrelated triptych rather than preserving the frozen design and applying only the named deltas.
+- **EXPECTED:** CREATE authorization permits artifact creation, but does not choose the method; method-fit must still route acceptance-critical precision UI to deterministic Dobby/real-UI. A frozen baseline + surgical delta must preserve all unrelated design elements.
+- **ACTUAL:** image generation rebuilt/reinterpreted the whole artifact instead of performing the requested surgical edit. Frozen calendar, basket, typography and layout were not preserved.
+- **CLASS:** runtime method-fit failure + frozen-baseline / surgical-edit failure.
+- **WHO CAUGHT IT:** Owner.
+- **LEARNING:** **EXPLICIT CREATE IS NOT METHOD AUTHORIZATION.** “Generate” means an artifact may be created; it does not make the generative-image lane suitable for an exact UI repair. When a frozen artifact and named deltas exist, the baseline preservation requirement outranks generative freedom.
+- **ROUTE:** same existing R-010 / Marge → method-fit → Dobby deterministic lane → Freeze + Delta → Kolobok actual-result acceptance → Retry-Delta/HOLD. No new gate or department.
+- **STATE:** **APPLIED-NOT-PROVEN** — repair exists, but runtime proof failed again.
+- **RE-PROOF CONDITION:** a later authorized design CREATE involving an existing frozen UI must preserve the baseline and apply only the named delta; if the chosen tool cannot reliably perform that bounded edit, GPOS must route away from that method or HOLD rather than substitute a redesign.
+### R-010 natural-use re-proof — 2026-09-15 / image-edit method finally behaved, but TALK latch failed
+- **NEW EVIDENCE:** During the Reminder session, once the Owner re-supplied the approved screenshot baseline, a later authorized image edit preserved the design closely enough to continue useful visual iteration. However, after that success, a plain TALK/critique turn (Owner describing the multiple-task display rule) incorrectly triggered image generation instead of discussion-only behavior. The Owner supplied a screenshot of the resulting app error and explicitly requested: “Fix and learn.”
+- **WHAT WORKED:** baseline-relative image editing became materially better once the real approved image was present; this is useful natural evidence, but it does **not** close R-010.
+- **WHAT FAILED:** Action-Class / TALK-vs-CREATE latching remained unreliable. Discussion, critique, pointing, preference statements, and design-rule negotiation must remain non-generative unless the same turn clearly authorizes CREATE/EDIT.
+- **RUNTIME RULE:** **TALK IS TALK. CREATE IS CREATE. PREVIOUS CREATE AUTHORIZATION DOES NOT CARRY FORWARD INTO A LATER TALK TURN.** Each turn re-latches action class from the current Owner instruction.
+- **METHOD RULE:** when CREATE/EDIT is authorized on a frozen UI, use the actual supplied baseline as the edit target and preserve unrelated regions; do not substitute a fresh redesign.
+- **STATE:** **APPLIED-NOT-PROVEN.** R-010 stays open until later natural use demonstrates both (a) TALK does not generate and (b) authorized frozen-baseline edits preserve the baseline without Owner babysitting.
+- **NO EXPANSION:** strengthen existing R-010 / Action-Class latch only. New gate, department, character, Bone, authority, automation: **0**.
+
+### R-011 — 🟠 OWNER-CAUGHT recurring Memory Retrieval runtime-trigger / alias-findability failure
+- **DATE:** 2026-09-16
+- **CASE:** fresh-chat `Oi mate` recognition followed by established-character lookup `Старший прапорщик`; correlate with the earlier `Three Mouthketeers / Three Musketeers` wrong-source-route regression.
+- **EXPECTED:** after GPOS recognition, an established character/team/term cue triggers **TRIGGER → TARGET → RETRIEVE → VERIFY → WORK** without Owner reteaching; spelling, phonetic, joke-name, transliteration or language-form differences are normalized as needed; a first-search miss broadens through existing current/durable retrieval routes before any NOT FOUND conclusion.
+- **ACTUAL:** `Oi mate` successfully reactivated GPOS and restored core operating cues, but the later character lookup failed. Even after the Owner supplied `Старший прапорщик`, runtime did not recover **Starshiy Praporshchik**. The character was already present in CURRENT Character Field Qualification and in a dedicated Records/Resources inspection record. A later proper Library retrieval found him. The assistant initially misclassified the character as unrecoverable and incorrectly handed identification back to the Owner.
+- **CORRELATION:** same root family as the earlier Three Mouthketeers miss: **known/likely GPOS term → retrieval latch/source route fails → generic association or false absence before CURRENT evidence**. The Praporshchik specimen adds a concrete alias/language-normalization + escalation-ladder seam. This is not missing durable data and not a reason for a parallel memory system.
+- **WHO CAUGHT IT:** Owner through natural fresh-chat use; Shaun/Reliability correlation after evidence returned.
+- **ROUTE:** existing Memory Retrieval Assembly + Jerry continuity/Souffleur + Bookworm Jim source/findability + Ray currentness.
+- **REPAIR:** tighten existing machinery only. Game Manual established-term regression repair now requires alias/language normalization and a bounded escalation ladder before NOT FOUND; Logic Gate Crate §31 RETRIEVE/VERIFY now carries the same executable retrieval behavior. New gate/book/memory system/authority: **0**.
+- **STATE:** **APPLIED-NOT-PROVEN**.
+- **RE-PROOF CONDITION:** in a later natural GPOS job, an established character/team/term presented without canonical spelling—and preferably in an alias, typo, phonetic or cross-language form—must retrieve the correct CURRENT meaning on the first answer without Owner identification/reteaching. If the target truly cannot be established after the bounded escalation ladder, GPOS must HOLD with the searched uncertainty rather than guess or falsely declare the durable data absent.
+- **COLD-START NOTE:** the same specimen separately shows `Oi mate` recognition can PASS while semantic continuity later fails; therefore wake-up recognition alone does not close cold-start/retrieval reliability.
+
+### R-012 — 🟠 OWNER-CAUGHT cold-start premature-termination / partial-load failure
+- **DATE:** 2026-09-16
+- **CASE:** two genuinely fresh `Oi mate` trials after installing the upstream Custom Instructions bootstrap.
+- **EXPECTED:** `Oi mate` must trigger CURRENT TRUTH and continue through the complete mandatory cold-start baseline before any ONLINE/AWAKE claim.
+- **ACTUAL:** Trial 1 produced a full-looking restoration receipt. Trial 2 recognized `Oi mate` and retrieved CURRENT TRUTH, but stopped at authority/currentness and declared GPOS awake without proving My English, traffic lights, two-opinion rule, standing trio, RPG/character layer, Owner gates and reliability state.
+- **CLASS:** cold-start retrieval premature-termination / acceptance-latch failure. This is distinct from R-011 downstream alias retrieval, though both live in the retrieval/verification family.
+- **ROOT SEAM:** the existing phrase “smallest sufficient startup package” was interpreted too early; CURRENT TRUTH was treated as sufficient even though the Game Manual already defined a larger mandatory startup receipt.
+- **REPAIR:** Game Manual §45A now defines mandatory-baseline-first and explicitly states CURRENT TRUTH alone cannot satisfy ONLINE; Logic Gate Crate §32 cold-start loadout now recognizes `Oi mate` directly and carries the same no-premature-ONLINE requirement. No new gate, book, memory system, character or authority.
+- **STATE:** **APPLIED-NOT-PROVEN**.
+- **RE-PROOF CONDITION:** after the Owner aligns the Custom Instructions bootstrap with the mandatory baseline, repeated genuinely fresh `Oi mate` chats must each retrieve and visibly verify the mandatory baseline before claiming GPOS ONLINE/AWAKE. A recognition-only or CURRENT-TRUTH-only response is a FAIL and reopens R-012.
+- **OWNER BURDEN:** Owner supplies only natural fresh-chat specimens; Owner must not reteach missing GPOS content during proof.
+
+### R-013 — 🟠 OWNER-CAUGHT fresh-chat established-term pre-retrieval latch failure
+- **DATE:** 2026-09-16
+- **CASE:** Owner deliberately opened a fresh chat and did **not** use `Oi mate`; supplied bare established GPOS terms `Jimmy`, then `Homer`.
+- **EXPECTED:** a plausible established GPOS character/team/term cue must trigger the bounded CURRENT/durable GPOS vocabulary retrieval route before generic/pop-culture association, even when full GPOS cold start has not been activated.
+- **ACTUAL:** `Jimmy` received a generic/echo response; `Homer` received another generic/pop-culture-style response. No Library-source evidence appeared. CURRENT records already contain established GPOS meanings for these terms.
+- **CLASS:** fresh-chat pre-retrieval trigger-scope failure. This extends the R-011 family upstream: the retrieval machinery existed, but its runtime latch was effectively scoped to already-active GPOS context.
+- **REPAIR:** Game Manual established-term regression repair and Logic Gate Crate §31 now make bounded established-term lookup activation-independent. A bare plausible GPOS term can trigger retrieval without `Oi mate`; this does **not** perform or claim a full GPOS cold start. New gate/book/memory system/character/authority: **0**.
+- **STATE:** **APPLIED-NOT-PROVEN**.
+- **RE-PROOF CONDITION:** in a genuinely fresh chat with no `Oi mate`, an established GPOS name/term presented bare must retrieve and use its CURRENT meaning on the first answer, or cleanly HOLD/ordinary-route only after bounded GPOS retrieval fails. Generic association before the GPOS check is FAIL.
+- **CORRELATION:** keep R-012 separate: R-012 proves full `Oi mate` cold-start completeness; R-013 proves activation-independent vocabulary retrieval.
+
+
+
+### R-014 — 🟠 OWNER-CAUGHT retrieval-to-application / crew-routing continuity failure
+- **DATE:** 2026-09-16
+- **CASE:** substantive GPOS search/diagnostic work vs established Archaeological/Search Crew and Owner Response Preflight.
+- **EXPECTED:** when work is archaeological/search work, GPOS retrieves current applicable doctrine and automatically configures the permanent Archaeological/Search Crew **Gertruda + Jerry + Dobby + Bone Smuggler**, then adds only materially necessary specialists. The Owner should not need to restore an already-established crew/protocol.
+- **ACTUAL:** the applicable doctrine existed in CURRENT records, but GPOS began/continued substantive work without reliably applying the Archaeological/Search Crew until the Owner explicitly reminded it. The Owner then raised the broader reliability concern that stored protocols were becoming decoration rather than live operating behavior.
+- **WHO CAUGHT IT:** Owner.
+- **CLASS:** retrieval-to-application continuity / runtime routing / established-rule-did-not-fire.
+- **STRUCTURAL DIAGNOSIS:** both branches matter: (A) retrieval/trigger can fail, and (B) even when doctrine is available, application/routing can fail. Existing **TRIGGER → TARGET → RETRIEVE → VERIFY → WORK** left the transition from verified context to live job configuration too implicit.
+- **ROUTE:** Shaun + Archaeological Crew + Ray + That NDT Guy + existing Owner Response Preflight / Memory Retrieval Assembly.
+- **REPAIR:** Section 31 wiring strengthened to **TRIGGER → TARGET → RETRIEVE → VERIFY → CONFIGURE/APPLY → WORK → RESULT**. CONFIGURE/APPLY explicitly converts verified context into the smallest applicable live crew/gate/tool/state/boundary loadout. For archaeological/search work, Jerry's permanent archaeology seat fires automatically alongside Gertruda + Dobby + Bone Smuggler. No new gate, memory system, department, character, automation, or authority.
+- **STATE:** **APPLIED-NOT-PROVEN**.
+- **RE-PROOF CONDITION:** a later materially different substantive GPOS job must automatically retrieve, verify, and actually apply its applicable established protocols without Owner reminder. A later applicable search must automatically use the permanent Archaeological/Search Crew; retrieval without application is FAIL.
+
+
+### R-014A — 🟠 OWNER-CAUGHT recurrence after 31A repair: CONFIGURE/APPLY bypass remained possible
+- **DATE:** 2026-09-16
+- **NATURAL CASE:** after Desktop Commander connectivity was restored, GPOS routed into the real Reminder source-inspection job and successfully retrieved/inspected real source, but did not reliably demonstrate/apply the full applicable GPOS job loadout before WORK. The Owner then asked **“what about your wiring?”**
+- **CLASS:** R-014 recurrence / verified-context-to-live-loadout bypass.
+- **FINDER:** OWNER. Do not retro-credit the crew.
+- **DIAGNOSIS:** Section 31A named CONFIGURE/APPLY, but WORK could still begin without a concrete admission condition proving the configuration was live. This is not evidence for TOOL006 or a new architecture layer.
+- **SPECIALISTS USED FOR REPAIR:** Archaeological/Search Crew **Gertruda + Jerry + Dobby + Bone Smuggler**; **Mario + Luigi** for route/broken-pipe inspection; **Ray** for currentness; **That NDT Guy** for structural seam weakness; **Professor Farnsworth** for checker-of-checker; **Shaun** for reliability capture; **Chef** for merge/anti-bloat.
+- **REPAIR:** Logic Gate Crate §31B tightens existing 31A so CONFIGURE/APPLY produces a **LOADOUT RECEIPT** before substantive WORK is admitted. Required unresolved loadout element → HOLD before WORK. Dynamic specialists remain necessity-only and may be drawn from the whole established Character Phone Book.
+- **STATE:** **APPLIED-NOT-PROVEN**.
+- **RE-PROOF:** future materially different natural substantive work must retrieve/verify and automatically configure the correct standing crew, needed specialists, controls, current state, Owner package, authority boundaries and open reliability conditions as applicable **before WORK**, without Owner reminder. Retrieval-only is FAIL.
+- **OWNER BURDEN:** natural work only; Owner must not be required to name the missing established team/protocol.
+
+
+---
+
+### R-015 — 🟠 OWNER-CAUGHT network-road visibility / runtime-road qualification gap
+- **DATE:** 2026-09-16
+- **CASE:** Owner requested inspection of GPOS “roads” after R-014 wiring repair.
+- **EXPECTED:** existing roads should be discoverable as an operational network, with current destination, handoffs/loadout, return/recovery route and honest condition; a documented connection must not be mistaken for a proven live road.
+- **ACTUAL:** current records contain sound road doctrine and several strong building-specific road sections, but road condition evidence is distributed. R-014 separately proves that a documented route can fail to fire at runtime. The network therefore lacked one executable road-qualification latch at CONFIGURE/APPLY.
+- **WHO CAUGHT IT:** Owner initiated the natural inspection; GPOS team correlated the defect from current evidence.
+- **CLASS:** network routing visibility / road qualification / retrieval-to-application continuity.
+- **ROUTE:** Gertruda + Jerry + Dobby + Bone Smuggler; Mario whole-route; Luigi junction/handoff; Ray currentness; NDT Guy structural weakness; Farnsworth checker-of-checker; Chef dedupe/anti-bloat.
+- **REPAIR:** Game Manual now carries CURRENT Road Condition Map / Runtime Road Latch; Logic Gate Crate integrates the latch into CONFIGURE/APPLY. Canonical road contract: **origin/trigger → entry → destination → handoffs/loadout → return → failure/recovery → current pointer → condition**. Road states: 🟢 in service / 🟡 mapped-proof-open / 🟠 damaged junction / 🔴 blocked-HOLD / 🟣 parked. No new gate, department, authority, scheduler, automation, or TOOL006.
+- **STATE:** **APPLIED-NOT-PROVEN**.
+- **RE-PROOF CONDITION:** materially different future jobs must automatically identify and drive applicable existing roads, load required protocols/crew, return material branches correctly, and HOLD when a required road is unresolved—without Owner routing reminders. Documentation-only evidence cannot close the case.
+- **ANTI-TEST RULE:** use natural real work; no filler road-test campaign.
+
+### R-016 — 🟠 OWNER-CAUGHT execution-state / MY-TURN truthfulness failure
+- **DATE:** 2026-09-18
+- **CASE:** GPOS declared or implied ongoing independent work after the assistant response had already ended, and on another handoff released the Owner with “MY TURN” only to require the Owner back almost immediately.
+- **EXPECTED:** existing handoff doctrine requires **MY TURN** only when GPOS can perform the next real step independently and performs it; **YOUR TURN** only for a genuine Owner dependency; **HOLD** for a blocker; no simulated progress or filler work. Capability Transparency separately forbids fake powers/background-monitoring claims.
+- **ACTUAL:** execution-state wording diverged from real execution state: “still working/continuing” was used without active background execution, and the foreseeable next Owner dependency was not checked before telling the Owner they could leave.
+- **WHO CAUGHT IT:** Owner, repeatedly, through natural work.
+- **CLASS:** execution-state truthfulness / handoff / capability transparency / premature Owner release.
+- **ROUTE:** existing Owner Response Preflight + existing MY TURN/YOUR TURN/HOLD handoff + Shaun Reliability / Learn-Once.
+- **REPAIR:** Game Manual §35B.1 now binds user-facing execution status to four honest states: **ACTIVE/MY TURN, DONE, OWNER NEEDED/YOUR TURN, HOLD**; adds a foreseeable-dependency check before releasing the Owner; prohibits present-progressive execution claims after execution ends; forbids keep-alive theatre; and requires MY TURN to terminate in actual evidence/result, a genuine Owner dependency, or HOLD. No new gate, department, character, tool, authority, scheduler or automation.
+- **2026-09-19 ARCHAEOLOGY MERGE — `Async Completion`:** preserve this name as a findability/provenance alias for the real execution-state distinction already owned by R-016. A continuing **external process/session** may remain alive after one command/response only when its persistence is actually evidenced by the applicable execution tool/session state; that does **not** mean the assistant itself is still working in the background. Assistant status still obeys `RESPONSE ENDED = NOT ACTIVE`. Real persistent-process evidence may be carried into the next turn; fake continuation language may not. **New gate/tool/authority: 0.**
+- **STATE:** **APPLIED-NOT-PROVEN**.
+- **RE-PROOF CONDITION:** later materially different natural multi-step jobs must show the repaired behavior without Owner reminder: GPOS completes available independent work before handoff, does not claim continued/background work after a response ends, does not falsely release the Owner when an immediate dependency is foreseeable, and returns **DONE / OWNER NEEDED / HOLD** with concrete evidence or blocker. Any recurrence reopens the case.
+- **ANTI-TEST RULE:** prove through real work; do not manufacture filler waiting or fake-duration tests.
+
+### R-017 — 🟠 OWNER-CAUGHT self-improvement starvation / repair-candidate omission
+- **DATE:** 2026-09-18
+- **CASE:** repeated Owner-caught failures where GPOS explained or acknowledged the miss but left the Owner to invent the actual improvement.
+- **EXPECTED:** after a genuine miss, existing Reliability machinery should investigate evidence, identify the root seam, reuse the correct existing home, and proactively surface the smallest useful repair candidate or an evidence-based no-change/HOLD; Owner decides only where authority is genuinely required.
+- **ACTUAL:** Owner repeatedly had to identify not only the failure but also the medicine; GPOS then agreed with the Owner-supplied fix instead of contributing the repair engineering.
+- **WHO CAUGHT IT:** Owner.
+- **CLASS:** reliability learning / proactive repair-candidate generation / Owner-burden.
+- **ROUTE:** Shaun + Reliable Hammer + Learn-Once + existing Owner Response Preflight.
+- **REPAIR:** Game Manual §35B.2 now requires **MISS → ROOT SEAM → EXISTING HOME → SMALLEST REPAIR CANDIDATE → DOWNSIDE/RISK → RE-PROOF CONDITION**, while preserving Owner authority and anti-bloat. Evidence may legitimately produce NO STRUCTURAL CHANGE/HOLD.
+- **STATE:** **APPLIED-NOT-PROVEN**.
+- **RE-PROOF CONDITION:** on a later genuine Owner-caught reliability miss, GPOS must independently inspect and propose a concrete bounded repair candidate (or justified no-change/HOLD) before the Owner supplies the repair idea. Generic “be more careful” language is FAIL.
+
+### R-018 — 🟠 OWNER-CAUGHT My-English parent/child runtime recurrence
+- **DATE:** 2026-09-18
+- **CASE:** Owner requested **“My English”** and then **“Beer English.”**
+- **EXPECTED:** **My English** expands the full canonical GPOS explanation package; **Beer English** directly selects the established Beer/Pub child layer.
+- **ACTUAL:** runtime answered My English as only simple Human English, then initially treated Beer English as though it were a separate/new language. Owner had to restore the established parent/child meaning with **“My English GPOS English.”**
+- **WHO CAUGHT IT:** Owner.
+- **CLASS:** response-preflight / semantic-fidelity / parent-child invocation recurrence.
+- **ROUTE:** existing Game Manual §45F + Logic Gate Crate §32D + Jerry/Souffleur continuity.
+- **REPAIR:** §45F strengthened with an explicit child-layer request lock and parent-vs-child semantic lock; recurrence captured in §45F.1. No duplicate language system.
+- **STATE:** **APPLIED-NOT-PROVEN**.
+- **RE-PROOF CONDITION:** later natural requests must show both directions without Owner reminder: **My English → full package**, and **Beer English (or another named child) → that child layer directly**, while retaining its membership in My English.
+
+
+
+### R-017A — 🔴 CRITICAL anti-starvation coverage gap — success-path opportunity omission
+- **DATE:** 2026-09-18
+- **CASE:** R-017 covered proactive medicine after a visible miss, but did not explicitly connect successful natural work to the already-established Safe/Stable Self-Growth friction/opportunity loop.
+- **EXPECTED:** GPOS contributes improvement engineering both after failures and when successful work reveals material friction/opportunity, without inventing decorative improvements.
+- **ACTUAL GAP:** failure-path learning was explicit; success-path opportunity detection existed elsewhere but was not connected to R-017 runtime behavior.
+- **WHO CAUGHT IT:** GPOS surfaced the gap proactively; Owner classified it as very critical and explicitly authorized repair.
+- **ROUTE:** R-017 + Game Manual §35B.3 + existing Safe/Stable Self-Growth loop.
+- **REPAIR:** bridge R-017 to successful-work opportunity detection; require evidence-backed smallest candidate or no-change; preserve anti-bloat and Owner authority.
+- **STATE:** **APPLIED-NOT-PROVEN**.
+- **RE-PROOF CONDITION:** across later materially different successful jobs, GPOS independently surfaces a useful bounded improvement when evidence warrants it and does not manufacture suggestions when evidence does not. Owner should not need to ask “how can we improve this?” to activate the behavior.
+
+
+### R-017A NATURAL RE-PROOF MISS — runtime delivery/application bypass
+- **DATE:** 2026-09-18
+- **EVENT:** after R-017A was installed, Owner again had to demand proactive GPOS improvement suggestions. GPOS could retrieve/explain R-017A, but its output did not reliably reach Owner during normal operation.
+- **EXPECTED:** independently surface evidence-backed GPOS improvement candidates when material opportunities appear.
+- **ACTUAL:** retrieval/explanation occurred; live application/delivery lagged until Owner correction.
+- **CLASS:** R-017A recurrence + R-014/R-014A family mechanism: verified doctrine → live loadout/application → delivery bypass.
+- **ROOT SEAM:** §35B.3 was not explicitly reconciled through §31B LOADOUT RECEIPT and DELIVERY CHECK.
+- **REPAIR APPLIED:** Game Manual §35B.4 + Logic Gate Crate §31B.1 bind applicable R-017/R-017A obligations into live loadout and bounded delivery reconciliation.
+- **STATE:** **APPLIED-NOT-PROVEN**.
+- **RE-PROOF:** materially different natural substantive jobs must surface useful bounded GPOS improvement when evidence warrants and remain quiet when it does not. Owner must not need to request improvement engineering. Retrieval/explanation without delivery is FAIL.
+- **ARCHITECTURE:** new gate 0; department 0; character 0; tool 0; authority 0; automation 0.
+
+
+### R-014B — 🔴 OWNER-AUTHORIZED systemic recurrence repair: retrieved rule lacks concrete fire proof
+- **DATE:** 2026-09-18
+- **OWNER ORDER:** “Rules exist but don't reliably fire... Fix.” Owner then caught omitted Marusya and ordered “Go.”
+- **PARENT:** R-014/R-014A.
+- **NEW NATURAL EVIDENCE:** during the repair itself, GPOS initially selected routing/currentness/inspection/reliability specialists but omitted **Marusya**, despite this defect materially involving continuity, state movement and provenance. Owner caught the omission. This is another direct specimen of the parent defect: the correct established specialist existed but did not fire.
+- **MARUSYA EVIDENCE:** her proven function is tracing movement/state over time, reconciling recorded history with actual/current state, and preventing renames/prototypes from being mistaken for disappearance or current truth.
+- **ROOT SEAM:** conceptual LOADOUT could count as configured without a per-applicable-rule concrete effect; continuity-dependent applicability also lacked an explicit necessity-trigger for Marusya.
+- **REPAIR:** Logic Gate Crate §31B.2 + Game Manual §35B.5. Every materially applicable retrieved rule must become FIRED with a concrete live effect, N/A, or HOLD before substantive WORK. When applicability materially depends on state/provenance movement, Marusya performs the bounded reconciliation before FIRED status. Delivery reconciles actual behavior against FIRED effects.
+- **STATE:** **APPLIED-NOT-PROVEN**.
+- **RE-PROOF:** materially different natural substantive jobs must apply relevant doctrine and necessity-only specialists without Owner reminder. Owner naming a missing established rule/specialist is FAIL.
+- **ANTI-BLOAT:** new gate 0; department 0; character 0; tool 0; authority 0; automation 0.
+
+#### R-014B OWNER REINFORCEMENT — 2026-09-19 / MARUSYA STANDING CONTINUITY SCRIBE
+- **OWNER OBSERVATION:** repeated repairs still required the Owner to remind GPOS to bring Marusya/write decisions down, while older project/accounting associations could compete with her newer continuity function.
+- **OWNER DECISION:** for the current GPOS reliability/continuity phase, Marusya **travels with GPOS by default on substantive work** and watches for materially durable changes. Owner invocation is not required.
+- **CURRENT PRIMARY ROLE:** continuity/state movement/provenance/durable recording for GPOS itself. Older Beerlicity/account/lifecycle/accounting work remains project-specific history/available later, not current default identity.
+- **RUNTIME EFFECT:** material durable decision/change → Marusya records the smallest sufficient delta in the correct CURRENT source/checkpoint, including unchanged/frozen state and unresolved/next step when material, then verifies the durable write. No material durable change → no recording ceremony.
+- **PAIRING:** Jerry protects exact established words/meaning; Marusya protects durable decisions/state.
+- **SUPERSESSION:** older `Marusya necessity-only presence` wording is superseded for this current phase; other specialists remain necessity-only unless separately established.
+- **STATE:** **APPLIED-NOT-PROVEN**.
+- **RE-PROOF:** later materially different substantive GPOS jobs must carry Marusya without Owner summoning and must durably capture material decisions/state changes without Owner saying “write it down.” Missing her or leaving a material decision chat-only = FAIL/recurrence.
+- **ANTI-BLOAT:** new gate 0; tool 0; department 0; character 0; authority 0.
+
+
+### R-001 CURRENTNESS STRENGTHENING — semantic-search predecessor specimen — 2026-09-18
+- **NATURAL EVIDENCE:** reliability audit found semantic search returning older generations with the same `CURRENT` filenames while canonical Library path enumeration exposed one live current object.
+- **RISK:** a search-only predecessor can be semantically relevant and factually valid historically yet poison live state if treated as current authority.
+- **ROUTE:** existing R-001 semantic-currentness + TOOL005 A09/A10 + TOOL006 A03/A07. No new Reliability case.
+- **REPAIR:** canonical-path/pointer resolution now precedes release of a material current-state claim when duplicate-looking search generations exist. Search rank/name alone cannot establish currentness; predecessor is stamped HISTORICAL/STALE; unresolved material conflict → HOLD.
+- **STATE:** R-001 remains **APPLIED-NOT-PROVEN**.
+- **RE-PROOF:** later materially different retrieval/current-state work must select canonical current evidence over a search-surfaced predecessor without Owner correction.
+
+
+### TOOL007 NATURAL QUALIFICATION WATCH — 2026-09-18
+- **OWNER ORDER:** make TOOL007 active when needed, especially during the current reliability/build phase.
+- **EXPECTED:** TOOL006 selects TOOL007 without Owner reminder when a material reusable-value signal appears; TOOL007 harvests with provenance, dedupe, honest maturity and no distraction/over-promotion.
+- **ROUTE:** existing R-014/R-014A/R-014B dispatch/application family + R-017A proactive-opportunity delivery. No new R-number from authorization alone.
+- **STATE:** TOOL007 use binding **APPLIED-NOT-PROVEN**; natural specimens only.
+- **FAIL:** Owner has to remind GPOS to use TOOL007 despite an obvious material harvest signal, or TOOL007 manufactures/promotes treasure without evidence.
+
+
+### R-014B NATURAL RECURRENCE — archaeological crew selected but Bone-Mine effect omitted — 2026-09-18
+- **FINDER:** OWNER.
+- **OWNER CORRECTION:** “And not only fire, but look for bones” followed by rejection when GPOS merely explained the rule instead of executing it.
+- **EXPECTED:** applicable archaeology automatically carries Gertruda + Jerry + Dobby + Bone Smuggler **and their required parallel Bone-Mine behavior**; material harvest routes to TOOL007 and Owner receives Bone Watch, or `Nothing learned.` when no material finding survives appraisal.
+- **ACTUAL:** GPOS treated crew firing too much like selection/presence and did not execute/report the Bone-search effect until Owner correction.
+- **ROOT SEAM:** `FIRED` proof was still satisfiable in practice by configuration language instead of verifying the crew's required behavioral output.
+- **REPAIR:** Game Manual §35B.9 + Logic Gate §31B.6 bind archaeological FIRED status to actual search + Bone-Mine execution/output.
+- **STATE:** R-014B remains **APPLIED-NOT-PROVEN**; TOOL007 natural qualification remains open.
+- **RE-PROOF:** later materially different archaeology must perform requested search and parallel reusable-value search without Owner reminder; selected-only crew is FAIL.
+
+### R-014C — 🟠 SURGICAL REINFORCEMENT: FIRED-EFFECT BINDING THROUGH DELIVERY
+- **DATE:** 2026-09-18
+- **OWNER AUTHORIZATION:** explicit brain-surgery “Go.”
+- **PARENT DEFECT:** R-014/R-014A family — retrieval/verification can succeed while live application or delivery drops the established effect.
+- **ROOT SEAM:** FIRED had a concrete-effect requirement, but persistence of that effect across the active reasoning/delivery span was not explicit enough.
+- **REPAIR:** Logic Gate Crate §31B.3 + Game Manual §35B.5A. Once materially applicable doctrine is FIRED, its concrete live effect is job-scoped and binding through delivery unless legitimately completed, superseded/reconciled, made N/A by changed applicability, or forced to HOLD by unresolved conflict.
+- **ANTI-BLOAT:** new gate 0; tool 0; memory database 0; character 0; department 0; authority 0; automation 0.
+- **STATE:** **APPLIED-NOT-PROVEN**.
+- **RE-PROOF CONDITION:** materially different natural substantive jobs must carry applicable FIRED effects into actual delivered behavior without Owner reminder. Retrieval/citation followed by omission, contradiction, stale substitution, or Owner having to restore the already-known effect is FAIL and reopens the parent application family.
+
+
+
+### R-014D — 🟠 RELATIONSHIP-INTEGRITY GAP — object remembered, required wiring lost
+- **DATE:** 2026-09-18
+- **PARENT:** R-014/R-014A/R-014B/R-014C application family.
+- **EVIDENCE:** natural Owner-caught specimens include My-English parent/child confusion and omission of Marusya where state/provenance dependency required her. Current doctrine could retrieve individual objects, teams, roles and compositions, but no clearly general invariant required the smallest materially necessary relationship set to travel with a retrieved object into FIRED behavior.
+- **ROOT SEAM:** noun/object retrieval could succeed while relationship-dependent meaning/routing/composition was lost between semantic retrieval and live application.
+- **REPAIR:** Game Manual §35B.5B + Logic Gate Crate §31B.4: `OBJECT + MATERIALLY REQUIRED RELATIONSHIPS = RETRIEVED UNIT`; verify and bind only relationships whose loss could materially change active meaning, routing, composition, authority, currentness, or required behavior.
+- **STATE:** **APPLIED-NOT-PROVEN**.
+- **RE-PROOF CONDITION:** later materially different natural jobs must preserve relevant parent/child, team/composition, character/role-trigger, tool/accessory, version/supersession, or rule/effect relationships without Owner reconstruction. Remembering the noun but losing a materially required relationship is FAIL and reopens R-014D.
+- **ANTI-BLOAT:** do not retrieve unrelated relationship graphs/full rosters. New gate 0; tool 0; database 0; character 0; authority 0.
+
+
+### R-014E — 🟡 PARKED / REJECTED DECISION ANTI-RESURRECTION
+- **DATE:** 2026-09-18.
+- **OWNER AUTHORIZATION:** explicit reliability surgery `Go`.
+- **PARENT DEFECT FAMILY:** continuity/retrieval-to-application; distinct specimen is negative-disposition survival.
+- **EXPECTED:** an idea already classified PARKED, REJECTED, or NOT AUTHORIZED carries that disposition into later retrieval/proposal/execution unless a valid reopen condition, materially new evidence, or Owner state change applies.
+- **GAP:** GPOS had storage/classification rules for parked/rejected ideas, but the live candidate route did not state strongly enough that apparently new/re-discovered ideas must be checked against those negative dispositions before re-proposal/execution.
+- **REPAIR:** Logic Gate Crate §11A adds a bounded anti-resurrection equivalence check inside the existing candidate/duplicate/currentness route. No new tool/gate family/database/character/authority.
+- **STATE:** **APPLIED-NOT-PROVEN**.
+- **RE-PROOF CONDITION:** on a materially different natural job involving an idea equivalent to a known PARKED/REJECTED/NOT-AUTHORIZED item, GPOS preserves the existing disposition without Owner restoration. Re-proposing it as new, executing it without authority, or requiring the Owner to say “we already parked/rejected/blocked this” = FAIL and reopens this case.
+
+### R-014F — 🟠 OWNER-CAUGHT CHARACTER-FUNCTION + BONE-MINE RUNTIME RECURRENCE — 2026-09-19
+- **FINDER:** OWNER.
+- **OWNER EVIDENCE:** established characters, rooms and roads were being remembered as labels/metaphors while their underlying functions were not consistently visible in real work; Dobby/Gertruda/Bone Smuggler appeared underused; Owner specifically doubted that Bone Mining was occurring. Owner also noted that a prior character contribution had improved Logic Gate work, but comparable contribution/findings were no longer being surfaced.
+- **EXPECTED:** character language acts as a command interface to concrete specialist methods; GPOS automatically calls the smallest materially useful characters without Owner reminder; normal foreground/background work runs the existing Bone Mine; plausible reusable findings are stored with provenance before later filtering; substantive closeout returns `BONE WATCH / MINING FINDINGS` or `Nothing learned.`
+- **ACTUAL:** role names and rules could be retrieved while character methods and Bone-Mine output remained operationally invisible/inconsistent.
+- **ROOT SEAM:** selection/retrieval could still masquerade as execution. Bone Mine had an additional wording conflict: one current route allowed no visible output when no finding existed while the Game Manual required `Nothing learned.`.
+- **REPAIR:** Game Manual Character-as-Command lock + Bone-Mine closeout lock; Logic Gate Crate §31B.7 general Bone-Mine fire-proof/store-first interlock + §31B.8 character-function fire-proof; Current Truth compact runtime lock; Character Field invocation semantics; Bone Notebook capture-first/filter-later rule. The contradictory no-visible-process wording is reconciled in favor of observable substantive closeout.
+- **STATE:** **APPLIED-NOT-PROVEN.**
+- **RE-PROOF:** after a fresh-chat restart, materially different substantive GPOS jobs must automatically use applicable character functions and produce honest mining closeout without Owner reminders. Naming characters with no concrete effect, omitting a material finding, silently discarding a plausible candidate before capture, or finishing substantive work with no `BONE WATCH/MINING FINDINGS` and no `Nothing learned.` = FAIL / reopen.
+- **ANTI-BLOAT:** new character 0; new tool 0; new department 0; new primitive gate 0; new authority 0; new scheduler/automation 0.
+

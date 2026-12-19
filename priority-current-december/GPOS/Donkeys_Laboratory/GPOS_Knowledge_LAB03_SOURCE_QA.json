@@ -1,0 +1,21 @@
+{
+  "status": "SOURCE_PREP_PASS_NATIVE_NOT_RUN",
+  "parent_launcher_sha256": "7c6d406e4dd62ee473a7738e90e16625c4d09b1bce053281e4bbb51989e86e5f",
+  "parent_sqlite_sha256": "78f86a0df1252a40be63b5c1c6dc65b26c8d744a88b44a9ba4f6e41b118e4a7e",
+  "new_source_sha256": "7c1c1cccc67db2011fb5119c70786db5f750e529f23d5adc2876eefaa55bdf35",
+  "payload_sha256": "7fbde5c13f9a4f5e40de4318f207af41ab0e60fbb2065979368147e427f3a6f8",
+  "launcher_sha256": "fecea0bc0d77932a8fb00a09e0faf71975928f4df9c61ebd4b8daebc0f4ce2a9",
+  "launcher_bytes": 36036,
+  "checks": [
+    "parent launcher pin",
+    "parent SQLite exact read-only snapshot",
+    "new source pin",
+    "Python compile",
+    "bash syntax",
+    "executed payload source check",
+    "SQLite disposable append exact target row parity",
+    "parent pins unchanged"
+  ],
+  "native_tests_pending": 6,
+  "limitations": "No PostgreSQL execution here; backup catalogue is not restore proof; fixed one-record manual invocation, local lab account only, no canonical schema or authenticated automation."
+}

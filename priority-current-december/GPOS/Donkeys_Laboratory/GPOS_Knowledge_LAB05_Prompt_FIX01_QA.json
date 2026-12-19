@@ -1,0 +1,27 @@
+{
+  "scope": "prompt block only; source candidate; no native SQL or phone action",
+  "original_zip_sha256": "861785c1599bd3a15206b69005bce4b13daa6de8b091ed5ee5e8d917027ff726",
+  "original_launcher_sha256": "eb6333bdf437ca2335f2e6c079e156e90ec7609781082e73f7ce5ad7a00e2f6c",
+  "candidate_launcher_sha256": "a9bcde07384860b994738fb1f9409dddc92d96132d596f8ce0c88cec53ee6ea2",
+  "case_tests_passed": 14,
+  "cases": [
+    "uppercase",
+    "lowercase",
+    "title case",
+    "mixed case",
+    "empty",
+    "partial",
+    "wrong",
+    "extra",
+    "extra space",
+    "leading space",
+    "trailing space",
+    "literal shell text",
+    "nonascii",
+    "EOF"
+  ],
+  "bash_syntax": "PASS",
+  "source_check_parity": "PASS",
+  "only_prompt_block_changed": true,
+  "native": "NOT_RUN"
+}

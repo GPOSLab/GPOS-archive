@@ -1,0 +1,258 @@
+{
+  "scope": "LOCAL_SOURCE_PROBE_AND_SYNTHETIC_REPORT_PARSER_ONLY",
+  "original_sha256": "478e2bfba8b2e7084c3f6d93ed22fa8f6d10d6992f8b661d213cad50928ab2f6",
+  "candidate_sha256": "9d06c40e269adf3cdc894019a8c49155f37a60dc988fbc1374c4a7fd804fc506",
+  "results": {
+    "baseline": [
+      {
+        "case": "normal",
+        "expected": true,
+        "actual": true,
+        "pass": true
+      },
+      {
+        "case": "decimal",
+        "expected": true,
+        "actual": true,
+        "pass": true
+      },
+      {
+        "case": "no-badging-min",
+        "expected": true,
+        "actual": true,
+        "pass": true
+      },
+      {
+        "case": "wrong-min",
+        "expected": false,
+        "actual": false,
+        "pass": true
+      },
+      {
+        "case": "wrong-target",
+        "expected": false,
+        "actual": false,
+        "pass": true
+      },
+      {
+        "case": "wrong-resource-id",
+        "expected": false,
+        "actual": false,
+        "pass": true
+      },
+      {
+        "case": "duplicate-sdk",
+        "expected": false,
+        "actual": false,
+        "pass": true
+      },
+      {
+        "case": "wrong-package",
+        "expected": false,
+        "actual": false,
+        "pass": true
+      },
+      {
+        "case": "duplicate-package",
+        "expected": false,
+        "actual": true,
+        "pass": false
+      },
+      {
+        "case": "duplicate-code",
+        "expected": false,
+        "actual": true,
+        "pass": false
+      },
+      {
+        "case": "duplicate-target",
+        "expected": false,
+        "actual": true,
+        "pass": false
+      },
+      {
+        "case": "duplicate-activity",
+        "expected": false,
+        "actual": true,
+        "pass": false
+      },
+      {
+        "case": "permission-indent",
+        "expected": false,
+        "actual": true,
+        "pass": false
+      },
+      {
+        "case": "permission-tree",
+        "expected": false,
+        "actual": false,
+        "pass": true
+      },
+      {
+        "case": "version-misplaced",
+        "expected": false,
+        "actual": true,
+        "pass": false
+      },
+      {
+        "case": "probe",
+        "expected": true,
+        "actual": true,
+        "pass": true,
+        "exit": 0,
+        "stdout": "EYES_LAB06_SOURCE_PROBE_PASS"
+      },
+      {
+        "case": "manufacture",
+        "expected": false,
+        "actual": false,
+        "pass": true,
+        "exit": 45,
+        "stdout": "EYES_LAB06_HOLD RuntimeError SOURCE_DRAFT: native manufacture not admitted"
+      },
+      {
+        "case": "duplicate",
+        "expected": false,
+        "actual": true,
+        "pass": false,
+        "exit": 0,
+        "stdout": "EYES_LAB06_SOURCE_PROBE_PASS"
+      },
+      {
+        "case": "changed-pin",
+        "expected": false,
+        "actual": false,
+        "pass": true,
+        "exit": 45,
+        "stdout": "EYES_LAB06_HOLD RuntimeError source pin"
+      }
+    ],
+    "repaired": [
+      {
+        "case": "normal",
+        "expected": true,
+        "actual": true,
+        "pass": true
+      },
+      {
+        "case": "decimal",
+        "expected": true,
+        "actual": true,
+        "pass": true
+      },
+      {
+        "case": "no-badging-min",
+        "expected": true,
+        "actual": true,
+        "pass": true
+      },
+      {
+        "case": "wrong-min",
+        "expected": false,
+        "actual": false,
+        "pass": true
+      },
+      {
+        "case": "wrong-target",
+        "expected": false,
+        "actual": false,
+        "pass": true
+      },
+      {
+        "case": "wrong-resource-id",
+        "expected": false,
+        "actual": false,
+        "pass": true
+      },
+      {
+        "case": "duplicate-sdk",
+        "expected": false,
+        "actual": false,
+        "pass": true
+      },
+      {
+        "case": "wrong-package",
+        "expected": false,
+        "actual": false,
+        "pass": true
+      },
+      {
+        "case": "duplicate-package",
+        "expected": false,
+        "actual": false,
+        "pass": true
+      },
+      {
+        "case": "duplicate-code",
+        "expected": false,
+        "actual": false,
+        "pass": true
+      },
+      {
+        "case": "duplicate-target",
+        "expected": false,
+        "actual": false,
+        "pass": true
+      },
+      {
+        "case": "duplicate-activity",
+        "expected": false,
+        "actual": false,
+        "pass": true
+      },
+      {
+        "case": "permission-indent",
+        "expected": false,
+        "actual": false,
+        "pass": true
+      },
+      {
+        "case": "permission-tree",
+        "expected": false,
+        "actual": false,
+        "pass": true
+      },
+      {
+        "case": "version-misplaced",
+        "expected": false,
+        "actual": false,
+        "pass": true
+      },
+      {
+        "case": "probe",
+        "expected": true,
+        "actual": true,
+        "pass": true,
+        "exit": 0,
+        "stdout": "EYES_LAB06_SOURCE_PROBE_PASS"
+      },
+      {
+        "case": "manufacture",
+        "expected": false,
+        "actual": false,
+        "pass": true,
+        "exit": 45,
+        "stdout": "EYES_LAB06_HOLD RuntimeError SOURCE_DRAFT: native manufacture not admitted"
+      },
+      {
+        "case": "duplicate",
+        "expected": false,
+        "actual": false,
+        "pass": true,
+        "exit": 45,
+        "stdout": "EYES_LAB06_HOLD RuntimeError source ZIP"
+      },
+      {
+        "case": "changed-pin",
+        "expected": false,
+        "actual": false,
+        "pass": true,
+        "exit": 45,
+        "stdout": "EYES_LAB06_HOLD RuntimeError source pin"
+      }
+    ]
+  },
+  "unchanged_app_files": 5,
+  "manufacture": "HOLD",
+  "native": "NOT_RUN"
+}
