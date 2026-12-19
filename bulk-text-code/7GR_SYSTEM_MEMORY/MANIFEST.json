@@ -1,0 +1,250 @@
+{
+  "name": "7GR_SYSTEM_MEMORY",
+  "version": "0.9",
+  "status": "ACTIVE_PORTABLE_OFFICIAL_MEMORY_LAYER",
+  "created_date": "2026-09-09",
+  "parent_release": "0.8",
+  "released_cgw95_counter": "L-021",
+  "cgw95_gold_baseline": true,
+  "language_changed": false,
+  "core_changed": false,
+  "historical_backfill_complete": false,
+  "files": {
+    "BACKUP_AND_RECOVERY.md": {
+      "sha256": "a482f35a0c4a069b20db8047808321627beb689ce38297111ebf1eaf80dcb4ad",
+      "size_bytes": 2203
+    },
+    "CGW95_LANGUAGE/7_PERCENT_GOLD_STOP_CHECK_L021.md": {
+      "sha256": "6d2aa1ceb5769dbe47521abb019ad2eb87d5339c998edd8b4f478b23ef4f11fc",
+      "size_bytes": 2962
+    },
+    "CGW95_LANGUAGE/CGW95_7_PERCENT_GOLD_PROGRESS.md": {
+      "sha256": "a2a37b9bb95ca430f53a424ad513a73c92ad5a1fa53feaa5542e3382a4e8f507",
+      "size_bytes": 1051
+    },
+    "CGW95_LANGUAGE/CHARACTER_BANK_CLARIFICATION.md": {
+      "sha256": "b91ef4c8eb3e86b9c688f88593ff98d77d2035148ef1064506f6216a80a5fbb6",
+      "size_bytes": 2678
+    },
+    "CGW95_LANGUAGE/CHARACTER_ROLE_LANGUAGE.md": {
+      "sha256": "939df8f6af3ed4b605cb388f91cd13edf2b4c05c2e3c82b707fddb57bed28727",
+      "size_bytes": 6446
+    },
+    "CGW95_LANGUAGE/CHINESE_WIN95_LANGUAGE_INTEGRATION_PROTOCOL.md": {
+      "sha256": "e3bba39c0f353974aad17d9b094bee2291082a2bb6ef4a2cee143dd7cb89027c",
+      "size_bytes": 4359
+    },
+    "CGW95_LANGUAGE/I13_CC13_CHECK_L013.md": {
+      "sha256": "c92589fc030b2ac834d446624a926cf0edc03a11b174af80da3e4f14adffc018",
+      "size_bytes": 4996
+    },
+    "CGW95_LANGUAGE/I3_CHECK_L003.md": {
+      "sha256": "6e8b27b00a9c515850ee43a0e52b85a5dc3238226790771f4abadefc864c1530",
+      "size_bytes": 2247
+    },
+    "CGW95_LANGUAGE/I3_CHECK_L006.md": {
+      "sha256": "924050a8eb28cc98e2fa1f6af79d4b78b14a709205725544cfecc30bfd92c81d",
+      "size_bytes": 2166
+    },
+    "CGW95_LANGUAGE/I3_CHECK_L009.md": {
+      "sha256": "b796e0b819286412590c1163b191757ddfac9635cad76067c737f7a32408183c",
+      "size_bytes": 2460
+    },
+    "CGW95_LANGUAGE/I3_CHECK_L012.md": {
+      "sha256": "a486115c55088bb9cf206106b5530283f169cac6c7e4b0e82f0196c75a66059b",
+      "size_bytes": 3067
+    },
+    "CGW95_LANGUAGE/I3_CHECK_L015.md": {
+      "sha256": "120df3cc4ab89fb031d0ff12cc847678e865a9683d80f5216c642ca28677b6e9",
+      "size_bytes": 3058
+    },
+    "CGW95_LANGUAGE/I3_CHECK_L018.md": {
+      "sha256": "62d77ff4f8c223b0b81788b8d11bc42950fa95b0cc44c91ba228d9ce2ba89ec3",
+      "size_bytes": 3197
+    },
+    "CGW95_LANGUAGE/I3_CHECK_L021.md": {
+      "sha256": "194396c87826c2349c5ced055347c288eda0b8d5075c2e187f1b693e276817cc",
+      "size_bytes": 3364
+    },
+    "CGW95_LANGUAGE/I5_CHECK_L005.md": {
+      "sha256": "24a65e00cb24fb74c0512c1eb5ba4aeac9103ac7f123c1a3788b10077817ea40",
+      "size_bytes": 1884
+    },
+    "CGW95_LANGUAGE/I5_CHECK_L010.md": {
+      "sha256": "0e4d1f3c89e69c63aca7264bfd06d28daf4434f62fe01785ceb23cd31ab88513",
+      "size_bytes": 1359
+    },
+    "CGW95_LANGUAGE/I5_CHECK_L015.md": {
+      "sha256": "c724b81ea76e0557bdc5754b737ae73fbc888383ac57397d05b9aa4f64756d60",
+      "size_bytes": 1617
+    },
+    "CGW95_LANGUAGE/I5_CHECK_L020.md": {
+      "sha256": "8f7aa768520606dfd334c82baa608c97ed2eb0dfa1d077253f3bea64772880b9",
+      "size_bytes": 1927
+    },
+    "CGW95_LANGUAGE/L-001_LANGUAGE_NAME.md": {
+      "sha256": "3dd8bea99f8b60e2d4e71b8bd3567188ffb595db0f489f42f4fbd29e10db0301",
+      "size_bytes": 1067
+    },
+    "CGW95_LANGUAGE/L-002_99_PERCENT_OPINION_GIBBERISH_FILTER_GATE.md": {
+      "sha256": "e4284863e28101e38729b6607e11444b6c907b2a77f45698ef6a27500a12db5b",
+      "size_bytes": 3338
+    },
+    "CGW95_LANGUAGE/L-003_MOUSE_HOLE_JERRY.md": {
+      "sha256": "8ab2ea3283bf1332f8897ed51d7f0c49ccc1617ab6986b7ca6fdcc9f26d2a68f",
+      "size_bytes": 1457
+    },
+    "CGW95_LANGUAGE/L-004_ALREADY_IN_THE_CELLAR.md": {
+      "sha256": "cb82ab907c6a798db17d12ed0fa4c1c3595981d140e5132e7c26637ec17d1d9a",
+      "size_bytes": 1520
+    },
+    "CGW95_LANGUAGE/L-005_BACK_TO_THE_FUTURE.md": {
+      "sha256": "b941c81877337865ace6395ff88dfd447863c7c0f76b76c83d90fc5d39e553c3",
+      "size_bytes": 1358
+    },
+    "CGW95_LANGUAGE/L-006_NOSTALGIA_ROLLBACK.md": {
+      "sha256": "91a3fae1efaed63e0af2297321003801385ec5f5e93768ab25f2375d55ca9caf",
+      "size_bytes": 1850
+    },
+    "CGW95_LANGUAGE/L-007_SEAL_THE_BARREL.md": {
+      "sha256": "7fe67e53b1f71ad90c0d3c17c1e0a91746cc88fb95da48432a7b94facd85df4d",
+      "size_bytes": 1382
+    },
+    "CGW95_LANGUAGE/L-008_TASTE_THE_BATCH.md": {
+      "sha256": "ed7fb2be0968a0a5ec4decad0cf8604f06f5bd67b86e81f8d416a8708b5c8270",
+      "size_bytes": 1702
+    },
+    "CGW95_LANGUAGE/L-009_PANDORAS_BOX.md": {
+      "sha256": "1873c14d1a75ee3c36b1c74680360cd63218e49cbbed1d03261826e608161d86",
+      "size_bytes": 2256
+    },
+    "CGW95_LANGUAGE/L-010_FOG_OF_WAR.md": {
+      "sha256": "0a683e9fac50d749ebb928f3325e0c16f18059c0e5a0a22b0fe42ac7cf6e6d21",
+      "size_bytes": 1877
+    },
+    "CGW95_LANGUAGE/L-011_PHONE_LANE.md": {
+      "sha256": "5242a3d81813649a2e82b287fc961346a3f94a022b89df9c3e0faa3c84029638",
+      "size_bytes": 1972
+    },
+    "CGW95_LANGUAGE/L-012_LAST_CALL.md": {
+      "sha256": "726b02d8db3a60af17e6c45143eeba00132b0cb0ffa50a252576c842603689d9",
+      "size_bytes": 2137
+    },
+    "CGW95_LANGUAGE/L-013_STALE_BREAD.md": {
+      "sha256": "61d8be5a965a826509a4b096e07977a8b826aaeb6c5db588b61d8e4ea2c543ad",
+      "size_bytes": 2924
+    },
+    "CGW95_LANGUAGE/L-014_OWNERS_PRODUCTION_STAMP_34.md": {
+      "sha256": "5f3a64d98f045d7f7769e72f352f8c9f8a1935d0ebdc424e6e4e45a3dea32b75",
+      "size_bytes": 1872
+    },
+    "CGW95_LANGUAGE/L-015_DONT_OPEN_TILL_CHRISTMAS.md": {
+      "sha256": "75cdf8b2ea1167af4c8d93ddaf7d39705c63a81be32fca24664b2b5ee88f1760",
+      "size_bytes": 2843
+    },
+    "CGW95_LANGUAGE/L-016_DONT_OPEN_TILL_DOOMSDAY.md": {
+      "sha256": "dfeff08e888b528ac49675aa3ae13ff988b38f6df73a970f343829daa90293a1",
+      "size_bytes": 2228
+    },
+    "CGW95_LANGUAGE/L-017_KEEP_OUT.md": {
+      "sha256": "fc36f624573f3b9283cfa35ff2b6fa93a42cbd700c587bcb17555ff36f03663f",
+      "size_bytes": 2360
+    },
+    "CGW95_LANGUAGE/L-018_KEEP_YOUR_DIRTY_FINGERS_OFF.md": {
+      "sha256": "47ce1ae0998c9c6435d7785764786550c8b24c3bb998b6b16e325fb8e627358a",
+      "size_bytes": 2480
+    },
+    "CGW95_LANGUAGE/L-019_SMILE_YOURE_ON_CAMERA.md": {
+      "sha256": "d7ec16484636490862529bbe9a37a0151ecbc9b396761ee49cb2f67ae13ce4c0",
+      "size_bytes": 2942
+    },
+    "CGW95_LANGUAGE/L-020_WRONG_DOOR_MATE.md": {
+      "sha256": "c50939fb9399e3eca92efb6785466a858e99cbd2dd47db8abdf44db85bd92352",
+      "size_bytes": 2955
+    },
+    "CGW95_LANGUAGE/L-021_WTFK.md": {
+      "sha256": "04bdc0ecd372bc9fc0537651f6a4e20ac3c4267aac2869074590d149d83a2956",
+      "size_bytes": 2984
+    },
+    "CGW95_LANGUAGE/LANGUAGE_REGISTRY.md": {
+      "sha256": "42330194b85f69edb1d1b11c64aafa7797c568fb43c3c21945645bdf1c5bb25d",
+      "size_bytes": 3527
+    },
+    "CGW95_LANGUAGE/PLUMBING_DEPARTMENT.md": {
+      "sha256": "130b4503a507879211aa7caf15f306fabc918dc516bd5e6862eb4b4878c76543",
+      "size_bytes": 2167
+    },
+    "CGW95_LANGUAGE/THEMED_TECHNICAL_LANGUAGE.md": {
+      "sha256": "f6ab3d9704af581a18edccaf63748305958b8e3f348272b7b7004e7f8fd539fa",
+      "size_bytes": 6629
+    },
+    "CGW95_OWNER_INTERFACE_AND_MONUMENTAL_BUILD_DOCTRINE.md": {
+      "sha256": "3bee565a10e3a667bac0b25bc02ba4713c1a1218fedff09e36bfed4295c17aae",
+      "size_bytes": 6344
+    },
+    "DECISION_LOG.md": {
+      "sha256": "97aaffdb1423579f14436818017519c497841b6fbadb188df7a06a1273204d99",
+      "size_bytes": 8872
+    },
+    "HISTORICAL_BACKFILL.md": {
+      "sha256": "be437f77c80363be0df3b6e76e894af58e8c4e0b3c03f9db8ed2a6f4edb51541",
+      "size_bytes": 1763
+    },
+    "IDEA_LEDGER.md": {
+      "sha256": "e86ee1c34cc8f3fe5fad04c935d9c38d570e83dabca66b4f0995c8ea57859594",
+      "size_bytes": 2098
+    },
+    "MASTER_INDEX.md": {
+      "sha256": "a99e8a02b8129416edc6b3c6bcd645be7f256a931fac32214ed7f3f3f1d43dac",
+      "size_bytes": 1261
+    },
+    "PROJECT_REGISTRY.md": {
+      "sha256": "32adde7482713683470006cc991d32fa48d1404276edf3301dca23b809b9dacf",
+      "size_bytes": 1293
+    },
+    "README.md": {
+      "sha256": "b3a9dc651a399bef87ebb8606e8ec93103efe1a803c892dacd0a964bc96aa35c",
+      "size_bytes": 1247
+    },
+    "RELEASE_NOTES_v0.2.md": {
+      "sha256": "3e62e45f5bdbc8f16dbef60027f0d742a57f2338e7c16c14461305b997928f04",
+      "size_bytes": 749
+    },
+    "RELEASE_NOTES_v0.3.md": {
+      "sha256": "5fcd6eee066a0165e9e242674f0f74bdb56560c48cfc19e7a20ec762f4468701",
+      "size_bytes": 649
+    },
+    "RELEASE_NOTES_v0.4.md": {
+      "sha256": "c661e347c71ec44981944bd250520f5d466c7e0961b7c0c30cd44faeb9f77f6c",
+      "size_bytes": 401
+    },
+    "RELEASE_NOTES_v0.5.md": {
+      "sha256": "724a3d0769e76689edcfde11afb755d92ad2017729887cd6fdcc6a64dc28a757",
+      "size_bytes": 722
+    },
+    "RELEASE_NOTES_v0.6.md": {
+      "sha256": "6bfce24e107dce41c08deac44307130dd428b7150cc94eca717ef90da22c926a",
+      "size_bytes": 962
+    },
+    "RELEASE_NOTES_v0.7.md": {
+      "sha256": "354e2c241ad507a2c6103f4073f67f93eafa22f4745b47dce237630281dded7f",
+      "size_bytes": 766
+    },
+    "RELEASE_NOTES_v0.8.md": {
+      "sha256": "0cfbc625712825e8628104e0f12b5e4732a48b0e09e20233b483e852a6202fac",
+      "size_bytes": 815
+    },
+    "RELEASE_NOTES_v0.9.md": {
+      "sha256": "93c9b7985006aeabd2c3f574395f5dca8f39f1fbf51eb8bf6a6bcf887856da74",
+      "size_bytes": 1299
+    },
+    "RESTORE_CONTINUE.md": {
+      "sha256": "d400b884d1b83e5045b85cd0e12c53482a77f253896fe0ac24641619f52e0c4c",
+      "size_bytes": 1717
+    },
+    "TEAM_REGISTRY_UNIVERSAL.md": {
+      "sha256": "ab9455d441928ae91304d1a579b0910431767353093de4792d310b595d968731",
+      "size_bytes": 2589
+    }
+  }
+}

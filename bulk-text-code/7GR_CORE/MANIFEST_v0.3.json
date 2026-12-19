@@ -1,0 +1,103 @@
+{
+  "version": "0.3",
+  "promotion_scope": [
+    "standard_revalidation",
+    "core_admission_gate"
+  ],
+  "conformance_checks": [
+    [
+      "Core says v0.3",
+      true
+    ],
+    [
+      "Machine says 0.3",
+      true
+    ],
+    [
+      "Standard revalidation explicit",
+      true
+    ],
+    [
+      "Revalidation triggers present",
+      true
+    ],
+    [
+      "KEEP/AMEND/RETIRE present",
+      true
+    ],
+    [
+      "Core admission gate explicit",
+      true
+    ],
+    [
+      "Eight admission questions",
+      true
+    ],
+    [
+      "PROMOTE/HOLD/PARK present",
+      true
+    ],
+    [
+      "Project-specific stays out",
+      true
+    ],
+    [
+      "Prior versions preserved",
+      true
+    ],
+    [
+      "No silent rewrite",
+      true
+    ],
+    [
+      "No Bouncer added",
+      true
+    ],
+    [
+      "All required files exist",
+      true
+    ]
+  ],
+  "files": [
+    {
+      "path": "7GR_CORE.md",
+      "bytes": 10726,
+      "sha256": "66d78475ed3c70e7a4be514443a21159ba6d4becccebfad12a20718c7c95c721"
+    },
+    {
+      "path": "7gr-core.v0.3.yaml",
+      "bytes": 4170,
+      "sha256": "87c88582258d6a3433f6cdcff0f9d5be1c8f84039bff24b24655aea67928f4f8"
+    },
+    {
+      "path": "README.md",
+      "bytes": 923,
+      "sha256": "bcc61c5388dd6ea7bdb8d5ca40defe85a5b7bef2d7c70a14140bae67bd741b8f"
+    },
+    {
+      "path": "RELEASE_NOTES_v0.3.md",
+      "bytes": 1465,
+      "sha256": "4f1dd4fa1e00aef5469b516888adbd33b56bc52903bf4b654b8a35106c078616"
+    },
+    {
+      "path": "UNIVERSAL_ROADMAP.md",
+      "bytes": 1672,
+      "sha256": "2218d293364f69273f20ad29bb49efeaf75843584b01dd50708a2e067401ca88"
+    },
+    {
+      "path": "CURRENT.md",
+      "bytes": 489,
+      "sha256": "7cba80baf7912122aaf890b578d934243a4a32c05ebbd52efda9d75b015a92d9"
+    },
+    {
+      "path": "adapters/ADAPTER_CONTRACT.md",
+      "bytes": 1658,
+      "sha256": "6e52c05fee66bbfe2126ce8b9069fd6e8eac80e12879ce9bde27be7878c07303"
+    },
+    {
+      "path": "profiles/PROFILE_TEMPLATE.md",
+      "bytes": 1796,
+      "sha256": "b63240089bc86d8e2c559f0361e2080abcd99947e7f0fde20a8b12407b3580ac"
+    }
+  ]
+}

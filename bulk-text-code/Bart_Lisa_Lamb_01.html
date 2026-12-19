@@ -1,0 +1,6 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Sacrificial Reminder Lamb</title>
+<style>body{font:16px system-ui;max-width:430px;margin:30px auto;padding:15px}input,button{font-size:16px;padding:12px;margin:6px 0;width:100%;box-sizing:border-box}.task{padding:10px;border-top:1px solid #ccc}</style>
+<h2>🐑 Sacrificial Reminder Lamb</h2><form id="f"><input id="t" placeholder="Call Mike"><input id="d" type="date"><button type="submit">+ Add reminder</button></form><p id="s">Disposable test only.</p><div id="list"></div>
+<script>
+f.addEventListener('submit',e=>{e.preventDefault();let x=t.value.trim();if(!x){s.textContent='Reminder text is required.';t.focus();return}let r=document.createElement('div');r.className='task';r.textContent=x+(d.value?' — '+d.value:'');list.prepend(r);s.textContent='Added.';t.value='';t.focus()})
+</script>

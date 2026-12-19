@@ -1,0 +1,48 @@
+{
+  "schema": "gpos/r014f/isolated-stage13-negative-control/0.1",
+  "scope": "LAB isolated verifier, synthetic throwaway Ed25519 keys, no actual GPOS role credentials",
+  "passed": 14,
+  "total": 14,
+  "checks": {
+    "lab_deterministic_valid_signatures": true,
+    "production_rejects_disposable_keys": true,
+    "missing_assigned_fairy_rejected": true,
+    "missing_full_bank_review_rejected": true,
+    "open_blocker_rejected": true,
+    "tampered_version_rejected": true,
+    "missing_owner_install_rejected": true,
+    "altered_signature_rejected": true,
+    "forged_role_rejected": true,
+    "duplicate_role_rejected": true,
+    "same_key_role_rejected": true,
+    "modified_artifact_rejected": true,
+    "missing_apk_rejected": true,
+    "actual_S04_cannot_pass": true
+  },
+  "actual_S04_status": {
+    "schema": "gpos/stage13-signoff-check/0.1",
+    "state": "HOLD",
+    "mode": "PRODUCTION",
+    "errors": [
+      "OPEN_RELEASE_BLOCKERS",
+      "MISSING_APK_ARTIFACT",
+      "MISSING_UI_FORGE_REPORT",
+      "MISSING_SIGNOFF:art_forge",
+      "MISSING_SIGNOFF:blue_dragon",
+      "MISSING_SIGNOFF:deployment",
+      "MISSING_SIGNOFF:donkey",
+      "MISSING_SIGNOFF:engineering",
+      "MISSING_SIGNOFF:independent_qa",
+      "MISSING_SIGNOFF:karren",
+      "MISSING_SIGNOFF:marge_final_cut",
+      "MISSING_SIGNOFF:mission_control_bank_review",
+      "MISSING_SIGNOFF:owner_install",
+      "MISSING_SIGNOFF:source_provenance",
+      "MISSING_SIGNOFF:spike",
+      "MISSING_SIGNOFF:ui_forge"
+    ],
+    "checked_signatures": []
+  },
+  "production_authority": "NONE",
+  "verdict": "LAB_VERIFIER_NEGATIVE_CONTROL_PASS__REAL_PRODUCT_HOLD"
+}

@@ -1,0 +1,94 @@
+{
+  "version": "0.2",
+  "conformance_checks": [
+    [
+      "YAML parses",
+      true
+    ],
+    [
+      "Universal scope",
+      true
+    ],
+    [
+      "4 governance states",
+      true
+    ],
+    [
+      "Evidence strength",
+      true
+    ],
+    [
+      "No evidence no GREEN",
+      true
+    ],
+    [
+      "Risk-proportional depth",
+      true
+    ],
+    [
+      "Baseline/change/measure",
+      true
+    ],
+    [
+      "Recovery/reversibility",
+      true
+    ],
+    [
+      "Root-cause learning",
+      true
+    ],
+    [
+      "Post-change assurance",
+      true
+    ],
+    [
+      "Independent challenge",
+      true
+    ],
+    [
+      "Communication contract",
+      true
+    ],
+    [
+      "Anti-overengineering",
+      true
+    ]
+  ],
+  "files": [
+    {
+      "path": "7GR_CORE.md",
+      "bytes": 8614,
+      "sha256": "3ce3089578d627bbc31997d74d96ab0c93cb19816ea5e208afae9961a8e3417b"
+    },
+    {
+      "path": "7gr-core.v0.2.yaml",
+      "bytes": 2872,
+      "sha256": "5dcaf1a683020b3b7bead71e7b6ad19ec7b412606f228b4320305c9ef4e4f5fa"
+    },
+    {
+      "path": "README.md",
+      "bytes": 927,
+      "sha256": "2b44760e80875068a711891e2b2442ec5b04afa2a68da3e03b164ce732675667"
+    },
+    {
+      "path": "RELEASE_NOTES_v0.2.md",
+      "bytes": 1323,
+      "sha256": "67da2b94b7fc2b19876ea9508695140116d40737a66422e25122d02de7fafccc"
+    },
+    {
+      "path": "UNIVERSAL_ROADMAP.md",
+      "bytes": 1624,
+      "sha256": "1bc52888ff2e6effea56353dfff8d73e3b9fd37f93a8bd34953aff8ce792bbd3"
+    },
+    {
+      "path": "adapters/ADAPTER_CONTRACT.md",
+      "bytes": 1658,
+      "sha256": "fd1aaaae5a488f6a74100f9a99a7e93435612cd2d92a19b84f0af59abc949e7b"
+    },
+    {
+      "path": "profiles/PROFILE_TEMPLATE.md",
+      "bytes": 1796,
+      "sha256": "faece31492ed4628428c420343cc8a630501b53c5a2ddaa14fdc3d801c8c37e8"
+    }
+  ]
+}
