@@ -1,0 +1,25 @@
+{
+  "apk_compiled": false,
+  "current_branch": "gpos-universal-apk-builder-v1-intake-lab",
+  "date": "2026-10-21",
+  "gradle_distribution_installed": false,
+  "gradle_executed": false,
+  "gradle_wrapper_jar_installed": false,
+  "grandpa_contacted": false,
+  "originals_protected": true,
+  "owner_gate": "PURPLE_KEEP_CLOSED_FOR_REAL_ANDROID_BUILD",
+  "real_rr_restored_files_verified": 6,
+  "reason": "Disconnected disposable environment lacks official Gradle distribution and Android SDK; DNS resolution to services.gradle.org failed. No fallback downloader or duplicate compiler used.",
+  "remote_desktop_control_used": false,
+  "schema": "gpos.apkbuilder.rc7-gradle-station-proof/1",
+  "sdk_installed": false,
+  "stage": "RC7_OFFLINE_GRADLE_STATION",
+  "status": "HOLD_VERIFIED_OFFICIAL_BINARIES_UNAVAILABLE",
+  "test_result": {
+    "new_tests": 25,
+    "passed": 166,
+    "ppf_exit_code": 0,
+    "total": 166,
+    "via": "original GPOS PPF 0.1 and original GPOS Source Ferry 0.1"
+  }
+}

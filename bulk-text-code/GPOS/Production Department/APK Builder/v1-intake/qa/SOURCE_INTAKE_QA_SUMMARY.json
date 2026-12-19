@@ -1,0 +1,118 @@
+{
+  "builder_v099": {
+    "historic_real_proof": "Media Player September 29",
+    "new_version_compiled": false,
+    "source_recovered": false,
+    "validation": "HOLD_ORIGINAL_V099_SOURCE"
+  },
+  "date_toronto": "2026-10-20",
+  "date_utc": "2026-10-21",
+  "executed_actions": {
+    "android_installed": false,
+    "android_sdk_build": false,
+    "apk_generated": false,
+    "apk_signed": false,
+    "ci_run": false,
+    "external_service": false,
+    "java_compile": false,
+    "phone_modified": false
+  },
+  "keygen_git_blobs": {
+    "app/build.gradle": "da8e8c7e451a924d6ca37ac7e75673f590bdd9bc",
+    "build.gradle": "5b7ccba7c566afb5057eaea1b10b99b083851fe4",
+    "settings.gradle": "2f26616dacb370002eb856a6ff3461be1c73e7c4"
+  },
+  "material_workshop_source_zip_sha256": "74b91748f052bdd9ec4057e88bb1c3e8dbfb7c9c8fa9a107a51bc6c15c6a5d3a",
+  "next": "Recover exact original APK Builder 0.99 script via approved safe read-only route, then qualify adapter/SDK/AndroidX against disposable APKs.",
+  "ppf": {
+    "actual_original_version": "0.1.0",
+    "duration_ms": 745,
+    "evidence": "Ran 31 tests / OK",
+    "exit_code": 0,
+    "named_action": "test",
+    "test_count": 31,
+    "tests_passed": 31
+  },
+  "project": "GPOS Universal APK Builder 1.0 source-intake CANDIDATE",
+  "real_project_source_trials": [
+    {
+      "checks": {
+        "agp": true,
+        "android_app_plugin": true,
+        "application_id": true,
+        "compile_sdk": true,
+        "dependencies": true,
+        "java_source": true,
+        "java_target": true,
+        "min_sdk": true,
+        "target_sdk": true,
+        "variant": true
+      },
+      "decision": "STATIC_ADMISSION_PASS_ONLY",
+      "exit": 0,
+      "project": "KeyGen",
+      "road": "auto",
+      "source_fingerprint": "a0fbad9e0f6746cfcece8752cd8eae74c4c2b8ceb56da5f9b86daaa434c45e10",
+      "verified_files": 3
+    },
+    {
+      "checks": {
+        "agp": true,
+        "android_app_plugin": true,
+        "application_id": true,
+        "compile_sdk": true,
+        "dependencies": true,
+        "java_source": true,
+        "java_target": true,
+        "min_sdk": true,
+        "target_sdk": true,
+        "variant": true
+      },
+      "decision": "STATIC_ADMISSION_PASS_ONLY",
+      "exit": 0,
+      "project": "RR_File_Rescuers",
+      "road": "auto",
+      "source_fingerprint": "09ee4b9f7b9d7cedc5ed691425c5fdc386a6420ff9029c3d96468661d3b695c1",
+      "verified_files": 3
+    },
+    {
+      "checks": {
+        "agp": true,
+        "android_app_plugin": true,
+        "application_id": true,
+        "compile_sdk": true,
+        "dependencies": true,
+        "java_source": true,
+        "java_target": true,
+        "min_sdk": true,
+        "target_sdk": true,
+        "variant": true
+      },
+      "decision": "STATIC_ADMISSION_PASS_ONLY",
+      "exit": 0,
+      "project": "Material_Workshop",
+      "road": "auto",
+      "source_fingerprint": "0551fc5596130aab924876fdd20508e1a911b0ef852ca1ed11630556007c17e1",
+      "verified_files": 3
+    },
+    {
+      "checks": null,
+      "decision": "HOLD_ORIGINAL_V099_SOURCE",
+      "exit": 3,
+      "project": "Grandma_v099_Admission",
+      "road": "legacy-v099",
+      "source_fingerprint": "0551fc5596130aab924876fdd20508e1a911b0ef852ca1ed11630556007c17e1",
+      "verified_files": 3
+    }
+  ],
+  "release_admission": "HOLD",
+  "rr_git_blobs": {
+    "app/build.gradle": "07a52f11ca49e81d7a1ee604255bd6658431541a",
+    "build.gradle": "48d2fa10af0d11f9ed6d2e3309b4c6c59395ff34",
+    "settings.gradle": "3c0856989b8ed3fd8950ec649b3d5c3d4b41b370"
+  },
+  "schema": "gpos.apkbuilder.intake-proof/1",
+  "source_impl_sha256": "46cfdbfa76997c219aa0b5bbc68916f82da2dd93dfe2023fdd2724482d295058",
+  "test_source_sha256": "f4acfd202837bf4669cb3024fa6fb43347e25bf94495addfd955b9fb900d80ed",
+  "verdict": "SOURCE_INTAKE_LAB_PASS_ONLY"
+}

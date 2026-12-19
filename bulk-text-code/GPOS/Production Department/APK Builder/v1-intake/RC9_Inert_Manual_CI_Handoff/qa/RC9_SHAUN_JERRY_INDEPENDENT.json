@@ -1,0 +1,32 @@
+{
+  "checks": {
+    "historic_not_current": true,
+    "legacy_auto_workflow": true,
+    "legacy_no_owner_condition": true,
+    "no_approval_claimed": true,
+    "no_ci_plan_execution": true,
+    "no_direct_subprocess_or_network_import": true,
+    "no_workflow_file_generated": true,
+    "original_v05_sha": true,
+    "project_correct": true,
+    "rc4_owner_gate_closed": true,
+    "rc8_auditor_blob": true,
+    "real_v05_source_db": true,
+    "runtime_retrieved_5": true,
+    "runtime_retrieved_6": true,
+    "specimen_separate": true,
+    "station_code_blob": true,
+    "status_only_hold": true,
+    "ticket_code_blob": true,
+    "ticket_receipt_blob": true,
+    "v05_pending_not_promoted": true,
+    "v05_predecision_timed": true,
+    "workflow_blob": true
+  },
+  "checks_passed": 22,
+  "checks_total": 22,
+  "learning_natural_auto_trigger": "OPEN_NOT_PROVEN",
+  "not_a_human_reviewer": true,
+  "status": "PASS_INDEPENDENT_BOUNDED_REVIEW",
+  "what_did_it_improve": "genuine RC9 packet binds old R&R source and current manual Owner HOLD in one factual review; no proof of better build outcomes"
+}

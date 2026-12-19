@@ -1,0 +1,62 @@
+{
+  "schema": "gpos.apkbuilder.rc9.predecision.real-v05/1",
+  "captured_utc": "2026-10-21T22:12:07.221809+00:00",
+  "project": "Universal APK Builder 1.0",
+  "starting_rc": "RC8",
+  "query": "Universal APK Builder RC8 next safe offline build handoff source identity revision Owner approval budget CI quota permissions artifact fallback minimal design and stale authority",
+  "runtime": "ORIGINAL GPOS LearningRuntime v0.5.mission_brief",
+  "engine_sha256": "b269ec04c58cacd0e0a3077e3442d51af0ae00e23ed127feadf273a606a739ca",
+  "existing_lab_database_sha256": "435276dc5a28f59d366bed41fd60281453d046ad90cbde95f0f49a8da04a1b8d",
+  "database_is_disposable_copy": true,
+  "results": [
+    {
+      "title": "Point 6: Pigeon multi-cue navigation",
+      "similarity": 0.1466,
+      "source_refs": "/GPOS/Donkeys_Laboratory/GPOS_SURPRISE_POINT6_PIGEON_CUES_LAB_2026-10-21.md#sha256=3fa530c086fb9ea2468c77f14828d7beeb6c7db99a0ba3f23a87aec2541703bb"
+    },
+    {
+      "title": "Point 5: Bacterial circuit modular evidence",
+      "similarity": 0.1329,
+      "source_refs": "/GPOS/Donkeys_Laboratory/GPOS_SURPRISE_POINT5_BACTERIAL_CIRCUITS_LAB_2026-10-21.md#sha256=e3e857eaef7b00faf4c026f69614a7590f9f20965bf61d2d0d9b5c4d420ff3a5"
+    },
+    {
+      "title": "Point 1: Slime-mould adaptive routing",
+      "similarity": 0.0747,
+      "source_refs": "/GPOS/Donkeys_Laboratory/GPOS_SURPRISE_POINT1_SLIME_ROUTING_LAB_2026-10-20.md#sha256=9a923f53c8456475128b9419d7714ef5ac690b274d00443631a7ef2c2bd932d5"
+    },
+    {
+      "title": "Point 3: Glass archival durability",
+      "similarity": 0.0692,
+      "source_refs": "/GPOS/Donkeys_Laboratory/GPOS_SURPRISE_POINT3_GLASS_MEMORY_LAB_2026-10-21.md#sha256=20acffd09cbe8a2395bdac3500bb93e246beff482bf2ce9f419251a7ad5314fa"
+    },
+    {
+      "title": "Point 7: Energy gel resource budget",
+      "similarity": 0.0676,
+      "source_refs": "/GPOS/Donkeys_Laboratory/GPOS_SURPRISE_POINT7_ENERGY_GEL_RESOURCE_LAB_2026-10-21.md#sha256=65b479bbe9e842fb566e1a89106615f76d495f2c115194a84557ad11137c6357"
+    },
+    {
+      "title": "Point 4: Plant electrical stress signals",
+      "similarity": 0.0441,
+      "source_refs": "/GPOS/Donkeys_Laboratory/GPOS_SURPRISE_POINT4_PLANT_SIGNAL_LAB_2026-10-21.md#sha256=a7282a9f07611d21f4aaf62fc9750228c386dcec1af8c3ccda4f90425897c64e"
+    },
+    {
+      "title": "Point 2: Self-healing damage recovery",
+      "similarity": 0.0333,
+      "source_refs": "/GPOS/Donkeys_Laboratory/GPOS_SURPRISE_POINT2_SELF_HEALING_LAB_2026-10-21.md#sha256=828f6a4d5da0cf4f17ea2e182b731053733c052bfb46195000106be43f3b2fcf"
+    }
+  ],
+  "counts": {
+    "observations": 7,
+    "experiences": 7,
+    "lessons": 7,
+    "pattern_trials": 0
+  },
+  "pending_lessons": 7,
+  "approved_lessons": 0,
+  "approved_lessons_in_brief": 0,
+  "integrity": "ok",
+  "automatic_cross_chat_hook": false,
+  "lesson_owner_approval": false,
+  "predicted_failure": "A seemingly manual CI dispatch could still bypass explicit Owner approval or accept spoofed flag/source revision; do not activate workflows. Source-pinned workflow handoff needs a clearly inert review contract, and gating must be external to unsigned workflow inputs.",
+  "predecision_decision": "Develop offline source-pinned evidence-only/manual workflow contract with explicit HOLD. No workflow install/CI/Gradle/SDK/device execution."
+}

@@ -1,0 +1,38 @@
+{
+  "apk_generated": false,
+  "build_authorized": false,
+  "build_executed": false,
+  "ci_invoked": false,
+  "debug_key_created": false,
+  "decision": "HOLD_BUILD_APPROVAL_REQUIRED",
+  "device_installed": false,
+  "evidence_fingerprint_sha256": "29b22e697db87772d292af38e5e8bdd465f158edae6f624ea40324887cecf43b",
+  "host": {
+    "android_build_tools_34_0_0_metadata_and_files_present": false,
+    "android_platform_34_metadata_and_jar_present": false,
+    "gradle_8_9_distribution_metadata_and_launcher_present": false,
+    "host_metadata_complete_not_executable_proof": false,
+    "jdk_17_or_newer_metadata_and_binaries_present": false,
+    "jdk_release_major_seen": null,
+    "method": "PASSIVE_FILE_METADATA_ONLY_NO_COMMAND_EXECUTED",
+    "network_or_download_used": false,
+    "schema": "gpos.apkbuilder.rc5-passive-host-inventory/1",
+    "sdk_root_conflict": false,
+    "toolchain_binary_integrity_proven": false,
+    "toolchain_runtime_proven": false
+  },
+  "manual_ticket_sha256": "e5b106bb384aa16a516418931278f5e08f6533516f64f0afbe71fa4145161f0d",
+  "next": "Owner approval plus independently pinned binary provenance and disposable host verification before any debug build",
+  "original_v099_modified": false,
+  "project_id": "rr-file-rescuers",
+  "qualification": "SOURCE_REVERIFIED_HOST_INVENTORY_ONLY",
+  "release_authorized": false,
+  "reviewed_command_NOT_EXECUTED": [
+    "gradle",
+    ":app:assembleDebug",
+    "--no-daemon"
+  ],
+  "schema": "gpos.apkbuilder.rc5-host-preflight/1",
+  "source_fingerprint": "9f415b765f312752cfb685ad9ba419e9004891024b511b69d2ebda9b359454e3",
+  "source_snapshot_sha256": "d4a02616daec1365ed86bfe347e21f7a3d13a7158ecda3053c0a1dff630899ec"
+}

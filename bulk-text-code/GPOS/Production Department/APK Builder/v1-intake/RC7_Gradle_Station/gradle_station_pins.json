@@ -1,0 +1,17 @@
+{
+  "schema": "gpos.apkbuilder.gradle-station.rc7/1",
+  "approved_for_executable_use": false,
+  "status": "OFFLINE_VERIFICATION_CODE_ONLY_BINARIES_NOT_PRESENT",
+  "gradle": {
+    "version": "8.9",
+    "bin_distribution_url": "https://services.gradle.org/distributions/gradle-8.9-bin.zip",
+    "bin_sha256": "d725d707bfabd4dfdc958c624003b3c80accc03f7037b5122c4b1d0ef15cecab",
+    "wrapper_jar_sha256": "498495120a03b9a6ab5d155f5de3c8f0d986a449153702fb80fc80e134484f17",
+    "checksum_reference": "https://gradle.org/release-checksums/"
+  },
+  "android": {"agp": "8.7.3", "compile_sdk": 34, "build_tools_min": "34.0.0", "jdk_min_major": 17},
+  "required_existing_execution_chain": "original GPOS PPF 0.1 + Source Ferry 0.1",
+  "prohibited": ["duplicate_compiler", "paid_ci", "grandpa_remote_access", "device_access", "release_signing", "installation", "publishing"],
+  "build_gate": "PURPLE_OWNER_APPROVAL_AND_INDEPENDENT_TOOLCHAIN_QUALIFICATION",
+  "stage_gate": "SHA256_OFFICIAL_DISTRIBUTION_AND_WRAPPER_JAR"
+}

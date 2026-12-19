@@ -1,0 +1,11 @@
+{
+  "source_zip": "GPOS_Universal_APK_Builder_1_0_RC7_Gradle_Station_SOURCE_ONLY.zip",
+  "source_sha256": "6ce411bb41a39759f5e36e00d829b1e7910501478e595f12a3e0c500627e1e24",
+  "evidence_zip": "GPOS_Universal_APK_Builder_RC7_Gradle_Station_EVIDENCE_ONLY.zip",
+  "evidence_sha256": "1f9ff25721bf29e28d12d0f05ff25bd3eed969a1cd024cb52bf0aad190bc76b7",
+  "source_members_verified": 39,
+  "ppf_tests": 166,
+  "ppf_exit": 0,
+  "apk": false,
+  "installed_gradle": false
+}

@@ -1,0 +1,90 @@
+{
+  "schema": "gpos.apkbuilder.rc9.zip_sha256_manifest/1",
+  "zip_members": [
+    {
+      "bytes": 7056,
+      "path": "qa/rc9_manual_handoff_preview.py",
+      "sha256": "9c96d98090179bf9fb980228118178486eabba803b89a96073e7c58a9d5be3cb"
+    },
+    {
+      "bytes": 5762,
+      "path": "tests/test_rc9_manual_handoff_preview.py",
+      "sha256": "96b12762909360e944473b15a28bbce5664ea7c73342c034e3347d0983fd424e"
+    },
+    {
+      "bytes": 3331,
+      "path": "qa/RC9_ORIGINAL_V05_PREDECISION.json",
+      "sha256": "0bbe4b6c18669d1f8cb2341ddb1b3b4d003cd10b8f260a5caf24253535d86cbc"
+    },
+    {
+      "bytes": 2461,
+      "path": "qa/RC9_MANUAL_CI_HANDOFF_HOLD.json",
+      "sha256": "afb2f8c90c39d0a950b66fe499c7bc8873e899af528c4607be9207038ef3c515"
+    },
+    {
+      "bytes": 1097,
+      "path": "qa/RC9_SHAUN_JERRY_INDEPENDENT.json",
+      "sha256": "079909f4cc61e9adce989efa2ce1b8d7984ada8a85124926b580ec04ab72bbc8"
+    },
+    {
+      "bytes": 6696,
+      "path": "qa/RC9_SHAUN_DONKEY_REPORT_2026-10-21.md",
+      "sha256": "f437fa8e4c2f4d50f2dd1f36d32079ff04e99e8244986d17fc4a98ae0afab97f"
+    },
+    {
+      "bytes": 4674,
+      "path": "qa/RC9_DONKEY_31_COMBINED.log",
+      "sha256": "0d89564631f96e45f13a2ba874fb769b82596aef95668a5dc5f6f928442c4cae"
+    },
+    {
+      "bytes": 2816,
+      "path": "qa/RC9_DONKEY_17_FRESH.log",
+      "sha256": "17b90d1347d8df1417c2b3d2c122d2a81f505057aa625c4add96854dca03cd49"
+    },
+    {
+      "bytes": 6041,
+      "path": "evidence/source_reference/rc8_original_auditor.py",
+      "sha256": "5e0f31a780ec36df355ce232082fe3706d21bbf8c9b8444d50f5c4381a01c7ff"
+    },
+    {
+      "bytes": 11432,
+      "path": "evidence/source_reference/original_rc4_ticket.py",
+      "sha256": "a0a558abebe2a50ea8758af3f6d1753e82c4440c0b910390f50ac9cfe9359516"
+    },
+    {
+      "bytes": 1468,
+      "path": "evidence/source_reference/original_rc4_ticket_receipt.json",
+      "sha256": "ff89456d601dfe5a94c7f8373078f13234db3975b5117bea0cc19faaa5e30210"
+    },
+    {
+      "bytes": 8513,
+      "path": "evidence/source_reference/original_rc7_gradle_station.py",
+      "sha256": "0eeca089d5a8f3d67c4a0f30343a03fe027b3a09af8cbfe0358ef0c1abc7ff5d"
+    },
+    {
+      "bytes": 1822,
+      "path": "evidence/source_reference/historic_rr_ppf_workflow.yml",
+      "sha256": "bff1b43229bc3a66cc957ccfae250c10503c9ebd39bc42b2d03d4a084e76d686"
+    },
+    {
+      "bytes": 3880,
+      "path": "evidence/shaun_jerry_independent_check.py",
+      "sha256": "4dec1a826f866c3dad8d0e5428ea354ae430a3b5cd487c28e3a96bdd51e63328"
+    },
+    {
+      "bytes": 3009,
+      "path": "evidence/predecision_invocation.py",
+      "sha256": "836b7f821fae4866f5b3575b9d393c106993c2f4252604e981de30e50b430376"
+    },
+    {
+      "bytes": 220,
+      "path": "evidence/initial_test_syntax_error.txt",
+      "sha256": "b71ac92186139a3a93ade7d345b2199fc2e655efd8d590da3e89d646cd3c89cf"
+    },
+    {
+      "bytes": 181,
+      "path": "evidence/independent_first_count_error.txt",
+      "sha256": "0dfbf187082bd273f07bae9d1f09e02fec9fd3da2517b5540136dcb4a2141db4"
+    }
+  ]
+}

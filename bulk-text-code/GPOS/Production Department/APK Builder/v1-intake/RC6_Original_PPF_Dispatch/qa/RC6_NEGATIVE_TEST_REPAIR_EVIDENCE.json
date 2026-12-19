@@ -1,0 +1,12 @@
+{
+  "actual_original_ppf_suite_after_fix_exit_code": 0,
+  "apk_compiled": false,
+  "correction": "validate mutated PPF explicitly; never call setUp() which reinstates valid PPF",
+  "first_run_failed": 1,
+  "first_run_failing_test": "test_bad_original_ppf_pin_refused_before_dispatch",
+  "first_run_log_sha256": "338c6f23f016703f166b05424b1923f3481d56bda5ffc5e8b39bf1a66e6e0486",
+  "first_run_tests": 141,
+  "initial_run_executed": true,
+  "schema": "gpos.apkbuilder.rc6-test-repair-evidence/1",
+  "tests_passed_after_fix": 141
+}

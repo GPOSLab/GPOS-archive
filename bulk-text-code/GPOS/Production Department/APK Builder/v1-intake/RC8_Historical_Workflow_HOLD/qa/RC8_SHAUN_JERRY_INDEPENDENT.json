@@ -1,0 +1,36 @@
+{
+  "checker": "Shaun/Jerry independent no-audit-module source+sequence checker",
+  "checks": {
+    "exact_source_ppf-rr-apk.yml": true,
+    "exact_source_manual_build_ticket.py": true,
+    "exact_source_RC4_MANUAL_APPROVAL_REQUIRED.json": true,
+    "exact_source_gradle_station.py": true,
+    "literal_legacy_push_trigger": true,
+    "literal_legacy_dispatch_trigger": true,
+    "literal_ppf_build_action": true,
+    "legacy_no_owner_approval_reference": true,
+    "legacy_no_source_pin": true,
+    "rc4_ticket_rejects_build": true,
+    "audit_output_really_hold": true,
+    "runtime_retrieval_before_audit": true,
+    "runtime_original_sha_matches": true,
+    "runtime_points_5_6": true,
+    "no_owner_approval": true,
+    "project_is_universal_apk_builder": true,
+    "rc7_original_source_archive_crc": true,
+    "rc7_ticket_original_matches_source": true,
+    "rc7_ticket_receipt_matches_source": true,
+    "original_learning_db_unmodified": true,
+    "original_db_all_lessons_pending": true,
+    "original_db_no_trials": true
+  },
+  "pass": 22,
+  "total": 22,
+  "all_pass": true,
+  "boundaries": {
+    "automatic_cross_chat_proven": false,
+    "owner_build_authorized": false,
+    "ci_started": false,
+    "apk_created": false
+  }
+}

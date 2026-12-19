@@ -1,0 +1,47 @@
+{
+  "build_permitted": false,
+  "build_recipe_DATA_NOT_EXECUTED": [
+    "gradle",
+    ":app:assembleDebug",
+    "--no-daemon"
+  ],
+  "existing_rc8_audit_git_blob": "96c1f67713f3f5e35a6f0e8c558cf5c23dd735ed",
+  "historical_compiled_RR_commit_NOT_current_build_authority": "caeea99373c84126ec1c2127c7008dd124566c14",
+  "input_exact_git_blobs": {
+    "gradle_station": "cf048f55036093f68ba445545d1060dd56d86d0f",
+    "historic_workflow": "d00420420d7fc74f619e98a235ad4cadfbc30e29",
+    "original_ticket_code": "380713671abfcab11ce0fb555734c0db0fd01ad5",
+    "original_ticket_receipt": "5112900d9ed9b926b95cf9d538fe79feeb977a3d"
+  },
+  "legacy_ci_direct_reuse_permitted": false,
+  "needed_before_later_build_approval": [
+    "current source revision and complete original Source Ferry archive verification on future host",
+    "fresh RC4 source-stage and manual ticket validation on that exact source",
+    "explicit Owner approval for the specific debug-only build and cost/quota use",
+    "free eligible host, SDK34 BuildTools34 Gradle8.9 and JDK17 provenance",
+    "separate Owner-reviewed GitHub Actions environment reviewer protections (if using CI)",
+    "CI workflow must have no push/schedule trigger; no Owner flag from user-controlled inputs",
+    "ephemeral debug signing policy and no production keystore or release path",
+    "fresh PPF build artifact+TOOL002 structure and independent Donkey postconditions"
+  ],
+  "next": "Do not make active .github/workflows file or dispatch; this packet is only for future separately authorized review.",
+  "project": "Universal APK Builder 1.0",
+  "read_only_production_hand_off": true,
+  "recorded_utc": "2026-10-21T22:14:27.189703+00:00",
+  "release_permitted": false,
+  "safety": {
+    "ci_dispatched": false,
+    "ci_workflow_created_or_activated": false,
+    "gradle_executed": false,
+    "grandpa_contacted": false,
+    "no_new_approval_authority": true,
+    "source_modified": false
+  },
+  "schema": "gpos.apkbuilder.rc9.manual-handoff-preview/1",
+  "source_ferry_snapshot_sha256": "d4a02616daec1365ed86bfe347e21f7a3d13a7158ecda3053c0a1dff630899ec",
+  "source_fingerprint_historical": "9f415b765f312752cfb685ad9ba419e9004891024b511b69d2ebda9b359454e3",
+  "source_risk": "historic PPF workflow has automatic push trigger and no build Owner approval/source pin",
+  "specimen": "R&R File Rescuers v0.1 historical build only",
+  "specimen_files_verified_at_RC4": 6,
+  "status": "HOLD_CI_HANDOFF_REVIEW_ONLY"
+}

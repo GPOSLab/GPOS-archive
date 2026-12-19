@@ -1,0 +1,78 @@
+{
+  "schema": "gpos.apkbuilder.existing-v05-advisory/1",
+  "start_utc": "2026-10-21T21:45:59.841850+00:00",
+  "end_utc": "2026-10-21T21:45:59.852275+00:00",
+  "status": "RETRIEVED_ADVISORY_ONLY",
+  "project": "Universal APK Builder",
+  "query": "Source Ferry original Android project fingerprint R&R PPF Gradle workflow permission owner approval artifact identity revision and stale source false green before reuse",
+  "runtime": "ORIGINAL_v0.5_LearningRuntime.mission_brief",
+  "runtime_engine_sha256": "b269ec04c58cacd0e0a3077e3442d51af0ae00e23ed127feadf273a606a739ca",
+  "source_db_sha256": "435276dc5a28f59d366bed41fd60281453d046ad90cbde95f0f49a8da04a1b8d",
+  "similar_experiences": [
+    {
+      "title": "Point 5: Bacterial circuit modular evidence",
+      "similarity": 0.1492,
+      "source_refs": "/GPOS/Donkeys_Laboratory/GPOS_SURPRISE_POINT5_BACTERIAL_CIRCUITS_LAB_2026-10-21.md#sha256=e3e857eaef7b00faf4c026f69614a7590f9f20965bf61d2d0d9b5c4d420ff3a5",
+      "candidate_not_approved": true
+    },
+    {
+      "title": "Point 6: Pigeon multi-cue navigation",
+      "similarity": 0.125,
+      "source_refs": "/GPOS/Donkeys_Laboratory/GPOS_SURPRISE_POINT6_PIGEON_CUES_LAB_2026-10-21.md#sha256=3fa530c086fb9ea2468c77f14828d7beeb6c7db99a0ba3f23a87aec2541703bb",
+      "candidate_not_approved": true
+    },
+    {
+      "title": "Point 4: Plant electrical stress signals",
+      "similarity": 0.0856,
+      "source_refs": "/GPOS/Donkeys_Laboratory/GPOS_SURPRISE_POINT4_PLANT_SIGNAL_LAB_2026-10-21.md#sha256=a7282a9f07611d21f4aaf62fc9750228c386dcec1af8c3ccda4f90425897c64e",
+      "candidate_not_approved": true
+    },
+    {
+      "title": "Point 3: Glass archival durability",
+      "similarity": 0.0774,
+      "source_refs": "/GPOS/Donkeys_Laboratory/GPOS_SURPRISE_POINT3_GLASS_MEMORY_LAB_2026-10-21.md#sha256=20acffd09cbe8a2395bdac3500bb93e246beff482bf2ce9f419251a7ad5314fa",
+      "candidate_not_approved": true
+    },
+    {
+      "title": "Point 2: Self-healing damage recovery",
+      "similarity": 0.0769,
+      "source_refs": "/GPOS/Donkeys_Laboratory/GPOS_SURPRISE_POINT2_SELF_HEALING_LAB_2026-10-21.md#sha256=828f6a4d5da0cf4f17ea2e182b731053733c052bfb46195000106be43f3b2fcf",
+      "candidate_not_approved": true
+    },
+    {
+      "title": "Point 1: Slime-mould adaptive routing",
+      "similarity": 0.0398,
+      "source_refs": "/GPOS/Donkeys_Laboratory/GPOS_SURPRISE_POINT1_SLIME_ROUTING_LAB_2026-10-20.md#sha256=9a923f53c8456475128b9419d7714ef5ac690b274d00443631a7ef2c2bd932d5",
+      "candidate_not_approved": true
+    },
+    {
+      "title": "Point 7: Energy gel resource budget",
+      "similarity": 0.0372,
+      "source_refs": "/GPOS/Donkeys_Laboratory/GPOS_SURPRISE_POINT7_ENERGY_GEL_RESOURCE_LAB_2026-10-21.md#sha256=65b479bbe9e842fb566e1a89106615f76d495f2c115194a84557ad11137c6357",
+      "candidate_not_approved": true
+    }
+  ],
+  "required_points": [
+    5,
+    6
+  ],
+  "minimum_similarity": 0.1,
+  "top_rank_window": 4,
+  "retrieved_points": [
+    5,
+    6
+  ],
+  "approved_lessons": 0,
+  "owner_approvals_recorded": 0,
+  "pending_lessons": 7,
+  "counters": {
+    "observations": 7,
+    "experiences": 7,
+    "lessons": 7,
+    "pattern_trials": 0
+  },
+  "not_an_execution_or_build_approval": true,
+  "automatic_chat_trigger_proven": false,
+  "legacy_grandpa_database_used": false,
+  "no_pattern_trial_staged": true
+}

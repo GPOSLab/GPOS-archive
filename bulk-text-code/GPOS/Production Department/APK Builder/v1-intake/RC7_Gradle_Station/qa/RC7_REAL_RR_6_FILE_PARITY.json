@@ -1,0 +1,42 @@
+{
+  "status": "EXACT_SOURCE_SNAPSHOT_6_OF_6_VERIFIED",
+  "snapshot_sha256": "d4a02616daec1365ed86bfe347e21f7a3d13a7158ecda3053c0a1dff630899ec",
+  "items": [
+    {
+      "path": "source/.ppf.json",
+      "expected_sha256": "f631aee1433d883e0e8a28b86cd21fe7e138c241eccc8bb3cbfddfa3d9f724ee",
+      "actual_sha256": "f631aee1433d883e0e8a28b86cd21fe7e138c241eccc8bb3cbfddfa3d9f724ee",
+      "ok": true
+    },
+    {
+      "path": "source/app/build.gradle",
+      "expected_sha256": "6f280d53ae8a64df9acd5d1a6fca2ad50a1344b5702a526109b8f9c90586b13a",
+      "actual_sha256": "6f280d53ae8a64df9acd5d1a6fca2ad50a1344b5702a526109b8f9c90586b13a",
+      "ok": true
+    },
+    {
+      "path": "source/app/src/main/AndroidManifest.xml",
+      "expected_sha256": "e53c3c55369bc0e4c1be29deba3797c2162b33eb9b8eab52dfb569b7de0b0e4d",
+      "actual_sha256": "e53c3c55369bc0e4c1be29deba3797c2162b33eb9b8eab52dfb569b7de0b0e4d",
+      "ok": true
+    },
+    {
+      "path": "source/app/src/main/java/com/gpos/rrfilerescuers/MainActivity.java",
+      "expected_sha256": "d11d7e274310d941ff9b7c30dbc41fd440690643c9f06be4ee1d1565ce589e62",
+      "actual_sha256": "d11d7e274310d941ff9b7c30dbc41fd440690643c9f06be4ee1d1565ce589e62",
+      "ok": true
+    },
+    {
+      "path": "source/build.gradle",
+      "expected_sha256": "9779e64941ef00fdb75ecd9ccbf290bad2a4924ea0e1688bb1c617884e2753b6",
+      "actual_sha256": "9779e64941ef00fdb75ecd9ccbf290bad2a4924ea0e1688bb1c617884e2753b6",
+      "ok": true
+    },
+    {
+      "path": "source/settings.gradle",
+      "expected_sha256": "51e80c085586f06ea1fa9987dcc95265f5bf0be37a2a1e64794b679ce0da02e4",
+      "actual_sha256": "51e80c085586f06ea1fa9987dcc95265f5bf0be37a2a1e64794b679ce0da02e4",
+      "ok": true
+    }
+  ]
+}

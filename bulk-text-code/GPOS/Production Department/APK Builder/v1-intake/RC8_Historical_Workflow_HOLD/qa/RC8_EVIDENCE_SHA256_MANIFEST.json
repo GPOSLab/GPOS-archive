@@ -1,0 +1,64 @@
+{
+  "schema": "gpos.apkbuilder.rc8-evidence/1",
+  "files": {
+    "01_REAL_V05_PREDECISION.json": {
+      "size_bytes": 3348,
+      "sha256": "fb0b79c0c63ca3313105ccf4762957aaa4835ff31fee3ac66c003fb962eb9f83"
+    },
+    "02_DONKEY_TEST_LOG.txt": {
+      "size_bytes": 2437,
+      "sha256": "1ba6d70e67cc2ebf452fbc05e9920b4a20d88cb3c574a1dcb5aff73d9df7075a"
+    },
+    "03_RC8_GENUINE_READONLY_HOLD.json": {
+      "size_bytes": 1624,
+      "sha256": "a2f3362cee542e4ab0cda729c1b25d4933f9e5360fd37043a35f60a0f826c130"
+    },
+    "03_RC8_CONSOLE.txt": {
+      "size_bytes": 57,
+      "sha256": "e5deec338f473ff8ef96224b4c74cb253c57339d8d118635ddf531fcaf99fd2c"
+    },
+    "04_SHAUN_JERRY_INDEPENDENT_CHECK.py": {
+      "size_bytes": 3835,
+      "sha256": "012e64588a495ddfb0e6f9f75f1144aafcb87207296a2c976b066d3490437dbe"
+    },
+    "04_SHAUN_JERRY_INDEPENDENT_RECEIPT.json": {
+      "size_bytes": 1238,
+      "sha256": "8c06a6422cdbbda5ba314a3e53c6624c3046c705dc317176f8e69fef4a7a3cbb"
+    },
+    "05_REPO_LAYOUT_DONKEY_TESTS.txt": {
+      "size_bytes": 2059,
+      "sha256": "c95bcb34cfac92314b2bd6e7b4ccab6fe88b73aee88d1c3a4e02254fec1c3ae5"
+    },
+    "06_RC8_SHAUN_DONKEY_REAL_WORKFLOW_HOLD_2026-10-21.md": {
+      "size_bytes": 6888,
+      "sha256": "baca4a5774b2ed77cc306d391cf59735fddd3c32b4fd7bbdf7607d696d6572f6"
+    },
+    "repo_qa/qa/rc8_historical_workflow_handoff_audit.py": {
+      "size_bytes": 6041,
+      "sha256": "5e0f31a780ec36df355ce232082fe3706d21bbf8c9b8444d50f5c4381a01c7ff"
+    },
+    "repo_qa/tests/test_rc8_historical_workflow_handoff_audit.py": {
+      "size_bytes": 3677,
+      "sha256": "2639e7ecba9834653cabb86731239cff06645d0045331578c8857a0690598e67"
+    },
+    "repo_qa/tests/fixtures/rc8_legacy_ppf_rr_apk.yml": {
+      "size_bytes": 1822,
+      "sha256": "bff1b43229bc3a66cc957ccfae250c10503c9ebd39bc42b2d03d4a084e76d686"
+    },
+    "source_refs/manual_build_ticket.py": {
+      "size_bytes": 11432,
+      "sha256": "a0a558abebe2a50ea8758af3f6d1753e82c4440c0b910390f50ac9cfe9359516"
+    },
+    "source_refs/gradle_station.py": {
+      "size_bytes": 8513,
+      "sha256": "0eeca089d5a8f3d67c4a0f30343a03fe027b3a09af8cbfe0358ef0c1abc7ff5d"
+    },
+    "source_refs/RC4_MANUAL_APPROVAL_REQUIRED.json": {
+      "size_bytes": 1468,
+      "sha256": "ff89456d601dfe5a94c7f8373078f13234db3975b5117bea0cc19faaa5e30210"
+    }
+  },
+  "authority": "evidence_only_NOT_BUILD_APPROVAL",
+  "source_project": "Universal APK Builder 1.0",
+  "historical_specimen": "R&R File Rescuers v0.1"
+}

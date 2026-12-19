@@ -1,0 +1,14 @@
+{
+  "files": {
+    ".ppf.json": "d4d578215954c0a5ae245410d67fcd99295023581335ebc83e402fb2ece5a5b9",
+    "README.md": "7da1d945dd6d0b23fb36467c6d5b9cc702afaa212227747801fdb61459b5f69d",
+    "WORK_ORDER_SCHEMA_EXAMPLE.json": "06805f98432dd81c3dbe4457a91a78720af5ae708575a0421680f8da5cfb9fb4",
+    "apk_intake.py": "46cfdbfa76997c219aa0b5bbc68916f82da2dd93dfe2023fdd2724482d295058",
+    "qa/GPOS_UNIVERSAL_APK_BUILDER_1_0_INTAKE_PROOF_2026-10-20.md": "491bc79fc2921d447aa5b30f7fd8ddb8397ea1f6b7deb8c0a255d5e4f26a3659",
+    "qa/PPF_TEST_RECEIPT.json": "145655c672d5b9994f9795dc5b295f31546a74dcc2a9d96ac02d2287256f4948",
+    "qa/SOURCE_INTAKE_QA_SUMMARY.json": "2ad3609e69034e56f6658155aa2f10b072a49f07da3ecd6c8d70274d2b0917ce",
+    "tests/test_apk_intake.py": "f4acfd202837bf4669cb3024fa6fb43347e25bf94495addfd955b9fb900d80ed"
+  },
+  "schema": "gpos.apkbuilder.source-bundle/1",
+  "status": "SOURCE_ONLY_CANDIDATE_NOT_APK"
+}

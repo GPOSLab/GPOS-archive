@@ -1,0 +1,163 @@
+{
+  "actual_rr_apk_compiled": false,
+  "ci_invoked": false,
+  "compiler_installed": false,
+  "date": "2026-10-21",
+  "milestone": "RC6_DISPOSABLE_PPF_DISPATCH_REAL_RR_HOST_HOLD",
+  "no_release": true,
+  "remote_desktop_used": false,
+  "schema": "gpos.apkbuilder.rc6-source-manifest/1",
+  "source_members": [
+    {
+      "bytes": 631,
+      "path": "GPOS_APK_Builder_RC6/.ppf.json",
+      "sha256": "dbe085dfc08b3db65f112f977a0f9d135ccb051fe6007cca41117d42acadb24f"
+    },
+    {
+      "bytes": 17856,
+      "path": "GPOS_APK_Builder_RC6/README.md",
+      "sha256": "49b2f5195ee31d530d54fa03d4cf8968c79072947274aacda3caa5d8e0067b1c"
+    },
+    {
+      "bytes": 3393,
+      "path": "GPOS_APK_Builder_RC6/SHA256_MANIFEST_RC4.json",
+      "sha256": "43dae9a3265e8102428cabdcea6fa3812b39b4ab200ec412efe6746b9b0f78c2"
+    },
+    {
+      "bytes": 781,
+      "path": "GPOS_APK_Builder_RC6/WORK_ORDER_SCHEMA_EXAMPLE.json",
+      "sha256": "06805f98432dd81c3dbe4457a91a78720af5ae708575a0421680f8da5cfb9fb4"
+    },
+    {
+      "bytes": 13296,
+      "path": "GPOS_APK_Builder_RC6/apk_intake.py",
+      "sha256": "46cfdbfa76997c219aa0b5bbc68916f82da2dd93dfe2023fdd2724482d295058"
+    },
+    {
+      "bytes": 11432,
+      "path": "GPOS_APK_Builder_RC6/manual_build_ticket.py",
+      "sha256": "a0a558abebe2a50ea8758af3f6d1753e82c4440c0b910390f50ac9cfe9359516"
+    },
+    {
+      "bytes": 5519,
+      "path": "GPOS_APK_Builder_RC6/qa/GPOS_APK_BUILDER_RC4_MANUAL_BUILD_TICKET_2026-10-21.md",
+      "sha256": "6e09ce96dcb47617e9a1444018492acfc83c0bb3fa0dcdd246ce906e9435bf82"
+    },
+    {
+      "bytes": 5705,
+      "path": "GPOS_APK_Builder_RC6/qa/GPOS_APK_BUILDER_RC5_PASSIVE_HOST_PREFLIGHT_2026-10-21.md",
+      "sha256": "0fd3e4380684b7abe62f9c83ade82d1a31a9db08b45a86bfc5aca638e9399d9f"
+    },
+    {
+      "bytes": 4432,
+      "path": "GPOS_APK_Builder_RC6/qa/GPOS_APK_BUILDER_RC6_ORIGINAL_PPF_DISPATCH_2026-10-21.md",
+      "sha256": "6dd9e8efdf42058af5ca9c3e3d53da9f9ae7f261541f4d55540b2349776abc57"
+    },
+    {
+      "bytes": 79,
+      "path": "GPOS_APK_Builder_RC6/qa/RC4_CHANGED_EVIDENCE_HOLD.log",
+      "sha256": "745acd213781e6d86074f7387882aca10de73115d013e128cc5c8cd82c368010"
+    },
+    {
+      "bytes": 3909,
+      "path": "GPOS_APK_Builder_RC6/qa/RC4_FARNSWORTH_MUTATION_NEGATIVE.log",
+      "sha256": "03b1f8e22f54360b7ee7989750e5eca3b5e74f5325ba298daf6529e85a471aca"
+    },
+    {
+      "bytes": 1468,
+      "path": "GPOS_APK_Builder_RC6/qa/RC4_MANUAL_APPROVAL_REQUIRED.json",
+      "sha256": "ff89456d601dfe5a94c7f8373078f13234db3975b5117bea0cc19faaa5e30210"
+    },
+    {
+      "bytes": 13642,
+      "path": "GPOS_APK_Builder_RC6/qa/RC4_PPF_111_TESTS_RECEIPT.json",
+      "sha256": "36576b3139b1f78c2f4456e6c52fecd5fa340d1cd5aaec27a7b99d63b7e1104b"
+    },
+    {
+      "bytes": 1317,
+      "path": "GPOS_APK_Builder_RC6/qa/RC4_REAL_GITHUB_TREE_PARITY.json",
+      "sha256": "e5c772b126bb085d76b0199926a32a05bc3c8fc882afbc4b281ee1f4a3407d8d"
+    },
+    {
+      "bytes": 1002,
+      "path": "GPOS_APK_Builder_RC6/qa/RC4_SUMMARY.json",
+      "sha256": "5650e22b5a0fea2f6c1752ceae619887b77621c654ef021a7e5bf1bdbf997357"
+    },
+    {
+      "bytes": 16012,
+      "path": "GPOS_APK_Builder_RC6/qa/RC5_PPF_131_TESTS_RECEIPT.json",
+      "sha256": "e737ae3f6d3dd4e6efccea156d1ce1699327fe6f45f8ba72b6b5bf46459ee1ed"
+    },
+    {
+      "bytes": 1687,
+      "path": "GPOS_APK_Builder_RC6/qa/RC5_REAL_RR_HOST_PREFLIGHT_HOLD.json",
+      "sha256": "4fb6092906d87151be349bbb9200f07f7eee42921c3cbb56462b35d42a406ec4"
+    },
+    {
+      "bytes": 294,
+      "path": "GPOS_APK_Builder_RC6/qa/RC5_REAL_RR_HOST_PREFLIGHT_HOLD.log",
+      "sha256": "b89aff5aa2a66f78816be7085033eb8cbcc38d1a8efde1443745fa58be5e8b58"
+    },
+    {
+      "bytes": 17730,
+      "path": "GPOS_APK_Builder_RC6/qa/RC6_ORIGINAL_PPF_141_RECEIPT.json",
+      "sha256": "40164e8573f41c263ac02a176c3ab6402cd7ccdbbcdfac0f13541ac505d2b236"
+    },
+    {
+      "bytes": 2116,
+      "path": "GPOS_APK_Builder_RC6/qa/RC6_REAL_RR_HOST_HOLD.json",
+      "sha256": "3f484b4e3ccf85b332c322fe756e6a0b5a0ace58c6d2855b7eadf6e26d4c4400"
+    },
+    {
+      "bytes": 1546,
+      "path": "GPOS_APK_Builder_RC6/qa/run_pinned_source_ferry_suite.py",
+      "sha256": "bf44c2e232a85db434b159cbadbf223f4542935876f045f8c1fed46d5605deeb"
+    },
+    {
+      "bytes": 8889,
+      "path": "GPOS_APK_Builder_RC6/rc5_host_preflight.py",
+      "sha256": "adeef1929352a4707be21f8f33698187adb2f40575084761ac026f846e4ae4d5"
+    },
+    {
+      "bytes": 9006,
+      "path": "GPOS_APK_Builder_RC6/source_ferry_handoff.py",
+      "sha256": "a8eb94cea05990b8b96d192f554350d66162517004e30e8996b066d8087ed083"
+    },
+    {
+      "bytes": 13905,
+      "path": "GPOS_APK_Builder_RC6/source_ferry_stage.py",
+      "sha256": "d284347d98813b0388c11e45f3a04c23ff44fc4a93c052fccf73b7c23c0a96dd"
+    },
+    {
+      "bytes": 10046,
+      "path": "GPOS_APK_Builder_RC6/tests/test_apk_intake.py",
+      "sha256": "f4acfd202837bf4669cb3024fa6fb43347e25bf94495addfd955b9fb900d80ed"
+    },
+    {
+      "bytes": 9712,
+      "path": "GPOS_APK_Builder_RC6/tests/test_manual_build_ticket.py",
+      "sha256": "643fe5c34699da5146da10e643fb671e6d17a33114f9ff0a6e173311e71cafa7"
+    },
+    {
+      "bytes": 9477,
+      "path": "GPOS_APK_Builder_RC6/tests/test_rc5_host_preflight.py",
+      "sha256": "2546419fe2488bf62cc00148f0d6be900a56277adc0e2ddc0ebb3d37511a4a95"
+    },
+    {
+      "bytes": 8085,
+      "path": "GPOS_APK_Builder_RC6/tests/test_rc6_original_ppf_build_dispatch.py",
+      "sha256": "7e5fd2d5221e3e449b2c7ce0e061f7b5c001d685264a026cb4c17242033796d5"
+    },
+    {
+      "bytes": 9586,
+      "path": "GPOS_APK_Builder_RC6/tests/test_source_ferry_handoff.py",
+      "sha256": "0413bb146f2832a360ae3e8ecb0727bc80bf3a1ce4e1256f4eba06441e6d2c53"
+    },
+    {
+      "bytes": 11670,
+      "path": "GPOS_APK_Builder_RC6/tests/test_source_ferry_stage.py",
+      "sha256": "82ff4176c3e205cdef8a21de3d51befb373667ef1892656f7c07716e9d7e8224"
+    }
+  ],
+  "source_only": true
+}

@@ -1,0 +1,22 @@
+{
+  "android_sdk_env": {
+    "ANDROID_HOME": null,
+    "ANDROID_SDK_ROOT": null,
+    "GRADLE_HOME": null,
+    "JAVA_HOME": null
+  },
+  "commands": {
+    "aapt2": null,
+    "adb": null,
+    "apksigner": null,
+    "d8": null,
+    "gradle": null,
+    "java": "/usr/bin/java",
+    "javac": "/usr/bin/javac",
+    "sdkmanager": null
+  },
+  "java_version_reported": "OpenJDK 21.0.12.1",
+  "method": "PATH_EXISTS_ONLY_NO_INSTALL_NO_COMPILATION",
+  "note": "no Gradle or Android SDK command found; no Grandpa check/no remote; this cannot qualify host",
+  "schema": "gpos.apkbuilder.rc6-local-binary-inventory/1"
+}

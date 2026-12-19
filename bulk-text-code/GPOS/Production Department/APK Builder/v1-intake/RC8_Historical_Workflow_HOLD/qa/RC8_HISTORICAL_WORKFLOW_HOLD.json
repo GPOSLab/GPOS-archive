@@ -1,0 +1,39 @@
+{
+  "build_executed": false,
+  "checks": {
+    "current_ticket_has_source_binding": true,
+    "gradle_station_separate_from_source_and_ppf": true,
+    "historic_dispatch_trigger_present": true,
+    "historic_owner_condition_absent": true,
+    "historic_push_trigger_present": true,
+    "historic_sha256_source_pin_absent": true,
+    "original_ppf_direct_build_present": true,
+    "ticket_denies_execution": true,
+    "ticket_fingerprint_matches_pinned_original": true,
+    "ticket_snapshot_matches_pinned_original": true
+  },
+  "ci_dispatched": false,
+  "input_git_blobs": {
+    "gradle_station": "cf048f55036093f68ba445545d1060dd56d86d0f",
+    "historic_workflow": "d00420420d7fc74f619e98a235ad4cadfbc30e29",
+    "original_ticket_code": "380713671abfcab11ce0fb555734c0db0fd01ad5",
+    "original_ticket_receipt": "5112900d9ed9b926b95cf9d538fe79feeb977a3d"
+  },
+  "input_pins_exact": {
+    "gradle_station": true,
+    "historic_workflow": true,
+    "original_ticket_code": true,
+    "original_ticket_receipt": true
+  },
+  "new_build_permitted": false,
+  "next": "Retain original source-pinned RC4 approval ticket and separately approve any future bounded build. Do not copy/dispatch historical workflow unchanged.",
+  "not_a_runtime_or_compiler": true,
+  "not_owner_approval": true,
+  "observed_utc": "2026-10-21T21:50:39.248961+00:00",
+  "project": "Universal APK Builder 1.0",
+  "read_only": true,
+  "reasons": [],
+  "schema": "gpos.apkbuilder.rc8.readonly-ci-handoff-audit/1",
+  "specimen_not_project": "R&R File Rescuers sacrificial Android v0.1",
+  "status": "HOLD_UNGUARDED_HISTORICAL_WORKFLOW_NOT_REUSABLE_DIRECTLY"
+}
