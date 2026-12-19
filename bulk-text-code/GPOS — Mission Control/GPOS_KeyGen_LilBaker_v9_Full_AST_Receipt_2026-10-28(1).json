@@ -1,0 +1,51 @@
+{
+  "date_toronto": "2026-10-28",
+  "evidence_type": "whole-source AST and byte identity; source-only; no production execution",
+  "executed_checks": {
+    "ast_parse_python_feature_version_3_11": "PASS",
+    "compile_python3_13_5_no_exec": "PASS",
+    "exact_sha256_matches_live_recipe": true,
+    "exactly_one_android9_manifest_helper": true,
+    "exactly_one_android9_signature_helper": true,
+    "exactly_one_main": true,
+    "exactly_one_plant_signals_diagnostics": true,
+    "functions_total": 16,
+    "lines": 466,
+    "top_level_ast_nodes": 47
+  },
+  "no_actions": [
+    "No RDC",
+    "No Github",
+    "No Grandpa",
+    "No Grandma installation",
+    "No Supabase mutation",
+    "No real job enqueue",
+    "No signing or secret material"
+  ],
+  "not_proven": [
+    "Deno cloud function compilation",
+    "Termux native build",
+    "apksigner sign/verify on device",
+    "APK install or upgrade",
+    "production signer custody",
+    "one genuine Worker2 Mission Pulse event",
+    "cross-chat automatic crew ignition"
+  ],
+  "source_provenance": {
+    "deployed_bundle_sha256": "a56a11bcdcb82ffc0e158fdb8641bb0e6d3aae3387649811c3e8a2275ddbaf9d",
+    "function_slug": "gpos-s8-keygen-lilbaker-v1",
+    "function_version": 9,
+    "line_delta_count": 9,
+    "reconstructed_bytes": 26436,
+    "reconstructed_sha256_independently_computed": "2befd298c3edf3652354746806a69c126357cd6a082b39d8506f81afeb5a8cfe",
+    "reconstruction_baseline_bytes": 22825,
+    "reconstruction_baseline_library_filename": "build_keygen_lab04.py",
+    "reconstruction_baseline_library_id": "file_00000000f22481f59e264c3f6804ed52",
+    "reconstruction_baseline_sha256": "5134029416d3de810d14882d48291633773e17a11c9c3c379ba8ae9539c01ab8",
+    "replay_source_sha256": "735d0ec5b07afeec8ed1a97b32543e79f89aaaa41f041f791323d8c80619c0d5",
+    "sha256_claimed_in_live_recipe": "2befd298c3edf3652354746806a69c126357cd6a082b39d8506f81afeb5a8cfe",
+    "supabase_project": "jovkiokgorpwfblcmyce"
+  },
+  "status": "GREEN whole KeyGen v9 builder syntax; YELLOW native toolchain and Android9 signing; PURPLE production installer/key release HOLD",
+  "target": "Existing GPOS KeyGen Lil Baker v9 recipe/build_keygen_lab04.py"
+}

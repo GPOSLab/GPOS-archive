@@ -1,0 +1,53 @@
+{
+  "schema": "gpos.keygen.lilbaker.v11.synthetic_cert_fixture_delivery/1",
+  "local_date": "2026-10-29 America/Toronto",
+  "authority": "Owner authorized exactly one Lil Baker synthetic certificate-diagnostic fixture update in this conversation",
+  "service": "gpos-s8-keygen-lilbaker-v1",
+  "supabase_project": "jovkiokgorpwfblcmyce",
+  "previous": {
+    "version": 10,
+    "provider_sha256": "ded53ac4a4e28dac9147e397fdb63b4aadb81de382cc659315ba1daec3187a81",
+    "index_ts_sha256": "9df1838eedda6682cd01436414ff160c8ce4408d120b51db0d53f9f262278484",
+    "synthetic_fixture_sha256": "e0396b6dbd632d1913a022c73b81b1c2cb5d43e1ff32fea3835c049127d01499"
+  },
+  "deployed": {
+    "version": 11,
+    "status": "ACTIVE",
+    "provider_sha256": "bf9432b1f8ff5f84cd099dd29132f51769dec622caf2ce4131c20e4deb5700b5",
+    "index_ts_sha256": "9980dd9b26d730574478a535cc32d5b2abe1b63f857c63f58eb4e7161f7e9616",
+    "synthetic_fixture_sha256": "de43e219f9d57cced62f76177035fc218aee57ca324392f367365499ef5f4f76",
+    "synthetic_fixture_bytes": 24077
+  },
+  "source_provenance": "Existing personal Library /GPOS/Donkeys_Laboratory/KeyGen_FIX03_Authenticated_Test_SourceOnly_2026-10-29/GPOS_KeyGen_FIX03_CERT_REPORT_VERSIONED_SOURCE_ONLY_2026-10-29.py",
+  "source_test_provenance": "GPOS_KeyGen_FIX03_CERT_REPORT_VERSIONED_TEST_RECEIPT_2026-10-29.json: 21/21 isolated version-aware parser cases, 4 preserved embedded Java sources",
+  "deployed_change": "ONLY string constant GPOS_FIX03_SYNTHETIC_SOURCE and matching x-gpos-source-sha256 header",
+  "verified": {
+    "live_v10_provider_and_source_sha_before_write": "PASS",
+    "source_only_candidate_sha256_and_ast": "PASS",
+    "single_fixture_route_and_auth_anchors": "PASS",
+    "exact_reverse_patch_to_v10_original": "PASS",
+    "deployment_to_existing_supabase_function": "PASS",
+    "live_v11_status_and_version": "PASS",
+    "full_deployed_source_exact_readback": "PASS",
+    "unchanged_original_LAB04_bundle": "PASS_source",
+    "unchanged_Hands_custom_auth": "PASS_source",
+    "unchanged_client_and_health": "PASS_source"
+  },
+  "not_verified": {
+    "authenticated_HTTP_v11_field_request": "NOT_RUN",
+    "Android9_apksigner_certificate_pin": "NOT_RUN",
+    "v2_v3_tamper_test": "NOT_RUN",
+    "Grandma_manual_retest": "NOT_AUTHORIZED_THIS_TURN"
+  },
+  "protected": {
+    "installed_LAB06": "NOT_TOUCHED",
+    "real_permanent_keys": "NOT_TOUCHED",
+    "source_originals": "NOT_MODIFIED",
+    "Github": "NOT_USED",
+    "RDC": "NOT_USED",
+    "Google_Drive": "NOT_USED",
+    "Owner_release_and_signing": "PURPLE_HOLD"
+  },
+  "rollback": "Before any rollback, get live source again; require ACTIVE version 11, provider sha bf9432b1..., index SHA 9980dd...; replace exactly the current embedded synthetic fixture constant with the previous v10 candidate from preserved GPOS fixture SHA e0396... and reverse its single HTTP SHA256 header. Verify resulting original index SHA 9df1838e... BEFORE deploying. Rollback produces another version, not version 10.",
+  "next": "Separate Owner approval for one manual synthetic Termux test using the v11 payload SHA and authenticated ephemeral fetch. No manual Python download; STOP on HOLD. Keep release gated."
+}

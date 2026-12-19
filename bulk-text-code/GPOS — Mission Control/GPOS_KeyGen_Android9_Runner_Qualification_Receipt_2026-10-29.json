@@ -1,0 +1,40 @@
+{
+  "candidate_sha256": "da4fb81610a4df684c460845fed39662c755d506db7c7c7ceebf089fe652ac30",
+  "date_local": "2026-10-29 America/Toronto",
+  "handoff_archive_sha256": "afca3fdce581d99d22c7f6b62ad245c6c5098c13abaf4787a454a43df33a0ecf",
+  "historical_qualified_evidence": "2026-10-28 Owner field record earlier ONE_GO attempted and stopped TOOL_FAILURE_ZIPALIGN; FIX03 correction not field-tested",
+  "next_action": "Use only an actual authorized and callable non-GitHub/non-RDC native SDK runner. One synthetic GPOSKEY1 -> Android9 APK apksigner v2/v3, public pin and tamper rejection; do not ask Owner for another .py or take device action without approval.",
+  "owner_gates": "PURPLE_HOLD for real permanent signer, independent off-phone custody, stable package ID, installation and release",
+  "schema": "gpos.keygen.native_signer_runner_qualification/1",
+  "scope": "read-only current assistant sandbox; protected source contract; no device or remote runner interaction",
+  "statuses": {
+    "android_apk": "NOT_PRODUCED",
+    "deployment": "NO",
+    "native_runner_in_sandbox": "NOT_AVAILABLE",
+    "new_real_signer": "NO",
+    "offline_sdk_binary_in_recovered_archive": "NOT_PRESENT",
+    "original_gposkey1_to_android9_apksigner_v2v3": "NOT_RUN",
+    "owner_device_action": "NO",
+    "pinned_candidate": "MATCH",
+    "tamper_rejection": "NOT_RUN"
+  },
+  "test_provenance": {
+    "apt_local_lists": "empty at inspection",
+    "archive_entry_count": 30,
+    "fix03_signing_source_contract_expected": "zipalign/apksigner/keytool and aapt or aapt2",
+    "local_curl_dl_google_dns_test": "Could not resolve host dl.google.com (live in this sandbox)",
+    "native_tool_or_apk_in_source_handoff_archive": [],
+    "runtime_tools": {
+      "aapt": null,
+      "aapt2": null,
+      "adb": null,
+      "apksigner": null,
+      "d8": null,
+      "java": "/usr/bin/java",
+      "javac": "/usr/bin/javac",
+      "keytool": "/usr/bin/keytool",
+      "sdkmanager": null,
+      "zipalign": null
+    }
+  }
+}

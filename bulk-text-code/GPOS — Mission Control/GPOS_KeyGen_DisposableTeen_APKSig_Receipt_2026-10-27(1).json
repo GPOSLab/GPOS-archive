@@ -1,0 +1,77 @@
+{
+  "schema": "gpos.keygen.disposableteen.android9_apksigner_checkpoint/1",
+  "local_date": "2026-10-27 America/Toronto",
+  "utc_completion": "2026-10-28T01:43:17Z",
+  "product": "Existing GPOS KeyGen LAB06; original Java KeyCreator temporary signing engine",
+  "classification": "DISPOSABLE_CI_TEST_ONLY_NOT_RELEASE",
+  "technical_result": "PASS: disposable Android 9 v2 and v3 scheme variants; independent integrity negatives",
+  "workflow_overall": "FAIL: artifact upload blocked by GitHub Actions storage quota AFTER signing test step passed",
+  "git": {
+    "repository": "GPOSLab/GPOS-Reminder-Dispatch",
+    "isolated_branch": "gpos-keygen-disposable-android-sig-v23-20261027",
+    "successful_test_commit": "60256bee011915a11c4bfb52fef76e22d691684a",
+    "workflow_path": ".github/workflows/gpos-keygen-disposable-android-sig-v23.yml",
+    "workflow_sha256_local": "811b6f95cbc0affef274a90e6f4666f373b5d8808563ef77abe47a65f73e8661",
+    "run_id": 40616670847,
+    "job_id": 122580662309,
+    "run_url": "https://github.com/GPOSLab/GPOS-Reminder-Dispatch/actions/runs/40616670847",
+    "test_step_status": "completed/success",
+    "artifact_step_status": "completed/failure"
+  },
+  "exact_source": {
+    "path": "key-maker-android/app/src/main/java/com/gpos/keymakerlab/KeyCreator.java",
+    "sha256": "e763e660f562ae743141722281ba257bc960f61341f56b96259aeb0149580b7d"
+  },
+  "test_env": "GitHub Ubuntu 24.04; Java 17; Android SDK Build Tools 35.0.0; Android 9/API28 verifier range",
+  "manifest": "com.gpos.disposableteen.signingprobe / v1 / minSdk28 / targetSdk28 / hasCode=false / no activities",
+  "signer_certificate_sha256_both": "26f0396eb0413a02e6d0bbd4268937e92428772c80e963e0ef3337cb94809e83",
+  "android_v3_variant": {
+    "verified_v3": true,
+    "verified_v2": false,
+    "verified_v1": false,
+    "signers": 1
+  },
+  "android_v2_variant": {
+    "verified_v2": true,
+    "verified_v3": false,
+    "verified_v1": false,
+    "signers": 1
+  },
+  "observed_checklist": {
+    "Protected original KeyCreator.java source SHA pinned": "PASS",
+    "Upstream Maven BouncyCastle 1.80 checksum sidecars verified": "PASS (different bytes from archived Debian packaging; noted)",
+    "Authentic KeyCreator temporary RSA-3072 PKCS12 generated": "PASS",
+    "Compiled Android 9 manifest checked with AAPT2/AAPT": "PASS",
+    "ZIP alignment": "PASS",
+    "Android 9 APK Signature v3 with original KeyCreator signer": "PASS",
+    "Android 9 APK Signature v2-only with same KeyCreator signer": "PASS",
+    "Both signing-certificate SHA-256 hashes match KeyCreator pin": "PASS",
+    "Tampered v2 APK refused": "PASS",
+    "Tampered v3 APK refused": "PASS",
+    "Other valid signing identity rejected by expected certificate pin": "PASS"
+  },
+  "negative_boundary": "A second valid but different temporary signing certificate was accepted cryptographically but failed comparison against the originally pinned signer. This is application policy, not Android refusing a valid different signer.",
+  "delivery_status": "No signed APKs, temporary private keys, passwords, or installer artifacts uploaded. GitHub artifacts storage quota hit. Source workflow and read-only runner logs remain available.",
+  "limitations": [
+    "No real Android 9 emulator or physical phone install/update test in this work order",
+    "No production permanent signer, permanent backup, real app update lineage or release signing",
+    "The CI step used Maven-published BouncyCastle 1.80 JDK18on JARs, not byte-identical archived Debian builds",
+    "No binary receipt downloaded from CI because GitHub artifact storage quota blocked it; this checkpoint records verified logs instead."
+  ],
+  "historical_attempts": [
+    {
+      "id": 40616151881,
+      "result": "HOLD: archived Debian-packaged BC jars differ from Maven originals; stopped at dependency pin"
+    },
+    {
+      "id": 40616381116,
+      "result": "PARTIAL: v3 verified; false requirement expected both v2 and v3 in same APK; stopped intentionally"
+    },
+    {
+      "id": 40616670847,
+      "result": "TEST PASS; workflow red solely due artifact upload quota"
+    }
+  ],
+  "owner_gates": "No Android installation, production keys, releases, or updates authorized. PURPLE HOLD retained.",
+  "next_work_order": "Only after separate Owner approval: disposable APK v1->v2 same-signer update and wrong-signer refusal in isolated Android 9 emulator; no phone installation."
+}

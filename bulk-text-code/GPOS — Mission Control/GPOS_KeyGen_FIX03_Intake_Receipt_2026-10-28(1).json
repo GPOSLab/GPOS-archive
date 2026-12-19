@@ -1,0 +1,66 @@
+{
+  "schema": "gpos.keygen.fix03.owner_local_signing_intake_source/1",
+  "date_local": "2026-10-28 America/Toronto",
+  "mode": "ISOLATED_SOURCE_ASSEMBLY_ONLY",
+  "artifact_dir": "/mnt/data/GPOS_KeyGen_FIX03_Keydrainer_Source_Intake_CHECKED_2026-10-28",
+  "source_manifest": {
+    "gpos_keydrainer_termux_GPOSKEY1_FIX03_ADMITTED_LOCAL_ONLY.py": {
+      "sha256": "da4fb81610a4df684c460845fed39662c755d506db7c7c7ceebf089fe652ac30",
+      "size_bytes": 25901,
+      "stage_path": "gpos_keydrainer_termux_GPOSKEY1_FIX03_ADMITTED_LOCAL_ONLY.py"
+    },
+    "GposKeygenEncryptedSignerPort.java": {
+      "sha256": "b4552c2372d61b599ee95086da3bb9563c665222c90d1f0619e70e0c76e19b24",
+      "size_bytes": 7783,
+      "stage_path": "GposKeygenEncryptedSignerPort.java"
+    },
+    "recovered_qualified/KeyCreator.java": {
+      "sha256": "57ffe870900005d4e63dd65ab7571296b99f667298dcd6a655460c7afbc7a1dd",
+      "size_bytes": 11853,
+      "stage_path": "recovered_qualified/KeyCreator.java"
+    },
+    "recovered_original/DonkeyEncryptedBackup.java": {
+      "sha256": "349d877be738aa8a7796a38317ae5884682d3fc8b07fd5cad2f7894685eb7edc",
+      "size_bytes": 6094,
+      "stage_path": "recovered_original/DonkeyEncryptedBackup.java"
+    },
+    "deps/bcprov-1.80.jar": {
+      "sha256": "caaf68a5fdf4a8e039b7e2623aa8370038614b14fbcd20ab4835db2f1c7e823d",
+      "size_bytes": 6484323,
+      "stage_path": "deps/bcprov-1.80.jar"
+    },
+    "deps/bcpkix-1.80.jar": {
+      "sha256": "c4cc7873eda3b123859fc8c6aaa4c0afbb25131e2f796dcfc51beadb54d84993",
+      "size_bytes": 1068983,
+      "stage_path": "deps/bcpkix-1.80.jar"
+    },
+    "deps/bcutil-1.80.jar": {
+      "sha256": "278f097ff10af9b8f0ae317750fcd831f9a0122f5f1be844d2fd9de972d05c94",
+      "size_bytes": 652049,
+      "stage_path": "deps/bcutil-1.80.jar"
+    }
+  },
+  "original_archive": {
+    "name": "GPOS_KeyGen_LAB04_SourceHandoff_v03_2026-10-24.zip",
+    "sha256": "afca3fdce581d99d22c7f6b62ad245c6c5098c13abaf4787a454a43df33a0ecf",
+    "crc": "PASS"
+  },
+  "actual_qa": {
+    "exact_sha_for_all_seven_intake_inputs": "PASS",
+    "original_archive_crc": "PASS",
+    "python_ast_parse": "PASS",
+    "actual_keydrainer__gposkey1_pinned_source": "PASS",
+    "actual_keydrainer__gposkey1_compile": "PASS",
+    "java_class_count": 6,
+    "java_port_class": "PASS",
+    "java_core_classes": "PASS",
+    "native_android_apksigner": "NOT_RUN_TOOL_MISSING",
+    "physical_device": "NOT_TOUCHED",
+    "production_identity": "NOT_CREATED"
+  },
+  "no_secret_generated": true,
+  "no_live_deployment": true,
+  "owner_phone_or_installed_lab06_touched": false,
+  "status": "SOURCE_INTAKE_QUALIFIED_NATIVE_ANDROID_HOLD",
+  "next": "Check approved KeyGen owner-local native signing runner contract for one synthetic GPOSKEY1 to apksigner API28 verification; do not call unqualified F1 artwork worker or change v9 LAB04 debug lane."
+}

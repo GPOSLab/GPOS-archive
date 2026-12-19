@@ -1,0 +1,29 @@
+{
+  "schema": "gpos.keygen.keydrainer.fix03_secure_bridge.source_admission/1",
+  "scope": "SOURCE-ONLY / NO LIVE DEPLOYMENT / NO DEVICE / NO REAL KEY / NOT NATIVE SIGNING",
+  "existing_source_baseline": "gpos_keydrainer_termux_GPOSKEY1_FIX02_2026-10-28.py",
+  "existing_source_sha256": "decb96ff693eeefaf42774e694504af6991cbfab18b7a6158bc752ace4b892f7",
+  "old_bridge_sha256": "a31d6b11282526ff7a95c685e83e7f0b61cdc9e95e2fffa68c0f2cc3673e0939",
+  "fix03_security_bridge_sha256": "b4552c2372d61b599ee95086da3bb9563c665222c90d1f0619e70e0c76e19b24",
+  "source_only_candidate_sha256": "da4fb81610a4df684c460845fed39662c755d506db7c7c7ceebf089fe652ac30",
+  "patch_sha256": "28e6aeaadd0e622bdec8aced79f0323f2a4735a596cb9de93a32e206779fe0c5",
+  "target_java_required_filename": "GposKeygenEncryptedSignerPort.java (staged in isolated future worktree; never overwrite original)",
+  "checks": {
+    "original_source_sha_match": true,
+    "original_bridge_sha_match": true,
+    "fix03_bridge_sha_match": true,
+    "old_bridge_pin_unique": true,
+    "gposkey1_zipalign_command_unique": true,
+    "legacy_old_signer_route_unchanged": true,
+    "exactly_two_replacements_reversible": true,
+    "source_syntax_ast_and_compile_nonexec_pass": true,
+    "enroll_and_sign_entrypoints_exactly_once": true,
+    "fix03_bridge_still_has_owner_only_password_and_dir_guards": true,
+    "java_public_class_matches_expected_staging_filename": true,
+    "originals_sha_unchanged": true
+  },
+  "native_apk_signing": "NOT_RUN",
+  "keygen_gposkey1_bridge_live_integration": "NOT_DEPLOYED",
+  "phone_or_cloud_changes": "NONE",
+  "next": "Factory Jenny/Lil Baker security review of this patch, preserve original Keydrainer and v9 debug signer; native Android9 GPOSKEY1 signing only after isolated runner and Owner gate"
+}

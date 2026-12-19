@@ -1,0 +1,69 @@
+{
+  "schema": "gpos.keygen.keydrainer.fix03_source_intake/1",
+  "local_date": "2026-10-28 America/Toronto",
+  "scope": "ISOLATED_COMPATIBILITY_SOURCE_TREE_ONLY_NOT_LIVE_OR_SIGNED",
+  "protected_input_archive": {
+    "name": "GPOS_KeyGen_LAB04_SourceHandoff_v03_2026-10-24.zip",
+    "sha256": "afca3fdce581d99d22c7f6b62ad245c6c5098c13abaf4787a454a43df33a0ecf",
+    "recovered_from": "Existing GPOS Donkeys Laboratory Library"
+  },
+  "byte_pinned_files": {
+    "GposKeygenEncryptedSignerPort.java": "b4552c2372d61b599ee95086da3bb9563c665222c90d1f0619e70e0c76e19b24",
+    "deps/bcpkix-1.80.jar": "c4cc7873eda3b123859fc8c6aaa4c0afbb25131e2f796dcfc51beadb54d84993",
+    "deps/bcprov-1.80.jar": "caaf68a5fdf4a8e039b7e2623aa8370038614b14fbcd20ab4835db2f1c7e823d",
+    "deps/bcutil-1.80.jar": "278f097ff10af9b8f0ae317750fcd831f9a0122f5f1be844d2fd9de972d05c94",
+    "gpos_keydrainer_termux_GPOSKEY1_FIX03_ADMITTED_LOCAL_ONLY.py": "da4fb81610a4df684c460845fed39662c755d506db7c7c7ceebf089fe652ac30",
+    "recovered_original/DonkeyEncryptedBackup.java": "349d877be738aa8a7796a38317ae5884682d3fc8b07fd5cad2f7894685eb7edc",
+    "recovered_qualified/KeyCreator.java": "57ffe870900005d4e63dd65ab7571296b99f667298dcd6a655460c7afbc7a1dd"
+  },
+  "checks": {
+    "existing_adapter_sha256_match": true,
+    "java_port_sha256_match": true,
+    "declared_dependency_sha256_all_match": true,
+    "all_3_java_sources_compiled_with_authentic_pinned_bc_1_80": true,
+    "public_cli_help_exposes_enroll_gposkey1_and_sign_gposkey1": true,
+    "no_owner_keys_used_or_created": true,
+    "android_apksigner_native_trial": "NOT_EXECUTED",
+    "actual_bakery_v9_migration": "NOT_EXECUTED"
+  },
+  "source_pins": {
+    "recovered_qualified/KeyCreator.java": {
+      "expected_sha256": "57ffe870900005d4e63dd65ab7571296b99f667298dcd6a655460c7afbc7a1dd",
+      "observed_sha256": "57ffe870900005d4e63dd65ab7571296b99f667298dcd6a655460c7afbc7a1dd",
+      "pass": true
+    },
+    "recovered_original/DonkeyEncryptedBackup.java": {
+      "expected_sha256": "349d877be738aa8a7796a38317ae5884682d3fc8b07fd5cad2f7894685eb7edc",
+      "observed_sha256": "349d877be738aa8a7796a38317ae5884682d3fc8b07fd5cad2f7894685eb7edc",
+      "pass": true
+    },
+    "deps/bcprov-1.80.jar": {
+      "expected_sha256": "caaf68a5fdf4a8e039b7e2623aa8370038614b14fbcd20ab4835db2f1c7e823d",
+      "observed_sha256": "caaf68a5fdf4a8e039b7e2623aa8370038614b14fbcd20ab4835db2f1c7e823d",
+      "pass": true
+    },
+    "deps/bcpkix-1.80.jar": {
+      "expected_sha256": "c4cc7873eda3b123859fc8c6aaa4c0afbb25131e2f796dcfc51beadb54d84993",
+      "observed_sha256": "c4cc7873eda3b123859fc8c6aaa4c0afbb25131e2f796dcfc51beadb54d84993",
+      "pass": true
+    },
+    "deps/bcutil-1.80.jar": {
+      "expected_sha256": "278f097ff10af9b8f0ae317750fcd831f9a0122f5f1be844d2fd9de972d05c94",
+      "observed_sha256": "278f097ff10af9b8f0ae317750fcd831f9a0122f5f1be844d2fd9de972d05c94",
+      "pass": true
+    }
+  },
+  "runner": {
+    "javac": "javac 21.0.12.1",
+    "native_android_toolchain_available": false
+  },
+  "live_v9_delivery_contract": {
+    "recipe_member_count": 8,
+    "protected_original_source_files": 22,
+    "parts": 4,
+    "stages_only_recipe_files_from_embedded_sha256_manifest": true,
+    "entrypoint": "client.py:do_build() -> build_keygen_lab04.py",
+    "gposkey1_signer_path": "ABSENT"
+  },
+  "status": "SOURCE_TREE_GREEN__LIVE_CONNECT_ORANGE__SIGNING_OWNER_PURPLE_HOLD"
+}

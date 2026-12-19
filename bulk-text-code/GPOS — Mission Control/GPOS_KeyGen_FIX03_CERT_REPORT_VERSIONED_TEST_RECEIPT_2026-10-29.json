@@ -1,0 +1,130 @@
+{
+  "android_native_execution": "NOT_RUN",
+  "candidate_ast_compile": "PASS",
+  "exact_one_runner_change": "PASS",
+  "failed": 0,
+  "native_runner_after_sha256": "81a8ebf1ef11b8e9db5104b45de89c868b1e0dfc52ab793fd6864fb07ddb25dd",
+  "native_runner_before_sha256": "703579625941daf7532fd7d11913e706c368482a1f7e13b256afcc2304db94a7",
+  "original_guard_addendum_sha256": "36cfc789f56cbe10a496e671c42bb088520fee7b3bf61e61268c54b8de1253ef",
+  "owner_approval_needed_for_live_deploy": "YES",
+  "passed": 21,
+  "preserved_embedded_components": {
+    "GPOS_GPOSKEY1_JvmBridgeFixture.java": "4bc3f9b7a470f683d412823f87cde04fbc9e2d8f60474ecdab0da936cfd656a3",
+    "GposKeygenEncryptedSignerPort.java": "b4552c2372d61b599ee95086da3bb9563c665222c90d1f0619e70e0c76e19b24",
+    "recovered_original/DonkeyEncryptedBackup.java": "349d877be738aa8a7796a38317ae5884682d3fc8b07fd5cad2f7894685eb7edc",
+    "recovered_qualified/KeyCreator.java": "57ffe870900005d4e63dd65ab7571296b99f667298dcd6a655460c7afbc7a1dd"
+  },
+  "reason_for_variant": "Build Tools 37 scheme-labeled public apksigner SHA-256 output appears different from Signer #1",
+  "reversible_original": "PASS",
+  "scope": "SOURCE_ONLY_DISPOSABLE_FIXTURE_NO_PHONE_NO_DEPLOY",
+  "service_deployed": false,
+  "tests": {
+    "false_positive_substring": {
+      "actual": "APKSIGNER_PUBLIC_CERTIFICATE_REPORT_UNREADABLE",
+      "expected": "APKSIGNER_PUBLIC_CERTIFICATE_REPORT_UNREADABLE",
+      "pass": true
+    },
+    "legacy_colon_pin": {
+      "actual": "ACCEPT",
+      "expected": "ACCEPT",
+      "pass": true
+    },
+    "legacy_mismatch": {
+      "actual": "ACTUAL_ANDROID_SIGNATURE_CERTIFICATE_PIN_MISMATCH",
+      "expected": "ACTUAL_ANDROID_SIGNATURE_CERTIFICATE_PIN_MISMATCH",
+      "pass": true
+    },
+    "legacy_mixed_modern_header_only": {
+      "actual": "APKSIGNER_CERTIFICATE_MIXED_FORMAT_UNQUALIFIED",
+      "expected": "APKSIGNER_CERTIFICATE_MIXED_FORMAT_UNQUALIFIED",
+      "pass": true
+    },
+    "legacy_modern_mixed": {
+      "actual": "APKSIGNER_CERTIFICATE_MIXED_FORMAT_UNQUALIFIED",
+      "expected": "APKSIGNER_CERTIFICATE_MIXED_FORMAT_UNQUALIFIED",
+      "pass": true
+    },
+    "legacy_one_pin": {
+      "actual": "ACCEPT",
+      "expected": "ACCEPT",
+      "pass": true
+    },
+    "legacy_second_signer_malformed": {
+      "actual": "APKSIGNER_EXPECTED_EXACTLY_ONE_CERTIFICATE_SIGNER",
+      "expected": "APKSIGNER_EXPECTED_EXACTLY_ONE_CERTIFICATE_SIGNER",
+      "pass": true
+    },
+    "legacy_second_signer_valid": {
+      "actual": "APKSIGNER_EXPECTED_EXACTLY_ONE_CERTIFICATE_SIGNER",
+      "expected": "APKSIGNER_EXPECTED_EXACTLY_ONE_CERTIFICATE_SIGNER",
+      "pass": true
+    },
+    "malformed_public_fingerprint": {
+      "actual": "APKSIGNER_PUBLIC_CERTIFICATE_FORMAT_INVALID",
+      "expected": "APKSIGNER_PUBLIC_CERTIFICATE_FORMAT_INVALID",
+      "pass": true
+    },
+    "missing_digest": {
+      "actual": "APKSIGNER_PUBLIC_CERTIFICATE_REPORT_UNREADABLE",
+      "expected": "APKSIGNER_PUBLIC_CERTIFICATE_REPORT_UNREADABLE",
+      "pass": true
+    },
+    "missing_signer_count": {
+      "actual": "APKSIGNER_EXPECTED_EXACTLY_ONE_CERTIFICATE_SIGNER",
+      "expected": "APKSIGNER_EXPECTED_EXACTLY_ONE_CERTIFICATE_SIGNER",
+      "pass": true
+    },
+    "modern_both_schemes_same_pin": {
+      "actual": "ACCEPT",
+      "expected": "ACCEPT",
+      "pass": true
+    },
+    "modern_duplicate_scheme": {
+      "actual": "APKSIGNER_DUPLICATE_SCHEME_CERTIFICATE_REPORT",
+      "expected": "APKSIGNER_DUPLICATE_SCHEME_CERTIFICATE_REPORT",
+      "pass": true
+    },
+    "modern_mismatch": {
+      "actual": "ACTUAL_ANDROID_SIGNATURE_CERTIFICATE_PIN_MISMATCH",
+      "expected": "ACTUAL_ANDROID_SIGNATURE_CERTIFICATE_PIN_MISMATCH",
+      "pass": true
+    },
+    "modern_missing_second_scheme_digest": {
+      "actual": "APKSIGNER_PUBLIC_CERTIFICATE_REPORT_UNREADABLE",
+      "expected": "APKSIGNER_PUBLIC_CERTIFICATE_REPORT_UNREADABLE",
+      "pass": true
+    },
+    "modern_two_distinct_scheme_certs": {
+      "actual": "ACTUAL_ANDROID_SIGNATURE_CERTIFICATE_PIN_MISMATCH",
+      "expected": "ACTUAL_ANDROID_SIGNATURE_CERTIFICATE_PIN_MISMATCH",
+      "pass": true
+    },
+    "modern_unqualified_scheme_certificate": {
+      "actual": "APKSIGNER_PUBLIC_CERTIFICATE_REPORT_UNREADABLE",
+      "expected": "APKSIGNER_PUBLIC_CERTIFICATE_REPORT_UNREADABLE",
+      "pass": true
+    },
+    "modern_unqualified_v4_label": {
+      "actual": "APKSIGNER_PUBLIC_CERTIFICATE_REPORT_UNREADABLE",
+      "expected": "APKSIGNER_PUBLIC_CERTIFICATE_REPORT_UNREADABLE",
+      "pass": true
+    },
+    "modern_v2_pin": {
+      "actual": "ACCEPT",
+      "expected": "ACCEPT",
+      "pass": true
+    },
+    "modern_v3_pin": {
+      "actual": "ACCEPT",
+      "expected": "ACCEPT",
+      "pass": true
+    },
+    "multiple_signers_claimed": {
+      "actual": "APKSIGNER_EXPECTED_EXACTLY_ONE_CERTIFICATE_SIGNER",
+      "expected": "APKSIGNER_EXPECTED_EXACTLY_ONE_CERTIFICATE_SIGNER",
+      "pass": true
+    }
+  },
+  "unknown_real_phone_version": "YES",
+  "version_aware_candidate_sha256": "de43e219f9d57cced62f76177035fc218aee57ca324392f367365499ef5f4f76"
+}

@@ -1,0 +1,52 @@
+{
+  "schema": "gpos.keygen.lilbaker.v10.additive_fixture_delivery/1",
+  "date_local": "2026-10-29 America/Toronto",
+  "authority": "Owner: Termux yes GitHub no; Go to specific limited existing Lil Baker update",
+  "service": "gpos-s8-keygen-lilbaker-v1",
+  "supabase_project": "jovkiokgorpwfblcmyce",
+  "previous": {
+    "version": 9,
+    "provider_sha256": "a56a11bcdcb82ffc0e158fdb8641bb0e6d3aae3387649811c3e8a2275ddbaf9d",
+    "index_ts_sha256": "3f4d7f291539bd890b9384641bbb53478d032fb8c7b8b881121852b4a79b2a05"
+  },
+  "current": {
+    "version": 10,
+    "provider_sha256": "ded53ac4a4e28dac9147e397fdb63b4aadb81de382cc659315ba1daec3187a81",
+    "index_ts_sha256": "9df1838eedda6682cd01436414ff160c8ce4408d120b51db0d53f9f262278484",
+    "status": "ACTIVE"
+  },
+  "payload": {
+    "sha256": "e0396b6dbd632d1913a022c73b81b1c2cb5d43e1ff32fea3835c049127d01499",
+    "size_bytes": 23024,
+    "source": "verified hardended FIX03 synthetic-only source, source-only fixture"
+  },
+  "added_route": "GET /gposkey1-synthetic-source guarded by existing allowed(req), no public bypass",
+  "verified": {
+    "payload_sha256": "PASS",
+    "prior_version_hash_and_exact_route_anchor": "PASS",
+    "exact_additive_reverse_reconstructs_v9_source": "PASS",
+    "deployment": "PASS",
+    "postdeploy_full_source_readback": "PASS",
+    "second_readback_active_version10": "PASS",
+    "unchanged_original_bundle_and_auth_source": "PASS",
+    "mock_auth_and_routes_historical": "PASS",
+    "local_shell_syntax": "PASS"
+  },
+  "not_verified": {
+    "real_authenticated_http_request": "NOT_RUN_No_Access_To_Phone_Secret_No_Public_Network",
+    "android_native_signing": "NOT_RUN_OWNER_TERMUX_STAGE",
+    "phone_test": "NOT_RUN",
+    "permanent_key": "NOT_CREATED"
+  },
+  "preserved": {
+    "LAB06_installed": "UNCHANGED",
+    "original_bundle": "UNCHANGED",
+    "original_client": "UNCHANGED",
+    "gpos_s8_hands_key": "UNCHANGED",
+    "github": "NOT_USED",
+    "rdc": "NOT_USED",
+    "production_release": "OWNER_HOLD"
+  },
+  "rollback": "Re-fetch exact version 10, refuse drift; delete the single inserted GPOS_FIX03_SYNTHETIC_SOURCE constant and restore only the former /bundle-only route. Exact v9 original source digest 3f4d7f291539bd890b9384641bbb53478d032fb8c7b8b881121852b4a79b2a05. Rollback deploy creates later service version, not version 9.",
+  "next": "Owner single synthetic-only no-install Termux card; return one screenshot. Stop at any HOLD, no retries."
+}
