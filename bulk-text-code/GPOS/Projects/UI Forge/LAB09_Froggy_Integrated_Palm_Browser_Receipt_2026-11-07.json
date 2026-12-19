@@ -1,0 +1,32 @@
+[
+  {
+    "width": 360,
+    "mode_changes": true,
+    "size_switch": true,
+    "plus_changes": true,
+    "errors": [],
+    "window": 360,
+    "scroll": 360,
+    "bandCount": 10
+  },
+  {
+    "width": 390,
+    "mode_changes": true,
+    "size_switch": true,
+    "plus_changes": true,
+    "errors": [],
+    "window": 390,
+    "scroll": 390,
+    "bandCount": 10
+  },
+  {
+    "width": 412,
+    "mode_changes": true,
+    "size_switch": true,
+    "plus_changes": true,
+    "errors": [],
+    "window": 412,
+    "scroll": 412,
+    "bandCount": 10
+  }
+]

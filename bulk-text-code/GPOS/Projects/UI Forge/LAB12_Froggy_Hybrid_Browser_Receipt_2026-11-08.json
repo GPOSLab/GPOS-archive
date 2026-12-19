@@ -1,0 +1,44 @@
+{
+  "status": "PASS",
+  "tests": [
+    {
+      "width": 360,
+      "body": 360,
+      "inner": 360,
+      "bands": 10,
+      "initial": "true",
+      "svgCount": 12,
+      "classic": "true",
+      "tiny": "tiny",
+      "afterUp": "1K \u00b7 +0.5 dB\nSelected band \u00b7 prototype only",
+      "errors": [],
+      "pass": true
+    },
+    {
+      "width": 390,
+      "body": 390,
+      "inner": 390,
+      "bands": 10,
+      "initial": "true",
+      "svgCount": 12,
+      "classic": "true",
+      "tiny": "tiny",
+      "afterUp": "1K \u00b7 +0.5 dB\nSelected band \u00b7 prototype only",
+      "errors": [],
+      "pass": true
+    },
+    {
+      "width": 412,
+      "body": 412,
+      "inner": 412,
+      "bands": 10,
+      "initial": "true",
+      "svgCount": 12,
+      "classic": "true",
+      "tiny": "tiny",
+      "afterUp": "1K \u00b7 +0.5 dB\nSelected band \u00b7 prototype only",
+      "errors": [],
+      "pass": true
+    }
+  ]
+}

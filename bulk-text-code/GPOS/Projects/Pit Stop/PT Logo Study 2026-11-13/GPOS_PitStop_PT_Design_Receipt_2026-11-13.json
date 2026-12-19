@@ -1,0 +1,63 @@
+{
+  "name": "PIT STOP PT candidate / GPOS brand family",
+  "date": "2026-11-13",
+  "recovered_WK002_source_sha256": "9fdf60bd8096e218c894ea4c1e988956e1073a2eeb54187ccd42a8819cbc8ce5",
+  "source_recovery": "/mnt/data/source_recovery/GPOS_WunderKinder_021ZD_Fantasy_Light_Kit_2026-11-10.zip",
+  "actual_execution": [
+    "recovered and verified protected WK002 stroke engine",
+    "WK002.Canvas rendered new P and T stroke geometry",
+    "authored separate SVG geometry from same control points",
+    "generated raster/micro-grid and Windows ICO candidates"
+  ],
+  "NOT_executed": [
+    "GPOS installed Blue Dragon Electron engine",
+    "W\u00fcnderKinder 21ZD illumination workflow",
+    "native Windows PIT STOP app or field tests",
+    "Material Factory",
+    "production release or Owner art freeze"
+  ],
+  "source_unchanged": true,
+  "outputs": {
+    "family_green": {
+      "svg": {
+        "path": "GPOS_PitStop_PT_family_green_Concept.svg",
+        "sha256": "765e1d525b1a228034b4dbda85666e9efaf588dfbcdbdedec55a75396eae3382"
+      },
+      "png": {
+        "path": "GPOS_PitStop_PT_family_green_512.png",
+        "sha256": "3388bd4daecebdd7bd03fe31e5f0966fcb3f5fc72b6d804f6a66d5093b0dd20e"
+      },
+      "micro": {
+        "path": "GPOS_PitStop_PT_family_green_16.png",
+        "sha256": "0c28bda4cadea99f2aad4751dac8fc5ffbefebe23b17d09bc0df3ebf1e1f8a9b"
+      },
+      "ico": {
+        "path": "GPOS_PitStop_PT_family_green_CANDIDATE.ico",
+        "sha256": "b1a1da24c9d5bba01e1ee443fd25a352835a814eaba2c8f3c79d06c014e4d918"
+      }
+    },
+    "industrial_graphite": {
+      "svg": {
+        "path": "GPOS_PitStop_PT_industrial_graphite_Concept.svg",
+        "sha256": "5f31685968ea8aced5f39a927b111553fcaf4e74e98db4c8b123af6a6d65c408"
+      },
+      "png": {
+        "path": "GPOS_PitStop_PT_industrial_graphite_512.png",
+        "sha256": "bb18bf04f49b89c2d890f14c58d09fadffef8c928eee745f6b247e9c898c3f5d"
+      },
+      "micro": {
+        "path": "GPOS_PitStop_PT_industrial_graphite_16.png",
+        "sha256": "533e45dec1c994e1a15759551300030c7e9e6a2cb793fae2951279828657ccee"
+      },
+      "ico": {
+        "path": "GPOS_PitStop_PT_industrial_graphite_CANDIDATE.ico",
+        "sha256": "c1bd130b6935cc108067550d9341380431eb413cc3c8032c0b47bc6edad72ce9"
+      }
+    },
+    "comparison": {
+      "path": "GPOS_PitStop_PT_TWO_WAY_Design_Taste_2026-11-13.png",
+      "sha256": "184f280831c452d8da2cd8dfc80edcf067b9ee612e3cb787698240f3ca3810fc"
+    }
+  },
+  "review": "Two separate product logo studies. Original GPOS wordmark untouched. Test 16x16 concept visually; Owner decision pending."
+}

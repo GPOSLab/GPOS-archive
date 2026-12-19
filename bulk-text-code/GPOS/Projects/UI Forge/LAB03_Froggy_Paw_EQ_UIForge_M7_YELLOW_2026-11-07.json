@@ -1,0 +1,284 @@
+{
+  "engine_sha256": "19a225f999d2fd3d42bc99ee24dcd06d7a8e4c3f6b735d9d09b350bccc9c4986",
+  "out": [
+    {
+      "viewport": 360,
+      "verdict": "YELLOW",
+      "global": [],
+      "problem_count": 9,
+      "problems": [
+        {
+          "severity": "YELLOW",
+          "code": "TOUCH_TARGET_TOO_SMALL",
+          "region": "GAIN_0",
+          "min_required": 48,
+          "actual_short_side": 30.2,
+          "repair_status": "YELLOW_CONFLICT",
+          "repair_conflicts": [
+            {
+              "region": "GAIN_1",
+              "ratio": 0.192
+            }
+          ]
+        },
+        {
+          "severity": "YELLOW",
+          "code": "TOUCH_TARGET_TOO_SMALL",
+          "region": "GAIN_1",
+          "min_required": 48,
+          "actual_short_side": 30.2,
+          "repair_status": "YELLOW_CONFLICT",
+          "repair_conflicts": [
+            {
+              "region": "GAIN_2",
+              "ratio": 0.589
+            }
+          ]
+        },
+        {
+          "severity": "YELLOW",
+          "code": "TOUCH_TARGET_TOO_SMALL",
+          "region": "GAIN_2",
+          "min_required": 48,
+          "actual_short_side": 30.2,
+          "repair_status": "YELLOW_CONFLICT",
+          "repair_conflicts": [
+            {
+              "region": "GAIN_3",
+              "ratio": 0.589
+            }
+          ]
+        },
+        {
+          "severity": "YELLOW",
+          "code": "TOUCH_TARGET_TOO_SMALL",
+          "region": "GAIN_3",
+          "min_required": 48,
+          "actual_short_side": 30.2,
+          "repair_status": "YELLOW_CONFLICT",
+          "repair_conflicts": [
+            {
+              "region": "GAIN_4",
+              "ratio": 0.589
+            }
+          ]
+        },
+        {
+          "severity": "YELLOW",
+          "code": "TOUCH_TARGET_TOO_SMALL",
+          "region": "GAIN_4",
+          "min_required": 48,
+          "actual_short_side": 30.2,
+          "repair_status": "YELLOW_CONFLICT",
+          "repair_conflicts": [
+            {
+              "region": "GAIN_5",
+              "ratio": 0.589
+            }
+          ]
+        },
+        {
+          "severity": "YELLOW",
+          "code": "TOUCH_TARGET_TOO_SMALL",
+          "region": "GAIN_5",
+          "min_required": 48,
+          "actual_short_side": 30.2,
+          "repair_status": "YELLOW_CONFLICT",
+          "repair_conflicts": [
+            {
+              "region": "GAIN_6",
+              "ratio": 0.589
+            }
+          ]
+        }
+      ],
+      "note": "Small EQ band lanes intentionally trigger insufficient touch-width gate; test coordinates approximate; this is NOT full actual-DOM M7 GREEN"
+    },
+    {
+      "viewport": 390,
+      "verdict": "YELLOW",
+      "global": [],
+      "problem_count": 8,
+      "problems": [
+        {
+          "severity": "YELLOW",
+          "code": "TOUCH_TARGET_TOO_SMALL",
+          "region": "GAIN_1",
+          "min_required": 48,
+          "actual_short_side": 33.2,
+          "repair_status": "YELLOW_CONFLICT",
+          "repair_conflicts": [
+            {
+              "region": "GAIN_0",
+              "ratio": 0.367
+            }
+          ]
+        },
+        {
+          "severity": "YELLOW",
+          "code": "TOUCH_TARGET_TOO_SMALL",
+          "region": "GAIN_2",
+          "min_required": 48,
+          "actual_short_side": 33.2,
+          "repair_status": "YELLOW_CONFLICT",
+          "repair_conflicts": [
+            {
+              "region": "GAIN_3",
+              "ratio": 0.446
+            }
+          ]
+        },
+        {
+          "severity": "YELLOW",
+          "code": "TOUCH_TARGET_TOO_SMALL",
+          "region": "GAIN_3",
+          "min_required": 48,
+          "actual_short_side": 33.2,
+          "repair_status": "YELLOW_CONFLICT",
+          "repair_conflicts": [
+            {
+              "region": "GAIN_4",
+              "ratio": 0.446
+            }
+          ]
+        },
+        {
+          "severity": "YELLOW",
+          "code": "TOUCH_TARGET_TOO_SMALL",
+          "region": "GAIN_4",
+          "min_required": 48,
+          "actual_short_side": 33.2,
+          "repair_status": "YELLOW_CONFLICT",
+          "repair_conflicts": [
+            {
+              "region": "GAIN_5",
+              "ratio": 0.446
+            }
+          ]
+        },
+        {
+          "severity": "YELLOW",
+          "code": "TOUCH_TARGET_TOO_SMALL",
+          "region": "GAIN_5",
+          "min_required": 48,
+          "actual_short_side": 33.2,
+          "repair_status": "YELLOW_CONFLICT",
+          "repair_conflicts": [
+            {
+              "region": "GAIN_6",
+              "ratio": 0.446
+            }
+          ]
+        },
+        {
+          "severity": "YELLOW",
+          "code": "TOUCH_TARGET_TOO_SMALL",
+          "region": "GAIN_6",
+          "min_required": 48,
+          "actual_short_side": 33.2,
+          "repair_status": "YELLOW_CONFLICT",
+          "repair_conflicts": [
+            {
+              "region": "GAIN_7",
+              "ratio": 0.446
+            }
+          ]
+        }
+      ],
+      "note": "Small EQ band lanes intentionally trigger insufficient touch-width gate; test coordinates approximate; this is NOT full actual-DOM M7 GREEN"
+    },
+    {
+      "viewport": 412,
+      "verdict": "YELLOW",
+      "global": [],
+      "problem_count": 8,
+      "problems": [
+        {
+          "severity": "YELLOW",
+          "code": "TOUCH_TARGET_TOO_SMALL",
+          "region": "GAIN_1",
+          "min_required": 48,
+          "actual_short_side": 35.4,
+          "repair_status": "YELLOW_CONFLICT",
+          "repair_conflicts": [
+            {
+              "region": "GAIN_2",
+              "ratio": 0.178
+            }
+          ]
+        },
+        {
+          "severity": "YELLOW",
+          "code": "TOUCH_TARGET_TOO_SMALL",
+          "region": "GAIN_2",
+          "min_required": 48,
+          "actual_short_side": 35.4,
+          "repair_status": "YELLOW_CONFLICT",
+          "repair_conflicts": [
+            {
+              "region": "GAIN_3",
+              "ratio": 0.356
+            }
+          ]
+        },
+        {
+          "severity": "YELLOW",
+          "code": "TOUCH_TARGET_TOO_SMALL",
+          "region": "GAIN_3",
+          "min_required": 48,
+          "actual_short_side": 35.4,
+          "repair_status": "YELLOW_CONFLICT",
+          "repair_conflicts": [
+            {
+              "region": "GAIN_4",
+              "ratio": 0.356
+            }
+          ]
+        },
+        {
+          "severity": "YELLOW",
+          "code": "TOUCH_TARGET_TOO_SMALL",
+          "region": "GAIN_4",
+          "min_required": 48,
+          "actual_short_side": 35.4,
+          "repair_status": "YELLOW_CONFLICT",
+          "repair_conflicts": [
+            {
+              "region": "GAIN_5",
+              "ratio": 0.356
+            }
+          ]
+        },
+        {
+          "severity": "YELLOW",
+          "code": "TOUCH_TARGET_TOO_SMALL",
+          "region": "GAIN_5",
+          "min_required": 48,
+          "actual_short_side": 35.4,
+          "repair_status": "YELLOW_CONFLICT",
+          "repair_conflicts": [
+            {
+              "region": "GAIN_6",
+              "ratio": 0.356
+            }
+          ]
+        },
+        {
+          "severity": "YELLOW",
+          "code": "TOUCH_TARGET_TOO_SMALL",
+          "region": "GAIN_6",
+          "min_required": 48,
+          "actual_short_side": 35.4,
+          "repair_status": "YELLOW_CONFLICT",
+          "repair_conflicts": [
+            {
+              "region": "GAIN_7",
+              "ratio": 0.356
+            }
+          ]
+        }
+      ],
+      "note": "Small EQ band lanes intentionally trigger insufficient touch-width gate; test coordinates approximate; this is NOT full actual-DOM M7 GREEN"
+    }
+  ]
+}

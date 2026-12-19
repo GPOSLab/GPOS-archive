@@ -1,0 +1,41 @@
+[
+  {
+    "viewport": 360,
+    "bands": 10,
+    "handles": 10,
+    "size_modes": [
+      22,
+      19
+    ],
+    "squared_visualizer": true,
+    "control_buttons_min_48px": true,
+    "no_horizontal_overflow": true,
+    "page_errors": []
+  },
+  {
+    "viewport": 390,
+    "bands": 10,
+    "handles": 10,
+    "size_modes": [
+      22,
+      19
+    ],
+    "squared_visualizer": true,
+    "control_buttons_min_48px": true,
+    "no_horizontal_overflow": true,
+    "page_errors": []
+  },
+  {
+    "viewport": 412,
+    "bands": 10,
+    "handles": 10,
+    "size_modes": [
+      22,
+      19
+    ],
+    "squared_visualizer": true,
+    "control_buttons_min_48px": true,
+    "no_horizontal_overflow": true,
+    "page_errors": []
+  }
+]

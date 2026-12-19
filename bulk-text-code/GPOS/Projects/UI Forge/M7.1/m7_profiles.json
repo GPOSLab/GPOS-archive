@@ -1,0 +1,80 @@
+{
+  "fit_mode": "contain",
+  "standard_min_touch": 48,
+  "dense_grid_min_touch": 40,
+  "max_anisotropy_pct": 1,
+  "max_interactive_overlap_ratio": 0.15,
+  "profiles": [
+    {
+      "name": "REFERENCE_941x1672",
+      "width": 941,
+      "height": 1672,
+      "safe": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      }
+    },
+    {
+      "name": "S20FE_LOGICAL_360x800",
+      "width": 360,
+      "height": 800,
+      "safe": {
+        "top": 24,
+        "right": 0,
+        "bottom": 24,
+        "left": 0
+      }
+    },
+    {
+      "name": "COMPACT_390x844",
+      "width": 390,
+      "height": 844,
+      "safe": {
+        "top": 24,
+        "right": 0,
+        "bottom": 24,
+        "left": 0
+      }
+    },
+    {
+      "name": "LARGE_412x915",
+      "width": 412,
+      "height": 915,
+      "safe": {
+        "top": 24,
+        "right": 0,
+        "bottom": 24,
+        "left": 0
+      }
+    }
+  ],
+  "region_policies": {
+    "MOUSE_REMINDER_BUBBLE": {
+      "render_mode": "LIVE_OVERLAY",
+      "touch_policy": "STANDARD"
+    },
+    "WEEKDAY_HEADER": {
+      "render_mode": "LIVE_OVERLAY",
+      "touch_policy": "NONE"
+    },
+    "CALENDAR_GRID": {
+      "render_mode": "LIVE_CONTAINER",
+      "touch_policy": "NONE"
+    },
+    "CALENDAR_EVENT_CONTENT": {
+      "render_mode": "LIVE_OVERLAY",
+      "touch_policy": "NONE"
+    },
+    "UNFINISHED_BASKET_ART": {
+      "render_mode": "LIVE_OVERLAY",
+      "touch_policy": "NONE"
+    },
+    "BOTTOM_NAV": {
+      "render_mode": "LIVE_OVERLAY",
+      "touch_policy": "NONE"
+    }
+  },
+  "auto_expand_safe_hitboxes": true
+}

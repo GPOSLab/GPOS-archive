@@ -1,0 +1,17 @@
+{
+  "schema": "gpos-source-ferry/0.1",
+  "project": "Blue Dragon Icon Maker v0.5 Original 95pct",
+  "source_root": "C:\\GPOS\\Projects\\STANDALONE\\Icon Maker\\v0.5\\src",
+  "output_dir": "C:\\GPOS\\Projects\\STANDALONE\\Icon Maker\\v0.5\\_SOURCE_HANDOFF",
+  "files": [
+    "renderer.js",
+    "composition.js",
+    "production-export.js",
+    "family-system.js",
+    "cha-handoff.js",
+    "concept-icons.js",
+    "main.js",
+    "preload.js",
+    "index.html"
+  ]
+}

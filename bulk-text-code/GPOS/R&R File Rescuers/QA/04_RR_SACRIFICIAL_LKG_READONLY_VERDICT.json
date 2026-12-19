@@ -1,0 +1,29 @@
+{
+  "project": "R&R File Rescuers",
+  "checkpoint": "2026-10-01 sacrificial Android debug APK",
+  "brief_utc": "2026-10-21T20:57:03.541332+00:00",
+  "learning_mechanism": "ORIGINAL_v0.5_BEFORE_ACTION_EXPLICIT_ISOLATED_CALL",
+  "retrieved_point5": true,
+  "retrieved_point2": true,
+  "lesson_promotion": false,
+  "unprompted_cross_chat": false,
+  "source_members_git_blob_verified": 6,
+  "source_archive_sha256": "d4a02616daec1365ed86bfe347e21f7a3d13a7158ecda3053c0a1dff630899ec",
+  "github_apk_matches_library_bytes": true,
+  "library_apk_sha256": "8a2cadac661b0e7925db787adc661b5679af8b9f314dea55a2b93ead86163f31",
+  "apk_size_bytes": 8381,
+  "ppf_artifact_receipt_matches": true,
+  "apk_crc_pass": true,
+  "verified_static_observation": "Folder button is a Toast-only placeholder (source), matching dex text; no actual scanner/recovery implementation is shown by this specimen",
+  "not_verified": [
+    "Android installation",
+    "Android runtime",
+    "folder picker on a device",
+    "real file scanning",
+    "real file recovery",
+    "release signing"
+  ],
+  "outcome": "STATIC_SACRIFICIAL_LKG_PROVEN_ONLY",
+  "next_gate": "OWNER_APPROVAL_REQUIRED_FOR_PHONE_INSTALL_RUNTIME; NO AUTOMATIC_OR_UNGUARDED_CI",
+  "recommended_action": "Preserve LKG; next separately approved real device test or source design for read-only folder scanner; do not mistake placeholder button for recovery functionality"
+}

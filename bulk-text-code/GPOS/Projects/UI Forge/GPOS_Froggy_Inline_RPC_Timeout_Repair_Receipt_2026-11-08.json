@@ -1,0 +1,21 @@
+{
+  "date": "2026-11-08",
+  "title": "GPOS Froggy inline comparison timeout recovery",
+  "failure_reported": "TimeoutError: MCP sandbox RPC timed out",
+  "root_cause": "Not established; former inline block used embedded binary data plus runtime script",
+  "repair": "New self-contained HTML under user-named basename; no JS, animations or external requests; authentic Owner Concept A, preserved LAB14 paths; CSS-only 21/18 slider size toggle",
+  "checks": {
+    "chromium_page_set_content": [
+      360,
+      390,
+      412
+    ],
+    "all_profiles_no_overflow": true,
+    "all_profiles_js_errors": 0,
+    "21_to_18_px_toggle": true,
+    "actual_host_mcp_rpc_retest": false
+  },
+  "source_sha256": "3c6cd5b0c4a9908b5e3cc1f2a081f8b8066121ddcc1f9a481bf999536af35ea1",
+  "bytes": 12463,
+  "safety": "No native app, engine, APK, signer or deployment change; protected LAB14 unchanged."
+}

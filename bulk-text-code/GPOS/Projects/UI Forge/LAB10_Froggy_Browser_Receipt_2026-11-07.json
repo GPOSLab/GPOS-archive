@@ -1,0 +1,32 @@
+[
+  {
+    "width": 360,
+    "n_bands": 10,
+    "comparison_changes": true,
+    "tiny_switch": true,
+    "plus_adjusts": true,
+    "scroll_width": 360,
+    "inner_width": 360,
+    "errors": []
+  },
+  {
+    "width": 390,
+    "n_bands": 10,
+    "comparison_changes": true,
+    "tiny_switch": true,
+    "plus_adjusts": true,
+    "scroll_width": 390,
+    "inner_width": 390,
+    "errors": []
+  },
+  {
+    "width": 412,
+    "n_bands": 10,
+    "comparison_changes": true,
+    "tiny_switch": true,
+    "plus_adjusts": true,
+    "scroll_width": 412,
+    "inner_width": 412,
+    "errors": []
+  }
+]

@@ -1,0 +1,51 @@
+python - <<'PY'
+from pathlib import Path
+import hashlib, importlib.util, os, stat, time, secrets, sys, urllib.request, urllib.error
+H=Path.home()/'GPOS'/'Hands'; A=H/'Auto'; B=Path.home()/'.termux'/'boot'
+C=H/'s9_job003_core_client_v01.py'
+OLD=B/'99-gpos-hands-job003'; D=B/'98-gpos-hands-job003-stage13d-v02'
+P='/hands-s9/ppf/v04/s9_job003_boot_gate_v02_dormant.sh'
+PIN='45bf85e06f9c8aa5433b141812562e3f2b8c91eceba2ea96a810064a0bbec369'
+def hold(why): print('S9_STAGE13D_SETUP_HOLD='+why,flush=True); sys.exit(45)
+def good(f,pin,mode,size=None):
+    return (f.is_file() and not f.is_symlink() and
+       stat.S_IMODE(f.stat().st_mode)==mode and
+       (size is None or f.stat().st_size==size) and
+       hashlib.sha256(f.read_bytes()).hexdigest()==pin)
+for d in (H.parent,H,A,Path.home()/'.termux',B):
+    if not d.is_dir() or d.is_symlink(): hold('DIRECTORY')
+if stat.S_IMODE(A.stat().st_mode)!=0o700 or stat.S_IMODE(B.stat().st_mode)!=0o700: hold('DIR_MODE')
+S=A/'STOP'
+if not good(S,'e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855',0o600,0): hold('STOP_REQUIRED')
+if any((A/x).exists() or (A/x).is_symlink() for x in ('LOCK','OWNER_BOOT_ENABLE','OWNER_BOOT_V02_ONE_SHOT')): hold('ACTIVATION_PRESENT')
+if not good(OLD,'a3dc233387d2d77b0e00baf4097490c5a6152786c307d46b44bbb27630ec1375',0o700,1942): hold('OLD_HOOK_PIN')
+if not good(A/'s9_stage13c_supervised_start_v01.sh','9921d659e87d4b869e87e3a04560c0e0cd940a2f72880cf4789c28e3a1a91d51',0o600,4942): hold('SUPERVISOR_PIN')
+if not good(A/'gpos_s9_stage13_lifecycle_reporter_v01.py','9f2c610871f79935c9988bb34af148d5c883a679795371b3ec1dff5cb09c3a17',0o600,7540): hold('REPORTER_PIN')
+if not good(C,'003195755ab7d08296d54364d52a9dc5649c4f99fcc922377b740f3901034799',0o600,7464): hold('CLIENT_PIN')
+if D.exists() or D.is_symlink():
+    if not good(D,PIN,0o700,3335): hold('HOOK_COLLISION')
+else:
+    spec=importlib.util.spec_from_file_location('gpos_s9_original_core',C)
+    m=importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
+    if m.DEVICE!='core-d881358430718cbea4afcb19': hold('DEVICE_ID')
+    try:
+        key=m.private_key_location(Path.home())
+        ts=str(int(time.time()*1000)); nonce=secrets.token_hex(16)
+        sig=m.signature('GET',P,b'',ts,nonce,key)
+        req=urllib.request.Request(m.CORE+P,headers={'x-core-device':m.DEVICE,'x-core-ts':ts,'x-core-nonce':nonce,'x-core-signature':sig})
+        with urllib.request.build_opener(m.NoRedirect()).open(req,timeout=20) as response:
+            if response.status!=200 or response.headers.get('x-gpos-source-sha256')!=PIN: hold('SIGNED_SOURCE')
+            data=response.read(3336)
+    except (OSError,ValueError,TimeoutError,urllib.error.URLError,m.Hold): hold('SIGNED_GET')
+    if len(data)!=3335 or hashlib.sha256(data).hexdigest()!=PIN: hold('SOURCE_PIN')
+    try:
+        fd=os.open(D,os.O_WRONLY|os.O_CREAT|os.O_EXCL|getattr(os,'O_NOFOLLOW',0),0o600)
+        with os.fdopen(fd,'wb') as f:
+            f.write(data); f.flush(); os.fsync(f.fileno())
+    except OSError: hold('STAGE_WRITE')
+    if not good(D,PIN,0o600,3335): hold('STAGED_PIN')
+    D.chmod(0o700)
+if not good(D,PIN,0o700,3335) or not S.is_file(): hold('FINAL_PIN_STOP')
+print('S9_STAGE13D_DORMANT_BOOT_GATE_STAGED_NO_ACTIVATION',flush=True)
+print('S9_STAGE13D_STOP_PRESERVED_OLD_HOOK_UNCHANGED',flush=True)
+PY

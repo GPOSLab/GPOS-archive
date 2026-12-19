@@ -1,0 +1,19 @@
+{
+  "ppf_version": "0.1.0",
+  "schema": 1,
+  "project": "R&R File Rescuers",
+  "action": "build",
+  "started_at": "2026-10-01T21:59:24.500870+00:00",
+  "completed_at": "2026-10-01T22:00:25.240474+00:00",
+  "duration_ms": 60740,
+  "exit_code": 0,
+  "stdout_tail": "\nWelcome to Gradle 8.9!\n\nHere are the highlights of this release:\n - Enhanced Error and Warning Messages\n - IDE Integration Improvements\n - Daemon JVM Information\n\nFor more details see https://docs.gradle.org/8.9/release-notes.html\n\nTo honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.9/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.\nDaemon will be stopped at the end of the build \n> Task :app:preBuild UP-TO-DATE\n> Task :app:preDebugBuild UP-TO-DATE\n> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE\n> Task :app:javaPreCompileDebug\n> Task :app:checkDebugAarMetadata\n> Task :app:generateDebugResValues\n> Task :app:mapDebugSourceSetPaths\n> Task :app:generateDebugResources\n> Task :app:mergeDebugResources\n> Task :app:packageDebugResources\n> Task :app:createDebugCompatibleScreenManifests\n> Task :app:extractDeepLinksDebug\n> Task :app:parseDebugLocalResources\n> Task :app:processDebugMainManifest\n> Task :app:processDebugManifest\n> Task :app:mergeDebugShaders\n> Task :app:processDebugManifestForPackage\n> Task :app:compileDebugShaders NO-SOURCE\n> Task :app:generateDebugAssets UP-TO-DATE\n> Task :app:mergeDebugAssets\n> Task :app:compressDebugAssets\n> Task :app:desugarDebugFileDependencies\n> Task :app:processDebugJavaRes NO-SOURCE\n> Task :app:mergeDebugJavaResource\n> Task :app:checkDebugDuplicateClasses\n> Task :app:mergeExtDexDebug\n> Task :app:mergeLibDexDebug\n> Task :app:mergeDebugJniLibFolders\n> Task :app:mergeDebugNativeLibs NO-SOURCE\n> Task :app:stripDebugDebugSymbols NO-SOURCE\n> Task :app:processDebugResources\n> Task :app:validateSigningDebug\n> Task :app:compileDebugJavaWithJavac\n> Task :app:dexBuilderDebug\n> Task :app:mergeDebugGlobalSynthetics\n> Task :app:writeDebugAppMetadata\n> Task :app:writeDebugSigningConfigVersions\n> Task :app:mergeProjectDexDebug\n> Task :app:packageDebug\n> Task :app:createDebugApkListingFileRedirect\n> Task :app:assembleDebug\ngradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1790891974161.json\n\nBUILD SUCCESSFUL in 1m\n32 actionable tasks: 32 executed\n",
+  "stderr_tail": "",
+  "artifacts": [
+    {
+      "path": "app/build/outputs/apk/debug/app-debug.apk",
+      "bytes": 8381,
+      "sha256": "8a2cadac661b0e7925db787adc661b5679af8b9f314dea55a2b93ead86163f31"
+    }
+  ]
+}

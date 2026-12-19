@@ -1,0 +1,55 @@
+{
+  "status": "PASS",
+  "scope": "Headless Chromium set_content visual/layout/interaction, not Samsung S8 native or physical field test",
+  "tests": [
+    {
+      "width": 360,
+      "inner": 360,
+      "body": 360,
+      "columns": 3,
+      "bands": 10,
+      "icons": 3,
+      "loaded": true,
+      "classic": "true",
+      "subtle": "true",
+      "stronger": "true",
+      "tiny": "tiny",
+      "fine": "1K \u00b7 +0.5 dB\nSelected band \u00b7 prototype only",
+      "errors": [],
+      "pass": true
+    },
+    {
+      "width": 390,
+      "inner": 390,
+      "body": 390,
+      "columns": 3,
+      "bands": 10,
+      "icons": 3,
+      "loaded": true,
+      "classic": "true",
+      "subtle": "true",
+      "stronger": "true",
+      "tiny": "tiny",
+      "fine": "1K \u00b7 +0.5 dB\nSelected band \u00b7 prototype only",
+      "errors": [],
+      "pass": true
+    },
+    {
+      "width": 412,
+      "inner": 412,
+      "body": 412,
+      "columns": 3,
+      "bands": 10,
+      "icons": 3,
+      "loaded": true,
+      "classic": "true",
+      "subtle": "true",
+      "stronger": "true",
+      "tiny": "tiny",
+      "fine": "1K \u00b7 +0.5 dB\nSelected band \u00b7 prototype only",
+      "errors": [],
+      "pass": true
+    }
+  ],
+  "source_sha256": "dac0b326890f6b8c0b8e32e048fe44701cea2ce29bfa26fa7426191309554ea3"
+}

@@ -1,0 +1,17 @@
+# GPOS Grandma Hands / Job003 — Stage13C short-start preparation, signed source shelf PASS / phone pending
+
+Date: 2026-11-18 America/Toronto. Existing authoritative home: `/GPOS/Tool Room/Grandma Hands/Job003/`.
+
+## Owner intent / My English
+User demanded fewer reports, fewer GO prompts and immediate actual work. Goal: eliminate recurring 8,779-character Termux paste after one setup. Reuse Stage13B physical FULL FIELD PASS signed READY/STOP launcher and its preserved signatures, watchdog, STOP and disabled boot controls. No new factory, APK, arbitrary remote shell, billable service, data migration, job or receiver activation.
+
+## Live operation
+Original existing Supabase `gpos-core` v13 active hash `934ffd793524464cd78023a27e654932b0670d64a4f04008c5f67e09d14e7aa5` checked. Additive S9-only signed GET shelf entry deployed under existing v13 Core. Intermediate v14 source had one missing trailing LF (4941 instead of 4942 bytes) caught before any phone use, superseded immediately. Corrected active v15 hash `eb0f2802803f5b7c7a5595094af4627a06719394bdec0a49d4eddddd5686b0ed` independently read back. Endpoint exact path `/hands-s9/ppf/v03/s9_stage13c_supervised_start_v01.sh`, accessible only after existing device RSA signature + nonce verification, exact registered S9 and GET, existing `gposS9PpfSourceShelf` route. Returned source is byte-identical to existing FIELD PASS Stage13B supervised launcher, SHA256 `9921d659e87d4b869e87e3a04560c0e0cd940a2f72880cf4789c28e3a1a91d51`, 4942 bytes, including trailing LF. Stage13B signed READY+STOP behavior, best-effort watchdog and other Core routes preserved. Cloud query: 4 S9 jobs, zero queued/claimed, no new jobs created.
+
+## Prepared one-time phone action
+`GPOS_Job003_Stage13C_S9_Signed_OneTime_Stage_And_Run_v01.py` is one-time **in-chat paste**, not phone download/ZIP. Source SHA256 `dfc07b97c823a4cf1e711c8dfa1a5e7876b82849b1ac1793b1e085726d5b6b39`, 2961 bytes. Locally Python compile PASS and five isolated unsafe-control negative checks exit 45 with hold. Before network: STOP empty mode600, Auto mode700, no LOCK/OWNER_BOOT_ENABLE, original client bytes SHA pin. Signed GET via original S9 client signature and RSA key; exact response SHA+size; no-clobber local staging mode600; direct run of pinned launcher. Does not create a new cloud job. After a successful first authorized staging, later supervised START command is `bash ~/GPOS/Hands/Auto/s9_stage13c_supervised_start_v01.sh` (under 80 characters), with signed READY and STOP receipts visible to ChatGPT in connected cloud.
+
+## Scope/status
+GREEN cloud signed source shelf deployed v15 and independently read back; green local negative/compile tests. YELLOW actual S9 stage/run pending Owner paste; no phone field PASS yet. PURPLE permanent boot/unattended service and TOOL006 native ingress still HOLD. Do not claim ability to type into Termux. Owner should receive full one-time script directly inline in chat with copy action, no file download, and then only the short command in future. No new cloud job or screen proof required; inspect real signed lifecycle rows after phone run.
+
+Jerry: corrected repeated download/courier friction; captured v14 source LF mismatch and repaired v15 before delivery. Marusya: do not overwrite previous Stage13B and Core13 receipts; record v14 intermediate superseded; Stage13C phone pending. Bone-mining party: candidate pre-delivery byte-for-byte cloud source pin validation and reduced Owner gestures, no Bones/XP.

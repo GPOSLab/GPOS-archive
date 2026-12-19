@@ -1,0 +1,12 @@
+# GPOS Job003 — Stage12C S9 local PPF disk-status trial READY
+Date: 2026-11-17 Toronto. Existing home: `/GPOS/Tool Room/Grandma Hands/Job003/`.
+
+Current: Stage12B S9 v02 handler/worker authenticated source staging FIELD PASS (not execution). Existing Core ACTIVE v11 `bb84991c3b98facaceb4dde50419cf13caba0c8c43f3ef04a622ac0869705a06`; last S9 cloud heartbeat at 20:19:20 Toronto, three historical S9 jobs, zero outstanding. `PPF_DISK_STATUS` remains rejected by Core S9 claim-time and database admission. STOP present from last field screenshot, but live local controls require S9 precheck; boot enable absent at last verified phone operation.
+
+Next trial source: `s9_stage12_local_ppf_disk_check_v01.sh` (SHA256 `930df63fc32a434a6ac92f939ad3e7bc361c96d9519f7ca48fc4aa7f4660dcc6`, 1984 bytes). It checks protected v02 handler and original PPF hashes, requires empty mode-600 STOP, no LOCK or OWNER_BOOT_ENABLE, then runs the existing original PPF through the already staged v02 `run_disk_status` fixed `df -k .` recipe with unique local JSON receipt. It prints readable GiB disk figures. It does NOT start worker, dispatch a cloud job, remove STOP, write a boot hook, alter signing or change protected sources. It does write one private fixed manifest and one private local receipt per successful run.
+
+Disposable Linux field-preparation QA: 4/4 PASS with genuine original PPF subprocess for positive case; holds observed for missing STOP, active LOCK and modified v02 handler. This is NOT S9 field proof. An initial negative test incorrectly looked for Python `SystemExit` on stdout; reporting was standardized to stdout and checked again. Do not replay positive local qualification after real S9 evidence unless testing a new version.
+
+NEXT: Owner pastes exactly the verified local shell command into regular S9 Termux, sends `S9_STAGE12_LOCAL_PPF_DISK_STATUS_OK` and STOP-preserved marker or `S9_STAGE12_LOCAL_HOLD` screenshot; read back evidence and then develop restricted Core+DB admission under next explicit gate. TOOL006 ChatGPT-origin authentication remains OPEN, no pretending the local command completes remote ingress.
+
+Marusya: Additive candidate READY, does not supersede Stage12B staging FIELD PASS. Jerry: Use one copyable command and no repeat staging. Tom/Spike: action admission and persistence remain HOLD. Bone watch: candidate safe read-only PPF local evidence before cloud admission, no Bone ID/XP awarded.

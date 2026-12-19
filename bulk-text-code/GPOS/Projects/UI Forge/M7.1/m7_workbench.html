@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>UI Forge M7 — Adaptive Runtime Gate</title>
+<style>
+:root{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#111}*{box-sizing:border-box}body{margin:0;background:#f3f4f6}header{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid #bbb;padding:10px 14px}main{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:12px;padding:12px}.panel{background:#fff;border:1px solid #bbb;border-radius:10px;padding:10px}.stageWrap{background:#222;min-height:72vh;display:flex;align-items:flex-start;justify-content:center;overflow:auto;padding:12px}.device{position:relative;background:#111;border:1px solid #555;overflow:hidden}.art{position:absolute;object-fit:fill;pointer-events:none;user-select:none}.region{position:absolute;border:1px solid rgba(0,213,255,.9);background:rgba(0,213,255,.08);font-size:10px;line-height:1;color:#fff;overflow:hidden}.region.dynamic{border-style:dashed}.region.protected{border-color:#ff9800;background:rgba(255,152,0,.08)}.region.bad{border-color:#f44336;background:rgba(244,67,54,.14)}.region.clickable{cursor:pointer}.toolbar{display:grid;grid-template-columns:1fr 1fr;gap:6px}button,input,select{width:100%;padding:7px;margin-top:4px}pre{white-space:pre-wrap;word-break:break-word;font-size:11px;max-height:320px;overflow:auto;background:#111;color:#eee;padding:8px}.green{color:#087d2b}.yellow{color:#a06000}.red{color:#b00020}.routeLog{max-height:180px;overflow:auto;font-size:12px;border:1px solid #ddd;padding:6px}@media(max-width:900px){main{grid-template-columns:1fr}.stageWrap{min-height:50vh}}
+</style></head><body>
+<header><b>UI Forge M7.1 — Adaptive Runtime + Gate Engine</b><br><small>Frozen artwork remains read-only. Semantics are manual/declared. No OCR or semantic guessing.</small></header>
+<main><section class="stageWrap"><div id="device" class="device"><img id="art" class="art" alt="Frozen reference"><div id="overlay"></div></div></section>
+<aside class="panel">
+<label>Frozen reference image</label><input id="imageFile" type="file" accept="image/png,image/jpeg,image/webp">
+<label>Semantic regions JSON</label><input id="manifestFile" type="file" accept="application/json,.json">
+<label>Profile</label><select id="profile"></select>
+<div class="toolbar"><button id="run">Run M7 gates</button><button id="export">Export report</button></div>
+<div id="status" class="yellow">Load image + region JSON.</div>
+<hr><b>Gate summary</b><pre id="summary">No report yet.</pre>
+<b>Route simulator</b><div id="routeLog" class="routeLog">Tap a blue region after qualification.</div>
+</aside></main>
+<script src="m7_gate_engine.js"></script>
+<script>
+'use strict';
+const PROFILES={fit_mode:'contain',standard_min_touch:48,dense_grid_min_touch:40,max_anisotropy_pct:1,max_interactive_overlap_ratio:.15,auto_expand_safe_hitboxes:true,profiles:[
+{name:'REFERENCE_941x1672',width:941,height:1672,safe:{top:0,right:0,bottom:0,left:0}},
+{name:'S20FE_LOGICAL_360x800',width:360,height:800,safe:{top:24,right:0,bottom:24,left:0}},
+{name:'COMPACT_390x844',width:390,height:844,safe:{top:24,right:0,bottom:24,left:0}},
+{name:'LARGE_412x915',width:412,height:915,safe:{top:24,right:0,bottom:24,left:0}}],region_policies:{
+MOUSE_REMINDER_BUBBLE:{render_mode:'LIVE_OVERLAY',touch_policy:'STANDARD'},WEEKDAY_HEADER:{render_mode:'LIVE_OVERLAY',touch_policy:'NONE'},CALENDAR_GRID:{render_mode:'LIVE_CONTAINER',touch_policy:'NONE'},CALENDAR_EVENT_CONTENT:{render_mode:'LIVE_OVERLAY',touch_policy:'NONE'},UNFINISHED_BASKET_ART:{render_mode:'LIVE_OVERLAY',touch_policy:'NONE'},BOTTOM_NAV:{render_mode:'LIVE_OVERLAY',touch_policy:'NONE'}}};
+const el=id=>document.getElementById(id), profile=el('profile');
+for(const p of PROFILES.profiles){const o=document.createElement('option');o.textContent=p.name;o.value=p.name;profile.appendChild(o)}
+let manifest=null,imageURL=null,lastReport=null;
+el('manifestFile').onchange=async e=>{const f=e.target.files[0];if(f)manifest=JSON.parse(await f.text())};
+el('imageFile').onchange=e=>{const f=e.target.files[0];if(!f)return;if(imageURL)URL.revokeObjectURL(imageURL);imageURL=URL.createObjectURL(f);el('art').src=imageURL};
+function sevClass(x){return String(x||'').toLowerCase()}
+function render(){
+ if(!lastReport)return; const p=lastReport.profiles.find(x=>x.name===profile.value)||lastReport.profiles[0]; const dev=el('device'),art=el('art'),ov=el('overlay');
+ dev.style.width=p.transform?PROFILES.profiles.find(x=>x.name===p.name).width+'px':'0';dev.style.height=PROFILES.profiles.find(x=>x.name===p.name).height+'px';
+ const t=p.transform; art.style.left=t.offset_x+'px';art.style.top=t.offset_y+'px';art.style.width=(lastReport.reference.canvas_px.width*t.scale_x)+'px';art.style.height=(lastReport.reference.canvas_px.height*t.scale_y)+'px';
+ ov.innerHTML=''; const bad=new Set(p.problems.filter(x=>x.region).map(x=>x.region));
+ for(const r of p.regions){const d=document.createElement('div');d.className='region '+(r.enabled===true?'clickable ':'')+(r.type.startsWith('DYNAMIC')||r.type==='OVERLAY'?'dynamic ':'')+(r.type==='PROTECTED'?'protected ':'')+(bad.has(r.name)?'bad ':'');const rr=r.interaction_rect||r.live;Object.assign(d.style,{left:rr.x+'px',top:rr.y+'px',width:rr.width+'px',height:rr.height+'px',zIndex:String(100+r.z_order)});d.title=`${r.name}\n${r.action||''} ${r.target||''}`;if(r.enabled===true)d.onclick=()=>{el('routeLog').textContent=`${new Date().toLocaleTimeString()}  ${r.name} → ${r.action} → ${r.target}\n`+el('routeLog').textContent};ov.appendChild(d)}
+ el('status').className=sevClass(p.status);el('status').textContent=`${p.status} · ${p.name}`;
+ el('summary').textContent=JSON.stringify({overall:lastReport.result,profile:p.name,profile_status:p.status,regions:lastReport.summary.regions,enabled_actions:lastReport.summary.enabled_actions,route_audit:lastReport.route_audit,transform:p.transform,problems:p.problems},null,2);
+}
+el('run').onclick=()=>{if(!manifest){el('status').textContent='Load semantic regions JSON first.';return}lastReport=UIForgeM7.qualify(manifest,PROFILES.profiles,PROFILES);render()};profile.onchange=render;
+el('export').onclick=()=>{if(!lastReport)return;const b=new Blob([JSON.stringify(lastReport,null,2)+'\n'],{type:'application/json'}),a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='m7_validation_report.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};
+</script></body></html>

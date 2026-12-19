@@ -1,0 +1,11 @@
+# Micrathene MLU03B — S9 installation and first visible launch
+2026-11-27 Toronto. Owner submitted three screenshots and requested comparison. Additive to signed PASS receipt, not release promotion.
+
+## Evidence
+- Screenshot_20261127-114352.jpg SHA256 c4efcb86627e96101ff937d99e5b3988853e07c6f24e30db35de2735972624f0: older Micrathene LOCAL LAB 02, example.org displayed, basic Back/Reload/Menu, address/Go/Layout controls.
+- Screenshot_20261127-114357.jpg SHA256 8a300947cc6f7d3813d543f74b8d5edd1d39aefe9ca473db27d4a0b7b4585f73: Micrathene Browser TEST displays DuckDuckGo home, Shield ON, address, Go, Save, Back/Reload/Tabs/Media/Menu. Evidence of visible launch and rendered page; not proof all controls or shield work. DuckDuckGo promotional panel visible, not necessarily third-party ad.
+- Screenshot_20261127-114423_One UI Home.jpg SHA256 949ea5649700a932a6d6d22ad001633d8b9bd88522ffeb425c59c449e9ce760c: separate Micrathene Local yellow owl and Micrathene MLU TEST silver owl launcher entries coexist. Other GPOS apps visible. Installation/launch supported by Owner screenshots; no installed APK byte/hash readback, no exact older package identity asserted.
+- Prior signed APK receipt SHA256 f6934ca01a5f5b1d827b45ef2ab88fe99b8103656abb076a78e1e3390fa04dd9, package com.gpos.micrathene.mlu03test, retained TEST cert c5a9283b0841d79bd2830686ab25e84c7cc0afd8dadab2f686a86b5e1cd9f4dc. No new bake/signing/mutation.
+
+## Status / handoff
+GREEN Owner-observed installation, side-by-side launcher presence, visible launch and page rendering; YELLOW navigation controls, actual download/identity/reconciliation/export, session/resume, memory and functional qualification; PURPLE production release. No claim measured resource improvement or complete QA. Marge/Jerry comparison: unified teal bottom toolbar, visible dedicated actions, Silver Owl identity; large bottom controls and web promo still visible. No redesign requested. Next Owner action: simple navigation + one small authorized HTTPS file download, then report confirmation/status and export behavior; DM review. No automated dispatch. Bone watch Nothing learned; actual first launch milestone preserved. GPOS GREEN for bounded milestone; DM agrees, functional acceptance pending.

@@ -1,0 +1,34 @@
+{
+  "timestamp_date": "2026-11-16",
+  "classification": "SOURCE_ONLY_OFFLINE_QA",
+  "overall_hands_automation": "5/6 83% unchanged",
+  "results": {
+    "browser_isolation": {
+      "passed": 10,
+      "total": 10,
+      "device": "Linux separate cookie jars, not Android"
+    },
+    "bundle_staging": {
+      "passed": 14,
+      "total": 14,
+      "device": "Linux temporary HOME, not Android"
+    },
+    "post_auth_shelf_simulation": {
+      "passed": 14,
+      "total": 14,
+      "device": "Node mocked verified device ID, not real Core HTTP"
+    }
+  },
+  "file_sha256": {
+    "GPOS_S9_Hands_v03_CORE_SHELF_PAYLOAD_CANDIDATE.zip": "62f80820db0f96522d48ce05467c07a9051332d512b21c8a94814380dfd11caf",
+    "gpos_core_s9_hands_v03_signed_shelf_PATCH_CANDIDATE.js": "d431fc18ab759f14aeadab707393093cb4ca8eed40db044d71515f74ebb597e4",
+    "test_s9_browser_cookie_boundary_candidate.py": "b68825929bea1886ed8b7ab55d2abbaa49e92171c753a20750af5ea9a12c116b",
+    "test_s9_bundle_staging_candidate.py": "ffb72c740eb5c3b6cd4d10b9ccac7a9f0d127444248fa288431859f592fbb6b9",
+    "test_s9_core_shelf_candidate.js": "ec00c7cff66d2412363b1332e7b11ff0db1ada0f6ae2c1e2b80cb43682e307c2",
+    "GPOS_Hands_v03_S9_OnDemand_FieldGate_Marusya_2026-11-16.md": "e3151758a1fa65c10be94be4ca80a64b0c41c5c6da6d520ba79377f9eb85a8d6"
+  },
+  "no_cloud_deployment": true,
+  "no_device_installation": true,
+  "browser_s9_field": "NOT_TESTED",
+  "next_owner_gate": "ADD READONLY S9-ONLY SIGNED BUNDLE GET IN EXISTING CORE (SEPARATE GO REQUIRED)"
+}

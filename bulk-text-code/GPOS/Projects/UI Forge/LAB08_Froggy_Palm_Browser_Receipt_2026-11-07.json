@@ -1,0 +1,29 @@
+[
+  {
+    "width": 360,
+    "docW": 360,
+    "winW": 360,
+    "bands": 10,
+    "tiny": "tiny",
+    "incrementWorks": true,
+    "errors": []
+  },
+  {
+    "width": 390,
+    "docW": 390,
+    "winW": 390,
+    "bands": 10,
+    "tiny": "tiny",
+    "incrementWorks": true,
+    "errors": []
+  },
+  {
+    "width": 412,
+    "docW": 412,
+    "winW": 412,
+    "bands": 10,
+    "tiny": "tiny",
+    "incrementWorks": true,
+    "errors": []
+  }
+]

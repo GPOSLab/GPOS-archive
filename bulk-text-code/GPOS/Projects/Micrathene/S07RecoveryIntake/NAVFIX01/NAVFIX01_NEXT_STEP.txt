@@ -1,0 +1,1 @@
+S07R-NAVFIX01 is source-only, NOT an APK. It repairs the Android API-33 SearchProvider call and basic query/address behavior, and passes an 80-check Java 8 host suite. It has not been compiled or run on Android 9. Do not promote/install/release without Android 28 physical runtime testing and visual/security gates. The S02 working browser remains protected.

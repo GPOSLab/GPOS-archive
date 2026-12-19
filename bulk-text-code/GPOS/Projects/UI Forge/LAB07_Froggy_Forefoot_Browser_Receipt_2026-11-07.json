@@ -1,0 +1,25 @@
+{
+  "cases": [
+    {
+      "width": 360,
+      "scrollWidth": 360,
+      "noHorizontalOverflow": true,
+      "buttonAndSize": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "noHorizontalOverflow": true,
+      "buttonAndSize": true,
+      "errors": []
+    },
+    {
+      "width": 412,
+      "scrollWidth": 412,
+      "noHorizontalOverflow": true,
+      "buttonAndSize": true,
+      "errors": []
+    }
+  ]
+}

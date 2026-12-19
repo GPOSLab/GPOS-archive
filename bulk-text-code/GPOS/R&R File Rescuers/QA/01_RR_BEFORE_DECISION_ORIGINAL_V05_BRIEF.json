@@ -1,0 +1,71 @@
+{
+  "schema": "gpos.rr-learning.before-decision-original-v05/1",
+  "project": "R&R File Rescuers \u2014 NOT Universal APK Builder",
+  "phase": "BEFORE_NEW_WORK_STEP",
+  "start_utc": "2026-10-21T20:57:03.541332+00:00",
+  "end_utc": "2026-10-21T20:57:03.551154+00:00",
+  "runtime": "Original v0.5 LearningRuntime.mission_brief",
+  "runtime_engine_sha256": "b269ec04c58cacd0e0a3077e3442d51af0ae00e23ed127feadf273a606a739ca",
+  "imported_existing_lab_db_sha256": "435276dc5a28f59d366bed41fd60281453d046ad90cbde95f0f49a8da04a1b8d",
+  "query": "R&R File Rescuers sacrificial Android debug APK build evidence vs Android installation, launch, actual file recovery function; historical archived APK source identity version freshness, source revision, complete restoration, preserved known good package, verify user safety and permissions before any testing",
+  "retrieved": [
+    {
+      "title": "Point 5: Bacterial circuit modular evidence",
+      "similarity": 0.1303,
+      "source_refs": "/GPOS/Donkeys_Laboratory/GPOS_SURPRISE_POINT5_BACTERIAL_CIRCUITS_LAB_2026-10-21.md#sha256=e3e857eaef7b00faf4c026f69614a7590f9f20965bf61d2d0d9b5c4d420ff3a5",
+      "candidate_not_approved": true
+    },
+    {
+      "title": "Point 2: Self-healing damage recovery",
+      "similarity": 0.1001,
+      "source_refs": "/GPOS/Donkeys_Laboratory/GPOS_SURPRISE_POINT2_SELF_HEALING_LAB_2026-10-21.md#sha256=828f6a4d5da0cf4f17ea2e182b731053733c052bfb46195000106be43f3b2fcf",
+      "candidate_not_approved": true
+    },
+    {
+      "title": "Point 3: Glass archival durability",
+      "similarity": 0.078,
+      "source_refs": "/GPOS/Donkeys_Laboratory/GPOS_SURPRISE_POINT3_GLASS_MEMORY_LAB_2026-10-21.md#sha256=20acffd09cbe8a2395bdac3500bb93e246beff482bf2ce9f419251a7ad5314fa",
+      "candidate_not_approved": true
+    },
+    {
+      "title": "Point 6: Pigeon multi-cue navigation",
+      "similarity": 0.0557,
+      "source_refs": "/GPOS/Donkeys_Laboratory/GPOS_SURPRISE_POINT6_PIGEON_CUES_LAB_2026-10-21.md#sha256=3fa530c086fb9ea2468c77f14828d7beeb6c7db99a0ba3f23a87aec2541703bb",
+      "candidate_not_approved": true
+    },
+    {
+      "title": "Point 4: Plant electrical stress signals",
+      "similarity": 0.035,
+      "source_refs": "/GPOS/Donkeys_Laboratory/GPOS_SURPRISE_POINT4_PLANT_SIGNAL_LAB_2026-10-21.md#sha256=a7282a9f07611d21f4aaf62fc9750228c386dcec1af8c3ccda4f90425897c64e",
+      "candidate_not_approved": true
+    },
+    {
+      "title": "Point 1: Slime-mould adaptive routing",
+      "similarity": 0.0265,
+      "source_refs": "/GPOS/Donkeys_Laboratory/GPOS_SURPRISE_POINT1_SLIME_ROUTING_LAB_2026-10-20.md#sha256=9a923f53c8456475128b9419d7714ef5ac690b274d00443631a7ef2c2bd932d5",
+      "candidate_not_approved": true
+    },
+    {
+      "title": "Point 7: Energy gel resource budget",
+      "similarity": 0.024,
+      "source_refs": "/GPOS/Donkeys_Laboratory/GPOS_SURPRISE_POINT7_ENERGY_GEL_RESOURCE_LAB_2026-10-21.md#sha256=65b479bbe9e842fb566e1a89106615f76d495f2c115194a84557ad11137c6357",
+      "candidate_not_approved": true
+    }
+  ],
+  "lesson_counts": {
+    "PENDING": 7,
+    "APPROVED": 0
+  },
+  "sqlite_counters": {
+    "observations": 7,
+    "experiences": 7,
+    "lessons": 7,
+    "pattern_trials": 0
+  },
+  "integrity_check": "ok",
+  "approved_lessons_from_brief": 0,
+  "auto_chat_connector_used": false,
+  "legacy_grandpa_database_used": false,
+  "build_or_install_permission": false,
+  "predicted_gap_before_next_inspection": "A structurally verified 2026-10-01 R&R sacrificial debug APK may still be incomplete or unproven as a real file recovery tool. Verify original APK contains expected runtime components/functional capabilities and compare to project CURRENT, without executing or installing it. Preserve LKG and no owner-gate bypass."
+}

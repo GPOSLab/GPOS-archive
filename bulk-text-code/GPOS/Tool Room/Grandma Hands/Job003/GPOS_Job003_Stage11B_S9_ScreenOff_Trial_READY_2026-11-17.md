@@ -1,0 +1,33 @@
+# GPOS — Grandma's Hands / Job003 | Stage 11B supervised S9 screen-off trial READY
+
+**Date:** 2026-11-17 America/Toronto. **Home:** existing `/GPOS/Tool Room/Grandma Hands/Job003/`. **Status:** local source QA PASS / S9 screen-off FIELD TEST **NOT RUN**. Additive to the earlier Stage 11B real S9 controlled-start and shutdown FIELD PASS; no original source or governing record superseded.
+
+## Owner authority and mission
+Owner explicitly approved **one supervised Stage 11B S9 screen-off reliability trial** using original S9 worker and existing Core v10: temporarily remove the existing STOP only within a bounded fail-closed trial, no reboot, no wake-lock, no new cloud jobs, no unrestricted commands, no permanent persistence. Restore STOP, remove local enable, verify genuine worker shutdown and cloud evidence. No approval for APK build/sign/install, Froggy, new action allowance, permanent startup or unattended service.
+
+## Exact recovered state and read-only source checks
+- Last S9 field receipt: `GPOS_Job003_Stage11B_S9_Supervised_Receiver_Shutdown_FIELD_PASS_2026-11-17.md` shows all four actual local markers, real `SHIFT_STOPPED`/lock release and return to `$`; STOP was retained after trial.
+- Original `s9_job003_ppf_auto_worker_v01.sh` SHA-256 `c668659f09c358413233ddea6bbb32b8ae71df3016768e2f890ceab2100e4448`, size 3,873 bytes, unchanged. Worker is cooperative STOP between max-600-second PPF sessions, does not guarantee immediate exit.
+- Original `s9_job003_boot_gate_v01.sh` SHA-256 `a3dc233387d2d77b0e00baf4097490c5a6152786c307d46b44bbb27630ec1375`, size 1,942 bytes, unchanged. Installed dormant hook on S9 at `~/.termux/boot/99-gpos-hands-job003`, mode 700, previously proven by Owner screenshot. STOP blocks start; exact local enable marker required.
+- At read-only cloud check ~22:38 UTC 2026-11-17: `gpos-core` ACTIVE v10 SHA-256 `c33af7d9e9045e79a923f8a320288ab3b69dcdc32c486dfa6c92865a273b3090`; S9 enabled; last_seen 21:53:50.541 UTC from prior trial, historical not current; three historical jobs, zero queued/claimed. No new cloud jobs/SQL mutation.
+- Independent read-only Supabase unified logs inspection for old trial verified timestamped `POST | 204 | .../gpos-core/poll` entries around 21:53:20 and 21:53:50 UTC; this gives a better way to qualify a **specific new screen-off time window**, rather than depending on the single latest `last_seen` value. Do not claim new screen-off proof until new field time and Owner lock report exist.
+
+## New bounded helper
+- Candidate: `s9_stage11b_screenoff_trial_v01.sh`, **5,680 bytes, SHA-256 `f112af7d8e81d11af42f99016241a208c2ae19666a8b3039e3a753696f53b11f`**; no Core deployment or new signed-shelf route, for a single Owner-controlled paste into regular S9 Termux. Hash-pins original hook/worker and modes, requires exactly one boot-hook entry, **existing empty mode-600 STOP**, no active lock/enable, and balanced prior worker log counted with existing `grep`, ending in `SHIFT_STOPPED` (prevents a stale log from passing new trial).
+- Arms independent one-shot best-effort STOP watchdog (**210 seconds**) before any STOP removal; trap restores STOP on ordinary error/exit; cleans exact enable marker. This is NOT hard real-time: Android can suspend/kill both main shell and watchdog. Owner supervision and post-test verification are mandatory. Do not label as indefinite background authorization.
+- Launches original gate once with a transient exact enable marker, removes enable immediately; proves **new** `SHIFT_STARTED` count and live worker PID before prompt to lock screen. Emits UTC start/end around **145-second intended screen-off observation window**. The timer itself does not prove the screen was actually locked; Owner must confirm and cloud logs must be checked for signed `/poll` activity strictly inside the window.
+- Reinstates STOP; validates STOP mode/type, waits for worker lock removal and **new** `SHIFT_STOPPED` count. On failure, leave STOP in place and do not retry blindly. Existing worker/boot source and cloud schema untouched.
+- Test harness `test_s9_stage11b_screenoff_trial_v01.py`, source: time-compressed Linux disposable fixtures with original hash-pinned file bytes, mocked boot-gate launch and session log. **17/17 PASS**, including syntax, success, no-existing STOP, tampered/unsafe STOP, existing enable/lock, source hash drift, unexpected extra boot hook, stale/unbalanced history, pre-existing log symlink, failed boot gate recovery, injected foreground SIGKILL + best-effort watchdog restoring STOP, and no cloud/job mutations. This is NOT S9 runtime proof.
+
+## Device field acceptance sequence and exact follow-up
+1. One paste in regular S9 Termux; early HOLD → no manual bypass. Expected `S9_SCREENOFF_WORKER_RUNNING_ENABLE_REMOVED`, UTC `S9_SCREENOFF_WINDOW_START_UTC` and `S9_SCREENOFF_LOCK_SCREEN_NOW`.
+2. Owner locks real S9 immediately after marker; keeps it locked roughly two minutes, then unlocks. No new commands while the trial runs. The automatic STOP may be requested before or after unlock depending on Android scheduling.
+3. Final expected: `S9_SCREENOFF_WINDOW_END_UTC`, `S9_SCREENOFF_WORKER_ALIVE_AFTER_WINDOW`, `S9_SCREENOFF_STOP_RESTORED`, `S9_SCREENOFF_NEW_SHIFT_STOP_VERIFIED_STOP_PRESENT`; terminal returns to `$`. Any HOLD or missing final marker => report uncertainty, leave STOP, no repeat/GO.
+4. GPOS checks live Core state and timestamped server `function_edge_logs` `/gpos-core/poll` 204 entries strictly within recorded UTC window. `last_seen` alone is insufficient to prove a locked-screen interval. Pair with Owner's report that the physical screen was off; no proof if logs absent/stale or outside window.
+5. No reboot test, wake-lock test, permanent enable, script rewrite, new job or TOOL006 ingress change under this approval. Next work remains existing TOOL006 Owner ingress or later separately approved Android reliability qualification.
+
+## Specialists and continuity
+Mario keeps existing Core/Hands/PPF wiring, Tom/Gulchatay preserve signed device admission versus Owner trial permission, Jerry catches stale-log and false liveness claims, Shaun/Farnsworth require independent timestamped cloud receipts, Marusya records pending field qualification and exact HOLD, Dobby/Gertruda/Bone Smuggler retain candidate findings for dedupe only. No independent agent or new approved learning mechanism claimed.
+
+### 🦴 BONE WATCH / MINING FINDINGS
+Candidate: **time-windowed signed edge `/poll` logs plus fresh local process markers avoid stale `last_seen`/old-log false positives in screen-off qualification.** Best-effort watchdog does not guarantee stop when Android suspends all Termux processes. No Bone or XP assigned.

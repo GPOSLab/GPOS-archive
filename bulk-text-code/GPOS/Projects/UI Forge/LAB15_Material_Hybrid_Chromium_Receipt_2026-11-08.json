@@ -1,0 +1,71 @@
+{
+  "status": "PASS",
+  "test_scope": "Chromium HTML page.set_content; not Samsung S8 native",
+  "tests": [
+    {
+      "width": 360,
+      "sizes": {
+        "inner": 360,
+        "body": 360,
+        "bands": 10,
+        "images": 1,
+        "svg": 12
+      },
+      "old": "true",
+      "new": "true",
+      "tiny": "tiny",
+      "fine": "1K \u00b7 +0.5 dB\nSelected band \u00b7 prototype only",
+      "errors": [],
+      "pass": true
+    },
+    {
+      "width": 390,
+      "sizes": {
+        "inner": 390,
+        "body": 390,
+        "bands": 10,
+        "images": 1,
+        "svg": 12
+      },
+      "old": "true",
+      "new": "true",
+      "tiny": "tiny",
+      "fine": "1K \u00b7 +0.5 dB\nSelected band \u00b7 prototype only",
+      "errors": [],
+      "pass": true
+    },
+    {
+      "width": 412,
+      "sizes": {
+        "inner": 412,
+        "body": 412,
+        "bands": 10,
+        "images": 1,
+        "svg": 12
+      },
+      "old": "true",
+      "new": "true",
+      "tiny": "tiny",
+      "fine": "1K \u00b7 +0.5 dB\nSelected band \u00b7 prototype only",
+      "errors": [],
+      "pass": true
+    }
+  ],
+  "versions": {
+    "gecko": "0.2.0",
+    "chameleon": "0.2.0"
+  },
+  "geometry_locked": true,
+  "original_LAB14_unmodified": true,
+  "art_provenance": {
+    "LAB14_contour_byte_identical": true,
+    "LAB14_three_membrane_paths_identical": true,
+    "LAB14_original_file_sha256": "17998dd1e7b67a7e8854595ac74bfb4d9bc54805ab41535c7b3a107f8605a5cc",
+    "LAB15_html_sha256": "09cf72629997cb7c8e036b259034487beba9de0ea92cc550c95bed55a7c415e9",
+    "material_png_sha256": "4578d5eed78eb5778568ca5b44bb89f43d03e67870494ad777cf25f06548c983",
+    "actual_gecko_chameleon_render": true,
+    "gecko_material": "rubber",
+    "gecko_material_is_not_a_biological_frog_skin_model": true,
+    "engines_invoked": "actual standalone JS engines; Material Factory Android app not launched"
+  }
+}

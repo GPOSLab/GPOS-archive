@@ -1,0 +1,31 @@
+{
+  "archive_members": 21,
+  "bake_script_sha256": "9d633027780ac06b5cd251188bb10d6b2258db581726980a3967279a7a0b6add",
+  "members": {
+    "MicratheneBrowser_S07_RECOVERY_Source/MICRATHENE_OWL_PROVISIONAL_512.png": "d1549632b5791f98adfbee00604d2cf375c91ee829763d41849b0d4fb0244a16",
+    "MicratheneBrowser_S07_RECOVERY_Source/RECOVERY_PROVENANCE.json": "d1d0b10535503a4b00a13a64d0b8b018b7ccfb31a2c18026e1c6455d17c37aed",
+    "MicratheneBrowser_S07_RECOVERY_Source/SHA256SUMS.txt": "f04eb60a4bfe0e08b65ac0359f97600b31d9a006c28f38a2ec5e9d352202a2f3",
+    "MicratheneBrowser_S07_RECOVERY_Source/app/src/main/AndroidManifest.xml": "2da5e018a5621e16e3322dd1de69fb077464c287caef622c5529a0c5efd87871",
+    "MicratheneBrowser_S07_RECOVERY_Source/app/src/main/java/com/gpos/micrathene/local/AdShieldPolicy.java": "a750ad49c47fbc559ad6ff44c737ed5b8fa25cde7d9d672127e1eb93e8c28d7a",
+    "MicratheneBrowser_S07_RECOVERY_Source/app/src/main/java/com/gpos/micrathene/local/BackgroundAudioPolicy.java": "17e315d8e7dd964120e42ff506f4146e52098fec6c9a8cfa7b27ac1babd44950",
+    "MicratheneBrowser_S07_RECOVERY_Source/app/src/main/java/com/gpos/micrathene/local/ControlLayoutPolicy.java": "c77a9cf9b0cdd647ca882f99378ff47de6fd1ab469f0657beb1765e8644f3c23",
+    "MicratheneBrowser_S07_RECOVERY_Source/app/src/main/java/com/gpos/micrathene/local/MainActivity.java": "28e3c910491d653183fecc5339800612322b224f4474ab5571263dd5989f6e4c",
+    "MicratheneBrowser_S07_RECOVERY_Source/app/src/main/java/com/gpos/micrathene/local/MediaKeepAliveService.java": "94442ff7485d71874707b2776910d619ff5c761309541248a0540f5e6cea2fcb",
+    "MicratheneBrowser_S07_RECOVERY_Source/app/src/main/java/com/gpos/micrathene/local/MediaScriptContract.java": "fb9cf2148480eb6be27b22305f9930bf88091443277d4c1d1586c4f01b2a49a9",
+    "MicratheneBrowser_S07_RECOVERY_Source/app/src/main/java/com/gpos/micrathene/local/SearchProvider.java": "a6e4c5569b8671075ed3c6b6bf635563391d4fc41b29ab35f40bb17aec7781d7",
+    "MicratheneBrowser_S07_RECOVERY_Source/app/src/main/java/com/gpos/micrathene/local/TabSessionPolicy.java": "f97572f13b2726a8e86b7ccdc50baf9bd2a202df2197dd2e9a5eff189775a036",
+    "MicratheneBrowser_S07_RECOVERY_Source/app/src/main/java/com/gpos/micrathene/local/UrlRule.java": "ef1c1809416845a56def3780b2d42f6684508d92a2f512a174dc5a87fcd3da2f",
+    "MicratheneBrowser_S07_RECOVERY_Source/app/src/main/res/mipmap-hdpi/ic_launcher.png": "e91e28fbfd3be900fb0decac8b3e0ede44a17513210af424e0032b510261ef4a",
+    "MicratheneBrowser_S07_RECOVERY_Source/app/src/main/res/mipmap-mdpi/ic_launcher.png": "2abadfd29173c05c4a768090852b5ffdfdf734485c141cb19477f2246596a232",
+    "MicratheneBrowser_S07_RECOVERY_Source/app/src/main/res/mipmap-xhdpi/ic_launcher.png": "ed9fb63e2d28604805bd0e325e325b3408a51b841dbf0e719dde50f399d61ff7",
+    "MicratheneBrowser_S07_RECOVERY_Source/app/src/main/res/mipmap-xxhdpi/ic_launcher.png": "652962ce0120c0ceeede39ae2c1da17b3695f68d8ade4387d4bb417d30071fee",
+    "MicratheneBrowser_S07_RECOVERY_Source/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png": "330b558801b64ea8023c98bff1be526a4dbb1afd0ca4b6e92150b4dac9072887",
+    "MicratheneBrowser_S07_RECOVERY_Source/build-local.sh": "e65d9e8a0f0d4bb2122302fa2937f126db9ad63242ecc9d3f27bef80c0bac17a",
+    "MicratheneBrowser_S07_RECOVERY_Source/tests/S07_RecoveryHostTests.java": "40579d417299460eaef9b475233557392f517135872e416f4c20e600a0cdc1f6",
+    "MicratheneBrowser_S07_RECOVERY_Source/tests/run-recovery-host-tests.sh": "b0dc393c373ca1368e51c7a35b61a11f8fa083c3147349d7b7ac3e8f12f52ed8"
+  },
+  "recipe_bytes": 4877,
+  "test_package_id": "com.gpos.micrathene.s07test",
+  "zip_bytes": 117959,
+  "zip_sha256": "bf884c4f94ee222067bedcfb128fc0d825f89b4dd5bba84730c88eef9876d9b9"
+}

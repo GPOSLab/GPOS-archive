@@ -1,0 +1,44 @@
+[
+  {
+    "width": 360,
+    "visual_bands": 10,
+    "square_bars": 39,
+    "horizontal_overflow": false,
+    "control_variants": "3 DISTINCT",
+    "fine_adjust": "PASS",
+    "keyboard": "PASS",
+    "buttons": ">=48x48",
+    "band_width_px": 30.2,
+    "status": "PASS",
+    "native_phone": "NOT_RUN",
+    "owner_approval": "OPEN"
+  },
+  {
+    "width": 390,
+    "visual_bands": 10,
+    "square_bars": 39,
+    "horizontal_overflow": false,
+    "control_variants": "3 DISTINCT",
+    "fine_adjust": "PASS",
+    "keyboard": "PASS",
+    "buttons": ">=48x48",
+    "band_width_px": 33.2,
+    "status": "PASS",
+    "native_phone": "NOT_RUN",
+    "owner_approval": "OPEN"
+  },
+  {
+    "width": 412,
+    "visual_bands": 10,
+    "square_bars": 39,
+    "horizontal_overflow": false,
+    "control_variants": "3 DISTINCT",
+    "fine_adjust": "PASS",
+    "keyboard": "PASS",
+    "buttons": ">=48x48",
+    "band_width_px": 35.4,
+    "status": "PASS",
+    "native_phone": "NOT_RUN",
+    "owner_approval": "OPEN"
+  }
+]

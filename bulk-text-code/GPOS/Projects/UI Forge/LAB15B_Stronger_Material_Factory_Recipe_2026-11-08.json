@@ -1,0 +1,39 @@
+{
+  "source": "Original Gecko v0.1 + v0.2 extension, Chameleon v0.1 + v0.2",
+  "versions": {
+    "gecko": "0.2.0",
+    "chameleon": "0.2.0"
+  },
+  "gecko": {
+    "material": "rubber",
+    "style": "realistic",
+    "color": "#b4c99c",
+    "scale": 28,
+    "contrast": 66,
+    "variation": 60,
+    "direction": "horizontal",
+    "seed": "GPOS-FROGGY-LAB15-80M20S-20261108",
+    "size": 256
+  },
+  "matte": {
+    "finish": "matte",
+    "strength": 100,
+    "warmth": 0,
+    "saturation": 100,
+    "lightStrength": 0,
+    "lightAngle": 40
+  },
+  "satin": {
+    "finish": "satin",
+    "strength": 100,
+    "warmth": 0,
+    "saturation": 100,
+    "lightStrength": 22,
+    "lightAngle": 320
+  },
+  "blend": {
+    "matte": 0.8,
+    "satin": 0.2
+  },
+  "raw_buffer_sha256": "1c98d21c9821f1787326310cc748ebf90f98a3868a170a49b60ce7531eadd570"
+}

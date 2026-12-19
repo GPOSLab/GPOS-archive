@@ -1,0 +1,16 @@
+{
+  "date": "2026-11-16",
+  "scope": "Hands v0.3 Stage 6c; one-time signed GPOS Core source-only staging",
+  "qualification": "DISPOSABLE_LINUX_ONLY",
+  "command_bytes": 2619,
+  "command_sha256": "a759a685aec428ecfa03aa405d9cf9f1e48cd3b7707781f16db466766fd608ce",
+  "bundle_size": 14127,
+  "bundle_sha256": "62f80820db0f96522d48ce05467c07a9051332d512b21c8a94814380dfd11caf",
+  "qa_result": "STAGE6C_COMMAND_DISPOSABLE_QA= 7 PASS\n1 first stage success, source-only, clean temp\n2 repeat refuses overwrite\n3 tampered bundle refused before target creation\n4 existing folder refused\n5 symlink parent refused\n6 signing key and Job003 preserved across scenarios\n7 no saved download and no server startup in tests\n",
+  "qualified_cases": 7,
+  "network_field": "NOT_RUN_IN_THIS_QA (previous S9 signed bundle HTTP hash passed)",
+  "s9_stage": "PENDING_OWNER_EXECUTION",
+  "protected": "No signing/private key file changed; Job003 untouched",
+  "not_started": "Hands v0.3 server not started; no worker or job claim",
+  "next": "Owner paste exact command once; stop on HOLD; screenshot; GPOS inspect actual staging receipt"
+}

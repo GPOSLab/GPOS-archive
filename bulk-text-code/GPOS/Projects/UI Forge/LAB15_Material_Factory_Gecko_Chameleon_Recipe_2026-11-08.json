@@ -1,0 +1,39 @@
+{
+  "generator": "ACTUAL Gecko v0.2 + Chameleon v0.2",
+  "gecko": {
+    "schema": "material-workshop.gecko-recipe/1",
+    "engineVersion": "0.2.0",
+    "generator": "gecko",
+    "settings": {
+      "material": "rubber",
+      "style": "realistic",
+      "color": "#b4c99c",
+      "scale": 67,
+      "contrast": 15,
+      "variation": 18,
+      "direction": "horizontal",
+      "seed": "GPOS-FROGGY-LAB15-80M20S-20261108",
+      "size": 256
+    }
+  },
+  "chameleon_matte": {
+    "finish": "matte",
+    "strength": 100,
+    "warmth": 0,
+    "saturation": 100,
+    "lightStrength": 0,
+    "lightAngle": 40
+  },
+  "chameleon_satin": {
+    "finish": "satin",
+    "strength": 100,
+    "warmth": 0,
+    "saturation": 100,
+    "lightStrength": 7,
+    "lightAngle": 320
+  },
+  "mix": {
+    "matte": 0.8,
+    "satin": 0.2
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "schema": "gpos-pitstop-lab02-predeploy/1",
+  "original_edge_sha256": "b96048aa654744757b7a8002b31b9c292581a6f8a3c2caaf956e9b9ce83fc15e",
+  "candidate_edge_sha256": "5b12a66df7dad9ad48ea9b9a3aeb440ab20a329420d8833522ce6366b9cd1ed1",
+  "test_pubkey_sha256": "56bc5043e355d46898bab2fc0b8319862eada58ea80c7e2d27dbaffb14e7147d",
+  "catalog_signature": "VALID_ED25519",
+  "archive_sha_match": true,
+  "package_size": 2667611,
+  "target_function": "gpos-updates-pitstop-catalog-lab02",
+  "target_prefix": "windows/pitstop/lab02",
+  "archive_hash": "9e0a320091e4b2e52df1d87daf47df533e3f75506d241579245d1e6978a4cd58",
+  "allow_upload": false,
+  "expires_utc": "2026-11-30T23:59:59Z",
+  "publish_state": "NOT_DEPLOYED_YET"
+}
