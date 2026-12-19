@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "name": "GPOS S9 PPF Disk Status / read-only candidate / no live admission",
+  "actions": {
+    "inspect": {
+      "command": ["df", "-k", "."],
+      "working_dir": ".",
+      "timeout_seconds": 10,
+      "artifacts": []
+    }
+  }
+}

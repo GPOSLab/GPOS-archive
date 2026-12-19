@@ -1,0 +1,15 @@
+# TOOL006 — Cauldron Specimen01 LAB07 field return — 2026-11-28 Toronto
+Owner supplied original screenshot image(20261128-060633).png, displayed 01:06 AM Nov 28. SHA256 aece2ce1a0b43a59a6c28211a414012ec00d44d3494a897f3776fe051efa7de9. Screenshot shows previous commands and newest LAB07 console line. No raw HTTP or installed client hash attestation. Read original LAB07 probe source and confirmed local parent receipt SHA256 a0c799f29552d4ebdea6a177d1b74fb68ac64b387181fdd194df75beb48cb499 matches console-reported input receipt. The screenshot is the evidence, not an independently executed model call here.
+
+## Actual screen-reported result
+status UNVERIFIED_IDEA_ONLY; authorization false; model_calls 1; elapsed_seconds 11.657; model .\\Qwen3-4B-Q4_K_M.gguf; specimen 01; lab 07; final_invention null. Prompt and reply fingerprints displayed; raw payload unavailable, not independently verified.
+- idea: "Conflict between historical and current references indicates a change in authority or context."
+- experiment: "Check if other references in the same context show consistent color coding."
+- limitation: "Symbolic data may not reflect real-world decision-making processes."
+
+## Appraisal
+The exact prompt already disclosed historical A rev1 BLUE, current A rev2 BLUE, B rev2 AMBER, and conflicting second current A reference AMBER. Qwen's historical/current conflict claim mislocates the observed contradiction: historical and current A agree on BLUE; the conflict is current A vs second current A. Authority/context change is a possible hypothesis, not established cause. Proposed comparison of other same-context sources is a useful investigation direction, but agreement alone cannot establish independent evidence, applicable authority or absence of a hidden contradiction. Limitation appropriate; all colors are synthetic labels, not aircraft instructions. Next candidate, only after Owner GO: matched source-context specimens with independent versus copied references and visible versus hidden contradictions, hold when source coverage inadequate; let model propose distinguishing evidence, not preassign conclusion. No new lab executed. No inference of actual encyclopedia content or maintenance authority.
+
+Timing: LAB01 27.634 s, LAB02 14.885 s, LAB07 11.657 s; LAB07 57.82% shorter than LAB01, 21.69% shorter than LAB02, uncontrolled prompts/output/cache/runtime, not proven speedup. LAB03 probe not shown and not required as prerequisite. Previous uploaded Basket receipt remains separate.
+
+GPOS GREEN one bounded field response, YELLOW idea/experiment usefulness, ORANGE incorrect conflict attribution, PURPLE integration/general reasoning/real maintenance authority. DM agrees on preserving return; independent assessment rejects the unsupported causal inference. Jerry: no rerun needed; Marusya additive field checkpoint; Dobby/Gertruda/Bone Smuggler candidate: distinguish agreement from evidential independence and context, dedupe against existing ABC contradiction and source sufficiency; no award. No production, BENDER, Grandpa modification, learning promotion or new authority.

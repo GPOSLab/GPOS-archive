@@ -1,0 +1,9 @@
+{
+  "schema": "gpos/checker-of-checker-crew-rollcall/1",
+  "mutation_copies_originals": false,
+  "source_pins_recomputed_for_mutation": true,
+  "deliberately_incorrect_intent_accepted": true,
+  "independent_checker_failed_mutant": true,
+  "independent_checker_caught_target_condition": true,
+  "pass": true
+}

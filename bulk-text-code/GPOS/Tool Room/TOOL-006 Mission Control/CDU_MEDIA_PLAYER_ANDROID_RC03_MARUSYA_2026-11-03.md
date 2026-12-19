@@ -1,0 +1,11 @@
+# GPOS CDU Media Player — Marusya CURRENT handoff (2026-11-03)
+- OWNER NAME: CDU Media Player (supersedes GPOS Media Player visible product title for this branch only; Android package `com.gpos.mediaplayer` unchanged).
+- SOURCE OF TRUTH: Existing working native Android player shown by Owner (52-track queue, libVLC, controls), original code16 historical provenance. Not the browser Windows P10.
+- FROZEN: Existing Android single app, integrated playlist and collapsible EQ, playback engine, queue behaviour, 5 control IDs, real soundtrack, Android9 user needs, warm green, thin type, compact buttons. Windows P10 separate modules.
+- RC02: protected source-only package; not installed. RC03: new protected successor candidate in separate folder; adds three bounded presentation-only Java changes (dynamic title, playlist rows and measured spectrum palette) with native drawable/XML overlay.
+- QA: 25/25 Donkey source fixture tests, 58/58 Farnsworth independent resource/static/source-invariance checks. Historical SQL independently confirmed 12/12 UI IDs, 6/6 anchored row patterns, 6/6 visualizer patterns, plus dynamic `forgeEntry.setText("AERO DECK • V1.0")` in MainActivity. No current APK hash/source verification.
+- ORIGINAL/SIGNING: untouched, last known APK hash historical only; no original signer certificate, SDK/libVLC runtime or current Grandma build worker qualified.
+- LIVE ROAD: Grandma heartbeat stale Oct 11, current actual phone worker execution not proven; no Remote Desktop Commander used for RC03.
+- BLOCKER: genuine full code16 source + libVLC AAR + qualified original build tools + release/signing identity admission.
+- EXACT NEXT: resume existing GPOS Pocket Bakery, qualify approved Grandma/Lil Baker host and protected original source copy; run RC03 on separate candidate; compile with real AAPT2/D8/VLC using isolated output; inspect APK/signature/minSDK, test track/queue/EQ and app update compatibility on device with Owner gate. No blind jobs, no unrelated redesign.
+- PRODUCT: not APK, not installable, no publication; Spike PURPLE HOLD. No Bones/XP awarded.

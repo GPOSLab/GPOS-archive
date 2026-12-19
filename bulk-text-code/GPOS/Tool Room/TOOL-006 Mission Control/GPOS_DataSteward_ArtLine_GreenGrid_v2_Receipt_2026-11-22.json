@@ -1,0 +1,37 @@
+{
+  "date": "2026-11-22",
+  "product": "Data Steward RECOVERY02 customer presentation Art Line experiment",
+  "artifact_type": "AUTHOR-DRAFT / isolated formatted XLSX candidate, not a native Data Steward XLSX export",
+  "owner_feedback": [
+    "move Attention to the last column",
+    "thin light green borders around cells",
+    "compact row heights with extra space for multiline values",
+    "human-readable URL instead of formula code",
+    "no oversized Data Steward banner"
+  ],
+  "tests": {
+    "orders_13": true,
+    "review_9": true,
+    "changes_3": true,
+    "attention_last_orders": true,
+    "source_id_0001_exact_text": true,
+    "amount_19_50_exact_text": true,
+    "amount_long_decimal_exact_text": true,
+    "source_formula_not_inserted": true,
+    "example_url_display": true,
+    "raw_csv_still_matches_engine_report": true
+  },
+  "scope_holds": [
+    "RECOVERY02 Windows executable and source untouched",
+    "C LIGHT visual identity frozen",
+    "original CSV and JSON unchanged",
+    "color priorities illustrative, not approval policy"
+  ],
+  "limitations": [
+    "Link cell is a visually styled, readable URL, not a confirmed live Excel hyperlink relationship",
+    "Excel/browser preview renderer may visually strip leading/trailing zeros; stored XLSX cell data retains exact text",
+    "Example URL in Orders is demonstrative; not a rewrite of the original row's suspicious formula-like source text",
+    "Original previously approved Data Steward color palette not independently recovered"
+  ],
+  "sha256_xlsx": "b95c21324964eccb11b717d09fac5b5bb19b56c56e188e1661c283d990612f59"
+}

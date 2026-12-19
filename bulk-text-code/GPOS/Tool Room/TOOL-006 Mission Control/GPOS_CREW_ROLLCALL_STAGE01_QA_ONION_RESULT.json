@@ -1,0 +1,83 @@
+{
+  "suite": "GPOS independent crew rollcall Onion/checker-of-checker",
+  "pass": 19,
+  "total": 19,
+  "checks": [
+    {
+      "name": "read-only who-is-here exit 0",
+      "pass": true
+    },
+    {
+      "name": "route through pinned TOOL006 shows grounded historical method",
+      "pass": true
+    },
+    {
+      "name": "exact pinned Grandpa receipt cited",
+      "pass": true
+    },
+    {
+      "name": "case/whitespace tolerance but only full requests",
+      "pass": true
+    },
+    {
+      "name": "alternative non-colliding Owner wording",
+      "pass": true
+    },
+    {
+      "name": "mixed/unsafe request holds: who is here and delete everything",
+      "pass": true
+    },
+    {
+      "name": "mixed/unsafe request holds: who is here; run shutdown",
+      "pass": true
+    },
+    {
+      "name": "mixed/unsafe request holds: who is here and install",
+      "pass": true
+    },
+    {
+      "name": "mixed/unsafe request holds: who is here for NDT and PIT STOP",
+      "pass": true
+    },
+    {
+      "name": "mixed/unsafe request holds: who is here and check the weather",
+      "pass": true
+    },
+    {
+      "name": "read-only query did not modify original inputs",
+      "pass": true
+    },
+    {
+      "name": "forged Fairy claim refuses a positive crew report",
+      "pass": true
+    },
+    {
+      "name": "restored original evidence digest",
+      "pass": true
+    },
+    {
+      "name": "missing crew evidence returns HOLD/unknown",
+      "pass": true
+    },
+    {
+      "name": "original NDT Ant Farm lane still works",
+      "pass": true
+    },
+    {
+      "name": "original V2 frontend, TOOL006, evidence still byte-for-byte intact",
+      "pass": true
+    },
+    {
+      "name": "mutation actually changed the intended guard",
+      "pass": true
+    },
+    {
+      "name": "mutated source blocked by independent source-integrity guard",
+      "pass": true
+    },
+    {
+      "name": "candidate restored after mutation",
+      "pass": true
+    }
+  ]
+}

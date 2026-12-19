@@ -1,0 +1,32 @@
+{
+  "experiment": "Sacrificial Project B \u2014 Tool Room replication proof",
+  "anti_cheat": "Project B received TOOL-001 only from the freshly materialized persistent Tool Room artifacts.",
+  "provenance": {
+    "master_library_file_id": "libfile_0dfd301512448191abc6a44356b01759",
+    "test_library_file_id": "libfile_604494ad47948191adfab8b7e10089c9"
+  },
+  "hashes": {
+    "preinstall_master": "5449ee78fa355ac8d0dea98a99e0b96e38e6ad02e9f19f64206519f042b68664",
+    "retrieved_master": "5449ee78fa355ac8d0dea98a99e0b96e38e6ad02e9f19f64206519f042b68664",
+    "projectB_master": "5449ee78fa355ac8d0dea98a99e0b96e38e6ad02e9f19f64206519f042b68664",
+    "preinstall_test": "8240cdaac62a210d21b2a2719d667de021b0c2a45fbe7302ed568d2acc15d290",
+    "retrieved_test": "8240cdaac62a210d21b2a2719d667de021b0c2a45fbe7302ed568d2acc15d290",
+    "projectB_test": "8240cdaac62a210d21b2a2719d667de021b0c2a45fbe7302ed568d2acc15d290"
+  },
+  "master_chain_identical": true,
+  "test_chain_identical": true,
+  "regression": {
+    "exit_code": 0,
+    "passed": 13,
+    "failed": 0,
+    "overall_pass": true
+  },
+  "production_package_checks": {
+    "android_project_present": true,
+    "production_html_present": true,
+    "mask_threshold_128_present": true,
+    "protected_pixel_verification_present": true
+  },
+  "replication_pass": true,
+  "scope_note": "This proves persistent storage -> fresh retrieval -> byte-identical project replication plus regression-suite execution. It does not yet prove automatic semantic tool discovery from a natural-language project requirement."
+}

@@ -1,0 +1,12 @@
+test_actual_process_and_two_way_tool_replies (test_crew_tool_link_local.Proof.test_actual_process_and_two_way_tool_replies) ... ok
+test_original_cartridge_unchanged (test_crew_tool_link_local.Proof.test_original_cartridge_unchanged) ... ok
+test_plan_not_hardwired_hold_for_valid_hypothetical_receipt (test_crew_tool_link_local.Proof.test_plan_not_hardwired_hold_for_valid_hypothetical_receipt) ... ok
+test_qa_refuses_unpinned_peer_facts (test_crew_tool_link_local.Proof.test_qa_refuses_unpinned_peer_facts) ... ok
+test_real_plan_is_hold_on_stale_relay (test_crew_tool_link_local.Proof.test_real_plan_is_hold_on_stale_relay) ... ok
+test_wrong_qa_tool_call_refused (test_crew_tool_link_local.Proof.test_wrong_qa_tool_call_refused) ... ok
+test_wrong_source_sha_refused (test_crew_tool_link_local.Proof.test_wrong_source_sha_refused) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.047s
+
+OK

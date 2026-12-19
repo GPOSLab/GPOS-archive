@@ -1,0 +1,26 @@
+{
+  "name": "GPOS Data Steward FIX15 Owner-review workbook-only presentation trial",
+  "date": "2026-11-23",
+  "parent": "FIX14 protected; no original overwrite",
+  "scope": "XLSX visual presentation only; no Windows executable built or run",
+  "verification": "OOXML read-only comparison, no executable formulas, exact protected fields",
+  "files": {
+    "real": {
+      "parent": "GPOS_DataSteward_FIX14_Real_Data_Presentation_CANDIDATE_2026-11-23.xlsx",
+      "candidate": "GPOS_DataSteward_FIX15_Real_Data_OWNER_REVIEW.xlsx",
+      "candidate_sha256": "23732373db4ebff46f972c00760ebe19058ba69fea28da24d8bc10237bd6f0bb"
+    },
+    "pub": {
+      "parent": "GPOS_DataSteward_FIX14_Pub_Safety_Presentation_CANDIDATE_2026-11-23.xlsx",
+      "candidate": "GPOS_DataSteward_FIX15_Pub_Safety_OWNER_REVIEW.xlsx",
+      "candidate_sha256": "e760c5923643dcec4d9a53a86bf857655b72bf551db94e301ba9412642d734e5"
+    }
+  },
+  "checks": 280,
+  "passed": 280,
+  "failed": [],
+  "important_viewer_caveat": "Some spreadsheet preview renderers coerce numeric-looking TEXT strings visually (e.g., 0001 to 1, 1e6 to 1000000). OOXML checks prove source text is unchanged and typed as str; native Excel visual verification remains pending.",
+  "owner_acceptance": "PENDING",
+  "native_windows_qualification": "NOT RUN",
+  "commercial_release": "HOLD"
+}

@@ -1,0 +1,26 @@
+test_01_originals_preserved_at_start (__main__.HandsTests.test_01_originals_preserved_at_start) ... ok
+test_02_local_dashboard (__main__.HandsTests.test_02_local_dashboard) ... ok
+test_03_bad_token_404 (__main__.HandsTests.test_03_bad_token_404) ... ok
+test_04_bad_host_404 (__main__.HandsTests.test_04_bad_host_404) ... ok
+test_05_cross_site_csrf_denied (__main__.HandsTests.test_05_cross_site_csrf_denied) ... ok
+test_06_no_origin_no_referer_denied (__main__.HandsTests.test_06_no_origin_no_referer_denied) ... ok
+test_07_bad_body_token_denied (__main__.HandsTests.test_07_bad_body_token_denied) ... ok
+test_08_scan_returns_receipt (__main__.HandsTests.test_08_scan_returns_receipt) ... ok
+test_09_plan_returns_receipt (__main__.HandsTests.test_09_plan_returns_receipt) ... ok
+test_10_symlink_protection (__main__.HandsTests.test_10_symlink_protection) ... ok
+test_11_source_protection (__main__.HandsTests.test_11_source_protection) ... ok
+test_12_path_traversal_rejection (__main__.HandsTests.test_12_path_traversal_rejection) ... ok
+test_13_protected_destination_refusal (__main__.HandsTests.test_13_protected_destination_refusal) ... ok
+test_14_verified_copy_confirm_one_shot (__main__.HandsTests.test_14_verified_copy_confirm_one_shot) ... ok
+test_15_no_overwrite (__main__.HandsTests.test_15_no_overwrite) ... ok
+test_16_move_requires_confirmation (__main__.HandsTests.test_16_move_requires_confirmation) ... ok
+test_17_move_change_between_preview_and_confirm_refused (__main__.HandsTests.test_17_move_change_between_preview_and_confirm_refused) ... ok
+test_18_verified_move_receipt (__main__.HandsTests.test_18_verified_move_receipt) ... ok
+test_19_approved_folder_creation (__main__.HandsTests.test_19_approved_folder_creation) ... ok
+test_20_security_final_no_leaks (__main__.HandsTests.test_20_security_final_no_leaks) ... ok
+test_21_stop (__main__.HandsTests.test_21_stop) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 1.113s
+
+OK

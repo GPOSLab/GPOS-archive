@@ -1,0 +1,40 @@
+{
+  "schema": "gpos/job003/stage10-selfinspect-source-candidate/1",
+  "date": "2026-11-17",
+  "work_home": "/GPOS/Tool Room/Grandma Hands/Job003",
+  "purpose": "Real S9 original PPF inspect with authenticated Core same-job receipt; separate from blocked Froggy recipe",
+  "source_files": {
+    "gpos_s9_ppf_selfinspect_v01.py": {
+      "bytes": 9964,
+      "sha256": "2b09a59ed431cd4a730f95bb7249b3a14c9026abdba093d1ae969db22668685c"
+    },
+    "stage_and_run_ppf_selfinspect_v01.sh": {
+      "bytes": 1453,
+      "sha256": "b1f4b1c04eaeda485defdc45d75bb32f9bd0b6fc8311fcf9c8db9e3b3b560b66"
+    },
+    "test_gpos_s9_ppf_selfinspect_v01.py": {
+      "bytes": 5985,
+      "sha256": "2ed99222ba458c2784cd389b07a13e79e6e18a6c2eee9c2b4d7fdf899ef083f7"
+    },
+    "test_stage_and_run_ppf_selfinspect_v01.py": {
+      "bytes": 3136,
+      "sha256": "431b79451f065f6fa7a9719ed4ab446ad7755ee3b90cbbd16d1d746fc4d762be"
+    }
+  },
+  "qa": {
+    "local_focused_tests_passed": 25,
+    "local_focused_tests_failed": 0,
+    "original_ppf_actually_executed_in_disposable_Linux": true,
+    "cloud_transport_in_tests": "SIMULATED; no S9 job",
+    "on_device_execution": "NOT_YET",
+    "background_or_boot_hook": "NONE"
+  },
+  "signed_source_shelf_next": "Prepare new handler and short bootstrap on existing gpos-core after signed device verification; no job permission in this source delivery change",
+  "holds": [
+    "Froggy v0.2 authenticated recipe delivery prior safety restriction",
+    "no remote action admission until actual S9 session active",
+    "no APK build, sign, install or release",
+    "no automatic startup or TOOL006 cryptographic chat-origin authentication"
+  ],
+  "staff": "Jerry terminology/no courier; Marusya existing home; Mario route; Dobby/Gertruda/Bone Smuggler candidate, no Bone/XP"
+}

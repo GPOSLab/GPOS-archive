@@ -1,0 +1,19 @@
+{
+  "project": "GPOS Grandma Hands",
+  "candidate": "v0.3 unchanged",
+  "scope": "Linux local only",
+  "original_suites": {
+    "http_file": 21,
+    "chat_handoff": 13,
+    "installer": 3
+  },
+  "new_scenario": "restart and separate-browser cookie boundary",
+  "new_scenario_pass": true,
+  "cumulative_locally_tested": 38,
+  "phone_installed": false,
+  "real_voice_to_termux": false,
+  "source_sha256": "41501f85a4343151ab8109f198a583899a71bf13cea20620c6608d1fb71ddcd2",
+  "test_file_sha256": "ec44a2501eb100dca3428db65b19122daf4536dd0b6c8f1cbe8b9335d5f53f17",
+  "cloud_poll_worker": "HOLD not installed",
+  "next": "real S8 setup accessible input gate; then read-only SCAN"
+}

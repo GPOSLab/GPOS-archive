@@ -1,0 +1,66 @@
+{
+  "schema": "gpos/data-steward-fix11-artline/receipt/1",
+  "date": "2026-11-22",
+  "workstream": "Existing Data Steward R03 FIX10 branch -> isolated FIX11 Art Line v3 polish",
+  "owner_go": "Two visual corrections only, then LAST CALL; protected original v3 remains frozen",
+  "test_tier": "LINUX_GO_TESTS_AND_CLI_PASS_WINDOWS_BINARY_CROSSBUILT_NATIVE_FIX11_PENDING",
+  "original_frozen_master_sha256": "3d33fe7aff7c3db2e9f747bf88662cbee3da04ddf7f54054538f656afc71a0b0",
+  "parent_fix10_source_sha256": "138d17d6cd3604b98a8d03a48029b87f7d7b9cd9a43f7abe6c68204cf9cdb1fe",
+  "parent_fix10_kit_sha256": "d24d448a9cde1bef593390f9d78b7339ea8c24bfc1a9d7e667d1a251f2a60d82",
+  "derived_polish_candidate_sha256": "b6f25983dc1678f6779f81842f024cbbadb37db372ef54aa62408a5bdf0e28d4",
+  "actual_trial_generated_xlsx_sha256": "645c8ecaf3b1f0c56276f06485da5af185cd2d0143d77ae71502dec40616cd06",
+  "source_csv_baseline_identical_sha256": "0cdf7390edd51c9513b9daea8149263970bfe730f15a66048a136f9dd8a8e2a1",
+  "go_tests_pass": 46,
+  "go_vet": "PASS",
+  "negative_safety_test": {
+    "exit_code": 3,
+    "outcome": "HOLD",
+    "code": "POST_TRIM_DUPLICATE_ID",
+    "no_customer_outputs": true
+  },
+  "positive_trial": {
+    "outcome": "EXPORTED",
+    "records": 13,
+    "changed_cells": 3,
+    "review_required": 9,
+    "applied_trims": 2,
+    "formula_guards": 1
+  },
+  "layout_assertions": {
+    "orders_amount_width_before": "25",
+    "orders_amount_width_candidate": "18.5",
+    "review_E_wrap": "styles 22/27, original palette",
+    "review_long_row_height_before": "24",
+    "review_long_row_height_candidate": "40",
+    "review_short_rows_unchanged": true,
+    "changes_sheet_xml_byte_identical": true,
+    "orders_cell_values_byte_identical": true,
+    "review_cell_values_byte_identical": true,
+    "styles_xml_byte_identical": true
+  },
+  "release_status": "OWNER_VISUAL_FIELD_CHECK_PENDING__COMMERCIAL_RELEASE_HOLD",
+  "limitations": [
+    "Browser preview is not native Grandpa FIX11 execution",
+    "Amount numeric strings preserved; browser or Excel may visually shorten scientific notation",
+    "New derived template is not a silent supersession of Owner-frozen v3 master",
+    "Customer consent and severity-policy mapping remain unverified",
+    "FIX10 native field proof does not automatically qualify FIX11 Windows executable"
+  ],
+  "artifacts": {
+    "windows_kit": {
+      "file": "GPOS_DataSteward_RECOVERY03_FIX11_ArtLine_Polish_Windows_Trial_Kit_2026-11-22.zip",
+      "size_bytes": 1254669,
+      "sha256": "3f29361be47d9f5f1cde7c23319c97ad31a7128154e6f3d4b2cfa401f4eea465"
+    },
+    "source_evidence": {
+      "file": "GPOS_DataSteward_RECOVERY03_FIX11_ArtLine_Polish_Source_and_Evidence_2026-11-22.zip",
+      "size_bytes": 614930,
+      "sha256": "0536eb2c2feaf5115219a4330100e1834048685d28fed37e18440c989c91cadb"
+    },
+    "preview_workbook": {
+      "file": "GPOS_DataSteward_FIX11_13_Pub_Orders_ArtLine_Polish_PREVIEW_2026-11-22.xlsx",
+      "size_bytes": 8983,
+      "sha256": "645c8ecaf3b1f0c56276f06485da5af185cd2d0143d77ae71502dec40616cd06"
+    }
+  }
+}

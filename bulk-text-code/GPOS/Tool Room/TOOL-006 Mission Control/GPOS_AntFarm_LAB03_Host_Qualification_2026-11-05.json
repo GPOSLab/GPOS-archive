@@ -1,0 +1,41 @@
+{
+  "active_ant_farm_members": 102,
+  "active_ant_farm_zip_sha256": "182b7239fef730265e113e2a89c9d97d93252e0474dc8cc90a6a4b8b67ed1dc9",
+  "any_cloud_deployment": false,
+  "any_new_host_installed": false,
+  "any_phone_action": false,
+  "any_secret_accessed_or_exported": false,
+  "available_connected_tool_definitions_inspected": 435,
+  "communication_uses_general_purpose_model_inference": false,
+  "communication_uses_separate_software_processes": true,
+  "connected_tools_advertising_general_independent_agent_inference": 0,
+  "date": "2026-11-05",
+  "disposable_teen_status": {
+    "as_of": "2026-10-29",
+    "command_dispatch": "NOT_AVAILABLE",
+    "native_execution_host": "OFFLINE_NOT_CONNECTED"
+  },
+  "edge_functions_source_inspected": [
+    "gpos-disposable-teen-bench-mcp-lab03",
+    "gpos-disposable-teen-mcp-lab01",
+    "gpos-core",
+    "factory-f1-worker2"
+  ],
+  "gpos_supabase_edge_functions_listed": 42,
+  "independent_ai_worker_calls_performed": 0,
+  "inspected_cloud_endpoints_have_llm_inference": false,
+  "lab": "GPOS TOOL006 Ant Farm / LAB03 host qualification",
+  "local_model_api_credential_configured": false,
+  "local_runnable_llm_host_present": false,
+  "marusya_status": "LAB03 AI worker host NOT QUALIFIED. R-014F OPEN. LAB02 remains last-known-good. No Bones or XP.",
+  "next_qualified_test": "After Owner-authorized AI worker host is actually connected: call worker A and B with disjoint roles; collect genuine tool invocation IDs, content hashes, challenge and revision, final original-job return; fail closed if missing",
+  "openai_python_package_not_equal_inference_host": true,
+  "original_job": "Froggy v0.2 on Grandma via existing Termux and Lil Baker; preserve v0.1 LKG; no manual ZIP download and no RDC",
+  "owner_gate": "PURPLE_BEFORE_EXTERNAL_PROVIDER_CONNECT_OR_COST_OR_DEPLOYMENT",
+  "potential_plugins_not_qualified_for_two_independent_reasoning_calls": true,
+  "potential_unconnected_plugin_options": [
+    "Replit AI Agent",
+    "Vercel"
+  ],
+  "verdict": "ORANGE_NO_QUALIFIED_INDEPENDENT_AI_WORKER_HOST"
+}

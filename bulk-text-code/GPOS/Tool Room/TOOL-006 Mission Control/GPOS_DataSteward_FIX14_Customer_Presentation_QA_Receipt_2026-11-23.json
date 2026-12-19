@@ -1,0 +1,219 @@
+{
+  "schema": "gpos/data-steward/fix14-presentation-qa/1",
+  "date": "2026-11-23",
+  "candidate": "FIX14 customer-presentation-only; engine version FIX12 remains for compatibility",
+  "parent": "FIX13 Owner-accepted presentation, unchanged",
+  "real_dataset": "14 historical UCI Online Retail lines from public sample, derived seven-column mapping",
+  "checks": {
+    "original_real_source_untouched": {
+      "pass": true,
+      "detail": "matches immutable prior delivered real-data pack"
+    },
+    "real_csv_byte_identical_to_prior_pilot": {
+      "pass": true,
+      "detail": "964bb31bde39736af8f039be7ba862b4755ed94b526c1c715e88a14891c66521"
+    },
+    "real_report_counts": {
+      "pass": true,
+      "detail": ""
+    },
+    "real_raw_changes_identical": {
+      "pass": true,
+      "detail": ""
+    },
+    "real_issue_dispositions_identical": {
+      "pass": true,
+      "detail": ""
+    },
+    "real_input_hash_identical": {
+      "pass": true,
+      "detail": ""
+    },
+    "real_outcome": {
+      "pass": true,
+      "detail": ""
+    },
+    "real_output_sha_in_report": {
+      "pass": true,
+      "detail": ""
+    },
+    "real_xlsx_sha_in_report": {
+      "pass": true,
+      "detail": ""
+    },
+    "original_fix13_unchanged": {
+      "pass": true,
+      "detail": ""
+    },
+    "preserved_xl_worksheets_sheet2.xml": {
+      "pass": true,
+      "detail": ""
+    },
+    "preserved_xl_styles.xml": {
+      "pass": true,
+      "detail": ""
+    },
+    "preserved_xl_theme_theme1.xml": {
+      "pass": true,
+      "detail": ""
+    },
+    "exact_three_sheets": {
+      "pass": true,
+      "detail": ""
+    },
+    "sheet_1_xml_valid": {
+      "pass": true,
+      "detail": ""
+    },
+    "sheet_1_zero_formula_elements": {
+      "pass": true,
+      "detail": ""
+    },
+    "sheet_2_xml_valid": {
+      "pass": true,
+      "detail": ""
+    },
+    "sheet_2_zero_formula_elements": {
+      "pass": true,
+      "detail": ""
+    },
+    "sheet_3_xml_valid": {
+      "pass": true,
+      "detail": ""
+    },
+    "sheet_3_zero_formula_elements": {
+      "pass": true,
+      "detail": ""
+    },
+    "id_column_18_width": {
+      "pass": true,
+      "detail": ""
+    },
+    "status_column_33_width": {
+      "pass": true,
+      "detail": ""
+    },
+    "rule_check_20_width": {
+      "pass": true,
+      "detail": ""
+    },
+    "id_not_truncated": {
+      "pass": true,
+      "detail": ""
+    },
+    "source_status_full": {
+      "pass": true,
+      "detail": ""
+    },
+    "rule_check_heading": {
+      "pass": true,
+      "detail": ""
+    },
+    "no_rule_issue": {
+      "pass": true,
+      "detail": ""
+    },
+    "trim_applied": {
+      "pass": true,
+      "detail": ""
+    },
+    "business_limit_footnote": {
+      "pass": true,
+      "detail": ""
+    },
+    "blank_source_limit": {
+      "pass": true,
+      "detail": ""
+    },
+    "trim_row_26": {
+      "pass": true,
+      "detail": ""
+    },
+    "short_trim_text": {
+      "pass": true,
+      "detail": ""
+    },
+    "consent_unverified": {
+      "pass": true,
+      "detail": ""
+    },
+    "trim_rule_preserved": {
+      "pass": true,
+      "detail": ""
+    },
+    "full_original_value": {
+      "pass": true,
+      "detail": ""
+    },
+    "full_result_value": {
+      "pass": true,
+      "detail": ""
+    },
+    "column_E_narrower": {
+      "pass": true,
+      "detail": ""
+    },
+    "column_H_narrower": {
+      "pass": true,
+      "detail": ""
+    },
+    "green_alternating_styles": {
+      "pass": true,
+      "detail": ""
+    },
+    "formula_example_preserved_inert": {
+      "pass": true,
+      "detail": ""
+    },
+    "pub_regression_counts": {
+      "pass": true,
+      "detail": ""
+    },
+    "pub_csv_matches_known_good": {
+      "pass": true,
+      "detail": ""
+    },
+    "qa09_holds_with_no_export": {
+      "pass": true,
+      "detail": ""
+    },
+    "qa09_refusal_correct": {
+      "pass": true,
+      "detail": ""
+    },
+    "go_tests_pass": {
+      "pass": true,
+      "detail": "57 named tests"
+    },
+    "go_vet_pass": {
+      "pass": true,
+      "detail": ""
+    },
+    "windows_x64_PE": {
+      "pass": true,
+      "detail": ""
+    },
+    "unchanged_lab01_servant": {
+      "pass": true,
+      "detail": ""
+    },
+    "windows_launcher_matches_binary": {
+      "pass": true,
+      "detail": ""
+    }
+  },
+  "checks_passed": 49,
+  "checks_total": 49,
+  "go_named_tests_passed": 57,
+  "native_windows_run": "NOT RUN",
+  "native_servants": "NOT RUN",
+  "owner_visual_acceptance": "PENDING",
+  "commercial_release": "HOLD",
+  "files_sha256": {
+    "REAL_DATA_PREVIEW/GreenGrid_UCI_14_FIX14_PREVIEW.xlsx": "9b7b0bfe292ed2c0bf80522168bb90f91d9c503c936413e09d99c0d30fef058d",
+    "REAL_DATA_PREVIEW/cleaned_copy.csv": "964bb31bde39736af8f039be7ba862b4755ed94b526c1c715e88a14891c66521",
+    "PUB_PREVIEW/GreenGrid_PUB_13_FIX14_PREVIEW.xlsx": "381c82de19a47e799afd90afdadc568a08fbf62b16ae8aff2c4f17dc6aa32b0f",
+    "WINDOWS_TRIAL/DataSteward_RECOVERY03_FIX14_win64.exe": "2fd489bb8084dc0cb60da74ac8a3dab6c78237a29042e19c68643c28b944740c",
+    "WINDOWS_TRIAL/EVIDENCE_SERVANTS_LAB01/GPOS_Evidence_Servants_win64.exe": "fd38b71187c3d5e597e3173ca11eb7be124320ce9c415a37ce3828c10680365f"
+  }
+}

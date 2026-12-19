@@ -1,0 +1,75 @@
+{
+  "title": "GPOS Data Steward RECOVERY01 — independent real Grandpa option-3 CSV inspection",
+  "date": "2026-11-22",
+  "proof_tier": "Windows user-uploaded output independently parsed and compared on analysis host",
+  "scope_verdict": "PASS_BOUNDED",
+  "source_version": "DataSteward-RECOVERY01-2026-11-21",
+  "inputs_and_outputs": {
+    "original_practice_csv": {
+      "file": "13_dirty_pub_orders.csv",
+      "bytes": 1217,
+      "sha256": "f8e06fd9e41b73e90d70e3d6c712e303ddae63ee307166a803300ce0e58d943a"
+    },
+    "prior_option2_output": {
+      "file": "13_dirty_pub_orders_2858_8646_copy.csv",
+      "bytes": 1222,
+      "sha256": "fd7ffa97888d41fee86e043fc2a8e8d33587d019e7b96998afcd9128af1501b0"
+    },
+    "grandpa_option3_csv": {
+      "file": "13_dirty_pub_orders_4344_16739_trim_approved.csv",
+      "bytes": 1212,
+      "sha256": "0cdf7390edd51c9513b9daea8149263970bfe730f15a66048a136f9dd8a8e2a1"
+    },
+    "grandpa_option3_report": {
+      "file": "13_dirty_pub_orders_4344_16739_trim_report.json",
+      "bytes": 2817,
+      "sha256": "c7c65b39e363a587aab3b2fb4315d73ca6a1dec45f8e34b9ed744ed7fd6ff858"
+    }
+  },
+  "assertions": {
+    "report_hashes_match": true,
+    "original_input_matches_fixture": true,
+    "rows": 13,
+    "columns": 7,
+    "csv_cells_verified": 91,
+    "intentional_cell_changes": 3,
+    "approved_trims": 2,
+    "formula_guards": 1,
+    "unexpected_cell_changes": 0,
+    "issue_records": 10,
+    "all_unchanged_cells_exact": true
+  },
+  "actual_cell_changes": [
+    {
+      "data_row": 1,
+      "column": "customer_name",
+      "before": "  Alex Smith  ",
+      "after": "Alex Smith",
+      "category": "approved_trim"
+    },
+    {
+      "data_row": 8,
+      "column": "customer_name",
+      "before": " Noor Ali ",
+      "after": "Noor Ali",
+      "category": "approved_trim"
+    },
+    {
+      "data_row": 9,
+      "column": "notes",
+      "before": "=HYPERLINK(\"https://example.test\",\"click\")",
+      "after": "'=HYPERLINK(\"https://example.test\",\"click\")",
+      "category": "formula_guard"
+    }
+  ],
+  "known_gaps": [
+    "JSON issues retain WHITESPACE severity/detail as REVIEW and \"preserved unless explicitly approved\" despite two approved trims applied; no post-fix resolved status or per-cell change ledger",
+    "Original input data row 12 has both empty id and empty amount; engine flags the missing id, not the missing amount",
+    "Report still says no native Windows device result, stale after user-reported actual field launches",
+    "Formula escape observed at text level; no Excel/LibreOffice downstream formula-injection behavior demonstrated",
+    "A finished one-file export does not prove extended Windows uptime, multiple-file batches, crashes/timeouts/recovery, client delivery or software release",
+    "Input source file remains unchanged in fixture; no post-run physical hash of original on Grandpa supplied"
+  ],
+  "release_status": "NOT_CLIENT_READY",
+  "protected_design": "C_LIGHT_HOLD_unchanged"
+}

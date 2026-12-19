@@ -1,0 +1,38 @@
+{
+  "tool_id": "GPOS-TOOL-001",
+  "name": "Protected Image Composer",
+  "version": "0.1",
+  "capability": "Replace or modify only a selected region of an image while preserving every protected pixel outside the permitted mask.",
+  "use_when": [
+    "localized or masked image editing",
+    "everything outside the editable region must remain pixel-identical",
+    "composite a candidate replacement without regenerating protected content"
+  ],
+  "inputs": [
+    "original image",
+    "candidate replacement image",
+    "mask"
+  ],
+  "output": "protected composite image",
+  "hard_guarantee": "Protected output RGBA equals original RGBA exactly.",
+  "verification": {
+    "suite": "TOOL001_TEST_v0.1",
+    "pass_rule": "changed_protected_pixels == 0",
+    "latest_result": "13/13 PASS"
+  },
+  "limitations": [
+    "does not generate replacement artwork",
+    "does not judge visual quality",
+    "dimensional requirements still apply"
+  ],
+  "maturity": "field-proven limited-scope tool; not mature/mutton",
+  "retrieval_location": "/GPOS/Tool Room/TOOL-001 Protected Image Composer/",
+  "search_terms": [
+    "protected image edit",
+    "localized image replacement",
+    "masked image edit",
+    "preserve pixels outside mask",
+    "freeze image outside selected region",
+    "replace selected region without changing rest"
+  ]
+}

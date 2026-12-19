@@ -1,0 +1,29 @@
+FIRST RUN 0 GPOS_HANDS_LOCAL_SETUP_PASS
+GPOS_HANDS_BROWSER_OPEN_MANUALLY=http://127.0.0.1:8765/t/WNwPSiOljgy3hr-AB6GfzjtH7fLwwf-U2nca_G5Rcdg/
+GPOS_HANDS_NO_CLOUD_NO_GRANDPA_NO_POLLING
+ 
+PASS Exact ZIP SHA pinned
+PASS One-paste setup succeeds
+PASS Only expected engine and panel installed
+PASS Source SHA verified after install
+PASS Local secret permissions are owner only
+PASS Local folder preserved
+PASS Repeat setup reuses instead of duplicating
+PASS Phone-style scan through installed server
+PASS Browser STOP authorized and works
+PASS Existing changed installation never overwritten
+PASS Modified ZIP rejected before code execution
+PASS No backup/release corruption after all tests
+PASS Exact ZIP SHA pinned
+PASS One-paste setup succeeds
+PASS Only expected engine and panel installed
+PASS Source SHA verified after install
+PASS Local secret permissions are owner only
+PASS Local folder preserved
+PASS Repeat setup reuses instead of duplicating
+PASS Phone-style scan through installed server
+PASS Browser STOP authorized and works
+PASS Existing changed installation never overwritten
+PASS Modified ZIP rejected before code execution
+PASS No backup/release corruption after all tests
+GPOS_EXACT_DELIVERY_PASS=12/12

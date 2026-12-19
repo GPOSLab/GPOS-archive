@@ -1,0 +1,52 @@
+{
+  "record_id": "GPOS_DataSteward_GreenGrid_v3_LIQUID_NITROGEN_Freeze_2026-11-22",
+  "owner_decision": "KEEP — LIQUID NITROGEN — exact Green Grid v3 presentation layout",
+  "decision_date": "2026-11-22",
+  "scope": "Data Steward customer-facing XLSX visual study, three sheets; not RECOVERY02 engine or C LIGHT",
+  "status": "OWNER_APPROVED_VISUAL_REFERENCE__FROZEN",
+  "files": [
+    {
+      "role": "approved_exact_workbook",
+      "name": "GPOS_DataSteward_ArtLine_GreenGrid_v3_Compact_2026-11-22.xlsx",
+      "size_bytes": 8580,
+      "sha256": "3d33fe7aff7c3db2e9f747bf88662cbee3da04ddf7f54054538f656afc71a0b0"
+    },
+    {
+      "role": "grandpa_browser_preview_orders",
+      "name": "image-1795353699609.jpg",
+      "size_bytes": 130879,
+      "sha256": "b8cc61a0cddee17b776a4b0f349e7efa59d2098f8eedb2cee93e71a59c15fdab"
+    },
+    {
+      "role": "grandpa_browser_preview_review",
+      "name": "image-1795353707667.jpg",
+      "size_bytes": 115339,
+      "sha256": "dd69c817e2606ba20671cd169f574b0b743f35baf0d1309f44df23b8f2409494"
+    },
+    {
+      "role": "grandpa_browser_preview_changes",
+      "name": "image-1795353716589.jpg",
+      "size_bytes": 86708,
+      "sha256": "1c84e10c0c822ff72cabf0c804dd9e72170e5b7dcf115100916fcd38a68197f4"
+    },
+    {
+      "role": "prior_v3_checkpoint",
+      "name": "GPOS_DataSteward_ArtLine_GreenGrid_v3_Marusya_Checkpoint_2026-11-22.md",
+      "size_bytes": 3558,
+      "sha256": "07623aebf969cec26623a366271f7ff6bd3fd1567c38b3cdfe59fb197818e3f3"
+    }
+  ],
+  "verification": {
+    "xlsx_container_crc": "PASS",
+    "sheets": [
+      "01 Orders",
+      "02 Needs review",
+      "03 Changes"
+    ],
+    "xlsx_formula_count": 0
+  },
+  "native_spreadsheet_display": "UNVERIFIED (Owner screenshots show a browser/chat workbook preview on Grandpa, not a proved native Excel render)",
+  "source_data_remains_unchanged": true,
+  "engine_modified": false,
+  "release_authorized": false
+}

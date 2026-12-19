@@ -1,0 +1,10 @@
+PASS | Original active ZIP hash preserved
+PASS | Different real process identities
+PASS | Tool exchange and QA changed action
+PASS | No model/service/device/install action
+PASS | Unauthorized tool refused
+PASS | Wrong source hardware card refused
+PASS | Claim of already installed model fails closed
+PASS | Plan bypassing host check refused
+PASS | No true AI agent proof asserted
+TOTAL=9/9

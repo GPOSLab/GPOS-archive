@@ -1,0 +1,38 @@
+{
+  "date": "2026-11-23",
+  "artifact_status": "FIX14 presentation candidate, local QA only",
+  "files": {
+    "GPOS_DataSteward_FIX14_Real_Data_Presentation_CANDIDATE_2026-11-23.xlsx": {
+      "sha256": "9b7b0bfe292ed2c0bf80522168bb90f91d9c503c936413e09d99c0d30fef058d",
+      "bytes": 8528
+    },
+    "GPOS_DataSteward_FIX14_Pub_Safety_Presentation_CANDIDATE_2026-11-23.xlsx": {
+      "sha256": "381c82de19a47e799afd90afdadc568a08fbf62b16ae8aff2c4f17dc6aa32b0f",
+      "bytes": 9287
+    },
+    "GPOS_DataSteward_FIX14_Customer_Presentation_QA_Receipt_2026-11-23.json": {
+      "sha256": "2e7c31b6bdd261fde30a0783d74fb1ce984bcf1618ce1c40892ca83772df3cfb",
+      "bytes": 5159
+    },
+    "GPOS_DataSteward_FIX14_Customer_Presentation_Source_QA_2026-11-23.zip": {
+      "sha256": "9fb9da205b2186fa6b5a0bf9634a6bffaf162cad9c87962dbefc75dfedc056f5",
+      "bytes": 652940
+    },
+    "GPOS_DataSteward_FIX14_Customer_Presentation_Windows_Trial_2026-11-23.zip": {
+      "sha256": "10fbe72bfce877e8ce7b8f4eb2aa97a3b788b646319cb985630403a29d332162",
+      "bytes": 4650634
+    },
+    "GPOS_DataSteward_FIX14_Customer_Presentation_Marusya_Checkpoint_2026-11-23.md": {
+      "sha256": "903a5878552f19097425fa63045aa400f5456566d67ebfcc9088a717c59c0315",
+      "bytes": 4654
+    },
+    "GPOS_FIX14_Orders_Real_Data_Preview.png": {
+      "sha256": "7c615d77daf95f83f97b4c3c19f379479b5b1e17a7eef40debe002bb732cf995",
+      "bytes": 204717
+    },
+    "GPOS_FIX14_Changes_Real_Data_Preview.png": {
+      "sha256": "5ec20f8fd9bf5d3ddbba8b776a729a1ced0fb9f234d4f4ff8ef614d87538afdc",
+      "bytes": 97699
+    }
+  }
+}
