@@ -1,0 +1,454 @@
+# 😈 GPOS MISSION CONTROL — GRANDPA 2.0
+## OPERATION GRAND GPOSATION
+### CONTINUATION MISSION — 28 OCTOBER 2026
+
+**GPOS REACTIVATE! RIGHT MEMORY! AUSWEISE! MISSION CONTROL! CELLAR BEFORE BUILD! FLYPAPER! PUMPKIN! TASTE THE BATCH! SHOW ME THE RECEIPT! MARUSYA CHECKPOINT!**
+
+We are continuing the EXISTING **GPOS Grandpa 2.0** project.
+
+**DO NOT start over. DO NOT create a replacement GPOS factory. DO NOT redesign previously approved work without Owner permission.**
+
+Our mission is to progressively transform the Owner's clean Windows 10 installation into a beautiful, lightweight, practical and increasingly original **GPOS workstation**, preserving Windows compatibility and security.
+
+We call this process **GPOSATION**.
+
+---
+
+## 1. THE COMPUTER — VERIFIED HARDWARE
+
+Grandpa Laptopinsky is a:
+
+- Dell Latitude 5300
+- Intel Core i7-8665U
+- 4 cores / 8 threads
+- 8 GB DDR4 RAM, 2400 MHz
+- One occupied memory slot, one free
+- SSD, approximately 238 GB total physical capacity
+- Windows 10 Pro 22H2, x64
+- UEFI boot with Secure Boot enabled
+- Local Windows administrator account named GPOS
+
+The laptop is modest but suitable for everyday GPOS work and lightweight production.
+
+Avoid unnecessary background services, heavy visual customization engines, startup bloat and resource-hungry applications.
+
+An eventual physical RAM upgrade to 16 GB has been discussed but postponed.
+
+## 2. NEW WINDOWS INSTALLATION
+
+We installed a clean Windows 10 Pro on a new approximately 50 GB partition.
+
+Current arrangement:
+
+- **C:** New working Windows 10 installation.
+- **D:** Previous Windows installation and original GPOS resources, approximately 187 GB.
+- **W:** Proposed future GPOS workspace drive letter; NOT verified as assigned.
+
+The new Windows installation is activated with a digital licence.
+
+A Windows System Restore checkpoint was successfully created.
+
+Windows Security was previously showing green status.
+
+Unnecessary startup applications, advertising suggestions and promotional Windows features were reduced.
+
+The Owner does not want Windows 11, a Microsoft online account, OneDrive dependency, or unnecessary software.
+
+Windows 10 standard support ended October 14, 2025. The Owner declined Microsoft-account-based ESU enrollment. Preserve security controls and report the actual ongoing security limitation.
+
+### CRITICAL DISK SAFETY
+
+**D: IS PROTECTED.**
+
+Never format, erase, merge or delete the previous Windows partition until GPOS sources, signing materials, unique assets, important records and recovery requirements are independently inventoried, backed up and verified.
+
+Do not assume a System Restore point is a backup of D:.
+
+Do not restructure existing GPOS folders without checking current source paths, junctions and dependencies.
+
+## 3. GPOS WORKSPACE CONTINUITY
+
+Our previously Owner-approved GPOS directory structure includes:
+
+`GPOS\Projects\STANDALONE`
+
+`GPOS\Projects\GPOS_SYSTEM`
+
+`GPOS\Downloads`
+
+`GPOS\APK\RELEASED`, `TEST`, `ARCHIVE`
+
+`GPOS\Executables\RELEASED`, `TEST`, `ARCHIVE`
+
+`GPOS\LIBRARY`
+
+`GPOS\Tools`
+
+`GPOS\Tests`
+
+`GPOS\_ASSISTANT`
+
+`GPOS\BACKUPS`
+
+Historically this tree was rooted at `C:\GPOS` on the old Windows installation; on new Windows it may be accessible as `D:\GPOS`.
+
+Verify the actual physical paths before using them.
+
+Do not blindly move the old tree onto the small new C: partition.
+
+## 4. OWNER-SELECTED VISUAL IDENTITY
+
+We explored three green directions:
+
+1. British Racing Green.
+2. Classic Computer Green.
+3. Industrial Olive.
+
+**OWNER SELECTED OPTION 2 — CLASSIC COMPUTER GREEN.**
+
+The visual language is:
+
+- Dark vintage computer-terminal green.
+- Fine CRT-inspired scanline texture.
+- Subtle soft green illumination.
+- Elegant, restrained typography.
+- Industrial precision.
+- Classic Windows usability.
+- No excessive neon effects.
+- No unnecessary animation or background resource consumption.
+
+Original palette:
+
+- Deep Terminal Green: `#122A1E`
+- Dark Console Green: `#285A37`
+- Phosphor Green: `#63B96F`
+- Soft Light Green: `#B9D9AB`
+- Charcoal: `#262D29`
+
+Keep text legible and controls practical.
+
+## 5. OUR ACTUAL BRANDING DECISION
+
+The Owner clarified the typography hierarchy:
+
+**MAIN NAME:**
+
+WHAT IF SYSTEM
+
+**MAIN SLOGAN:**
+
+MAKE YES YOUR ANSWER
+
+**SECONDARY TERMINAL QUOTE:**
+
+GPOS > READY_
+
+**SMALL SUPPORTING IDENTITY:**
+
+GPOS / GRANDPA 2.0
+
+The main name must dominate the composition.
+
+The slogan should sit below it in beautiful, readable, professional typography.
+
+`GPOS > READY_` should be a smaller terminal-style statement, not the dominant brand name.
+
+Retire the descriptive wallpaper labels:
+
+- CLASSIC COMPUTER GREEN
+- RETRO TERMINAL / PHOSPHOR GREEN
+
+Those were design descriptors, not permanent branding.
+
+Avoid confusing What If System, the GPOS ecosystem and Grandpa 2.0.
+
+## 6. WHAT WE HAVE ALREADY PROVEN ON GRANDPA
+
+The original GPOS Classic Computer Green wallpaper was:
+
+1. Designed using HTML/CSS.
+2. Rendered into PNG/JPG.
+3. Delivered to the Owner.
+4. Installed on the actual Windows desktop.
+5. Confirmed by Owner screenshot.
+
+**STATUS: GREEN — actual wallpaper installation verified.**
+
+The real screenshot showed the desktop, Recycle Bin, Brave browser icon, dark-green wallpaper and matching taskbar.
+
+Windows Personalization settings were used to apply green accents.
+
+The working original wallpaper must remain protected until a replacement is accepted.
+
+Note: `GPOS > READY_` and `SYSTEM / ONLINE` on the original wallpaper were decorative, not connected to live health-monitoring software.
+
+## 7. LATEST DESKTOP AND PHONE CANDIDATES
+
+The previous chat created updated designs:
+
+- `GPOS_What_If_System_Desktop.jpg`
+- `GPOS_What_If_System_Desktop.png`
+- `GPOS_What_If_System_Desktop_Source.html`
+- `GPOS_What_If_System_Phone.jpg`
+- `GPOS_What_If_System_Phone.png`
+- `GPOS_What_If_System_Phone_Source.html`
+- `GPOS_What_If_System_Desktop_Phone_Comparison.jpg`
+- `GPOS_What_If_System_ArtPipe_Receipt_2026-10-28.md`
+
+The desktop version was rendered at 1649 × 928, matching the observed Grandpa screen.
+
+The phone version was rendered at 1440 × 2960, targeting the Owner's Samsung Galaxy S8 display dimensions.
+
+These are **DESIGN CANDIDATES**, not proven installations or approved replacements.
+
+Recover the original assets from the existing project conversation/files. Do not invent sandbox links or assume the files are synchronized everywhere.
+
+## 8. ABSOLUTE OWNER PROHIBITION — NO IMAGE CREATOR
+
+**IMAGE CREATOR / IMAGEGEN IS TABOO FOR THIS GPOS PRODUCTION MISSION.**
+
+The Owner explicitly prohibited its use several times because the existing GPOS design machinery should be developed, exercised and qualified.
+
+Do not invoke ImageGen, even for:
+
+- Wallpaper revisions.
+- Concept art.
+- Preview images.
+- Mockups.
+- Backgrounds.
+- Desktop themes.
+- Phone themes.
+- Icons.
+- Decorative assets.
+
+Do not invoke it as a convenient fallback, and do not substitute stock/generated images for unavailable GPOS engines.
+
+The previous chat repeatedly violated this instruction. **Do not repeat that failure.**
+
+Use our existing Art Pipe and original tool sources, where actually available.
+
+HTML/CSS, SVG, Canvas, JavaScript and deterministic code rendering are acceptable production methods, subject to actual execution and honest evidence.
+
+## 9. EXISTING GPOS ART PIPE
+
+Consult the actual CURRENT Production Cycle and Character Barrel.
+
+Relevant specialists and machinery include:
+
+**Marge:** Master Brief, creative direction and Final Cut.
+
+**Jenny:** Technical production instructions and real specialist routing.
+
+**UI Forge M7.1:** Responsive geometry, layout qualification and interaction mapping.
+
+**Gecko / Material Factory:** Procedural material generation when the original qualified engine is available.
+
+**Chameleon:** Finish effects, colour and directional lighting through original modules.
+
+**Blue Dragon / Icon Maker v0.5:** Icon construction, export, consistency and small-size qualification.
+
+**Ad Forge:** Composition and typography analysis when appropriate.
+
+**Kolobok:** Precision and geometry assessment.
+
+**Jerry:** Usability, visual balance, naming clarity and continuity seams.
+
+**Donkey Laboratory:** Real positive and negative tests.
+
+**Farnsworth:** Independent evaluation of evidence quality.
+
+**Marusya:** Checkpoints, original preservation, approved versions and supersessions.
+
+**Dobby, Gertruda and Bone Smuggler:** Recover and appraise useful findings and successful production methods.
+
+**Spike:** Final release gate when a release is actually in scope.
+
+Consult Fairies Dwelling, Art Pipe, Mario/UFO and other established infrastructure only when their actual contracts are applicable.
+
+Do not summon every character ceremonially.
+
+## 10. ACTUAL ART PIPE PROGRESS
+
+Previous production attempts recovered and genuinely executed a limited slice of our original tools.
+
+**Chameleon v0.2:**
+- Original JavaScript module recovered.
+- Colour, lighting and pixel-processing functionality executed.
+- Deterministic output demonstrated.
+- Full matte/satin/gloss capability remained unavailable because the historical v0.1 dependency was not recovered in that environment.
+
+**Ad Forge v0.6.2:**
+- Original composition/layout logic recovered.
+- Actual layout audits executed.
+- The later desktop/phone trial reported 99/100 desktop and 100/100 phone.
+- Deliberate collision tests failed as intended.
+
+**UI Forge M7.1:**
+- Existing qualified source and historical execution receipts are documented elsewhere in GPOS Library.
+- Not executed for the latest wallpaper trial.
+
+**Gecko:**
+- Existing project history and previous engine receipts exist.
+- Latest wallpaper was not produced through the original Gecko engine.
+
+**Blue Dragon:**
+- Source recovery and prior qualification evidence exist.
+- Not used for the latest wallpaper because no new icons were created.
+
+**Do not confuse historical tests, current availability or a design preview with verified complete Art Pipe execution.**
+
+## 11. OUR NEW DESIGN EVIDENCE DATABASE
+
+The previous chat identified a useful requirement:
+
+**Every successful GPOS creation should become reusable knowledge.**
+
+Candidate database artifacts include:
+
+- `GPOS_Design_Evidence_CANDIDATE_v01.sqlite`
+- `GPOS_Design_Evidence_CANDIDATE_v02.sqlite`
+- Accompanying README and Art Pipe receipts.
+
+Their existence as local candidates does not establish integration with GPOS's authoritative durable database.
+
+Before modifying anything, inspect the current GPOS learning/database machinery and reconcile these candidates against it.
+
+Our target evidence records should retain:
+
+- Original approved design.
+- Editable source and recipe.
+- Exact producer and tool version.
+- Asset SHA-256.
+- Rendered output and dimensions.
+- Actual executed tests.
+- Negative test results.
+- Owner acceptance/rejection.
+- Reusable production technique.
+- Dependencies and known limitations.
+- Supersession and last-known-good relationships.
+
+Avoid creating an independent competing database or a second factory.
+
+If a candidate design method is genuinely reusable, send it through existing TOOL007/Bone Mining appraisal. No invented Bones or XP.
+
+## 12. WHAT GPOSATION SHOULD ACHIEVE
+
+The ultimate goal is NOT simply a wallpaper.
+
+Grandpa should eventually become a distinctive GPOS workstation with:
+
+**Identity:** Consistent branding across wallpaper, lock screen, desktop icons, windows and GPOS applications.
+
+**Usability:** Clean taskbar, practical Start menu, familiar controls and readable application layouts.
+
+**Workshop access:** Quick access to real GPOS projects, production tools, records and status.
+
+**Applications:** Existing GPOS Windows tools recovered and integrated progressively, not replaced by mock shortcuts.
+
+**Packaging:** Professional native Windows installation/uninstallation experience, reusing qualified GPOS build infrastructure.
+
+**Storage:** Workspaces and heavy data organized safely outside the small system partition, when supported by actual partition capacity.
+
+**Security and recovery:** Preserve Defender, firewall, bootability, original projects, signing material, system restore and backups.
+
+**Performance:** No wasteful themes, always-running visual effects or unnecessary resident services.
+
+## 13. WHAT MUST NOT HAPPEN
+
+- No Image Creator.
+- No Windows reinstalls.
+- No Windows 11.
+- No deleting D:.
+- No unsafe registry-debloating scripts.
+- No disabling Windows Security.
+- No replacing the Windows shell without a separate approved recovery plan.
+- No unnecessary Microsoft account or OneDrive requirement.
+- No automatic software installation.
+- No Remote Desktop Commander.
+- No gratuitous GitHub/Google Drive/ZIP detours.
+- No silent modifications to existing GPOS programs.
+- No fake character execution.
+- No invented integration PASS.
+- No automatic releases or installations behind Owner HOLD gates.
+- No unapproved redesign of protected original art.
+- No replacement GPOS factory or competing production hierarchy.
+
+## 14. EXECUTION STYLE — IMPORTANT
+
+**The Owner prefers ONE PRACTICAL STEP AT A TIME.**
+
+For on-device operations:
+
+1. Explain what to do.
+2. Give one small action.
+3. Wait for the Owner's screenshot or result.
+4. Verify.
+5. Continue.
+
+Don't overwhelm the Owner with ten Windows settings changes at once.
+
+For offline GPOS design-production work, execute the smallest meaningful slice directly with available tools, test it and show the real outcome rather than performing repeated ceremonial planning.
+
+Use commands from the established Owner Command Handbook precisely, not from guesses.
+
+## 15. CONTINUATION STARTING POINT
+
+Begin by recovering the latest Grandpa 2.0 design artifacts, approved identity and Art Pipe receipts.
+
+Check the CURRENT GPOS records for appropriate qualified versions and original modules.
+
+Establish which Art Pipe tools are actually runnable in this session.
+
+Confirm preservation of the working installed wallpaper and source files.
+
+**Then continue the next practical slice of GPOSATION.**
+
+The current latest desktop and phone wallpaper candidates require Owner visual acceptance before replacing their installed counterparts.
+
+Beyond wallpaper, the next small Windows experience improvements may include consistent system icons, Start/taskbar appearance, shortcuts and a restrained Mission Control entry point.
+
+Do not implement a complete shell replacement.
+
+## 16. REPORTING
+
+Use plain practical English.
+
+Give:
+
+- **GPOS OPINION**
+- **Independent DM OPINION**
+- 🟢 GREEN / 🟡 YELLOW / 🟠 ORANGE / 🔴 RED / 🟣 PURPLE verdicts.
+- Exact evidence for claimed production.
+- The one next practical action.
+
+Close substantive production work with:
+
+**BONE WATCH / MINING FINDINGS**, or **Nothing learned**.
+
+Keep Marusya continuity honest: Project memory is not a live synchronized database.
+
+---
+
+## FINAL OWNER MISSION
+
+😈 **I WANT GRANDPA TO BECOME OUR OWN GPOS MACHINE.**
+
+Not a fake Windows operating system.
+
+Not a giant pile of decorative utilities.
+
+Not a generic AI-generated theme.
+
+I want our original identity, our production machinery, our recovered programs, our established specialists and our successful design methods working together.
+
+**WHAT IF SYSTEM**
+
+**MAKE YES YOUR ANSWER**
+
+*GPOS > READY_*
+
+Start from the verified current state. Preserve what works. Recover before building. Test what actually runs.
+
+**AND REMEMBER: NO IMAGE CREATOR.**
+
+🚛🤖 GRANDPA 2.0 — CONTINUE GPOSATION!

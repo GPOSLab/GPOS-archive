@@ -1,0 +1,14 @@
+{
+  "schema": "gpos-truthglass-grandpa-field-a01/manifest",
+  "files": {
+    "GO_FULL_REGRESSION.log": "e4f860fabbc0c19ee9eade55ac2eb3adcd5ce7b6a1b3bff1e76ef8e71e1f29c8",
+    "GO_NEW_FIELD_TESTS.log": "778d812efb9490f0aff36f1e6a28fd936cc240b68ae6a42dd5c235eb02218925",
+    "GPOS_TRUTHGLASS_GRANDPA_FIELD_A01_HANDOFF.md": "7177715fc36f4d35244b6168c7ccb9ac0066bda9a74e81a9428250c26619c948",
+    "QA_PREFLIGHT_RECEIPT.json": "f67b0ac4fd64027a053a4c73d8c7857581080cae1a94fb1d16890f378b101d2c",
+    "READ_ME_FIRST.txt": "94d8a498dc234d4634a333740cf4620894ed7be928c2eb90ec3d3d1dab07c9ef",
+    "RUN_TRUTHGLASS_GRANDPA_READ_ONLY.cmd": "e0af6a7c6d12dfb9088217c100012ab8329b78bac8a8f4188a1c1baebd959553",
+    "SOURCE_REVIEW/original_fairy_jobs.go": "4f0403b43c1ea67c30b3eeedc01a5e23ace0c867f3df4c06372a67a52221b2ed",
+    "SOURCE_REVIEW/truthglass_grandpa_field_a01_test.go": "e54e7eabd96965d4d99a4d175b1bf84d71a53f053e7f99cab7b275887b3af1c0",
+    "Truthglass_Grandpa_Field_A01.test.exe": "ef6e750b698b1a3fb4c9dec86df264c42850e3af699ddcc9c70fd53c5912d7f7"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "outcome": "HOLD",
+  "error": "export blocked: POST_TRIM_DUPLICATE_ID at source row 3; inspect HOLD issues",
+  "changes": [],
+  "changed_cells": 0,
+  "review_required": 2,
+  "corrections": 0,
+  "schema": "gpos/data-steward-recovery03/report/3",
+  "version": "DataSteward-RECOVERY03-FIX11-2026-11-22",
+  "mode": "export",
+  "source_format": "csv",
+  "input_file": "C:\\Users\\GPOS\\Desktop\\DATA STEWARD\\FIX011\\qa\\QA09_POST_TRIM_DUPLICATE_ID.csv",
+  "input_sha256": "dbc47ddfaf4f2ec1494454f6f8fbcefe1388d674ddc825fae026f3a4b061c946",
+  "report_file": "C:\\Users\\GPOS\\Desktop\\DATA STEWARD\\FIX011\\output\\QA09_SAFETY_1892_27774_report.json",
+  "data_rows": 2,
+  "columns": 7,
+  "trim_approved": true,
+  "proposed_trims": 1,
+  "applied_trims": 0,
+  "formula_guards": 0,
+  "issues": [
+    {
+      "level": "REVIEW",
+      "code": "WHITESPACE",
+      "row": 3,
+      "column": "id",
+      "detail": "Leading/trailing whitespace detected",
+      "disposition": "REVIEW_REQUIRED"
+    },
+    {
+      "level": "HOLD",
+      "code": "POST_TRIM_DUPLICATE_ID",
+      "row": 3,
+      "column": "id",
+      "detail": "Output transformations would merge distinct source IDs into the same identifier; no cleaned output created",
+      "disposition": "EXPORT_BLOCKED"
+    }
+  ],
+  "limitations": [
+    "RECOVERY03 is a new recovery branch; RC04/P02 source remains unavailable",
+    "XLSX uses Owner-frozen Green Grid v3 with two isolated Art Line polish changes in a derived template; arbitrary schemas remain unsupported",
+    "Green Grid v3 priority coloring remains proposed, not an independently certified decision policy",
+    "Spreadsheet formula text has only an output-text guard; downstream spreadsheet safety is not independently certified",
+    "Operator --approve-trim flag does not identify an individual approver or capture customer consent",
+    "Current file receipt does not certify extended Windows uptime or customer service release"
+  ]
+}

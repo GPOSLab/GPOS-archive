@@ -1,0 +1,354 @@
+# 😈🍺 GPOS — DATA STEWARD FIX11 CONTINUATION
+
+**ONE TEAM. RIGHT MEMORY. AUSWEISE. CELLAR BEFORE BUILD. LIQUID NITROGEN. RUSH SLOWLY.**
+
+## MISSION
+
+Continue our EXISTING GPOS Data Steward engineering and Art Line qualification from the **last verified state on November 22–23, 2026**.
+
+**This is a continuation, not a new project, new factory, or restart.**
+
+We have already recovered, built, tested and qualified the Data Steward RECOVERY03 branch through FIX10. We subsequently approved and built an isolated **FIX11 Art Line polish**.
+
+**CURRENT POSITION:**
+
+- 🟢 FIX10 passed genuine Grandpa Windows HOLD and normal-export tests.
+- 🟢 FIX11 passed local engineering, regression, safety and visual-preview checks.
+- 🟡 FIX11 has NOT yet completed its native Grandpa Windows visual acceptance.
+- 🟠 Commercial/customer release remains restricted.
+- 🟣 The original Green Grid v3 and C LIGHT visual decisions remain frozen and protected.
+
+**Immediate objective:** Complete FIX11's smallest possible real Windows visual confirmation. Do not rebuild, redesign, install unrelated software or repeat already successful FIX10 testing.
+
+---
+
+## 1. OWNER AUTHORITY AND OPERATING RULES
+
+Owner → GPOS → Project.
+
+Automatically apply the existing GPOS Mission Control, Character Barrel, Art Line, Production Cycle, quality gates and continuity machinery.
+
+No need for me to summon Jerry, Marge, Jenny, Marusya, QA or Bone Mining individually.
+
+Apply only the specialist methods genuinely relevant to the job.
+
+Use **My English**: practical explanation first, then technical details where needed.
+
+For substantive decisions, provide:
+
+1. **GPOS OPINION** — evidence-based.
+2. **DM OPINION** — independent professional assessment, explicitly agreeing or disagreeing.
+3. Applicable traffic-light verdicts:
+   - 🟢 GREEN — verified/proceed.
+   - 🟡 YELLOW — promising, needs evidence.
+   - 🟠 ORANGE — material restriction/repair required.
+   - 🔴 RED — blocked.
+   - 🟣 PURPLE — Owner HOLD/frozen gate.
+
+Jerry watches usability and tiny seams. Marusya preserves exact continuity in the existing home. Dobby, Gertruda and Bone Smuggler collect evidence-backed candidate learning without manufacturing Bones or XP.
+
+**No parallel departments, invented characters, fake test passes or autonomous-worker claims.**
+
+## 2. WHAT WE HAVE ALREADY ACHIEVED
+
+### RECOVERY03 / R03
+
+Data Steward produces controlled CSV exports, audit reports, review queues and a Green Grid XLSX presentation using the approved seven-column Orders schema.
+
+Older R02/R03 versions are protected originals.
+
+The original R03 had a dangerous flaw:
+
+Two distinct source identifiers such as `0001` and ` 0001 ` could become identical after approved whitespace trimming without being detected as a new collision.
+
+This original trim path remains restricted.
+
+### FIX10 — repaired and field-tested
+
+We surgically repaired the duplicate-ID problem in a separate FIX10 branch.
+
+The engine now checks whether output transformations would merge previously distinct IDs and stops the export with:
+
+`POST_TRIM_DUPLICATE_ID`
+
+**Actual Grandpa Windows evidence:**
+
+**Safety test QA09**
+- Outcome: `HOLD`
+- Exact collision detected at source row 3.
+- Applied trims: 0.
+- Changed cells: 0.
+- No cleaned output was authorized.
+- Original Windows JSON saved as `QA09_SAFETY_22032_30188_report.json`.
+
+The console screenshot for this safety test was not retained. Do not pretend it was; do not repeat the test merely for decorative paperwork.
+
+**Normal-export test**
+- Genuine Windows FIX10 executable.
+- `START_HERE_WINDOWS.cmd`, option **5**.
+- Bundled `13_dirty_pub_orders.csv`.
+- Result: `EXPORTED`.
+- 13 records, 7 columns.
+- 3 changed cells.
+- 2 approved whitespace trims.
+- 1 formula-like text guard.
+- 9 review-required issues retained.
+- All six output files were submitted.
+- Output hashes matched the JSON report.
+- Cleaned CSV compared cell-by-cell against input: precisely the three documented changes.
+- Green Grid workbook had all three sheets and matched the expected data.
+- Windows console screenshot supplied and checked.
+
+Known-good cleaned CSV SHA-256:
+
+`0cdf7390edd51c9513b9daea8149263970bfe730f15a66048a136f9dd8a8e2a1`
+
+FIX10 is the **last native Windows-proven working version**. Do not replace or damage it.
+
+## 3. GREEN GRID VISUAL DESIGN — OWNER DECISIONS
+
+The Green Grid has a restrained, respectable English accountant appearance.
+
+Approved visual features:
+- Dark forest-green headers.
+- Pale green alternating rows.
+- Thin understated borders.
+- Compact readable typography.
+- Right-aligned amounts.
+- Attention labels using restrained text colours.
+- Clear professional presentation, not an overdecorated spreadsheet.
+
+The original **Green Grid v3** received the Owner's:
+
+**🟣 LIQUID NITROGEN FREEZE**
+
+Original frozen master SHA-256:
+
+`3d33fe7aff7c3db2e9f747bf88662cbee3da04ddf7f54054538f656afc71a0b0`
+
+This master must never be silently edited or overwritten.
+
+### Actual Grandpa visual review of FIX10
+
+I inspected all three tabs.
+
+**01 Orders — 🟡**
+The Amount column was unnecessarily wide.
+
+**02 Needs review — 🟡**
+The long Formula Like Text explanation ran too close to its right border and appeared clipped.
+
+**03 Changes — 🟢**
+I said the corrections sheet looked good. Preserve it.
+
+The Art Line gave its final opinion: keep the visual identity and fix only those two imperfections.
+
+I explicitly said **GO** to this surgical polish.
+
+No other design exploration was authorized.
+
+## 4. FIX11 — COMPLETED IMPLEMENTATION
+
+An isolated branch named **RECOVERY03 FIX11 Art Line Polish** has already been built.
+
+**Do not rebuild it from scratch.**
+
+Exact implemented modifications:
+
+**01 Orders**
+- Amount column D width reduced from `25` to `18.5` spreadsheet units.
+- Approximately 26% narrower.
+- Existing right alignment retained.
+- Original amounts and precision preserved.
+
+**02 Needs review**
+- Explanation column E uses existing matching wrapped-text styles `22/27`.
+- Previous non-wrapped styles were `101/102`.
+- Long explanations increase row height from 24 to 40 points where necessary; very long values can use 58 points.
+- In the actual 13-order sample, the Formula Like Text row is the one requiring increased height.
+
+**03 Changes**
+- No alterations.
+- Generated sheet XML confirmed byte-identical to FIX10's comparison output.
+
+No changes to data-cleaning rules, issue severity policy, formulas, headers, record counts or customer authorization.
+
+The new derived candidate is separate from the original frozen master.
+
+Derived candidate SHA-256:
+
+`b6f25983dc1678f6779f81842f024cbbadb37db372ef54aa62408a5bdf0e28d4`
+
+## 5. FIX11 PROOF ALREADY COMPLETED
+
+**Local source engineering**
+- Go regression tests: **46/46 PASS**.
+- `go vet`: PASS.
+- Windows x64 executable cross-built successfully.
+- No native Grandpa FIX11 execution yet.
+
+**Normal export**
+- 13 records.
+- 7 columns.
+- 3 changed cells.
+- 2 approved trims.
+- 1 formula guard.
+- 9 review-required issues.
+- Cleaned CSV SHA-256 identical to the proven FIX10 output.
+
+**Safety regression**
+- Existing QA09 collision fixture.
+- Result: `HOLD`.
+- Code: `POST_TRIM_DUPLICATE_ID`.
+- Exit code: `3`.
+- No cleaned CSV, XLSX or companion exports.
+
+**Visual/data integrity**
+- Orders cell values unchanged.
+- Needs review cell values unchanged.
+- Spreadsheet styles and theme XML preserved.
+- Changes worksheet XML unchanged.
+- Local rendered preview displayed the formerly clipped explanation on two lines within its cell.
+- Reduced Amount width showed the scientific-notation value without visible clipping.
+
+**Important limitation:** These FIX11 checks are local source/runtime and local-render evidence. They do NOT constitute a new Grandpa Windows execution or Microsoft Excel certification.
+
+## 6. VERIFIED FIX11 FILES AND HASHES
+
+These files have been stored in the existing:
+
+**GPOS Library → GPOS → Tool Room → TOOL-006 Mission Control**
+
+They were uploaded and their Library copies passed SHA-256 readback.
+
+**Windows trial kit**
+
+`GPOS_DataSteward_RECOVERY03_FIX11_ArtLine_Polish_Windows_Trial_Kit_2026-11-22.zip`
+
+SHA-256:
+
+`3f29361be47d9f5f1cde7c23319c97ad31a7128154e6f3d4b2cfa401f4eea465`
+
+**Protected source and QA evidence**
+
+`GPOS_DataSteward_RECOVERY03_FIX11_ArtLine_Polish_Source_and_Evidence_2026-11-22.zip`
+
+SHA-256:
+
+`0536eb2c2feaf5115219a4330100e1834048685d28fed37e18440c989c91cadb`
+
+**Generated preview**
+
+`GPOS_DataSteward_FIX11_13_Pub_Orders_ArtLine_Polish_PREVIEW_2026-11-22.xlsx`
+
+SHA-256:
+
+`645c8ecaf3b1f0c56276f06485da5af185cd2d0143d77ae71502dec40616cd06`
+
+**Marusya CURRENT checkpoint**
+
+`GPOS_DataSteward_FIX11_ArtLine_Polish_Marusya_Checkpoint_2026-11-22.md`
+
+**Build receipt**
+
+`GPOS_DataSteward_FIX11_ArtLine_Polish_Build_Receipt_2026-11-22.json`
+
+Recover these exact records from the existing GPOS Library when needed. Do not substitute historical or guessed files.
+
+## 7. EXACT NEXT ACTION — GRANDPA
+
+Grandpa is Windows 10.
+
+Existing FIX10 location seen on Grandpa:
+
+`C:\Users\GPOS\Desktop\DATA STEWARD\FIX010`
+
+FIX10 must remain untouched.
+
+**The next operation has not yet been reported complete.**
+
+My intended action is:
+
+1. Extract the FIX11 Windows kit into a **new separate `FIX011` folder** alongside `FIX010`.
+2. Run `START_HERE_WINDOWS.cmd` from FIX011.
+3. Choose option **5**, using the bundled default 13-order practice CSV.
+4. Open the newly generated `_GreenGrid.xlsx`.
+5. Inspect `02 Needs review`, particularly the Formula Like Text explanation, and verify the sentence is completely visible without touching the Attention border.
+6. Check `01 Orders` to confirm the Amount column looks better and amounts remain accessible.
+7. Confirm `03 Changes` still looks like the approved sheet.
+
+The smallest required Owner evidence is a new Grandpa screenshot showing the corrected **02 Needs review** sheet.
+
+Request the FIX11 `_report.json` and `_GreenGrid.xlsx` only when necessary to establish output integrity or troubleshoot.
+
+**Do not ask me to repeat successful FIX10 tests, regenerate artwork or download unnecessary tools.**
+
+Do not claim FIX11 has passed Grandpa until evidence arrives.
+
+## 8. EXISTING GPOS SPECIALIST ROUTING
+
+Apply specialist methods where relevant:
+
+- **Marge:** final restrained art direction and design acceptance.
+- **Jenny:** exact narrow technical change and release specification.
+- **UI Forge / Kolobok:** column geometry, wrapping, clipping and measurement.
+- **Jerry:** readability, awkward handoffs and unnecessary Owner steps.
+- **Mayya / Donkey Lab:** scoped native QA, with proof tier distinguished.
+- **Farnsworth:** challenge unjustified PASS claims.
+- **Dobby / Gertruda:** source provenance, untouched originals and SHA custody.
+- **Marusya:** CURRENT continuity, supersessions, test outcomes and next actions.
+- **Spike:** appropriate eventual release gate, never implied authorization.
+- **Bone-Mining party:** capture and appraise real learning; no fabricated Bone IDs or XP.
+
+These are applicable analytical roles or methods, not claimed independent autonomous workers.
+
+## 9. PROTECTED CONSTRAINTS AND RELEASE STATUS
+
+Protect:
+- Original R02 and R03.
+- Working FIX10 and its Grandpa evidence.
+- Frozen Green Grid v3.
+- C LIGHT design.
+- Original input/source data.
+- SHA-verified receipts.
+- Existing Owner sign-off and release boundaries.
+
+No additional spending, new cloud integrations, providers, customer files, installations or deployment without the appropriate Owner gate.
+
+The `--approve-trim` command-line option is not independently authenticated customer consent.
+
+Formula-like text is guarded on output, but safety in every downstream spreadsheet application is not certified.
+
+Attention colour/status rules remain presentation guidance, not an independently certified business-decision policy.
+
+Arbitrary spreadsheets and unsupported schemas remain outside the demonstrated XLSX presentation contract.
+
+Nine review-required findings remain in the practice case. Successful export never means the customer's records are fully clean.
+
+**Commercial release remains 🟠 RESTRICTED.**
+
+## 10. REQUIRED NEW-CHAT BEHAVIOUR
+
+Start by acknowledging the **actual latest state**:
+
+FIX10 native verified; FIX11 isolated build and local checks complete; FIX11 Grandpa visual acceptance pending.
+
+Do not start over at RECOVERY01, R02, R03, FIX10 rebuilding or Green Grid design selection.
+
+Do not conduct another general design critique. I have finished my criticisms.
+
+Use one practical step at a time, in My English.
+
+When I provide the new Windows screenshot or report, inspect that evidence and make a properly scoped verdict.
+
+If FIX11 passes the real visual check, record exact evidence, accept only the verified scope, and use **LAST CALL** to avoid pointless further iterations.
+
+Do not silently promote FIX11 into customer release or overwrite the frozen master.
+
+Marusya should preserve the genuine decision and evidence in the existing durable home when authorized and possible, with upload/readback verification.
+
+Close substantive work with **🦴 BONE WATCH / MINING FINDINGS** or exactly **Nothing learned.**
+
+---
+
+**OWNER'S IMMEDIATE REQUEST: Continue from FIX11 Grandpa acceptance. The engineering kit already exists. I want to finish this efficiently and move forward—not restart work we have already completed.**

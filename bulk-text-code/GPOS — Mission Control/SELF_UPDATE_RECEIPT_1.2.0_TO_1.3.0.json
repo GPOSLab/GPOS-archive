@@ -1,0 +1,10 @@
+{
+  "details": "candidate did not confirm startup; rolled back",
+  "installation_scope": "DISPOSABLE_TEST_FOLDER_ONLY",
+  "new_sha256": "",
+  "original_protected_lab01": "UNCHANGED",
+  "previous_sha256": "5bee5252efd82668926a75b8f3ecee022914391ab288d2170d9c348848152964",
+  "schema": "gpos-pitstop-self-update-flight/1",
+  "status": "ROLLED_BACK",
+  "timestamp_utc": "2026-11-14T06:54:13.6407598Z"
+}

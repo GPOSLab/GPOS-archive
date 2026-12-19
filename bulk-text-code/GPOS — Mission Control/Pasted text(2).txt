@@ -1,0 +1,267 @@
+# 😈 GPOS MISSION CONTROL — KEYGEN FACTORY RECOVERY & LESSON 4 CONTINUATION
+
+**OWNER COMMAND — 28 OCTOBER 2026**
+
+**GPOS REACTIVATE! RIGHT MEMORY! AUSWEISE! CELLAR BEFORE BUILD! PUMPKIN! FLYPAPER! TASTE THE BATCH! SHOW ME THE RECEIPT! MARUSYA CHECKPOINT!**
+
+## 1. MISSION
+
+Continue our **EXISTING GPOS Universal Key Generator** using the real, established GPOS Production Factory.
+
+**DO NOT START OVER. DO NOT CREATE ANOTHER FACTORY. DO NOT REPEAT ALREADY QUALIFIED TESTS.**
+
+Our immediate priorities:
+
+1. Recover Lil Baker from a newly discovered malformed live recipe.
+2. Complete application of **Learning Lesson 4 — Plant Signals**.
+3. Preserve Lessons 5 and 6 already investigated.
+4. Restore one reliable existing Bakery production route.
+5. Return to the unfinished KeyGen permanent-signing workflow.
+
+Focus on **finishing KeyGen**, not creating endless laboratory projects.
+
+## 2. CRITICAL CURRENT STATUS — DO NOT MISS THIS
+
+On October 28, the existing KeyGen Lil Baker delivery function, `gpos-s8-keygen-lilbaker-v1`, was updated from v7 to v8.
+
+**IMPORTANT: v8 WAS LATER FOUND TO CONTAIN MALFORMED SOURCE.**
+
+The live service was reported ACTIVE, and its deployment fingerprints matched. However, subsequent read-only inspection revealed:
+
+- Two copies of `def main()`.
+- Duplicated source routines, including `def sha256_file()`.
+- Duplicated execution-entry sections.
+- A truncated Python `re.search(...)` expression.
+- Approximately 45,648 characters in the delivered recipe.
+
+**VERDICT: RED — live v8 recipe must not be trusted to execute.**
+
+The earlier declaration of successful deployment proves only source delivery/readback, **NOT executable Python, successful Android compilation, or product readiness**.
+
+Do not conceal or repeat this mistaken GREEN verdict.
+
+### Protected original recovery
+
+The exact original v7 recipe was successfully reconstructed in the prior mission.
+
+Original v7 builder SHA-256:
+
+`8a36f8fdb705633b68e05bfa40798455a50b6c0d9591944e06fecc4bf2f61f9e`
+
+Original builder length: **22,940 characters**.
+
+The reconstruction matched that SHA-256 byte-for-byte.
+
+Historical protected source commit:
+
+`d03750cb2c6ee2433bb88bd8c1c33dd1872a1ea3`
+
+Original protected icon SHA-256:
+
+`ba5561c4983430c27323d9f5d7a242631943fb9eee10eac6f9a70e1fe5aa806a`
+
+**Recover this exact original again from verified sources before making changes.** Do not assume a copied or reconstructed version is automatically synchronized across chats.
+
+## 3. LESSON 4 — PLANT SIGNALS
+
+We selected this lesson from our EXISTING seven-lesson GPOS Learning Runtime v0.5.
+
+Recover the original:
+
+`GPOS_SURPRISE_POINT4_PLANT_SIGNAL_LAB_2026-10-21.md`
+
+Located in the existing GPOS Donkeys Laboratory Library.
+
+This original lesson remains a **PENDING candidate**, not an Owner-approved universal rule.
+
+Apply it to Lil Baker's existing inspection and receipt logic.
+
+Distinguish:
+
+- **REAL FAILURE:** Actual compiler/tool execution failed.
+- **INSPECTOR FALSE ALARM CANDIDATE:** A build or signature may be valid, but outdated verification logic rejects it. Never classify as definitively false without independent evidence.
+- **UNKNOWN:** Missing, contradictory or insufficient evidence. Never interpret missing telemetry as health.
+- **VERIFIED PASS:** Required independent technical witnesses actually passed.
+
+A warning must never convert HOLD/FAIL into PASS.
+
+No additional monitoring department, background daemon, autonomous repair system or duplicate production gate.
+
+Use the existing Donkey Laboratory, Shaun Reliability Room, Jerry and Marusya methods.
+
+## 4. PREVIOUS LESSONS — PRESERVE AND REUSE
+
+**Lesson 5 — Bacterial Contracts**
+
+Already investigated and applied to an isolated LAB06 handoff.
+
+Verify source identity, component contracts, delivery integrity and acceptance evidence at every important seam.
+
+Do not repeat its earlier tests unless source conditions materially changed.
+
+**Lesson 6 — Pigeon Navigation**
+
+Applied to earlier Bakery recovery.
+
+Distinguish current approved source from historical but correctly hashed source.
+
+Do not trust a file simply because its SHA-256 matches an outdated fingerprint.
+
+Lesson 6 prompted v7 → v8, but the malformed v8 source revealed a missing final syntax/executable integrity check.
+
+**Learn from that failure.**
+
+## 5. EXACT REPAIR ORDER
+
+### Phase A — CELLAR RECOVERY
+
+Inspect actual current Lil Baker source through authorized connected tools.
+
+Read the live `gpos-s8-keygen-lilbaker-v1` function and confirm version, status, delivered recipe and relevant source fingerprints.
+
+Recover and verify the protected original v7 recipe and the latest relevant LAB05/LAB06 sources.
+
+Review existing records:
+
+- `GPOS_KeyGen_LilBaker_v8_Lesson6_Live_Checkpoint_2026-10-28.md`
+- `GPOS_KEYGEN_M02_Seven_Lessons_Real_Specimen_2026-10-26.md`
+- `GPOS_KeyGen_LAB06_Lesson5_Integrated_Checkpoint_2026-10-26.md`
+- `GPOS_KEYGEN_LIL_BAKER_ZIPALIGN_ROOT_CAUSE_2026-10-25.md`
+- Latest Lesson 4 findings and Donkey Lab receipts.
+
+Identify which recipe is LIVE, which is historical, and which exists only as a source candidate.
+
+### Phase B — SURGICAL SOURCE REPAIR
+
+Create ONE isolated, traceable repair candidate based on the exact verified original.
+
+Preserve the known Android 9 fixes:
+
+1. `zipalign -f -p 4` compatibility.
+2. Official `apksigner verify` for Android API 28.
+3. Binary-manifest minSdk and targetSdk inspection.
+4. Valid API28 v2 OR v3 signatures, with correct signer verification.
+
+Add the Lesson 4 read-only diagnostic classification.
+
+Do not concatenate entire files by careless string substitution.
+
+Check the complete generated recipe for valid Python syntax, unique entrypoints and appropriate function definitions.
+
+Preserve all source pins, authentication, original icon, Owner HOLDs and signing continuity.
+
+### Phase C — DISPOSABLE TEEN / DONKEY QA
+
+Use the established Disposable Teen and genuinely available Bullies capabilities where verified.
+
+Test only the changed seams and their critical dependencies.
+
+Required checks:
+
+- Full corrected source compiles/parses.
+- No duplicate `main()` or execution entrypoints.
+- No truncated Python strings or expressions.
+- Correct Android 9 verification logic.
+- Rejection of malformed certificates, missing SDK evidence and invalid signatures.
+- Correct separation of actual command failures from suspicious receipt failures.
+- Missing evidence remains UNKNOWN/HOLD.
+- Original source, protected icon, release gates and device authentication remain intact.
+- Recipe and delivery-client fingerprints agree.
+
+**No meaningless test-count inflation.**
+
+Report actual executable tests separately from simulated, static, and physical Android tests.
+
+### Phase D — LIVE BAKERY INTEGRATION
+
+Prepare the exact corrected recipe and matching existing delivery-client update.
+
+Protect the prior deployed versions and last-known-good Android application.
+
+Before any live deployment, reconcile Owner approval, source fingerprints, client compatibility, rollback ability and affected endpoint.
+
+If authorization and all required checks are satisfied, perform only the approved bounded correction using the existing authorized service.
+
+Read back the live result independently.
+
+**ACTIVE is not PASS. SOURCE READBACK is not EXECUTABLE QA.**
+
+If prerequisites are missing, report the precise HOLD instead of forcing deployment.
+
+### Phase E — RETURN TO KEYGEN
+
+Once Lil Baker is genuinely stable, proceed to our remaining blocker:
+
+**KeyGen encrypted GPOSKEY1 backup → protected signer recovery → official Android 9 APK signing and certificate verification.**
+
+Use only synthetic disposable signing material for tests.
+
+Do not regenerate permanent keys or repeat previously proven RSA/JVM tests without a new technical reason.
+
+## 6. EXISTING PRODUCTION FACTORY
+
+Preserve our actual modular Production Cycle:
+
+Owner → Marge → Jenny → relevant specialists → UFO provenance → engineering/Lil Baker → Donkey Laboratory → Team Karren → Farnsworth → Spike → Release Pack when authorized → Marusya.
+
+Use the smallest sufficient crew.
+
+**Dobby / Gertruda / Bone Smuggler:** recover and preserve evidence.
+
+**Jerry:** check usability, repeated mistakes and continuity.
+
+**Marusya:** maintain exact current status and supersessions.
+
+**Disposable Teen:** controlled disposable test subject.
+
+**Bullies:** recover their real contracts and capabilities; never invent autonomous execution.
+
+Do not substitute theatrical character roll calls for real work.
+
+## 7. OWNER RESTRICTIONS
+
+**NO MORE `.py` DOWNLOADS TO GRANDMA.**
+
+No GitHub for this KeyGen task.
+
+No unnecessary ZIP transfers, manual file juggling or Google Drive workaround.
+
+No Android installation or uninstall.
+
+No permanent key creation, migration, re-signing, publishing or release without the relevant explicit Owner approval.
+
+Preserve the installed KeyGen LAB06 and all existing signing identities.
+
+No autonomous cloud changes beyond the specifically authorized scope.
+
+Do not create another Bakery, KeyGen project, learning system or department.
+
+## 8. DELIVERABLE
+
+Do actual factory work during this chat.
+
+Give me, in **MY ENGLISH / beer English**, a clear report showing:
+
+1. What was broken.
+2. What was actually repaired.
+3. Which real tools executed.
+4. What tests passed or failed.
+5. Whether the correction is only local or ACTUALLY deployed.
+6. What still prevents KeyGen completion.
+7. One exact next action.
+
+Give **GPOS OPINION** and independent **DM OPINION** using GREEN / YELLOW / ORANGE / RED / PURPLE.
+
+Preserve significant findings and current state in existing durable GPOS homes.
+
+Finish with **MARUSYA CHECKPOINT** and **BONE WATCH / MINING FINDINGS**. No invented XP, Bones or completed integrations.
+
+## 9. FINAL OWNER ORDER
+
+**Fix the existing factory. Don't make me its delivery driver.**
+
+We already know KeyGen works with temporary keys on Grandma. We need the real protected signing workflow completed, not another endless experiment.
+
+**GPOS — CONTINUE FROM THE LAST VERIFIED STATE.**
+
+😈🍺 **RUSH SLOWLY, BUT KEEP MOVING!**

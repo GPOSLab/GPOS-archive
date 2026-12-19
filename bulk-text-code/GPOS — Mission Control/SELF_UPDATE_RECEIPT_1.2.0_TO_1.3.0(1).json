@@ -1,0 +1,10 @@
+{
+  "details": "1.2.0 -\u003e 1.3.0, native process boot acknowledged, old version retained as LAST_KNOWN_GOOD",
+  "installation_scope": "DISPOSABLE_TEST_FOLDER_ONLY",
+  "new_sha256": "6569a9cb460edd2fcac82711c1e53342911e21528858d5b6fab42ffa636bebe0",
+  "original_protected_lab01": "UNCHANGED",
+  "previous_sha256": "0358124251d50cb9194a1bb50e60baa2d06861ac63dde56cdf929db4ee8c1bfc",
+  "schema": "gpos-pitstop-self-update-flight/1",
+  "status": "PASS_DISPOSABLE_SELF_UPDATE",
+  "timestamp_utc": "2026-11-14T14:01:47.0341001Z"
+}

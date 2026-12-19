@@ -1,0 +1,227 @@
+# 😈🍺 GPOS — WIN KEYGEN PRODUCTION
+**ONE TEAM. RIGHT MEMORY. AUSWEISE. CELLAR BEFORE BUILD.**
+
+## MISSION
+
+Continue building our EXISTING **GPOS Windows Key Generator** through the established 15-stage Production Cycle.
+
+**Primary objective:** Establish a permanent, securely recoverable signing identity that supports authenticated cloud updates for GPOS Windows applications through our existing PIT STOP infrastructure.
+
+WIN KEYGEN and Data Steward are separate projects being developed in parallel through the SAME GPOS factory.
+
+No replacement factory, duplicate updater, unrelated application or ZIP cemetery.
+
+## 1. RIGHT MEMORY — RECOVER BEFORE BUILDING
+
+Recover the latest CURRENT Windows KeyGen sources, actual application state, source hashes, protected originals, existing tests and Owner decisions.
+
+Specifically reconcile:
+
+- November 14 WIN KEYGEN V06 design checkpoint.
+- Any newer V07 Midnight Pixel design and its verified status.
+- Existing WünderKinder procedural artwork, SVG masters and Windows icon variants.
+- Existing native Windows KeyGen source and any v0.1/v0.2 build or test evidence.
+- Permanent signing-key generation, encrypted storage and backup/recovery experiments.
+- Existing Windows self-update and PIT STOP LAB02 receipts.
+
+Distinguish verified results from reported results, candidates, experiments and installed production applications.
+
+Preserve the latest approved visual design and last-known-good technical sources.
+
+## 2. EXISTING 15-STAGE PRODUCTION CYCLE
+
+Use our existing GPOS Production Department, with the smallest sufficient qualified crew.
+
+**Marge:** Master Brief, product identity, visual direction and Final Cut.
+
+**Jenny:** Exact technical briefs, module contracts, Windows engineering and production execution order.
+
+**Art School / WünderKinder:** Reuse genuine procedural artwork and vector capabilities.
+
+**UI Forge / Blue Dragon / Material Factory:** Apply relevant qualified design, icon, interface and material-production methods. Preserve existing visual assets.
+
+**Mario / UFO:** Reuse existing plumbing and coordinate source, signing, packaging and updater handoffs.
+
+**Qualified Fairies:** Use existing Source, Evidence, Archive and Delivery workers only where their actual executable contracts and permissions fit.
+
+**Character QA / Donkey Laboratory:** Independent functional, security, usability and regression testing.
+
+**Team Karren / Farnsworth:** Reconciliation and checking the checking.
+
+**Homer — TASTE THE BATCH:** Actual representative Windows behaviour before ready-to-use claims.
+
+**Spike:** Final factory release gate.
+
+**Marusya:** Preserve CURRENT state, source provenance, protected originals, outstanding HOLDs and exact next actions.
+
+**Jerry:** Watch terminology, UI friction, unnecessary steps and routing failures.
+
+**Dobby / Gertruda / Bone Smuggler:** Reuse proven sources and capture candidate improvements for later appraisal.
+
+Never invent autonomous character participation, Fairy execution, test results, Bones or XP.
+
+## 3. WIN KEYGEN — SECURITY ENGINEERING
+
+Recover and qualify existing functionality before adding new capabilities.
+
+Target a reliable Windows tool that can:
+
+1. Generate cryptographically secure signing identities for explicitly supported purposes.
+2. Protect private keys using appropriate encrypted storage.
+3. Show public-key fingerprints and clearly identify each signing purpose.
+4. Create encrypted backups in Owner-approved locations.
+5. Restore the same signing identity independently.
+6. Sign an authorized test release after successful recovery.
+7. Reject wrong passwords, wrong keys, damaged backups and unauthorized signing requests.
+8. Produce useful receipts without exposing private keys or passwords.
+9. Maintain reproducible signing and verification interfaces for other authorized GPOS modules.
+
+**Important:** Do not confuse these separate identities:
+
+- Ed25519 or other supported release-catalog signing keys.
+- Windows Authenticode certificates used for publisher identity and operating-system trust.
+- Android APK signing identity.
+
+A self-generated key does not automatically provide a publicly trusted Windows publisher certificate.
+
+No real permanent-key replacement, rotation, export, deletion or production signing without the required Owner approval.
+
+## 4. PRIMARY INTEGRATION GOAL — SECURE CLOUD UPDATES
+
+**This is a major purpose of WIN KEYGEN production.**
+
+Connect WIN KEYGEN to the existing GPOS PIT STOP architecture so future Windows applications can receive authenticated updates from the cloud.
+
+### Existing component responsibilities
+
+**WIN KEYGEN — The seal maker**
+
+Generates, protects, restores and uses the authorized release-signing identity.
+
+**Publisher / Release Pack — The packer**
+
+Prepares the authorized release package, version information, hashes and signed release catalog.
+
+**PIT STOP + Supabase — The delivery system**
+
+Hosts and delivers the approved update material through the existing qualified cloud infrastructure.
+
+**Individual Windows application — The receiver**
+
+Uses a trusted public verification key to authenticate the catalog, verifies package integrity, applies the approved update, confirms startup and supports rollback to the last-known-good version.
+
+### Required milestones
+
+**CU-01 — Existing evidence recovery**
+
+Recover PIT STOP LAB01/LAB02 sources and receipts. Preserve LAB01 and the existing LAB02 cloud objects. Distinguish cloud storage listings, HTTP delivery, disposable self-update and production deployment.
+
+**CU-02 — Permanent catalog-signing identity**
+
+Prove that the appropriate existing or newly Owner-authorized signing identity can be stored securely and recovered without changing identity.
+
+**CU-03 — Signed catalog compatibility**
+
+Prove that an authorized WIN KEYGEN signing operation produces a catalog accepted by the existing PIT STOP verifier.
+
+**CU-04 — Recovery continuity**
+
+After a controlled, disposable backup-and-restore exercise, prove that the recovered signing identity verifies against the original public key and signs a valid new test catalog.
+
+**CU-05 — Cloud delivery**
+
+Verify actual authorized cloud manifest and package readback, including signature, hash, version and expiry controls where applicable.
+
+**CU-06 — Native Windows update**
+
+In an isolated, Owner-approved test installation, verify:
+
+- Valid signed update accepted.
+- Invalid or changed signatures rejected.
+- Corrupted package rejected.
+- Wrong application or incompatible version rejected.
+- Successful update followed by startup acknowledgement.
+- Failed update returns to last-known-good.
+- No secret signing material reaches the client application.
+
+**CU-07 — Reusable application-update contract**
+
+Document a stable, modular interface so future GPOS Windows apps can reuse the existing update system without each creating a separate updater.
+
+**CU-08 — Production readiness**
+
+Run the applicable GPOS QA, security, native Windows, recovery, reliability and release gates.
+
+Do not declare general automatic cloud updates GREEN until the relevant end-to-end functionality is evidenced and release authorized.
+
+### Non-negotiable architecture
+
+**WIN KEYGEN signs. PIT STOP distributes. Applications verify and update.**
+
+Keep the private signing key outside cloud download endpoints and outside client applications.
+
+Do not embed the private key in the EXE, public repository, catalog, release package or updater.
+
+No new competing updater, cloud publisher, key vault or factory unless an actual requirement and explicit Owner decision justify a change.
+
+## 5. WINDOWS VISUAL PRODUCTION
+
+Preserve the latest actually approved Midnight Pixel / WIN KEYGEN visual direction.
+
+Use the existing GPOS design crew and qualified WünderKinder, SVG, UI Forge, Blue Dragon and Material Factory methods where applicable.
+
+Maintain separate, appropriate assets for main artwork, application icon, taskbar icon and high-DPI Windows presentation.
+
+The interface should make key identity, backup, recovery, signing permissions, operation status and verification results understandable without requiring the Owner to understand cryptographic implementation details.
+
+No arbitrary redesign, Image Creator shortcut, unsupported SVG rendering claim or visual release without the appropriate creative acceptance.
+
+## 6. ENGINEERING DISCIPLINE
+
+- One existing persistent source lineage.
+- No repeated ZIP-per-edit loop.
+- No RDC, remote-desktop connectors or remote status checks.
+- No unapproved Windows folder assumptions.
+- No unapproved install, deployment, cloud change or key operation.
+- No protected-original overwrite.
+- No fabricated specialist execution or test receipts.
+- No successful-compile-equals-release claim.
+- No repeat of old offline tests without a specific uncovered requirement.
+- Use Dirty Thirteen, Lee Marvin and independent QA proportionately.
+- Preserve existing modular factory contracts and the Owner's final authority.
+
+## 7. FIRST ACTION — CURRENT RECOVERY AND PRODUCTION PREFLIGHT
+
+Start READ-ONLY.
+
+Determine:
+
+1. What is the newest verified WIN KEYGEN source and executable?
+2. Which V06/V07 visual decisions are approved, pending or superseded?
+3. What cryptographic signing and recovery capabilities genuinely work?
+4. Which PIT STOP cloud-update milestones are already proven?
+5. What precise connection remains between WIN KEYGEN and PIT STOP?
+6. Which qualified GPOS producers and workers can handle the next step?
+7. What is the smallest useful engineering task that advances secure cloud updates?
+
+Present the Marge Master Brief, Jenny technical direction, actual source availability, relevant production slice, verification criteria and Owner gates.
+
+After preflight, carry out only work authorized by the established current scope. This handoff alone does not authorize consequential changes or operations involving real keys, devices or cloud resources.
+
+## 8. RESPONSE AND HANDOFF
+
+Use **My English**, including helpful pub and MRO analogies.
+
+Present GPOS OPINION first, independent DM OPINION second, and the correct traffic lights.
+
+Jerry watches usability and routing seams.
+
+Marusya preserves currentness and supersession in the correct existing home when authorized and accessible.
+
+Dobby, Gertruda and Bone Smuggler capture reusable findings without inventing Bones or XP.
+
+Close substantive work with BONE WATCH / MINING FINDINGS or Nothing learned.
+
+**ONE TEAM. ONE FACTORY. TWO PARALLEL PROJECTS. RUSH SLOWLY.**
+
+**TARGET: PERMANENT TRUSTED SIGNING → RECOVERABLE IDENTITY → SIGNED RELEASE → PIT STOP CLOUD DELIVERY → SECURE WINDOWS UPDATE.**

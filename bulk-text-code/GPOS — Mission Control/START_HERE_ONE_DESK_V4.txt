@@ -1,0 +1,71 @@
+GPOS / TOOL006 / EXISTING GRANDPA OWNER DESK / V4 CONTROLLED FIELD KIT
+2026-11-13 — Source-bench qualified, Windows/Grandpa field proof pending.
+
+WHAT THIS DOES IN PLAIN ENGLISH
+- Keeps the same existing GPOS Ant Farm Owner Desk and same launcher.
+- Upgrades ONE existing additive internal desk source for the NDT review.
+- Adds ONE NDT source/QA method file to the existing TOOL006 bridge.
+- Uses the existing NDT roadmap and original Ant Farm. Returns actual NDT map topics,
+  a source-specific QA challenge, limitations, and a next study step.
+- Does NOT examine the underlying Lesson 1A PDF, prove Owner mastery, use Qwen
+  for this bounded method, create autonomous Fairies/agents, build an APK, or learn.
+- The older plain-V2 launcher remains untouched as a recovery baseline;
+  it is NOT the field-test entrance. This kit creates NO additional Owner Desk.
+
+STOP RULES: Only on Grandpa, Windows 10, with the exact verified D:\GPOS layout.
+If an expected SHA-256 differs or the source already changed, the installer must HOLD.
+Never overwrite original files manually. Close any running GPOS command windows
+before installation. Keep this extracted kit until field acceptance/rollback.
+
+BABY STEP 1 — CHECK ONLY (DOES NOT CHANGE GRANDPA)
+1. Extract this ZIP as its own folder, e.g. in Downloads.
+2. Double-click CHECK_GPOS_V4.cmd.
+3. Expected line: CHECK RESULT: V3_READY_FOR_BACKUP_AND_INTEGRATION
+4. If any HOLD or other status: stop and send a screenshot. Do NOT apply.
+
+BABY STEP 2 — ONLY AFTER SUCCESSFUL CHECK / OWNER APPROVAL
+1. Close the old GPOS desk window if still open.
+2. Double-click APPLY_GPOS_V4.cmd.
+3. After the report prints verified target, type go (not case sensitive).
+4. Expected: CHECK RESULT: V4_INSTALLED_SOURCE_ONLY_FIELD_EXECUTION_NOT_YET_PROVEN
+5. This makes an immutable original source copy and manifest under
+   GPOS_TOOL006_LOCAL_OWNER_DESK_V2\_GPOS_V4_ROLLBACK\
+6. If HOLD/error: stop and share screenshot. Do NOT rerun blindly.
+
+BABY STEP 3 — BOUNDED FIELD CHECK (NO THIRD DESK)
+1. Open the SAME old launcher:
+   D:\GPOS\Temp\AI_Core_Lab01\GPOS_TOOL006_LOCAL_OWNER_DESK_V2\
+   OPEN_GPOS_LOCAL_COMMAND_DESK_V2_ANTFARM.cmd
+2. Enter exactly:
+   Assess the readiness of NDT Lesson 1A and next study step
+3. Approve this exact read-only review with run (case-insensitive), if prompted.
+4. Expected: GPOS NDT COURSE-MAP REVIEW — SOURCE-BACKED, READ ONLY;
+   NDT-04/NDT-05 source topics, completion NOT PROVEN, next step,
+   QA challenge, new receipt in mission_receipts.
+5. Share screenshot AND that new GPOS-OWNER-<id>.json receipt for independent check.
+6. Keep any release, installs, permanent learning, and credential claims on HOLD.
+
+ROLLBACK — ONLY IF INSTALL PASS BUT FIELD CHECK FAILS / OWNER AUTHORIZES
+1. Close the command desk.
+2. Double-click ROLLBACK_GPOS_V4.cmd from the SAME EXTRACTED KIT.
+3. Type go when prompted; it verifies both files before restoring V3.
+4. Expected CHECK RESULT: V3_ROLLBACK_COMPLETE.
+5. Original V2 and prior mission receipts remain unchanged. Backup remains saved.
+   If HOLD: stop and send the first error. No manual overwrites.
+
+PINNED ORIGINALS / INTEGRITY
+- V3 additive communication entry: SHA256 2a79de5e68c1ed97ab2c329ece406bd50fc64aa97d830ad66c179d52a50f977a
+- V4 additive communication entry: SHA256 bf6fa02439702d24256af984a4c4431a47503417167ea4e780b83b14dc97177f
+- New V4 evidence method: SHA256 2a313c8bd6f119018a0b26d65537ca9cbd909e375863df13a9fab4e1ced44302
+- Original legacy V2, launcher, JOIN05 Ant Farm, V3 adapter and NDT map are pinned inside the kit.
+
+QUALIFICATION / HONEST LIMIT
+- Existing source-backed method bench QA: 28/28 PASS, checker mutation PASS.
+- New guarded integration/rollback simulator: 29/29 PASS.
+- End-to-end installed-payload NDT/PIT STOP/HOLD/rollback simulator: 13/13 PASS.
+- Windows CMD and Grandpa's embedded Python: NOT YET EXECUTED for this V4 kit.
+- Only exact NDT review wording qualified in this new method. Other V2 routes remain.
+- One Owner Desk remains the destination; older plain-V2 launcher is still retained
+  as recovery and its existence is an Owner-facing UX seam for future consolidation.
+
+OWNER → GPOS → PROJECT. No alternate controller, no silent approval.

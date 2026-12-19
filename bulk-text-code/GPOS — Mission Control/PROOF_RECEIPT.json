@@ -1,0 +1,31 @@
+{
+  "schema": "gpos.disposable_teen.vending_selection_local_proof/1",
+  "date_toronto": "2026-11-02",
+  "scope": "isolated selection/gate harness; not native Teen integration",
+  "existing_read_only_plugin_observed": true,
+  "observed_plugin_tools": [
+    "get_bench_status",
+    "get_last_local_bench_receipt"
+  ],
+  "remote_native_host": "OFFLINE_NOT_CONNECTED",
+  "remote_command_dispatch": "NOT_AVAILABLE",
+  "historical_receipt_date": "2026-10-29",
+  "historical_application_tests": "12/12; NOT rerun",
+  "historical_bench_checks": "12/12; NOT rerun",
+  "prior_shark3_candidate": "8/8 isolated static checks on 2026-11-01; NOT rerun",
+  "fresh_local_contract_test_result": "PASS 10/10",
+  "fresh_native_teen_jobs": 0,
+  "fresh_phone_tests": 0,
+  "official_cartridges_added": 0,
+  "protected_files_modified": 0,
+  "test_files_sha256": {
+    "teen_vending_contract_probe.py": "959798f11121665ee5b797dacc9d035a744d7e5a1ba9767512ff5494c42f1dff",
+    "test_teen_vending_contract_probe.py": "ae2a3b854f14b3f69464ed14899685b9d838e07c13f8770db6ba071326cabbea",
+    "connection_route.json": "47fa28880ce58d60a307335dcfc66111816119ac258ff36b5e862a4d1a435307",
+    "shark3_route.json": "36e8531bd8f7b30e4c629ed373d1007c8a308642487af5c1a2fab0ba944c3a03",
+    "iphone14_route.json": "0dcbe5ad9af102f71e756b99274d2277d4f318c341ef6035df872a72d2670d89",
+    "tests_stdout.txt": "741c8c621dbc34a76022955a2e3cbf82781c39c24d04198637ef9a4ff2b98eb1"
+  },
+  "blocker": "Missing qualified reachable native host and authenticated allowlisted run_test admission; profile promotion subject to source/fixture regression",
+  "classification": "LOCAL_SELECTION_LOGIC_PROVEN; LIVE_DISPENSING_HOLD"
+}

@@ -1,0 +1,20 @@
+{
+  "schema": "gpos/tool006-v4-same-desk-fieldkit/1",
+  "date": "2026-11-13",
+  "status": "LAB_QUALIFIED_FIELD_INSTALL_NOT_YET_PROVEN",
+  "target": "D:\\GPOS\\Temp\\AI_Core_Lab01",
+  "effective_owner_desk_launcher": "GPOS_TOOL006_LOCAL_OWNER_DESK_V2/OPEN_GPOS_LOCAL_COMMAND_DESK_V2_ANTFARM.cmd",
+  "protected_originals_replaced": 0,
+  "new_owner_desks": 0,
+  "replace_only_additive_source": "GPOS_TOOL006_LOCAL_OWNER_DESK_V2/gpos_tool006_local_owner_desk_v2_comm.py",
+  "add_only_method": "GPOS_TOOL006_SHARED_DISPATCH_BRIDGE01/TOOL006_LOCAL_DISPOSABLE/gpos_tool006_ndt_evidence_review_v4.py",
+  "source_v3_sha256": "2a79de5e68c1ed97ab2c329ece406bd50fc64aa97d830ad66c179d52a50f977a",
+  "source_v4_sha256": "bf6fa02439702d24256af984a4c4431a47503417167ea4e780b83b14dc97177f",
+  "method_v4_sha256": "2a313c8bd6f119018a0b26d65537ca9cbd909e375863df13a9fab4e1ced44302",
+  "bench_source_review_qa": "28/28 pass + checker mutation passed",
+  "bench_guarded_integration_qa": "29/29 pass",
+  "bench_end_to_end_qa": "13/13 pass",
+  "rollback_required": true,
+  "installation_requires_explicit_local_go": true,
+  "qualification_boundary": "No Windows 10/Grandpa V4 field acceptance yet; source roadmap not actual NDT lesson PDF or official rules"
+}

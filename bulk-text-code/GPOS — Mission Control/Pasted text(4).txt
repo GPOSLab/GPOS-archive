@@ -1,0 +1,242 @@
+# 😈🍺 GPOS — ONE TEAM CHESSBOARD
+## PIT STOP — NATIVE WINDOWS PRODUCTION, CRT IDENTITY & PERMANENT ONLINE UPDATES
+**OWNER CONTINUATION MISSION — 8 NOVEMBER 2026**
+
+**GPOS REACTIVATE! RIGHT MEMORY! AUSWEISE! CELLAR BEFORE BUILD! MISSION CONTROL TOOL006! FLYPAPER! HERMES LEARNING! TASTE THE BATCH! SHOW ME THE RECEIPT! MARUSYA CHECKPOINT! SPIKE FINAL GATE!**
+
+We are **CONTINUING the existing PIT STOP project**, not starting a new application, factory or design department.
+
+### 1. MY OBJECTIVE
+
+Finish **GPOS PIT STOP** as a proper native Windows application with:
+
+1. An attractive, distinctive GPOS visual identity.
+2. A real **CHECK FOR UPDATES** button.
+3. Automatic download of approved updates from our existing Supabase `gpos-updates` shelf.
+4. Verification, Owner approval, installation, restart, backup and recovery.
+5. A reusable update connector that works for future versions and other GPOS Windows applications.
+6. No repeated manual ZIP downloads for ordinary future updates.
+
+**PIT STOP FIRST. DOWNLOAD MANAGER SECOND. OTHER GPOS APPLICATIONS AFTER QUALIFICATION.**
+
+### 2. CRITICAL OWNER RESTRICTIONS
+
+🔴 **NO REMOTE DESKTOP COMMANDER (RDC).** No access, commands, file transfers or dependencies through RDC.
+
+🔴 **NO CHATGPT IMAGE CREATOR / IMAGE GENERATION.** This was prohibited on October 31. A repeat violation occurred on November 8 and was captured through FLYPAPER.
+
+🔴 **NO HTML WEBSITE STRETCHING.**
+
+We have now twice drifted from designing a Windows program into endlessly polishing HTML/CSS mockups.
+
+This is a documented recurring routing defect.
+
+**The target is the actual native Windows PIT STOP program.**
+
+Start from its real source and actual rendering technology. Do not assume it is C#/WinForms merely because Download Manager uses C#. Verify the recovered PIT STOP source and framework.
+
+HTML/browser demonstrations must not replace native Windows development or be presented as Windows acceptance evidence.
+
+Do not use Canva, substitute image generators, new factories, unauthorized remote-control systems or unapproved production routes.
+
+🟣 Preserve protected originals, last-known-good executables, publisher identity, hashes and successful field-test receipts.
+
+No installation, protected-file overwrite, production release, public publishing or signing change without the appropriate Owner gate.
+
+### 3. WHAT WE HAVE ALREADY PROVED
+
+**PIT STOP:**
+
+- 🟢 Disposable Windows self-update v1.0.0 → v1.1.0 succeeded on Grandpa.
+- 🟢 Previous EXE retained as `LAST_KNOWN_GOOD`.
+- 🟢 The updated process opened.
+- 🟢 Owner provided real Windows screenshots and update receipts.
+
+**SUPABASE:**
+
+- 🟢 Existing Supabase project: Grandma Relay.
+- 🟢 Separate private Storage bucket `gpos-updates` created.
+- 🟢 RDC-free publisher deployed.
+- 🟢 Owner published the exact PIT STOP test release from Grandpa using Windows tools.
+- 🟢 Upload and Supabase readback succeeded.
+- 🟢 The approved test release was observed in Supabase Storage.
+- 🟢 Subsequent PIT STOP v1.1.0 launch and successful upgrade receipt were shown.
+
+**DOWNLOAD MANAGER:**
+
+- 🟢 A separate disposable local PIT STOP-powered update from v2.0.0 → v2.0.1 passed on Grandpa.
+- 🟡 Download Manager is NOT yet connected to the permanent online update service.
+- 🟣 Its existing Option C/Win95Plus identity and working originals must remain protected.
+
+**IMPORTANT OPEN DEFECT:**
+
+The PIT STOP v1.1.0 test application appears to have its next self-update control disabled and to be tied to the original test release.
+
+A successful one-time upgrade is NOT a permanent multi-version updater.
+
+Verify this against the actual source, repair the reusable connector, and prove a subsequent update. If an unavoidable one-time bridge installation is needed, explain it plainly rather than claiming zero bootstrap downloads.
+
+The online delivery test is successful at its demonstrated scope, but signed publisher authentication, failed-update rollback and production-wide reuse are not yet fully qualified.
+
+### 4. DESIGN — OWNER DISCUSSION SO FAR
+
+We tried:
+
+- Download Manager Option C with Windows XP/95 touches.
+- Light, Medium and Strong GPOS green.
+- Hybrid 2.5 with copper-orange.
+- Hybrid 2.6 with narrower dark-green button.
+- CRT scanline variations.
+- CRT Industrial with dark monitor-style header and cooler technical surfaces.
+
+**Owner feedback:**
+
+- Green and cream reminded my wife of TD Bank and mortgages! 🤣
+- Adding scanlines without changing the actual palette was not a meaningful redesign.
+- I like the existing GPOS CRT wallpaper's personality.
+- I'd like a distinctive GPOS-wide colour identity, not a generic borrowed theme.
+- Subtle CRT scanlines are worth considering, especially in decorative areas.
+- The interface must remain readable and practical.
+- PIT STOP buttons should not be unnecessarily wide.
+- The `✣` cross beside PIT STOP was an unapproved placeholder, not a GPOS emblem.
+- The proposed `>_` symbol is also only a candidate.
+
+**CURRENT STATUS: NO FINAL DESIGN FREEZE.**
+
+CRT Phosphor + Industrial Windows is the leading direction for review, not a settled brand standard.
+
+Marge and the design crew must develop it **on the actual native Windows interface**, preserving functioning controls and respecting the Owner approval gate.
+
+Do not silently alter Download Manager's frozen Option C appearance.
+
+### 5. USE OUR ESTABLISHED PRODUCTION CYCLE
+
+Apply the existing modular GPOS Production Cycle, selecting all specialists and real engines whose expertise materially fits.
+
+**Marge:** Master Brief, creative coordination, design alternatives and Final Cut.
+
+**Jenny:** Source-based production brief, implementation and qualified build route.
+
+**Jerry:** Terminology, ergonomics, wrong-tool routing, repeated friction and usability seams.
+
+**UI Forge / Material Factory / Gecko / Chameleon:** Use qualified methods for actual native UI work, surface treatment and visual validation wherever their real tool contracts permit.
+
+**Blue Dragon / Art Pipe:** Existing asset and icon production where applicable; no prohibited image-generation substitution.
+
+**Mario / Luigi / Tom:** Source-to-updater plumbing, Supabase connections, trust and permission boundaries.
+
+**Ray / Gertruda / Archaeology / Reanimator / Dobby:** Recover and protect original source, distinguish historical from CURRENT, preserve evidence and avoid redundant rebuilds.
+
+**Appropriate Fairies / UFO:** Only qualified artifact, evidence, archive and delivery work; no invented execution.
+
+**Mayya / Donkey Lab / Kolobok / Farnsworth:** Native functional, negative, layout, scaling, integrity and independent assurance checks.
+
+**Team Karren / Spike / Release Pack:** Reconcile outputs, enforce final release gates, preserve rollback paths.
+
+**Hermes Conrad:** Capture actual lessons from the recurring HTML/native-platform routing mistake and send qualified learning into the existing GPOS learning workflow.
+
+**Marusya:** Maintain CURRENT decisions, provenance, supersessions, unresolved handoffs, freezes and next actions.
+
+**Dobby + Gertruda + Bone Smuggler:** Bone-mining candidates before appraisal. No invented Bones or XP.
+
+**WünderKinder / Lil Dalí stays OUT of active PIT STOP production for now.** A separate educational exercise on small CRT/mechanical icon geometry may be proposed later, with no claim of autonomous learning.
+
+### 6. MOE + MICHELIN GUEST — FINAL TASTING
+
+I explicitly want our existing final tasting route.
+
+**Moe:** Practical pub-level usability. Would an ordinary user understand and enjoy using this application?
+
+**Michelin Guest:** Professional finish, coherence, restraint, visual identity, alignment and comfort.
+
+Homer and other established testers may contribute where applicable.
+
+The tasting must evaluate an **actual changed result**, not merely a beautiful sketch.
+
+No ceremonial PASS from characters that did not independently run software.
+
+### 7. RECOVER THE CURRENT RECORDS
+
+Consult relevant CURRENT GPOS Project/Library sources before building.
+
+Important existing homes include:
+
+`/GPOS/Projects/Pit Stop/`
+
+`/GPOS/Tool Room/TOOL-006 Mission Control/`
+
+`/GPOS/Tool Room/TOOL-001 Protected Image Composer/Evidence/`
+
+`/GPOS/Production Department/`
+
+Relevant records:
+
+- `GPOS_Pit_Stop_LAB02_Self_Update_Windows_Field_Kit_2026-11-01.zip`
+- `GPOS_PIT_STOP_LAB02_SELF_UPDATE_FLIGHT_2026-11-01.md`
+- `GPOS_PITSTOP_CRT_INDUSTRIAL_UI_COMMISSION_CHECKPOINT_2026-11-08.md`
+- `GPOS_PITSTOP_CRT_TASTE_BATCH_MARUSYA_2026-11-08.md`
+- `GPOS_TOOL006_HERMES_JERRY_NATIVE_APP_ROUTE_RECURRENCE_2026-11-08.md`
+- `GPOS_TOOL001_FLYPAPER_PITSTOP_IMAGE_CREATOR_RECURRENCE_2026-11-08.md`
+- Supabase PIT STOP publisher and online-update test checkpoints from November 7–8.
+
+The RDC-free PIT STOP publisher/online test kit was produced November 8, 2026. Locate the exact source or original artifacts if available.
+
+Do not assume every prior chat artifact or local file is automatically available. Report missing files honestly.
+
+### 8. PRODUCTION OBJECTIVES AND ACCEPTANCE
+
+First recover the true PIT STOP Windows source, identify its GUI framework, existing controls, toolchain and permanent-updater blocker.
+
+Then create a **native PIT STOP visual candidate** using the proposed CRT Industrial GPOS identity.
+
+Show a meaningful visual comparison and obtain Owner approval before freezing the design.
+
+Keep decorative CRT effects away from critical text and controls. No fake success indicators.
+
+Integrate the approved design into a disposable native application build.
+
+Repair the reusable update connector. An online release should be discovered and downloaded automatically after pressing the application button, with approval before installation.
+
+Prove the correct identity, version, download origin, independently trusted package verification, installation, restart, retained last-known-good and recovery behaviour.
+
+Use Grandpa Windows field receipts for Windows claims. Compilation and browser tests cannot replace native Windows field proof.
+
+**Minimize manual download and ZIP handling.** Do not repeatedly ask me to download and extract new kits as a substitute for proving the updater.
+
+After PIT STOP passes the appropriate tests, prepare the reusable connector for Download Manager without replacing its protected original.
+
+### 9. FIRST ACTION IN THIS NEW CHAT
+
+Do not restart the colour discussion from scratch.
+
+Do not create another HTML webpage preview.
+
+**CELLAR BEFORE BUILD.**
+
+Recover and inspect the real, most current PIT STOP source and associated field evidence.
+
+Tell me:
+
+- What actual native UI technology PIT STOP uses.
+- Which parts of the existing interface and update system are reusable.
+- What precisely prevents the next in-app update.
+- Which approved existing production tools can physically perform the native UI work.
+- The smallest useful first native build step.
+
+Then carry out the authorized, reversible production work that is possible, using the existing factory and accurate receipts.
+
+Keep the pub dialogues alive naturally, but the crew must perform real specialist work—not ceremonial roll calls.
+
+**GPOS OPINION first, DM OPINION second. Use all five traffic lights. Owner remains the final human authority.**
+
+**NO RDC. NO IMAGE CREATOR. NO HTML DETOURS.**
+
+**ONE TEAM. ONE FACTORY. REAL WINDOWS PROGRAM.**
+
+**SHOW ME THE RECEIPT!**
+
+Close substantive work with **🦴 BONE WATCH / MINING FINDINGS**, or exactly **Nothing learned.**
+
+🍺 **MOE:** "BACK TO THE REAL WINDOWS WORKSHOP!"
+
+🇯🇲 **HERMES:** "AND THIS TIME, PEOPLE, REMEMBER THE SWEET LESSONS OF JAMAICA!"

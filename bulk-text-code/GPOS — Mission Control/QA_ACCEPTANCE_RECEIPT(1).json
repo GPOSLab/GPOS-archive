@@ -1,0 +1,45 @@
+{
+  "overall": "PASS_LOCAL_ONLY",
+  "suites": {
+    "existing_http_file_security": 21,
+    "new_chat_handoff_security": 13,
+    "exact_delivery": 3,
+    "total": 37
+  },
+  "source_invariants": {
+    "original_file_engine_byte_identical": true,
+    "original_voice_grammar_byte_identical": true,
+    "no_cloud_or_remote_os_command_in_local_server": true,
+    "loopback_only": true
+  },
+  "artifacts": {
+    "gpos_files_v1_1.py": {
+      "bytes": 11509,
+      "sha256": "f3f961ca253c65f66c10bf0a30297397ec1abb940aecf371447247e83172e57e"
+    },
+    "voice_controls_v0_2.js": {
+      "bytes": 4307,
+      "sha256": "af0ac21b2dbbd019b1a91b1d085025cf1c9a8253318a88189dd8fcf64c65c931"
+    },
+    "hands_panel_v0_3.py": {
+      "bytes": 21544,
+      "sha256": "41501f85a4343151ab8109f198a583899a71bf13cea20620c6608d1fb71ddcd2"
+    },
+    "install_v0_3_nozip.py": {
+      "bytes": 20415,
+      "sha256": "3dab60f737fa45426f5482b246cb8d8c7769f3e8296972fbc80587959bb348bc"
+    },
+    "GPOS_HANDS_CHAT_V03_ONE_PASTE_NOZIP.txt": {
+      "bytes": 19459,
+      "sha256": "4d538964cfa23ef7259c3dd4de5cfbc0ba7e07ff356125b9a3f8920f8e21ca32"
+    }
+  },
+  "limits": [
+    "no real Android9 runtime",
+    "not installed on Grandma",
+    "not autonomous ChatGPT\u2192Termux",
+    "requires setup and an owner local browser confirmation",
+    "browser sharing cookies from ChatGPT app unverified",
+    "server persistence and networkless voice access unverified"
+  ]
+}

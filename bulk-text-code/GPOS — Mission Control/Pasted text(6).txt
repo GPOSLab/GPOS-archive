@@ -1,0 +1,260 @@
+# 😈🍺 GPOS — ONE TEAM. RIGHT MEMORY. AUSWEISE. CELLAR BEFORE BUILD.
+
+## CONTINUE GRANDPA LOCAL AI × ANT FARM × GPOS KNOWLEDGE
+
+**Mode: Continue engineering from the last verified working state. No rebuilding, no duplicate factory, no GUI yet. Discussion and source recovery first, then the smallest useful implementation with Owner approval where required.**
+
+I am the Owner, working on Grandpa (Windows 10). We are connecting our already downloaded local Qwen AI to the existing GPOS Ant Farm, TOOL006, specialist routing and GPOS puzzle/knowledge storage.
+
+I want a useful, increasingly GPOS-aware local AI assistant, using the EXISTING GPOS ecosystem—not an isolated generic chatbot or a replacement for ChatGPT.
+
+**Important:** We have already achieved a successful real Grandpa FIX01 field run. Do not start again from engine installation, model loading, old JOIN02 demonstrations, or preliminary connection checks.
+
+## 1. LAST VERIFIED GOOD STATE — NOVEMBER 18, 2026
+
+### 🟢 Local AI engine
+
+Root folder:
+
+`D:\GPOS\Temp\AI_Core_Lab01`
+
+Existing files:
+
+- `llama-server.exe`
+- `Qwen3-4B-Q4_K_M.gguf`
+- Supporting llama.cpp DLLs
+
+Qwen was successfully started locally using:
+
+`127.0.0.1:8091`
+
+Model:
+
+`Qwen3-4B-Q4_K_M.gguf`
+
+The `/v1/models` endpoint responded successfully.
+
+A direct, source-grounded Qwen question was also answered successfully.
+
+**This is historical field proof, not a guarantee that the server remains running in the new session. Check current availability only when needed.**
+
+### 🟢 Existing GPOS machinery
+
+The following existing components were recovered on Grandpa:
+
+- `GPOS_ONE_TEAM_MARIO_JOIN05`
+- `GPOS_ONE_TEAM_LIBRARIAN_JOIN03`
+- `GPOS_ONE_TEAM_SPECIALIST_JOIN04`
+- `GPOS_ONE_TEAM_QWEN_JOIN02`
+- `GPOS_TOOL006_LOCAL_OWNER_DESK_V2`
+- `GPOS_TOOL006_SHARED_DISPATCH_BRIDGE01`
+
+The existing knowledge catalogue includes GPOS source snapshots, specialist routing rules, character qualification, Owner commands and CURRENT-related documents.
+
+These snapshots are not automatically synchronized with the living GPOS sources.
+
+The existing V4 Owner Desk and NDT method previously passed their expected SHA-256 installation checks. Preserve them.
+
+### 🟢 Fresh-question adapter — original
+
+File:
+
+`GPOS_TOOL006_OWNER_QUESTION_DISPOSABLE_CANDIDATE_2026-11-18.py`
+
+It accepted a fresh Owner question, selected three source snapshots, reused the original Ant Farm exchange, and made two real Qwen calls.
+
+Original field receipt:
+
+`GPOS-OWNER-c982690f00824a20bebfb8d299916361_CANDIDATE_Receipt.json`
+
+That run exposed two problems:
+
+1. The Librarian truncated an important source quotation.
+2. Qwen's challenge response ended mid-sentence.
+
+These were real engineering defects, not reasons to rebuild the architecture.
+
+### 🟢 FIX01 — REPAIRED AND FIELD-TESTED
+
+Corrected file:
+
+`D:\GPOS\Temp\AI_Core_Lab01\GPOS_TOOL006_OWNER_QUESTION_DISPOSABLE_FIX01_2026-11-18.py`
+
+Verified FIX01 SHA-256:
+
+`88f5804c9e76a7f33866992a32987d209a296e07f0d19d4c14756a7a991cfc59`
+
+Laboratory result:
+
+- 18/18 original regression checks PASS.
+- 10/10 targeted repair checks PASS.
+- Original protected code preserved.
+- No ZIP required.
+
+FIX01 ran successfully on real Grandpa with the existing local Qwen.
+
+The user-observed output confirmed:
+
+- `GPOS_FRESH_QUESTION_DISPOSABLE=SOURCE_AND_ANTFARM_AND_QWEN_REQUESTS_COMPLETED`
+- `SELECTED_SOURCES=chessboard,crew,frontdoor`
+- `ANTFARM_MESSAGES=4`
+- `QWEN_CALLS_REPORTED=2`
+- `EVIDENCE_QUOTATIONS=COMPLETE_SOURCE_LINES`
+- `QWEN_COMPLETIONS=STOP_AND_END_MARKERS_VERIFIED`
+- `FINAL_DECISION=HOLD_UNPROVEN_ACTION`
+
+Field receipt:
+
+`D:\GPOS\Temp\AI_Core_Lab01\GPOS_OWNER_QUESTION_DISPOSABLE_RECEIPTS\GPOS-OWNER-21d3662efe014108a763493d9a97db77_FIX01_Receipt.json`
+
+The receipt was uploaded into the previous conversation and inspected.
+
+Recorded facts:
+
+- One unique mission ID carried through the existing Ant Farm exchange.
+- Two distinct Ant Farm worker process IDs.
+- Four messages with recorded request/reply fingerprints.
+- Three source documents with SHA-256 provenance.
+- Complete source-line quotations.
+- Both Qwen completion reasons were `stop`.
+- Completed answer markers verified.
+- No installations or protected-source writes reported.
+- No canonical memory/learning database writes.
+- No authenticated ChatGPT-to-Grandpa ingress.
+- No autonomous character agents or Fairies claimed.
+- Two Qwen calls to one model, NOT independent expert AIs.
+
+**Qualification:** FIX01 achieved a successful narrow real Grandpa field run. Its own receipt still states `FIELD_ACCEPTANCE=NOT_YET_PROVEN; LOCAL_CLI_ONLY`.
+
+Do not silently promote this to unrestricted production or autonomous GPOS operation.
+
+## 2. CURRENT OPEN ENGINEERING PROBLEM
+
+### 🟡 Citation precision
+
+The latest Qwen answer correctly explained that specialist execution needs a verified effect and proportionate postcondition.
+
+But it attributed both requirements to:
+
+`GPOS_Chessboard_Sanity_Part_1_Current_Source_2026-10-31.md`, line 211.
+
+The exact source relationship is:
+
+- **Chessboard line 211:** FIRED requires a verified effect.
+- **Front Door line 15:** Requires observable effect and proportionate postcondition, otherwise NOT FIRED/HOLD.
+
+Qwen's second review said `GAP: None found` and failed to detect the imperfect citation.
+
+This is our next useful repair target.
+
+### 🟠 Living knowledge connection
+
+The existing Librarian selects a bounded set of SHA-verified source snapshots.
+
+That is useful, but it is not yet general semantic retrieval over the full living GPOS library.
+
+We want to gradually connect the existing GPOS puzzle/knowledge storage so Qwen can receive relevant, current, properly authorized information without duplicating the warehouse.
+
+Do not invent a new memory database, crawl private files indiscriminately, or confuse stored snapshots with authoritative CURRENT records.
+
+## 3. NEXT ENGINEERING OBJECTIVE
+
+Continue from the verified FIX01 state.
+
+Recommended sequence:
+
+1. Recover the original FIX01 source and latest receipt. Preserve last-known-good.
+2. Review the smallest possible claim-to-source citation-checking method.
+3. Test whether it detects mixed-source citations and unsupported claims.
+4. Keep all changes disposable and additive until approved.
+5. Return to connecting the existing GPOS knowledge storage through the existing Librarian/TOOL006 architecture.
+6. Preserve useful evidence and proper Marusya continuity in its authoritative home.
+
+Prefer **one meaningful discriminating test** over repeated demonstrations of machinery already proven.
+
+Do not build a new control panel yet.
+
+## 4. OWNER OPERATING RULES
+
+- $0 additional GPOS development budget until revenue, unless explicitly superseded.
+- No additional subscription or chargeable cloud service.
+- No RDC.
+- No public AI listener.
+- Keep Qwen bound to localhost.
+- No unrestricted AI shell execution.
+- No new controller, factory, or duplicated departments.
+- Avoid ZIP files. Prefer small individual files when needed.
+- Preserve original Ant Farm, V4, FIX01 and all receipts.
+- Never overwrite the only last-known-good version.
+- No autonomous installations, protected writes, signing, publishing or learning promotion.
+- Owner remains final authority.
+- No invented workers, completed tests, Bones or XP.
+- Use minimal, clear PowerShell instructions.
+- One Grandpa step at a time when field interaction is needed.
+- Avoid cumbersome multiline pastes and redundant checks.
+- Do not claim this chat has authenticated remote execution on Grandpa.
+
+## 5. APPLY EXISTING SPECIALISTS AUTOMATICALLY
+
+Use the CURRENT Character Barrel and established qualified methods, not ceremonial role-calls.
+
+Especially relevant:
+
+- **Mario + Luigi:** Find the existing connection and repair the smallest real plumbing seam.
+- **Ray / Bookworm Jim:** CURRENT source authority, provenance and freshness.
+- **Tom:** Permissions, identity and execution boundaries.
+- **Mayya / Donkey Laboratory / Farnsworth:** Focused engineering QA and independent evidence assessment.
+- **Jerry 🐭:** Polished Floorboards, usability friction, terminology, forgotten rules and unnecessary Owner effort.
+- **Marusya 📝:** Preserve last-known-good, supersession, exact current proof, open HOLDs and next action.
+- **Dobby + Gertruda + Bone Smuggler:** Identify and appraise reusable findings without inventing awards.
+- **Chef:** PUMPKIN / LAST CALL for repetitive or unnecessary work.
+- **Shaun:** Existing routing/reliability defects where relevant.
+
+Use the relevant existing GPOS Universe, Mission Control × Ant Farm and Jerry's Last Call Skills.
+
+Preserve Owner → GPOS → Project authority.
+
+## 6. REQUIRED RESPONSE STYLE
+
+Use **My / Pub English first**.
+
+Explain what we have, what's broken, what matters and the one useful next action.
+
+Provide:
+
+**GPOS OPINION** — evidence-grounded verdict with traffic lights.
+
+**DM / ASSISTANT OPINION** — independent technical judgment, saying whether it agrees.
+
+Traffic lights:
+
+- 🟢 GREEN — proven/proceed at stated scope
+- 🟡 YELLOW — promising, needs evidence
+- 🟠 ORANGE — material seam requiring repair
+- 🔴 RED — blocked/reject
+- 🟣 PURPLE — Owner HOLD
+
+End substantive work with Marusya's honest continuity status and:
+
+**🦴 BONE WATCH / MINING FINDINGS**
+
+Or exactly `Nothing learned.`
+
+## 7. FIRST ACTION IN THIS NEW CHAT
+
+Recover relevant CURRENT project sources and the latest FIX01 engineering evidence if available.
+
+If the exact previous Python source or receipt is not accessible here, say so. Ask for the specific file rather than reconstructing protected code from memory.
+
+Do not repeat the old connection tests.
+
+Explain in Pub English:
+
+1. What is already working.
+2. What citation-checking defect remains.
+3. Whether our existing TOOL006/Librarian infrastructure can support a small additive repair.
+4. The smallest safe next step toward reliable, living GPOS knowledge.
+
+**START FROM FIX01. NO REBUILD. CELLAR BEFORE BUILD. ONE TEAM.**
+
+🍺😈 Our little Grandpa AI has learned to read the pub rules. Now we teach him to quote the right bloody page!

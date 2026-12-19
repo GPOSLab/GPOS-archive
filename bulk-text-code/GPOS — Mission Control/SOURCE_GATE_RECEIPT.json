@@ -1,0 +1,75 @@
+{
+  "schema": "gpos.keygen.lab06.production-source-gate/1",
+  "date": "2026-10-29",
+  "stage": "ISOLATED SOURCE-ONLY CANDIDATE",
+  "original_lab05_hash_restored": true,
+  "candidate_lab06_builder_sha256": "1b4fa5fb2020941b536ac1ced9397f396d9521f4d27c2c831222192091dbcec5",
+  "validation": {
+    "lab06_source_contract": "18/18 PASS",
+    "lab06_java_stub": "16/16 PASS",
+    "source_integrator_negative_and_integrity": "15/15 PASS",
+    "corrected_keycreator_jvm_disk": "17/17 PASS"
+  },
+  "qualifications": {
+    "original_remote_source_22_files": "SOURCE PROVIDER PREVIOUSLY INSPECTED, NOT FULLY MATERIALIZED LOCALLY",
+    "app_main_native_merged": "NOT YET EXECUTED AGAINST ORIGINAL SOURCE",
+    "native_android_compile": "NOT RUN (Android SDK/build tools unavailable here)",
+    "android9_install_or_update": "NOT RUN",
+    "permanent_signer_custody": "OWNER HOLD",
+    "two_independent_off_phone_restores": "NOT DONE",
+    "go_on_grandma": "PREVIOUS FIELD PASS, DELIVERY VERIFICATION ONLY",
+    "v13_remote_receipts": "NOT DEPLOYED"
+  },
+  "artifacts": [
+    {
+      "file": "build_keygen_lab06_pinned_SOURCE_ONLY.py",
+      "bytes": 24782,
+      "sha256": "1b4fa5fb2020941b536ac1ced9397f396d9521f4d27c2c831222192091dbcec5"
+    },
+    {
+      "file": "GPOS_KeyMaker_LAB05_Compact_Temp_S8_Baker_2026-10-26.py",
+      "bytes": 23416,
+      "sha256": "558ec2fe6510d7686e02192ecece74ac48dacabc0db66221a307fa00d32876b6"
+    },
+    {
+      "file": "premium_felt_theme_patch.py",
+      "bytes": 5148,
+      "sha256": "0bfb27b66551a25a673207be63bb3d61247b0eecab354f2f7815902c5fe1ef42"
+    },
+    {
+      "file": "assemble_keygen_source_ONLY.py",
+      "bytes": 6163,
+      "sha256": "d081d9aa79ada242593defea54b19c336ffc0448eac98c05fc351e4c32ba9aff"
+    },
+    {
+      "file": "test_assembly_source_ONLY.py",
+      "bytes": 5561,
+      "sha256": "a7c4844e6f72c20ef411949900ffe4b807fbb6810b6738310141a31a7cfd2c2f"
+    },
+    {
+      "file": "SOURCE_TEST.log",
+      "bytes": 2701,
+      "sha256": "9070d9ed56d19ba2cc6d5a1bd04abd030aeb1f2fa5f17258f9b75d21759d6792"
+    },
+    {
+      "file": "JAVA_TEST.log",
+      "bytes": 633,
+      "sha256": "35d5c5c53e2049ba3fd480b7021e0fc5a05571502d19699213423a99460ccc96"
+    },
+    {
+      "file": "KEYGEN_FIX02_JVM_SMOKE.log",
+      "bytes": 1099,
+      "sha256": "fd9f64d93d1558c4ba48347b50c74062b5b545832d8c7477573f69c019972e68"
+    },
+    {
+      "file": "protected_original/gpos_gold_key_icon.xml",
+      "bytes": 2201,
+      "sha256": "ba5561c4983430c27323d9f5d7a242631943fb9eee10eac6f9a70e1fe5aa806a"
+    }
+  ],
+  "owner_holds_preserved": true,
+  "no_real_keys_created": true,
+  "no_live_deployment": true,
+  "no_phone_command_sent": true,
+  "no_release": true
+}
