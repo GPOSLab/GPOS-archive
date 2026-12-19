@@ -1,0 +1,30 @@
+PASS 4767 assertions (calendar sweep + local policies; JVM only)
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+PASS parsed 8 Java source files; Android symbol resolution not performed
+UI_FORGE_M7.1_RESULT=GREEN
+REGIONS=62
+ENABLED_ACTIONS=47
+ROUTES=47 DAY=35 NON_DAY=12
+PROFILE=REFERENCE_941x1672 STATUS=GREEN PROBLEMS=0
+PROFILE=S20FE_LOGICAL_360x800 STATUS=GREEN PROBLEMS=0
+PROFILE=COMPACT_390x844 STATUS=GREEN PROBLEMS=0
+PROFILE=LARGE_412x915 STATUS=GREEN PROBLEMS=0
+REPORT=/tmp/tmp.H7dvoKam79/report.json
+AndroidManifest.xml: OK
+res/drawable-nodpi/basket.png: OK
+res/drawable-nodpi/jerry.png: OK
+res/drawable-nodpi/paper.png: OK
+res/drawable-nodpi/slogan.png: OK
+res/drawable-nodpi/spiral.png: OK
+res/values/styles.xml: OK
+src/com/gpos/reminder/AlarmReceiver.java: OK
+src/com/gpos/reminder/Alarms.java: OK
+src/com/gpos/reminder/MainActivity.java: OK
+src/com/gpos/reminder/OfflineUpdate.java: OK
+src/com/gpos/reminder/PlannerRules.java: OK
+src/com/gpos/reminder/RestoreReceiver.java: OK
+src/com/gpos/reminder/Store.java: OK
+src/com/gpos/reminder/UpdateResult.java: OK
+tools/S9_permanent_bake_CANDIDATE.sh: OK

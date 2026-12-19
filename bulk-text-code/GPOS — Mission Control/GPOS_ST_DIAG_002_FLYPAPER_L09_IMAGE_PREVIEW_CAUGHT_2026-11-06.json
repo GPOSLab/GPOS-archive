@@ -1,0 +1,25 @@
+{
+  "title": "GPOS WünderKinder Lesson 09 — FLYPAPER / WHEEEEE image-preview delivery incident",
+  "date_local": "2026-11-06",
+  "status": "FLYPAPER_CAUGHT_DELIVERY_MISMATCH_WHEEEEE_UI_CAUSE_UNKNOWN",
+  "owner_signal": [
+    "Don't see it",
+    "Flypaper"
+  ],
+  "work_order": "Show original Lil Dali/WünderKinder Lesson 09 visual artwork reliably in normal chat; no image creation by assistant.",
+  "authorized": "Show unchanged original-engine image via chat preview, with fallback file link.",
+  "observed": "Original PNG existed and was displayed in previous tool output. The previous assistant also supplied a sandbox Markdown image/link; Owner reported unable to see artwork. UI pixel evidence not available to assistant.",
+  "not_observed": "No evidence of ChatGPT image_gen activation, unexpected image creation, or user screen screenshot.",
+  "file": "/mnt/data/wk_lesson09_2026-11-06/ENGINE_OUTPUT_LESSON09/WK_ArtSchool_09_Review_Grid.png",
+  "file_exists": true,
+  "size_bytes": 61464,
+  "sha256": "13f3d8768ed9e52025bd2ef9f387be36ea4610dd0c4afe93c3ea9f0a7324f6c2",
+  "png_dimensions": [
+    1032,
+    1032
+  ],
+  "fault_layer": "Assistant presentation/delivery route issue evidenced; native Android UI rendering cause UNKNOWN",
+  "scope": "ST-DIAG-002 FLYPAPER / ST-DIAG-001 WHEEEEE / TOOL006 Mission Control; Jerry custodian, Hermes downstream learning, Marusya continuity",
+  "action": "Do not regenerate. Preserve image, reattempt supported native chat visual presentation where possible; avoid claiming visible success until Owner confirms. Route preview/delivery issue to existing responsible presentation workflow; no new tool or universal promise.",
+  "next_owner_gate": "Owner confirms whether picture visibly appears; no additional download or app operation required to diagnose."
+}

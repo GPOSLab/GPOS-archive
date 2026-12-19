@@ -1,0 +1,43 @@
+{
+  "schema": "gpos-tool006/learning-feedback-candidate-proof-01",
+  "date_owner_timezone": "2026-11-03 America/Toronto",
+  "test_environment": "isolated Linux copy of original Slice03; original source archives preserved unchanged",
+  "patch_name": "GPOS_TOOL006_Learning_Feedback_Gate_CANDIDATE_2026-11-03.py",
+  "patch_sha256": "5b211eca6fe0bbacbccf984dd5b11c5ff78c7659f1622113b2443acc8ab527bf",
+  "original_2026_10_25_zip_sha256": "611bc27d8f816dee24fa185f51fd2dd4a4f91e05822f1c5df8f21a83ff96b769",
+  "original_ChatCatcher_v02_sha256": "b403aebe8006b07b7334dc74bd85316c0ed79dcd9c5438d7c83dc2818ad43aee",
+  "original_LearningRuntime_v05_sha256": "edaf72c3f47351bb388763d7e5e60fe79e0c1be1ba313f7ff1a0a13249e53adc",
+  "original_Fairy_binary_sha256": "06b663b039f77e685f56eae2e8a97253f6ca03e3a07b122c28e4638d0a11ec84",
+  "verified_lab_negative_missions": [
+    [
+      "SLICE03_QA_LAB:PUMPKIN_LIVE_001:ee3f3cabf75909924e7879f74873e6f3b814afb668d8ba280fae94b2fc862e38",
+      -1,
+      "VERIFICATION_INPUT_HASH_MISMATCH"
+    ],
+    [
+      "SLICE03_QA_LAB:PUMPKIN_LIVE_002:f3a8851f57842a62d759ec5ff0c075ed9f870634f19c84cc94a230554f587364",
+      -1,
+      "VERIFICATION_INPUT_HASH_MISMATCH"
+    ]
+  ],
+  "run_1": "Synthetic QA mismatch: original LAB06 worker 5 successful scoped calls, 1 deliberate QA refusal, incident unresolved, experience added",
+  "run_2": "Second distinct mission same synthetic mismatch: 5 successful scoped calls, 1 deliberate QA refusal, experience added",
+  "run_3": "Third same deliberate QA mismatch rejected before invoking worker with PUMPKIN_HOLD_TWO_SAME_QA_FAILURES_CHANGE_HYPOTHESIS, shell exit 2",
+  "worker_receipt_sha256_before_and_after_third": "f3a8851f57842a62d759ec5ff0c075ed9f870634f19c84cc94a230554f587364",
+  "run_4": "Normal scope job still accepted; 4 scoped worker calls, 0 expected refusals",
+  "normal_worker_receipt_sha256": "2344fdaf804f1e138b2b890e29fb4945f950821c205a471c8259793df508907a",
+  "scope": "LOCAL_REPRODUCIBLE_CANDIDATE_ONLY",
+  "live_gpos_promoted": false,
+  "chat_hook_installed": false,
+  "native_field_proven": false,
+  "new_learning_is_rule_based_feedback_not_general_intelligence": true,
+  "protected_origins_mutated": false,
+  "verified_claim": "A repeated, evidence-linked local negative QA outcome influences the next same-fault job admission",
+  "unverified_claims": [
+    "automatic ChatGPT message ingestion",
+    "cross-chat activation",
+    "independent AI intelligence",
+    "permanent GPOS repair",
+    "native production integration"
+  ]
+}

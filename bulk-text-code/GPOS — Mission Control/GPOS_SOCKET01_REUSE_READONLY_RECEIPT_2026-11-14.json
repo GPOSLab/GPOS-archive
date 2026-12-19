@@ -1,0 +1,79 @@
+{
+  "type": "OFFLINE_READONLY_SNAPSHOT_REVIEW",
+  "snapshot_as_of_utc": "2026-11-14T07:06:15+00:00",
+  "evidence_source": "GPOS Grandma Relay / factory_f1_workers, factory_f1_v06_bridge_config, Edge Function source readback",
+  "snapshot": {
+    "mode": "DRY_RUN_READONLY",
+    "observation_context": "Read-only Supabase SQL/source inspection 2026-11-14 ~07:03-07:06 UTC. NO LIVE WORKER OR OWNER AUTH VERIFIED.",
+    "mission": {
+      "mission_id": "GPOS-SOCKET01-REUSE-AUDIT-2026-11-14",
+      "owner_intent": "Reuse existing TOOL006 Atlas and F1 transport; design offline candidate only",
+      "project": "GPOS",
+      "owner_gate": "READONLY_AUDIT_GO_ONLY",
+      "owner_permission_ref": null,
+      "current_source_id": "GPOS_ATLAS_v0.1_WORKING_2026-09-10.md",
+      "current_source_sha256": null,
+      "duplicate_or_replayed": null,
+      "method": "TRACE_EXISTING_LOCAL_DEPENDENCY_AND_ANTFARM_ROUTE"
+    },
+    "atlas": {
+      "destination": "Mario/Plumbing",
+      "return_mission_id": "GPOS-SOCKET01-REUSE-AUDIT-2026-11-14"
+    },
+    "tool006": {
+      "destination": "Mario/Plumbing",
+      "mission_id": "GPOS-SOCKET01-REUSE-AUDIT-2026-11-14",
+      "selected_method": "TRACE_EXISTING_LOCAL_DEPENDENCY_AND_ANTFARM_ROUTE",
+      "qualified_method": false,
+      "fire_manifest_admitted": false,
+      "worker_id": "worker-002-action-v06"
+    },
+    "transport": {
+      "kind": "factory_f1",
+      "bridge_enabled": false,
+      "credential_verified": false,
+      "authenticated_ingress_verified": false,
+      "job_fresh_and_new": false,
+      "return_receipt_contract": "NOT_PROVEN",
+      "observed_at_utc": "2026-11-14T07:03:32.201199+00:00"
+    },
+    "worker": {
+      "worker_id": "worker-002-action-v06",
+      "qualification_for_method": null,
+      "state": "online",
+      "authenticated_liveness_verified": false,
+      "last_heartbeat_utc": "2026-11-12T23:10:28.843699+00:00",
+      "heartbeat_ttl_seconds": 180
+    }
+  },
+  "evaluation": {
+    "schema": "gpos/TOOL006-SOCKET01-readonly-admission-review/0.1",
+    "scope": "OFFLINE_NONAUTHORITATIVE_NO_LIVE_DISPATCH",
+    "mission_id": "GPOS-SOCKET01-REUSE-AUDIT-2026-11-14",
+    "transport": "factory_f1",
+    "verdict": "HOLD",
+    "blockers": [
+      "OWNER_PERMISSION_NOT_PROVEN",
+      "CURRENT_SOURCE_NOT_PINNED",
+      "REPLAY_STATE_NOT_CLEAR",
+      "TOOL006_QUALIFICATION_OR_FIRE_GATE_MISSING",
+      "F1_BRIDGE_HELD_OR_UNVERIFIED",
+      "AUTHENTICATED_INGRESS_UNPROVEN",
+      "F1_JOB_NOT_PROVEN_NEW",
+      "F1_RETURN_RECEIPT_CONTRACT_UNPROVEN",
+      "WORKER_METHOD_NOT_QUALIFIED",
+      "WORKER_LIVENESS_AUTH_NOT_PROVEN",
+      "WORKER_HEARTBEAT_STALE_OR_INVALID"
+    ],
+    "dispatched": false,
+    "owner_permission_verified_by_this_module": false,
+    "worker_auth_verified_by_this_module": false,
+    "live_state_verified_by_this_module": false,
+    "receipt_produced_by_worker": false
+  },
+  "commands_executed": 0,
+  "external_writes": 0,
+  "protected_local_changes": 0,
+  "credential_reads": 0,
+  "qa_note": "Only local code and a read-only historical current-snapshot check. NOT proof of live dispatch, signature verification, or real worker QA."
+}

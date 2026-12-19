@@ -1,0 +1,75 @@
+{
+  "schema": "gpos/s9-hands-existing-ppf-binding-lab-qa/1",
+  "date": "2026-11-16 America/Toronto",
+  "workstream": "Existing GPOS Grandma Hands / Job003 -> Pocket Pockin Finger -> Lil Baker preflight",
+  "class": "SOURCE_ONLY_AND_ISOLATED_LINUX_EXECUTION",
+  "description": "Additive pinned S9 client->PPF read-only binding; no UI or new worker",
+  "reused_originals": {
+    "S9 Hands signed client": {
+      "file": "GPOS_S9_Hands_Core_Client_CANDIDATE_v01.py",
+      "sha256": "003195755ab7d08296d54364d52a9dc5649c4f99fcc922377b740f3901034799"
+    },
+    "PPF v0.1": {
+      "file": "ppf.py",
+      "sha256": "e9a97912598cd8727cc0f9e6153856f4c564502aebdef04d0b5fb0dff333791b"
+    },
+    "Froggy SDK35 FIX01": {
+      "file": "GPOS_Froggy_v02_OneStep_Termux_Bake_SDK35_HASH_FIX01_2026-11-05.sh",
+      "bytes": 153279,
+      "sha256": "9e363cfd08cc6f4520262c31ae4d5ca2877c1b8f408fa30637578e8cfc9f0d51"
+    }
+  },
+  "additive_artifacts": {
+    "binding": {
+      "file": "gpos_s9_hands_ppf_binding_v01.py",
+      "sha256": "2a8edb6f2bf693b730c3f41ad9576893c8c1309ffe246a94f7b7fecbf887e2f8"
+    },
+    "qa": {
+      "file": "test_gpos_s9_hands_ppf_binding_v01.py",
+      "sha256": "79393ad585e0f4a9d843e653d57cfa0485940c910fcc7cbd666481945f6e00ba"
+    },
+    "log": {
+      "file": "GPOS_S9_Hands_PPF_Binding_v01_QA_2026-11-16.log",
+      "sha256": "473a3574bc6fcf9b622cf08adbafb0d071d4105a9e0d95ef51c5a78d7ca34418"
+    }
+  },
+  "results": {
+    "new_binding_test_cases_pass": 25,
+    "original_s9_transport_regression_cases_pass": 23,
+    "total_pass": 48,
+    "failed": 0,
+    "real_subprocess_ppf_inspection": true,
+    "real_source_sha_verified": true,
+    "core_poll_and_receipt": "MOCKED; NO LIVE JOB",
+    "device_termux_run": false,
+    "cloud_job_created": false,
+    "cloud_modified": false,
+    "phone_installed": false,
+    "background_worker_started": false,
+    "apk_build": false,
+    "apk_signed": false,
+    "apk_installed": false,
+    "release": false
+  },
+  "available_cloud_constraint": "S9 PING only; LIL_BAKER_PREFLIGHT not allowed (live read-only observation earlier in session)",
+  "candidate_job_name": "LIL_BAKER_PREFLIGHT",
+  "candidate_local_ppf_action": "inspect",
+  "missing_acceptance": [
+    "A separately authorized and authenticated TOOL006->Core job admission path",
+    "Server-side S9 allowlist gating of one restricted preflight action",
+    "Approved non-manual S9 receiver activation and actual native device receipt",
+    "Verified actual Lil Baker installation/source presence before any production operation"
+  ],
+  "owner_protected_gates": [
+    "background phone service or periodic polling",
+    "Core action constraint mutation",
+    "cloud deployment",
+    "phone installation",
+    "signer/key updates",
+    "APK builds",
+    "release"
+  ],
+  "next": "Review exact action admission and receiver trigger; request narrow approval before any cloud or phone changes. Do not substitute browser UI or generic remote shell.",
+  "one_team": "Uses original PPF and original S9 transport; no new factory, no agent/character claimed to execute independently",
+  "provenance": "Additive artifact in existing GPOS / Tool Room / Grandma Hands / Job003. Originals preserved."
+}

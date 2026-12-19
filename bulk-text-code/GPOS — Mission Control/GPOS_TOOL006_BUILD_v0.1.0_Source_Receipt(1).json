@@ -1,0 +1,36 @@
+{
+  "date": "2026-11-20",
+  "scope": "GPOS TOOL006 manual BUILD Skill source candidate",
+  "plugin_name": "gpos-tool006-build",
+  "version": "0.1.0",
+  "artifact_name": "GPOS_TOOL006_BUILD_Manual_Skill_v0.1.0_CANDIDATE.zip",
+  "size_bytes": 7866,
+  "sha256": "eafe9fd01fec4318f6b8f0f79a6f1fb255911bf693579ca4306da108587a1844",
+  "member_count": 5,
+  "members": [
+    "README_START_HERE.md",
+    "plugin.json",
+    "skills/gpos-tool006-build/SKILL.md",
+    "skills/gpos-tool006-build/references/build-first-work-contract.md",
+    "tests/test_contract.py"
+  ],
+  "qa": {
+    "structural_contract": "PASS",
+    "passed": 17,
+    "total": 17,
+    "zip_crc": "PASS",
+    "manifest_parse": "PASS"
+  },
+  "actual_completed": "Single standalone instruction-only Skill package written; source and focused structural tests executed in ephemeral local container.",
+  "not_completed": [
+    "NOT_INSTALLED_AS_CHATGPT_PLUGIN",
+    "NO_NATIVE_TOOL006_OR_PHONE_WORKER_EXECUTION",
+    "NO_GRANDPA_CONTACT",
+    "NO_CHATGPT_AUTOMATIC_INGRESS",
+    "NO_APP_BUILD_REQUESTED_IN_THIS_TURN"
+  ],
+  "protected_originals_modified": false,
+  "owner_holds_preserved": true,
+  "original_workstream": "GPOS Tool Room/TOOL-006 Mission Control; existing original factory and one-tool authority retained",
+  "next_action": "Review/import candidate through a supported plugin workflow if Owner chooses; then use BUILD on a named product in a real conversation and capture observed source/tool receipts."
+}

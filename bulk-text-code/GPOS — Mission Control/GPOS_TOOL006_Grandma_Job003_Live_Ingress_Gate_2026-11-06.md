@@ -1,0 +1,25 @@
+# GPOS / Mission Control — Grandma Hands live-ingress gate
+
+**Checkpoint:** 2026-11-06, Toronto. **Home:** Existing GPOS Tool Room → TOOL-006 Mission Control; related existing Grandma Hands / Job003 and Froggy RC15 records. **Class:** new read-only connected-system observation and explicit Owner gate; not controller deployment.
+
+## Plain meaning
+November 6 field screenshots show Galaxy S8/Android9 Termux is active and the original Hands client script is present with exact source pin. This does not mean the newer unattended Hands Job003 worker is installed or running. A fresh read of the existing Supabase service (November 6 local) shows one enabled S8 device, `last_seen` 2026-10-31 03:07:59.082 UTC (Oct 30 Toronto), and the already queued harmless PING `9d1c28fd-ac55-4175-a7f0-32c71d841b03` created 2026-10-31 03:14:47.263629 UTC, still `queued`, with null claimed/completed timestamps. No duplicate job was created. Grandpa Desktop Commander reports its only device offline. No live device-command channel is available to the assistant now.
+
+## Actual retrieved sources
+- `GPOS_Grandma_Hands_Job003_CURRENT_2026-10-30.md` in GPOS Library: definitive recorded Job003 state **cloud v5 ready / phone bootstrap pending**. Original S8 `s8-hands-v1.sh` 1493 bytes SHA `30193d979fb5de5ca3e337bbb1f2fc0f5a61a16a55a56979c6d4566143d26bc7`, originally observed on Grandma in Nov 6 screenshots.
+- `GPOS_S8_Hands_Job003_Worker_v1.sh` 2556 bytes SHA `f35404e43af282f4a0b3fb932d35a4819ea74e4c645e56332fa776fa65b3cb08`: only original PING/TOOLS, local STOP sentinel, PID-lock, limited log, source pin check. Its local presence on Grandma is **not proved**. Note earlier `find` did not list `~/GPOS/Hands/Auto/worker_v1.sh` in Nov 6 screenshots, a bounded negative discovery, not general proof of absence now.
+- `GPOS_S8_Hands_Job003_Bootstrap_v1_FIX01.sh` SHA `0fb274c23eaf963d715071b413639b0a5cb77cf1c2e0598b2514d6ce50fb3739`, canonical, supersedes earlier boot-hook mistake. Original `GPOS_S8_Hands_Job003_One_Paste_FIX01.txt` contains command to fetch this same existing v5 bootstrap and check pin/syntax before execution. It downloads exact existing restricted worker and client into `~/GPOS/Hands/Auto` with nonoverwrite guards; may add a separate Termux:Boot hook only if installed/configured. **This is a phone download and additive setup, so do not run without specific Owner approval.**
+- Recovered original TOOL006 RouteGuard RC1 and Ant Farm source from exact Tool Room folder remains verified. The existing original 2026-11-06 RC1/A08 local status adapter is not installed on phone.
+- Fresh connected Supabase readback: `gpos-s8-hands-v1` ACTIVE v5 still only PING/TOOLS; `gpos-s8-cdu-test-bake-v1` ACTIVE v8 still lacks `/froggy-v02.sh`. No rerelease/alteration; earlier v0.2 cloud deployment tool-safety stop binding.
+
+## Correct next actions, without new factory
+1. **Immediate Owner permission gate:** explicit approval for **one** existing pinned Hands Job003 bootstrap download/execution on Grandma (or, if already staged, use existing verified worker without a new download). The recovered original one-paste command is in the correct existing Grandma Hands Job003 home. User should not be asked to manually ferry ZIP/PY/SH files, restart Grandpa, or create another service. Do not ask for secrets or copy private keys. An unapproved fetch is not implied by general permission to research.
+2. **After a real device action, not before:** read existing queued PING by exact ID, require cloud `done` and Android9 result + updated `last_seen`; do not queue duplicate. This would prove only the restricted Hands PING/TOOLS worker, **not** general TOOL006 or Froggy production dispatch.
+3. Any wider TOOL006 executable delivery, authenticated v0.2 recipe fetch, native APK build, signing and install each remain separately qualified and Owner-gated. Never promote a PING as a code transport or bypass the blocked service.
+
+## Scope and receipts
+**Performed:** live cloud DB read-only device+jobs, read-only Edge Function catalog and source, read-only Desktop Commander device list, recovered original library worker/bootstrap record. **Not performed:** owner phone command, device download, bootstrap, new cloud queue, deployment, protected source change, signer access, build or installation.
+
+**GPOS opinion:** 🟢 existing device-side worker route and canonical bootstrap recovered, 🟠 current remote contact absent, 🟣 one bounded Owner phone bootstrap approval required. **DM opinion:** AGREE; respect identity and liveness boundary, no more source-only progress theatre.
+
+**Jerry:** original Hands client presence ≠ Job003 worker installed; no PING ≠ proof phone offline; cloud ACTIVE ≠ live polling. **Marusya:** this is an additive dated checkpoint, superseding neither the v5 cloud original nor the later RC1/A08 source record. **Dobby / Gertruda / Bone Smuggler:** candidate reusable seam is a deployed cloud control plane awaiting one real device-side bootstrap; dedupe against R-014F and Job003. No Bone/XP.

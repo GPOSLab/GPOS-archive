@@ -1,0 +1,240 @@
+{
+  "outcome": "EXPORTED",
+  "changes": [
+    {
+      "source_record_row": 2,
+      "data_row": 1,
+      "column": "customer_name",
+      "before": "  Alex Smith  ",
+      "after": "Alex Smith",
+      "rule": "TRIM-001",
+      "why": "Remove leading/trailing whitespace only",
+      "authorization": "operator flag --approve-trim; customer approval not independently verified"
+    },
+    {
+      "source_record_row": 6,
+      "data_row": 5,
+      "column": "notes",
+      "before": "=HYPERLINK(\"https://example.test\",\"click\")",
+      "after": "'=HYPERLINK(\"https://example.test\",\"click\")",
+      "rule": "FORMULA-GUARD-001",
+      "why": "Prefix formula-like value with apostrophe in exported CSV",
+      "authorization": "automatic output guard; downstream safety unverified"
+    },
+    {
+      "source_record_row": 12,
+      "data_row": 11,
+      "column": "customer_name",
+      "before": " Noor Ali ",
+      "after": "Noor Ali",
+      "rule": "TRIM-001",
+      "why": "Remove leading/trailing whitespace only",
+      "authorization": "operator flag --approve-trim; customer approval not independently verified"
+    },
+    {
+      "source_record_row": 12,
+      "data_row": 11,
+      "column": "notes",
+      "before": " -2+5",
+      "after": "-2+5",
+      "rule": "TRIM-001",
+      "why": "Remove leading/trailing whitespace only",
+      "authorization": "operator flag --approve-trim; customer approval not independently verified"
+    },
+    {
+      "source_record_row": 12,
+      "data_row": 11,
+      "column": "notes",
+      "before": "-2+5",
+      "after": "'-2+5",
+      "rule": "FORMULA-GUARD-001",
+      "why": "Prefix formula-like value with apostrophe in exported CSV",
+      "authorization": "automatic output guard; downstream safety unverified"
+    },
+    {
+      "source_record_row": 13,
+      "data_row": 12,
+      "column": "notes",
+      "before": "@SUM(1,1)",
+      "after": "'@SUM(1,1)",
+      "rule": "FORMULA-GUARD-001",
+      "why": "Prefix formula-like value with apostrophe in exported CSV",
+      "authorization": "automatic output guard; downstream safety unverified"
+    },
+    {
+      "source_record_row": 14,
+      "data_row": 13,
+      "column": "notes",
+      "before": "+SUM(1,2)",
+      "after": "'+SUM(1,2)",
+      "rule": "FORMULA-GUARD-001",
+      "why": "Prefix formula-like value with apostrophe in exported CSV",
+      "authorization": "automatic output guard; downstream safety unverified"
+    }
+  ],
+  "changed_cells": 6,
+  "review_required": 13,
+  "corrections": 3,
+  "changes_file": "C:\\Users\\GPOS\\Desktop\\DATA STEWARD\\FIX019\\output\\GPOS_Simpsons_Jury_Dirty13_EXPORT_24905_10202_changes.csv",
+  "review_file": "C:\\Users\\GPOS\\Desktop\\DATA STEWARD\\FIX019\\output\\GPOS_Simpsons_Jury_Dirty13_EXPORT_24905_10202_needs_review.csv",
+  "summary_file": "C:\\Users\\GPOS\\Desktop\\DATA STEWARD\\FIX019\\output\\GPOS_Simpsons_Jury_Dirty13_EXPORT_24905_10202_summary.txt",
+  "changes_sha256": "7f50d5c33994a1756655f28ce7b203e072788fa862666c1bc6a7b64b4aab5284",
+  "review_sha256": "f73b73bc0a757fa2d932880a435c0938e47f98e3d9213685a5c3b2faef8fce44",
+  "summary_sha256": "9b0a4a70fd929185ba7196c0ab684765cf955e0423e3b6152ae090c1e747023b",
+  "xlsx_file": "C:\\Users\\GPOS\\Desktop\\DATA STEWARD\\FIX019\\output\\GPOS_Simpsons_Jury_Dirty13_EXPORT_24905_10202_GreenGrid.xlsx",
+  "xlsx_sha256": "0618a76fd3d24337a99b9cf1c10bbb779dc7d7d926027caedc36368f29b874ee",
+  "xlsx_template_sha256": "46eb76bf8ce53989df170e57fd046fba86f112e45900d47c1ebe2995e1390d70",
+  "schema": "gpos/data-steward-recovery03/report/3",
+  "version": "DataSteward-RECOVERY03-FIX12-2026-11-23",
+  "mode": "export",
+  "source_format": "csv",
+  "input_file": "C:\\Users\\GPOS\\Desktop\\DATA STEWARD\\FIX019\\practice\\GPOS_Simpsons_Jury_Dirty13_EXPORT.csv",
+  "input_sha256": "7979558be0dbd740f83f9a2c8faef8fd8421f3a1c6cdfabb660a0814fd186b49",
+  "output_file": "C:\\Users\\GPOS\\Desktop\\DATA STEWARD\\FIX019\\output\\GPOS_Simpsons_Jury_Dirty13_EXPORT_24905_10202_trim_approved.csv",
+  "output_sha256": "761a40d0e52f03c4254408671d3f8e045deb83dce5a9d07e90d6bb850f5d28a0",
+  "report_file": "C:\\Users\\GPOS\\Desktop\\DATA STEWARD\\FIX019\\output\\GPOS_Simpsons_Jury_Dirty13_EXPORT_24905_10202_report.json",
+  "data_rows": 13,
+  "columns": 7,
+  "trim_approved": true,
+  "proposed_trims": 3,
+  "applied_trims": 3,
+  "formula_guards": 4,
+  "issues": [
+    {
+      "level": "REVIEW",
+      "code": "WHITESPACE",
+      "row": 2,
+      "column": "customer_name",
+      "detail": "Whitespace removed from the exported copy under --approve-trim",
+      "disposition": "CORRECTED"
+    },
+    {
+      "level": "REVIEW",
+      "code": "PRECISION_TAIL",
+      "row": 3,
+      "column": "amount",
+      "detail": "More than two decimal places; exact text preserved",
+      "disposition": "REVIEW_REQUIRED"
+    },
+    {
+      "level": "REVIEW",
+      "code": "NONSTANDARD_AMOUNT",
+      "row": 5,
+      "column": "amount",
+      "detail": "Unrecognized money format; no automatic conversion",
+      "disposition": "REVIEW_REQUIRED"
+    },
+    {
+      "level": "REVIEW",
+      "code": "FORMULA_LIKE_TEXT",
+      "row": 6,
+      "column": "notes",
+      "detail": "Leading apostrophe added to export; confirm intended text and downstream spreadsheet behavior",
+      "disposition": "GUARDED_REVIEW_REQUIRED"
+    },
+    {
+      "level": "REVIEW",
+      "code": "DUPLICATE_ID",
+      "row": 8,
+      "column": "id",
+      "detail": "Repeated identifier; no automatic deletion",
+      "disposition": "REVIEW_REQUIRED"
+    },
+    {
+      "level": "REVIEW",
+      "code": "MISSING_ID",
+      "row": 9,
+      "column": "id",
+      "detail": "Missing identifier; no value invented",
+      "disposition": "REVIEW_REQUIRED"
+    },
+    {
+      "level": "REVIEW",
+      "code": "MISSING_AMOUNT",
+      "row": 9,
+      "column": "amount",
+      "detail": "Missing amount; do not invent a value",
+      "disposition": "REVIEW_REQUIRED"
+    },
+    {
+      "level": "REVIEW",
+      "code": "PRECISION_TAIL",
+      "row": 10,
+      "column": "amount",
+      "detail": "More than two decimal places; exact text preserved",
+      "disposition": "REVIEW_REQUIRED"
+    },
+    {
+      "level": "REVIEW",
+      "code": "NONSTANDARD_AMOUNT",
+      "row": 11,
+      "column": "amount",
+      "detail": "Unrecognized money format; no automatic conversion",
+      "disposition": "REVIEW_REQUIRED"
+    },
+    {
+      "level": "REVIEW",
+      "code": "WHITESPACE",
+      "row": 12,
+      "column": "customer_name",
+      "detail": "Whitespace removed from the exported copy under --approve-trim",
+      "disposition": "CORRECTED"
+    },
+    {
+      "level": "REVIEW",
+      "code": "PRECISION_TAIL",
+      "row": 12,
+      "column": "amount",
+      "detail": "More than two decimal places; exact text preserved",
+      "disposition": "REVIEW_REQUIRED"
+    },
+    {
+      "level": "REVIEW",
+      "code": "WHITESPACE",
+      "row": 12,
+      "column": "notes",
+      "detail": "Whitespace removed from the exported copy under --approve-trim",
+      "disposition": "CORRECTED"
+    },
+    {
+      "level": "REVIEW",
+      "code": "FORMULA_LIKE_TEXT",
+      "row": 12,
+      "column": "notes",
+      "detail": "Leading apostrophe added to export; confirm intended text and downstream spreadsheet behavior",
+      "disposition": "GUARDED_REVIEW_REQUIRED"
+    },
+    {
+      "level": "REVIEW",
+      "code": "FORMULA_LIKE_TEXT",
+      "row": 13,
+      "column": "notes",
+      "detail": "Leading apostrophe added to export; confirm intended text and downstream spreadsheet behavior",
+      "disposition": "GUARDED_REVIEW_REQUIRED"
+    },
+    {
+      "level": "REVIEW",
+      "code": "NONSTANDARD_AMOUNT",
+      "row": 14,
+      "column": "amount",
+      "detail": "Unrecognized money format; no automatic conversion",
+      "disposition": "REVIEW_REQUIRED"
+    },
+    {
+      "level": "REVIEW",
+      "code": "FORMULA_LIKE_TEXT",
+      "row": 14,
+      "column": "notes",
+      "detail": "Leading apostrophe added to export; confirm intended text and downstream spreadsheet behavior",
+      "disposition": "GUARDED_REVIEW_REQUIRED"
+    }
+  ],
+  "limitations": [
+    "RECOVERY03 is a new recovery branch; RC04/P02 source remains unavailable",
+    "XLSX uses a derived Green Grid v3 presentation; the Owner-frozen master is unchanged and arbitrary schemas remain unsupported",
+    "Green Grid v3 priority coloring remains proposed, not an independently certified decision policy",
+    "Spreadsheet formula text has only an output-text guard; downstream spreadsheet safety is not independently certified",
+    "Operator --approve-trim flag does not identify an individual approver or capture customer consent",
+    "Current file receipt does not certify extended Windows uptime or customer service release"
+  ]
+}

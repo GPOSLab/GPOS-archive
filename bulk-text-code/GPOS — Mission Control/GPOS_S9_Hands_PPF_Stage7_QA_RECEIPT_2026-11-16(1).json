@@ -1,0 +1,94 @@
+{
+  "schema": "gpos/grandma-hands/job003/s9-ppf-stage7-source-qualification/1",
+  "date": "2026-11-16 America/Toronto",
+  "classification": "SOURCE_ONLY_LOCAL_REAL_EXECUTION_PLUS_LIVE_READONLY_CLOUD_CHECK",
+  "owner_intent": "No UI. Existing S9 Core/TOOL006 authorized internal work order -> S9 Hands -> existing PPF named action -> verified receipt; no per-job manual Termux interaction.",
+  "reused_components": {
+    "s9_client_sha256": "003195755ab7d08296d54364d52a9dc5649c4f99fcc922377b740f3901034799",
+    "ppf_v01_sha256": "e9a97912598cd8727cc0f9e6153856f4c564502aebdef04d0b5fb0dff333791b",
+    "existing_binding_sha256": "2a8edb6f2bf693b730c3f41ad9576893c8c1309ffe246a94f7b7fecbf887e2f8",
+    "froggy_recipe_sha256": "9e363cfd08cc6f4520262c31ae4d5ca2877c1b8f408fa30637578e8cfc9f0d51"
+  },
+  "added_artifacts": {
+    "gpos_s9_hands_ppf_session_v01.py": {
+      "bytes": 5197,
+      "sha256": "6aa5e5578ef9743c73ec6d65be2d5ee9779b4d99ee056e79eee6601a70ef5213"
+    },
+    "test_gpos_s9_hands_ppf_session_v01.py": {
+      "bytes": 7327,
+      "sha256": "d0d19177d538c967dad7de5d9c3d6c0b9cb90dacb6510830ec236cdc21c30d1f"
+    },
+    "gpos_core_s9_ppf_admission_v01.mjs": {
+      "bytes": 1877,
+      "sha256": "98036512e2b32320975296279c59cb3341edaed92a83f6d0be550f46f8342f30"
+    },
+    "test_gpos_core_s9_ppf_admission_v01.mjs": {
+      "bytes": 2211,
+      "sha256": "95aaca837f5974fcb31e458b1b52cb07a1a6954bc688fc02f695bd9f15554b03"
+    },
+    "gpos_core_s9_ppf_action_constraint_v01_CANDIDATE.sql": {
+      "bytes": 930,
+      "sha256": "8afc65b14da7afc4074b735431b536f709c06ac34fda00109bd782c08c50fb9d"
+    },
+    "GPOS_S9_Hands_PPF_Stage7_Source_QA_2026-11-16.log": {
+      "bytes": 2710,
+      "sha256": "c2a521bc9d7d4597834507472bbe77148722aae08064b0ad7e59de7645866f5e"
+    }
+  },
+  "test_results": {
+    "original_s9_client": {
+      "passed": 23,
+      "failed": 0
+    },
+    "original_s9_ppf_binding": {
+      "passed": 25,
+      "failed": 0
+    },
+    "new_bounded_session": {
+      "passed": 18,
+      "failed": 0
+    },
+    "new_claimtime_admission": {
+      "passed": 15,
+      "failed": 0
+    },
+    "total": {
+      "passed": 81,
+      "failed": 0
+    },
+    "live_postgres_readonly_scenario_check": "7 of 7 matches",
+    "live_existing_jobs_compatibility": "1 existing row, 0 conflicts",
+    "executed_ppf_inspection_in_disposable_linux": true,
+    "core_signed_transport_in_tests": "MOCKED; NO LIVE S9 JOB",
+    "real_s9_receiver_qualified": false,
+    "cloud_action_permission_enabled": false,
+    "cloud_function_deployed": false,
+    "phone_source_deployed": false,
+    "background_polling_started": false,
+    "termux_job_executed": false,
+    "apk_built": false,
+    "signing_key_touched": false,
+    "installed_or_released": false
+  },
+  "security_controls": [
+    "Existing original PPF and S9 client SHA pinned",
+    "No generic remote shell action",
+    "S9 admission PING or LIL_BAKER_PREFLIGHT only",
+    "Empty remote payload only",
+    "5-minute created_at lease and 30-second future tolerance",
+    "Claim-time restriction precedes Core queue claim (candidate only)",
+    "Foreground-only bounded polling session; maximum 30 minutes / 8 jobs; STOP; fail close",
+    "Source-only CLI refuses automatic startup",
+    "No backup/source or identity overwrites"
+  ],
+  "exact_open_seams": [
+    "Proposed SQL constraint and gpos-core preclaim guard are NOT DEPLOYED; production still has its older S9 + legacy action constraint",
+    "No approved resident or remotely woken S9 receiver can accept jobs without one-time activation",
+    "No verified PPF or approved Froggy v0.2 source on physical S9",
+    "Native ChatGPT -> TOOL006 admission principal is not cryptographically qualified",
+    "Froggy v0.2 source deployment has a prior safety refusal; cannot bypass via another provider or table"
+  ],
+  "next": "A separately approved rollout must preserve the deployed Core source and signing identity, activate a qualified S9 receiver, then apply scoped admission through normal permission process and verify exact real no-Owner-command job/receipt. Do not queue LIL_BAKER_PREFLIGHT before that.",
+  "marusya_home": "/GPOS/Tool Room/Grandma Hands/Job003",
+  "bone_watch": "No new Bones or XP. Candidate repeated integration seam: action admission, phone reception and source delivery are distinct gates."
+}

@@ -1,0 +1,47 @@
+{
+  "outcome": "HOLD",
+  "error": "export blocked: POST_TRIM_DUPLICATE_ID at source row 3; inspect HOLD issues",
+  "changes": [],
+  "changed_cells": 0,
+  "review_required": 2,
+  "corrections": 0,
+  "schema": "gpos/data-steward-recovery03/report/3",
+  "version": "DataSteward-RECOVERY03-FIX12-2026-11-23",
+  "mode": "export",
+  "source_format": "csv",
+  "input_file": "C:\\Users\\GPOS\\Desktop\\DATA STEWARD\\FIX019\\practice\\GPOS_Simpsons_Jury_PostTrimCollision_HOLD.csv",
+  "input_sha256": "92b86b1c4e9d47b64ee7599a2d881aeddfedadcfddbbd57f543c321d5232c2f1",
+  "report_file": "C:\\Users\\GPOS\\Desktop\\DATA STEWARD\\FIX019\\output\\GPOS_Simpsons_Jury_PostTrimCollision_HOLD_27404_7965_report.json",
+  "data_rows": 3,
+  "columns": 7,
+  "trim_approved": true,
+  "proposed_trims": 1,
+  "applied_trims": 0,
+  "formula_guards": 0,
+  "issues": [
+    {
+      "level": "REVIEW",
+      "code": "WHITESPACE",
+      "row": 3,
+      "column": "id",
+      "detail": "Leading/trailing whitespace detected",
+      "disposition": "REVIEW_REQUIRED"
+    },
+    {
+      "level": "HOLD",
+      "code": "POST_TRIM_DUPLICATE_ID",
+      "row": 3,
+      "column": "id",
+      "detail": "Output transformations would merge distinct source IDs into the same identifier; no cleaned output created",
+      "disposition": "EXPORT_BLOCKED"
+    }
+  ],
+  "limitations": [
+    "RECOVERY03 is a new recovery branch; RC04/P02 source remains unavailable",
+    "XLSX uses a derived Green Grid v3 presentation; the Owner-frozen master is unchanged and arbitrary schemas remain unsupported",
+    "Green Grid v3 priority coloring remains proposed, not an independently certified decision policy",
+    "Spreadsheet formula text has only an output-text guard; downstream spreadsheet safety is not independently certified",
+    "Operator --approve-trim flag does not identify an individual approver or capture customer consent",
+    "Current file receipt does not certify extended Windows uptime or customer service release"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "actual_host_or_device_tested": false,
+  "actual_native_tool006_dispatched": false,
+  "bytes": 47549,
+  "cleanroom_independent_receipt_checker": "20/20 PASS same container",
+  "cleanroom_tests": "20/20 PASS",
+  "date": "2026-11-21",
+  "installed": false,
+  "known_open": "TOOL006 native authenticated Android work-card entrypoint not proven; request must be explicitly injected to the local candidate CLI",
+  "manifest_member_sha256s": "ALL_PASS",
+  "original_tool002_source_zip_sha256": "c507843159e2f8e5e76e8346de26fa03aab9b3bd1ec3ef79e11bbaf17b65529e",
+  "original_tool006_r02_source_zip_sha256": "1cee8d497ce5ce8d2213f2f659e0e11b716cf5c9fe111471e90552f48d849571",
+  "owner_gate": "HOLD",
+  "package": "GPOS_TOOL002_TO_TOOL006_Android_Production_P01_Local_Connection_Source_Proof_2026-11-21.zip",
+  "s9_state_changed": false,
+  "sha256": "3a50ecff9db960422f6528f88cd989446c6a9a3b414396b85e464ad354bfa1ca",
+  "zip_crc": "PASS"
+}

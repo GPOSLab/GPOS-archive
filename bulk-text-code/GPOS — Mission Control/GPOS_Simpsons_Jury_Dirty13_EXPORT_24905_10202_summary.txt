@@ -1,0 +1,29 @@
+GPOS DATA STEWARD - RECOVERY03
+HUMAN-READABLE PRACTICE SUMMARY (NOT A CUSTOMER CERTIFICATION)
+
+Outcome: EXPORTED
+Input file: C:\Users\GPOS\Desktop\DATA STEWARD\FIX019\practice\GPOS_Simpsons_Jury_Dirty13_EXPORT.csv
+Records inspected: 13
+Columns: 7
+Problems/observations found: 16
+Corrected whitespace issues: 3
+Guarded formula-like cells: 4 (still need review)
+Total issues needing review: 13 (includes guarded cells)
+Changed data cells in export: 6
+
+WHAT WAS FOUND
+- DUPLICATE_ID / REVIEW_REQUIRED: 1
+- FORMULA_LIKE_TEXT / GUARDED_REVIEW_REQUIRED: 4
+- MISSING_AMOUNT / REVIEW_REQUIRED: 1
+- MISSING_ID / REVIEW_REQUIRED: 1
+- NONSTANDARD_AMOUNT / REVIEW_REQUIRED: 3
+- PRECISION_TAIL / REVIEW_REQUIRED: 3
+- WHITESPACE / CORRECTED: 3
+
+WHAT THIS MEANS
+A separate CSV copy was exported. If requested, a frozen-template presentation XLSX was also produced. The original file was opened read-only.
+Approved trimming removes only leading/trailing whitespace. Money is never rounded; duplicate records are never automatically deleted.
+The changes CSV is a display ledger. Exact before/after strings and output hashes are in the accompanying JSON report.
+Spreadsheet formula-guard handling is not independently proven in downstream spreadsheet apps.
+'Source record row' counts CSV/XLSX records including the header, not physical text lines (a quoted CSV cell may contain newlines).
+This is an engineering trial, not a statement that all data is fully clean or suitable for client delivery.
