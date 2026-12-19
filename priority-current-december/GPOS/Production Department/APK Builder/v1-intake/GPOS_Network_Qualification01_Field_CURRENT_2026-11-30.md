@@ -1,0 +1,2 @@
+# Networking stock CURRENT — 2026-11-30
+Screenshot Screenshot_20261130-095003_Termux.jpg: 24 new artifacts, OkHttp 7 and Retrofit 3 resolved files, offline BUILD SUCCESSFUL 13s, metadata OK, GPOS_NETWORK_STOCK_OFFLINE_PASS. Lab ~/GPOS/LilBaker/NetworkStock01_XNnQYH. Screenshot evidence only. Next strict offline APK specimen with synthetic intercepted response, no live server, no signing/install. Runtime pending.

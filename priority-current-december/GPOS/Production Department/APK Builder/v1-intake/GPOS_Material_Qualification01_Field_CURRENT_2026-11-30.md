@@ -1,0 +1,2 @@
+# Material stock field checkpoint — 2026-11-30
+Owner screenshot at 10:01: GPOS_MATERIAL_STOCK_PASS 75 NEW_ARTIFACTS; MATERIAL_STOCK_RESOLVED_materialStock=57; BUILD SUCCESSFUL in 13s; verification metadata OK; GPOS_MATERIAL_STOCK_OFFLINE_PASS. Lab ~/GPOS/LilBaker/MaterialStock01_ErQfv2. Next: Qualification02 Gradle unsigned Material UI specimen, strict offline build. Runtime, signing and installation not qualified or authorized. Existing builds preserved. Evidence: Screenshot_20261130-100157_Termux.jpg.
