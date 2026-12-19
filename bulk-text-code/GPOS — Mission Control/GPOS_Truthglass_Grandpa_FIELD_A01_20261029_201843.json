@@ -1,0 +1,53 @@
+{
+  "schema": "gpos-truthglass-grandpa-field-a01/1",
+  "kind": "WINDOWS_FIELD_READ_ONLY",
+  "tested_os": "windows",
+  "time_utc": "2026-10-30T00:18:17Z",
+  "installer_a": {
+    "path": "D:\\ESD\\Windows\\sources\\install.esd",
+    "bytes": 4160744150,
+    "sha256": "37b110dcc9c82a34cfe6a268b08609cce590b18e42bf3e9ebea803d7a627fc6f",
+    "matches_2026_10_29_size": true,
+    "matches_prior_hash_or_prefix": false
+  },
+  "installer_b": {
+    "path": "D:\\$Windows.~WS\\Sources\\Windows\\sources\\install.esd",
+    "bytes": 4160744150,
+    "sha256": "acde76f3274ecaf0f0b773075ff40795c9190e264ec40970c9e811a4bff6caaf",
+    "matches_2026_10_29_size": true,
+    "matches_prior_hash_or_prefix": true
+  },
+  "hashes_distinct": true,
+  "dism_status": "PASS",
+  "installer_b_editions": [
+    "Windows 10 Home",
+    "Windows 10 Home N",
+    "Windows 10 Home Single Language",
+    "Windows 10 Education",
+    "Windows 10 Education N",
+    "Windows 10 Pro",
+    "Windows 10 Pro N"
+  ],
+  "original_fairy_input_sha256": "d054928f4657959d46862f58d09c3edcf268f41d12fb93da71fcd92f5746a78c",
+  "original_fairy_worker_receipt": {
+    "job_id": "TRUTHGLASS-GRANDPA-FIELD-A01",
+    "result": {
+      "bytes": 848,
+      "evidence": "observed_bytes_not_product_pass",
+      "path": "data/grandpa_inventory.json",
+      "sha256": "d054928f4657959d46862f58d09c3edcf268f41d12fb93da71fcd92f5746a78c"
+    },
+    "schema": "gpos-fairy-lab05/receipt",
+    "supervisor": "QA",
+    "tool": "sha256",
+    "worker": "evidence"
+  },
+  "original_fairy_job_id": "TRUTHGLASS-GRANDPA-FIELD-A01",
+  "wrong_hash_rejected": true,
+  "result": "PARTIAL_REQUIRES_REVIEW",
+  "limitations": [
+    "The original LAB06 Evidence Fairy verifies the SMALL metadata record, not either 4-GiB ESD image directly",
+    "Read-only observations cannot authorize deletion; personal files and BitLocker/recovery dependencies remain unverified",
+    "No claim of installed Fairy Dwelling or independent autonomous Fairy"
+  ]
+}

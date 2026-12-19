@@ -1,0 +1,170 @@
+{
+  "date": "2026-11-21",
+  "authority": "Owner GO for inspection and bounded additive source work, no installs/protected originals",
+  "scope": "Existing numbered TOOL001-007; six upgrade targets and TOOL006 reference only",
+  "source_tier": "Library current documents plus exact stored Tool Room package inventories; no live external host query",
+  "tools": [
+    {
+      "tool": "TOOL001",
+      "name": "Protected Image Composer",
+      "last_verified_source": "Sep 2026 HTML v0.1 + 13 accessories",
+      "recent_event": "Nov 08 repeated PIT STOP wrong-door image-generator use",
+      "installed_or_field": "No claim of chat-tool interception",
+      "dependencies": [
+        "HTML/CSS/JavaScript browser for original composer; qualified GPOS vector producer by target"
+      ],
+      "stale_assumption": "Older source tests cannot override later explicit prohibited image route",
+      "classification": "ORANGE_RECURRING_ROUTING_MISS",
+      "upgrade": "Enforce current project image-tool boundary at actual intent/tool selection; invoke manual vector/UI Forge or HOLD, never bypass Owner freeze",
+      "next_proof": "Natural unrelated visual job and deceptive show/try language without prohibited invocation"
+    },
+    {
+      "tool": "TOOL002",
+      "name": "Android Readiness Inspector",
+      "last_verified_source": "Sep v1.5; Nov21 v1.6 PowerShell source candidate; Nov21 portable additive LAB01",
+      "recent_event": "Project-specific Reminder assumptions corrected by v1.6; portable source probe introduced in this batch",
+      "installed_or_field": "No current Windows PowerShell, S9 or Android field proof for new candidates",
+      "dependencies": [
+        "Legacy Windows PowerShell; Java/Android SDK if relevant to actual build host",
+        "Gradle/Android Studio only when chosen build road requires them",
+        "New adapter: Python 3 standard library; NOT verified on S9"
+      ],
+      "stale_assumption": "API36, alarm/overlay/Oi Mate, no INTERNET and Gradle may not be universal Android prerequisites",
+      "classification": "YELLOW_LAB_PORTABLE_SOURCE_INSPECTION",
+      "upgrade": "Generic vs ReminderLegacy plus source ZIP/dir portable read-only static adapter; independent separate host/build/APK/device layers",
+      "next_proof": "One authorized supported-host fixture and real existing Lil Baker route receipt; no APK rebake just for audit"
+    },
+    {
+      "tool": "TOOL003",
+      "name": "Pumpkin Loop Breaker",
+      "last_verified_source": "Sep v1.1/v1.2; Oct10 v2.0 guarded-execution LAB candidate",
+      "recent_event": "v2.0 records 43 synthetic local checks; not integrated with protected TOOL006",
+      "installed_or_field": "No bypass-resistant host registration or authenticated Owner execution root",
+      "dependencies": [
+        "v1.2 drift recovery Python 3",
+        "v2.0 only: Python3 + cryptography>=42,<48 for Ed25519; trusted Owner public-key root and durable ledger required",
+        "Not approved to install/update any crypto dependency"
+      ],
+      "stale_assumption": "A real receipt or signed fake test packet is not Owner authentication or global pre-action interception",
+      "classification": "YELLOW_LOCAL_GUARD_CANDIDATE_HOLD_HOST",
+      "upgrade": "Keep v1.2 continuity route; evaluate v2.0 only for a proved trusted real TOOL006 ingress, avoid duplicate R02 Sanity",
+      "next_proof": "Later natural drift-recovery case; signed host pilot only after independent Owner and source gates"
+    },
+    {
+      "tool": "TOOL004",
+      "name": "Prototype Design Transplant Inspector",
+      "last_verified_source": "Sep Reminder accessory baseline; Oct22 Plastic Surgeon v3 LAB candidate",
+      "recent_event": "v3 source package reports 71 + 18 + 117 = 206 historic local checks",
+      "installed_or_field": "No native APK/device or canonical TOOL004 adoption proved",
+      "dependencies": [
+        "Python 3 for source ZIP/XML surgery",
+        "Pillow (PIL) for optional screenshot/pixel comparison",
+        "Native Android build toolchain only for later approved app proof"
+      ],
+      "stale_assumption": "Reminder-specific target and synthetic pixel fixture cannot certify a different app design",
+      "classification": "YELLOW_LAB_CANDIDATE_NOT_ADOPTED",
+      "upgrade": "Reuse v3 on exact approved native UI source with unchanged-part proof and rollback, no broad transplant",
+      "next_proof": "Recover specific current product original and Owner-approved delta before work"
+    },
+    {
+      "tool": "TOOL005",
+      "name": "Memory Torque Wrench",
+      "last_verified_source": "Sep19 approved 13-accessory currentness/alias rules and later canonical-path refinement",
+      "recent_event": "Nov20 Grand Sweep 40/40 bounded path existence; recency and uncoached new chat still OPEN",
+      "installed_or_field": "Method applied in chat through retrieval, not separately installed memory service",
+      "dependencies": [
+        "Canonical exact Library Current files",
+        "File/connector access and currentness readback; no new DB required"
+      ],
+      "stale_assumption": "Search-ranked or same-named CURRENT file may be old or wrong home",
+      "classification": "YELLOW_NATURAL_CROSS_CHAT_PROOF",
+      "upgrade": "Automatic exact path source/revision selection, latest owner correction, smallest hot-state A08/A09 return",
+      "next_proof": "Genuinely fresh, uncoached next-job retrieval selecting latest record and rejecting historical clone"
+    },
+    {
+      "tool": "TOOL006",
+      "name": "Mission Control / Ant Farm",
+      "last_verified_source": "Nov21 R01/R02 copied local candidate, P01 Plumbing inventory; prior AUG03 original",
+      "recent_event": "R02 fixed stale-receipt reuse in disposable copied path; not installed",
+      "installed_or_field": "Authenticated ChatGPT command ingress and current receiver not proved; R-014F OPEN",
+      "dependencies": [
+        "Original dispatcher and Work Cards, valid receiving road/host permission",
+        "Independent return checker, current source and protected Owner authority"
+      ],
+      "stale_assumption": "Local dispatcher preview success != live automatic cross-chat route",
+      "classification": "ORANGE_AUTH_INGRESS_GAP",
+      "upgrade": "REFERENCE ONLY in this batch; no more redundant TOOL006 lab refresh",
+      "next_proof": "Use actual supported authenticated read-only ingress when independently available and Owner approved"
+    },
+    {
+      "tool": "TOOL007",
+      "name": "Salvage Harvester",
+      "last_verified_source": "Sep19 v0.1 approved rules + Oct25 STANDALONE RAR salvage audit",
+      "recent_event": "Real bounded salvage: 2,200 entries; 272 selectively extracted source/text files in earlier record",
+      "installed_or_field": "No global automatic harvest, warehouse receiver acknowledgment or Bone promotion",
+      "dependencies": [
+        "Real source/content provenance and archive reader where qualified",
+        "Existing Bone Notebook/Gear Warehouse/Inside Job Warehouse distinct admission policies"
+      ],
+      "stale_assumption": "Candidate for reuse != promoted Bone/gear or executable worker",
+      "classification": "YELLOW_NATURAL_REUSE_PENDING",
+      "upgrade": "Use only at real finding; dedupe, fit-test, route into correct existing warehouse with a genuine receiver receipt",
+      "next_proof": "One new useful product finding, accepted disposition, later use without Owner prompting"
+    }
+  ],
+  "dependency_decisions": [
+    {
+      "item": "Gradle",
+      "decision": "KEEP_OPTIONAL",
+      "reason": "Needed only by projects whose chosen build road uses it; no universal TOOL002 requirement"
+    },
+    {
+      "item": "Android Studio and Windows PowerShell",
+      "decision": "KEEP_LEGACY_NONMANDATORY",
+      "reason": "Original TOOL002 Windows route remains; no automatic move to Gradle or Studio on S9"
+    },
+    {
+      "item": "Python standard library",
+      "decision": "USED_IN_DISPOSABLE_LAB",
+      "reason": "Portable TOOL002 source adapter uses only stdlib; presence on S9/Windows not established"
+    },
+    {
+      "item": "cryptography>=42,<48",
+      "decision": "HOLD_UNTIL_GUARDED_HOST_PILOT",
+      "reason": "Required by TOOL003 v2 signature candidate, no approved Owner signing/auth root; avoid incidental installation"
+    },
+    {
+      "item": "Pillow",
+      "decision": "CONDITIONAL",
+      "reason": "TOOL004 v3 screenshot comparison only; not necessary for read-only ZIP/XML inventory"
+    },
+    {
+      "item": "Android SDK tools aapt2/d8/zipalign/apksigner",
+      "decision": "BUILD_HOST_SPECIFIC",
+      "reason": "Required components depend on selected real build/packaging route; inspector cannot claim installed by file evidence"
+    },
+    {
+      "item": "Old Electron/large archived dependencies",
+      "decision": "PRESERVE_HISTORICAL",
+      "reason": "Recorded in separate older Icon Maker archive; not proof currently needed or safe to delete"
+    }
+  ],
+  "unchanged": [
+    "Protected TOOL001 v0.1",
+    "TOOL002 v1.5",
+    "TOOL002 v1.6 PowerShell copy",
+    "TOOL003 v2.0",
+    "TOOL004 Plastic Surgeon v3",
+    "TOOL005 current accessories",
+    "TOOL006 R02",
+    "TOOL007 v0.1"
+  ],
+  "no_claims": [
+    "No installed TOOL002 upgrade",
+    "No Windows/Termux/S9 execution",
+    "No global Skill hook",
+    "No Bone/XP",
+    "No new authorization",
+    "No host runtime patch"
+  ]
+}

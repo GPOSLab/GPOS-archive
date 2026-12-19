@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GPOS · UI Forge M8.0-alpha.1 Visual Workbench</title>
+<style>
+:root{color-scheme:dark;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#0a1018;color:#eaf0f8;--bg:#131e2c;--pane:#1d2c3d;--panel:#243649;--border:#415468;--gold:#e7bd73;--ink:#f0f4fa;--muted:#b0c0d0;--shadow:rgba(0,0,0,.3)}
+*{box-sizing:border-box}body{margin:0;min-width:0}button,input,select{font:inherit}button{cursor:pointer}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--gold);outline-offset:2px} .shell{max-width:1080px;margin:auto;padding:16px}
+header{display:flex;justify-content:space-between;gap:14px;align-items:center;flex-wrap:wrap;margin-bottom:16px}h1{margin:0;font-size:clamp(19px,4vw,26px)}h2{font-size:17px;margin:0}p{margin:5px 0;color:#b7c8da;font-size:13px;line-height:1.5}.tag{padding:6px 9px;border:1px solid #6c593c;border-radius:20px;color:#f4d7a1;font-size:12px;background:#332918}.workbench{display:grid;grid-template-columns:270px minmax(0,1fr);gap:14px}.panel{min-width:0;background:#111b28;border:1px solid #35475b;border-radius:16px;padding:14px}.panel h2{margin-bottom:8px}.menugrid{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin:12px 0}.choice{padding:11px 7px;min-height:56px;border:1px solid #42566b;border-radius:11px;background:#1b293a;color:#e7eff8;text-align:center;font-size:13px;font-weight:700}.choice[aria-pressed=true]{background:#3a3026;border-color:#edc37e;color:#ffe4b0}.choices{display:flex;gap:7px;flex-wrap:wrap;margin:9px 0 14px}.smallchoice{min-height:42px;padding:6px 11px;border-radius:9px;border:1px solid #485a6e;background:#1d2a38;color:#e9eff8}.smallchoice[aria-pressed=true]{background:#3c3227;border-color:#e7bd73;color:#ffe0a4}label{display:block;font-size:12px;color:#bbc9d9;font-weight:650;margin-top:8px}.full{width:100%;min-height:42px;padding:8px 10px;background:#1b2a3c;border:1px solid #455a70;border-radius:9px;color:white}.hint{font-size:12px;color:#b6c6d6;line-height:1.55}.notice{border-left:3px solid #efba75;padding:8px 10px;background:#30281f;border-radius:6px;font-size:12px;line-height:1.5}.previewArea{display:flex;justify-content:center;min-width:0;padding:13px 3px;background:radial-gradient(ellipse at 50% 15%,#26364a 0,#101a27 73%);border:1px solid #314155;border-radius:14px}.device{width:min(var(--phonewidth),100%);border:1px solid #4b5c6a;box-shadow:0 15px 38px var(--shadow);border-radius:24px;background:var(--bg);color:var(--ink);padding:13px;overflow:hidden;transition:width .16s ease,background .16s ease}.device[data-skin=bronze]{--bg:#282117;--pane:#392c20;--panel:#453626;--border:#735d45;--gold:#f1c68b;--ink:#fff3e3;--muted:#d2c1a9}.device[data-skin=light]{--bg:#ebf0ef;--pane:#fff;--panel:#f4f7f6;--border:#adb9c1;--gold:#315f82;--ink:#1d2933;--muted:#556776;--shadow:rgba(0,0,0,.15)}.camera{width:53px;height:4px;background:var(--border);border-radius:20px;margin:1px auto 12px}.apphead{display:flex;justify-content:space-between;gap:8px;align-items:center;margin-bottom:12px}.apphead strong{font-size:15px;letter-spacing:.02em}.apphead .sub{font-size:10px;display:block;color:var(--muted);margin-top:2px}.kicker{font-size:11px;color:var(--gold);letter-spacing:.12em;font-weight:750}.innerCard{background:var(--pane);border:1px solid var(--border);border-radius:12px;padding:13px;margin:10px 0}.innerCard h3{font-size:13px;margin:0 0 8px}.screenTitle{font-weight:800;font-size:17px;margin:5px 0 8px}.faceText{color:var(--muted);font-size:12px;line-height:1.45;margin:6px 0}.appbtn{border:1px solid var(--border);background:var(--panel);color:var(--ink);border-radius:10px;min-height:48px;padding:9px 12px;font-weight:700;line-height:1.2}.appbtn.primary{background:var(--gold);color:var(--bg);border-color:var(--gold)}.appbtn:active{transform:translateY(1px)}.row{display:flex;gap:8px;align-items:center;min-width:0}.row>*{min-width:0}.row .grow{flex:1}.row .appbtn{flex:1}.appinput{width:100%;min-height:48px;border-radius:9px;background:var(--bg);border:1px solid var(--border);color:var(--ink);padding:10px;margin:6px 0 10px}.appLabel{font-size:11px;color:var(--muted);font-weight:700;display:block}.lcd{font-family:ui-monospace,Consolas,monospace;letter-spacing:.12em;font-size:24px;font-weight:bold;color:#b6ecbb;text-align:center;padding:14px 5px;border:1px solid #345f49;background:#152a24;border-radius:9px;margin:10px 0}.spectrum{display:flex;gap:4px;justify-content:center;align-items:end;height:58px;margin:8px auto}.spectrum i{width:8px;height:var(--h);background:linear-gradient(#e8b86c,#65ba80);border-radius:3px 3px 0 0}.statrow{display:grid;grid-template-columns:1fr 1fr;gap:7px}.stat{background:var(--panel);border:1px solid var(--border);border-radius:9px;padding:9px;min-width:0}.stat b{font-size:18px;display:block}.stat small{font-size:10px;color:var(--muted)}.status{font-size:12px;color:var(--ink);border:1px solid var(--border);background:var(--panel);padding:8px 10px;border-radius:8px;margin-top:10px}.status[data-state=error]{border-color:#df6464}.status[data-state=success]{border-color:#58b58e}.tabs{display:grid;grid-template-columns:1fr 1fr;gap:7px}.tabs .appbtn[aria-pressed=true]{border-color:var(--gold);color:var(--gold)}.footcopy{text-align:center;font-size:10px;color:var(--muted);padding:11px 0 4px}.qa{margin-top:12px;padding:12px;border-radius:10px;background:#172536;border:1px solid #33485e;font-size:12px}.qa strong{display:block;margin-bottom:4px}.qa .ok{color:#88e4b2}.qa .bad{color:#ee9696}.qa p{margin:4px 0}.compare{margin-top:12px}.compareGrid{display:grid;grid-template-columns:1fr 1fr;gap:8px}.compareTile{background:#1c2b3a;border:1px solid #405168;border-radius:10px;padding:10px}.compareTile b{font-size:13px}.compareTile p{font-size:12px}.labelpill{font-size:10px;border:1px solid #6c593c;background:#352a1c;color:#f8dba2;border-radius:999px;padding:3px 8px}.error{color:#f7a3a3}.spacer{height:6px}.tight{margin-top:5px}.legacy .innerCard{padding:20px;margin:19px 0;border-radius:19px}.legacy .appbtn{min-height:48px;border-radius:14px}.legacy .faceText{line-height:1.8}.legacy .spectrum{margin:19px auto}.legacy .screenTitle{margin:14px 0 18px}.legacy .lcd{margin:20px 0}.legacy .appinput{margin:12px 0 18px}.legacy .kicker{letter-spacing:.22em}.note{font-size:11px;color:#aec2d5;margin:9px 0 0}.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}
+@media(max-width:700px){.workbench{grid-template-columns:1fr}.shell{padding:10px}.menugrid{grid-template-columns:repeat(4,minmax(0,1fr))}.choice{min-height:54px;font-size:11px;padding:7px 2px}.panel{padding:11px}.compareGrid{grid-template-columns:1fr}}@media(max-width:360px){.menugrid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head>
+<body><div class="shell"><header><div><div class="kicker">GPOS / SHARED PRODUCTION / EXPERIMENT</div><h1>UI Forge · M8.0-alpha.1</h1><p>First small upgrade: multi-consumer visual previews + typed status and layout choice.</p></div><span class="tag">ISOLATED TEST · NO INSTALL</span></header>
+<div class="workbench"><aside class="panel"><h2>Test subjects</h2><p>Real GPOS product families + one synthetic form. Not exact original screenshots.</p><div class="menugrid" id="menu"></div>
+<label>Visual mode</label><div class="choices" id="modes"></div><label>Screen width</label><div class="choices" id="widths"></div><label>Material-style palette (CSS study)</label><select class="full" id="skin"><option value="graphite">Graphite</option><option value="bronze">Bronze</option><option value="light">Light</option></select>
+<div class="notice" style="margin-top:13px">These are <b>interactive design studies</b> based on documented product requirements, not a pixel copy of protected artwork. Finishes are CSS samples—not actual Gecko/Chameleon renders.</div>
+<div class="qa" id="qa" aria-live="polite"></div></aside>
+<main class="panel"><div class="row" style="justify-content:space-between;flex-wrap:wrap;margin-bottom:10px"><div><h2 id="appTitle">Preview</h2><p id="appInfo"></p></div><span class="labelpill">SIMULATED CONTROLS</span></div><div class="previewArea"><div class="device" id="device" data-skin="graphite" style="--phonewidth:360px"><div class="camera"></div><div id="screen"></div></div></div><div class="compare" id="comparison"></div><p class="note">Controls simulate interaction locally. No playback, web navigation, account login or key operations occur.</p></main></div>
+</div><script>
+(function(root,factory){
+  const api=factory();
+  if(typeof module==='object'&&module.exports) module.exports=api;
+  else root.UIForgeM7=api;
+})(typeof globalThis!=='undefined'?globalThis:this,function(){
+  'use strict';
+
+  const VERSION='M7.1';
+  const REGION_TYPES=new Set(['STATIC_ART','CLICKABLE','DYNAMIC_CONTENT','DYNAMIC_CONTAINER','OVERLAY','PROTECTED','DECORATIVE','UNKNOWN']);
+  const INTERACTIVE_TYPES=new Set(['CLICKABLE','OVERLAY']);
+  const DYNAMIC_TYPES=new Set(['DYNAMIC_CONTENT','DYNAMIC_CONTAINER','OVERLAY']);
+
+  function num(v,d=0){ const n=Number(v); return Number.isFinite(n)?n:d; }
+  function clone(v){ return JSON.parse(JSON.stringify(v)); }
+  function round(v,n=3){ const p=10**n; return Math.round(v*p)/p; }
+  function rect(r){ return {x:num(r.x),y:num(r.y),width:num(r.width),height:num(r.height)}; }
+  function right(r){ return r.x+r.width; }
+  function bottom(r){ return r.y+r.height; }
+  function area(r){ return Math.max(0,r.width)*Math.max(0,r.height); }
+  function intersection(a,b){
+    const x=Math.max(a.x,b.x), y=Math.max(a.y,b.y), rr=Math.min(right(a),right(b)), bb=Math.min(bottom(a),bottom(b));
+    return {x,y,width:Math.max(0,rr-x),height:Math.max(0,bb-y)};
+  }
+  function overlapRatio(a,b){
+    const i=intersection(a,b), ia=area(i); if(!ia) return 0;
+    return ia/Math.min(area(a)||1,area(b)||1);
+  }
+  function inside(r,w,h){ return r.width>0&&r.height>0&&r.x>=0&&r.y>=0&&right(r)<=w&&bottom(r)<=h; }
+  function severityMax(a,b){ const rank={GREEN:0,YELLOW:1,RED:2}; return rank[b]>rank[a]?b:a; }
+
+  function normalizeManifest(input){
+    const data=clone(input||{});
+    const regions=Array.isArray(data.regions)?data.regions:[];
+    data.regions=regions.map((r,i)=>({
+      name:String(r.name||`REGION_${String(i+1).padStart(3,'0')}`),
+      type:REGION_TYPES.has(String(r.type||'UNKNOWN').toUpperCase())?String(r.type||'UNKNOWN').toUpperCase():'UNKNOWN',
+      x:num(r.x),y:num(r.y),width:num(r.width),height:num(r.height),
+      z_order:num(r.z_order),
+      action:r.action==null||r.action===''?null:String(r.action),
+      target:r.target==null||r.target===''?null:String(r.target),
+      enabled:r.enabled===true?true:(r.enabled===false?false:null),
+      source:String(r.source||'MANUAL')
+    }));
+    const ref=data.reference||{};
+    const cp=ref.canvas_px||{};
+    data.reference={
+      file:ref.file||null,
+      sha256:ref.sha256||null,
+      canonical_frozen:ref.canonical_frozen!==false,
+      source_modified:ref.source_modified===true,
+      canvas_px:{width:num(cp.width),height:num(cp.height)}
+    };
+    return data;
+  }
+
+  function fitTransform(refW,refH,profile,mode='contain'){
+    const safe=Object.assign({top:0,right:0,bottom:0,left:0},profile.safe||{});
+    const vw=num(profile.width), vh=num(profile.height);
+    const availW=vw-num(safe.left)-num(safe.right), availH=vh-num(safe.top)-num(safe.bottom);
+    if(refW<=0||refH<=0||availW<=0||availH<=0) throw new Error('invalid viewport/reference dimensions');
+    let sx=availW/refW, sy=availH/refH;
+    if(mode==='contain'){ const s=Math.min(sx,sy); sx=sy=s; }
+    else if(mode==='cover'){ const s=Math.max(sx,sy); sx=sy=s; }
+    else if(mode!=='stretch') throw new Error('unknown fit mode '+mode);
+    const contentW=refW*sx, contentH=refH*sy;
+    const ox=num(safe.left)+(availW-contentW)/2;
+    const oy=num(safe.top)+(availH-contentH)/2;
+    return {mode,viewport:{width:vw,height:vh},safe,available:{width:availW,height:availH},scale_x:sx,scale_y:sy,offset_x:ox,offset_y:oy,content:{width:contentW,height:contentH},anisotropy_pct:Math.abs(sx-sy)/Math.max(sx,sy)*100};
+  }
+
+  function transformRect(r,t){
+    return {x:round(t.offset_x+r.x*t.scale_x),y:round(t.offset_y+r.y*t.scale_y),width:round(r.width*t.scale_x),height:round(r.height*t.scale_y)};
+  }
+
+  function clampRect(r,b){
+    const x=Math.min(Math.max(r.x,b.left),b.right-r.width);
+    const y=Math.min(Math.max(r.y,b.top),b.bottom-r.height);
+    return {x:round(x),y:round(y),width:round(r.width),height:round(r.height)};
+  }
+
+  function expansionCandidates(live,min,bounds){
+    const w=Math.max(live.width,min), h=Math.max(live.height,min);
+    const xs=[live.x-(w-live.width)/2,live.x,live.x+live.width-w];
+    const ys=[live.y-(h-live.height)/2,live.y,live.y+live.height-h];
+    const out=[], seen=new Set();
+    for(const x of xs) for(const y of ys){
+      const c=clampRect({x,y,width:w,height:h},bounds);
+      const k=[c.x,c.y,c.width,c.height].join('|');
+      if(!seen.has(k)){seen.add(k);out.push(c);}
+    }
+    return out;
+  }
+
+  function chooseSafeExpansion(region,others,min,bounds,maxOverlap){
+    if(Math.min(region.live.width,region.live.height)>=min) return {status:'NOT_NEEDED',rect:region.live,max_overlap:0,conflicts:[]};
+    let best=null;
+    for(const c of expansionCandidates(region.live,min,bounds)){
+      let mx=0,total=0; const conflicts=[];
+      for(const o of others){
+        if(o.name===region.name) continue;
+        const q=overlapRatio(c,o.interaction_rect||o.live);
+        if(q>0){total+=q;mx=Math.max(mx,q);if(q>maxOverlap)conflicts.push({region:o.name,ratio:round(q)});}
+      }
+      const movement=Math.abs(c.x-region.live.x)+Math.abs(c.y-region.live.y);
+      const score=conflicts.length*1000+mx*100+total*10+movement/1000;
+      if(!best||score<best.score) best={score,status:conflicts.length?'YELLOW_CONFLICT':'GREEN_AUTO_SAFE',rect:c,max_overlap:round(mx),conflicts};
+    }
+    return best||{status:'YELLOW_NO_CANDIDATE',rect:region.live,max_overlap:0,conflicts:[]};
+  }
+
+  function regionPolicy(region,options){
+    const named=(options.region_policies||{})[region.name];
+    if(named) return named;
+    if(region.type==='PROTECTED') return {render_mode:'PROTECTED',touch_policy:'NONE'};
+    if(region.type==='STATIC_ART'||region.type==='DECORATIVE') return {render_mode:'FROZEN_ART',touch_policy:'NONE'};
+    if(region.type==='DYNAMIC_CONTAINER') return {render_mode:'LIVE_CONTAINER',touch_policy:'NONE'};
+    if(region.type==='DYNAMIC_CONTENT') return {render_mode:'LIVE_OVERLAY',touch_policy:'NONE'};
+    if(region.type==='OVERLAY') return {render_mode:'LIVE_OVERLAY',touch_policy:'STANDARD'};
+    if(region.type==='CLICKABLE') return {render_mode:'TRANSPARENT_HITBOX',touch_policy:region.action==='OPEN_DAY'?'DENSE_GRID':'STANDARD'};
+    return {render_mode:'UNRESOLVED',touch_policy:'NONE'};
+  }
+
+  function validateRoutes(regions){
+    const problems=[], enabled=regions.filter(r=>r.enabled===true);
+    const names=new Set();
+    for(const r of regions){
+      if(names.has(r.name)) problems.push({severity:'RED',code:'DUPLICATE_REGION_NAME',region:r.name});
+      names.add(r.name);
+    }
+    for(const r of enabled){
+      if(!INTERACTIVE_TYPES.has(r.type)) problems.push({severity:'YELLOW',code:'ENABLED_NON_INTERACTIVE_TYPE',region:r.name,type:r.type});
+      if(!r.action) problems.push({severity:'RED',code:'MISSING_ACTION',region:r.name});
+      if(!r.target) problems.push({severity:'RED',code:'MISSING_TARGET',region:r.name});
+    }
+    const day=enabled.filter(r=>r.action==='OPEN_DAY');
+    const nonDay=enabled.filter(r=>r.action!=='OPEN_DAY');
+    const dayTargets=new Set(day.map(r=>r.target));
+    if(dayTargets.size!==day.length) problems.push({severity:'RED',code:'DUPLICATE_DAY_TARGET',count:day.length-dayTargets.size});
+    return {enabled_routes:enabled.length,day_routes:day.length,non_day_routes:nonDay.length,problems};
+  }
+
+  function qualify(input,profiles,options={}){
+    const manifest=normalizeManifest(input);
+    const refW=manifest.reference.canvas_px.width, refH=manifest.reference.canvas_px.height;
+    const out={tool:'UI_FORGE',module:'M7_ADAPTIVE_RUNTIME_GATE',version:VERSION,generated_utc:new Date().toISOString(),reference:manifest.reference,summary:{regions:manifest.regions.length,enabled_actions:manifest.regions.filter(r=>r.enabled===true).length},route_audit:validateRoutes(manifest.regions),profiles:[],global_problems:[]};
+
+    if(!refW||!refH) out.global_problems.push({severity:'RED',code:'REFERENCE_CANVAS_MISSING'});
+    if(manifest.reference.source_modified) out.global_problems.push({severity:'RED',code:'FROZEN_SOURCE_MODIFIED'});
+    if(manifest.regions.some(r=>!inside(r,refW,refH))) out.global_problems.push({severity:'RED',code:'REFERENCE_REGION_OUT_OF_BOUNDS'});
+    if(manifest.regions.some(r=>r.type==='UNKNOWN')) out.global_problems.push({severity:'YELLOW',code:'UNKNOWN_REGION_TYPES'});
+    out.global_problems.push(...out.route_audit.problems);
+
+    const fitMode=options.fit_mode||'contain';
+    const stdMin=num(options.standard_min_touch,48), denseMin=num(options.dense_grid_min_touch,40);
+    const maxOverlap=num(options.max_interactive_overlap_ratio,0.15);
+    const dynamicPolicies=options.region_policies||{};
+
+    for(const profile of profiles||[]){
+      const t=fitTransform(refW,refH,profile,fitMode);
+      const pregions=manifest.regions.map(r=>{
+        const live=transformRect(rect(r),t), policy=regionPolicy(r,options);
+        return Object.assign({},r,{live,policy,interaction_rect:live,touch_repair:{status:'NOT_NEEDED',rect:live,max_overlap:0,conflicts:[]}});
+      });
+      const problems=[];
+      const safeBounds={left:num(t.safe.left),top:num(t.safe.top),right:num(profile.width)-num(t.safe.right),bottom:num(profile.height)-num(t.safe.bottom)};
+      const interactiveBase=pregions.filter(r=>r.enabled===true&&INTERACTIVE_TYPES.has(r.type));
+      if(options.auto_expand_safe_hitboxes!==false){
+        for(const r of interactiveBase){
+          if(r.policy.touch_policy!=='STANDARD') continue;
+          const plan=chooseSafeExpansion(r,interactiveBase,stdMin,safeBounds,maxOverlap);
+          r.touch_repair=plan;
+          if(plan.status==='GREEN_AUTO_SAFE') r.interaction_rect=plan.rect;
+        }
+        const repaired=interactiveBase.filter(r=>r.touch_repair.status==='GREEN_AUTO_SAFE');
+        for(let i=0;i<repaired.length;i++) for(let j=i+1;j<repaired.length;j++){
+          const a=repaired[i],b=repaired[j],q=overlapRatio(a.interaction_rect,b.interaction_rect);
+          if(q>maxOverlap){
+            a.touch_repair={status:'YELLOW_CONFLICT',rect:a.live,max_overlap:round(q),conflicts:[{region:b.name,ratio:round(q)}]};a.interaction_rect=a.live;
+            b.touch_repair={status:'YELLOW_CONFLICT',rect:b.live,max_overlap:round(q),conflicts:[{region:a.name,ratio:round(q)}]};b.interaction_rect=b.live;
+          }
+        }
+      }
+      if(t.anisotropy_pct>num(options.max_anisotropy_pct,1)) problems.push({severity:'RED',code:'ANISOTROPIC_SCALE',value_pct:round(t.anisotropy_pct)});
+      if(t.offset_x<profile.safe?.left-0.01||t.offset_y<profile.safe?.top-0.01) problems.push({severity:'RED',code:'SAFE_AREA_BREACH'});
+
+      for(const r of pregions){
+        if(!inside(r.live,num(profile.width),num(profile.height))) problems.push({severity:'RED',code:'LIVE_REGION_OUT_OF_VIEWPORT',region:r.name});
+        if(r.enabled===true){
+          const min=r.policy.touch_policy==='DENSE_GRID'?denseMin:stdMin;
+          const effective=r.interaction_rect||r.live;
+          if(Math.min(effective.width,effective.height)<min){
+            problems.push({severity:'YELLOW',code:r.policy.touch_policy==='DENSE_GRID'?'DENSE_GRID_TOUCH_TIGHT':'TOUCH_TARGET_TOO_SMALL',region:r.name,min_required:min,actual_short_side:round(Math.min(r.live.width,r.live.height)),repair_status:r.touch_repair.status,repair_conflicts:r.touch_repair.conflicts});
+          }
+        }
+        if(DYNAMIC_TYPES.has(r.type)){
+          const p=dynamicPolicies[r.name]||r.policy;
+          if(!p||['UNRESOLVED','FROZEN_ART','PROTECTED'].includes(p.render_mode)) problems.push({severity:'RED',code:'DYNAMIC_RENDER_POLICY_MISSING',region:r.name});
+        }
+      }
+
+      const interactive=pregions.filter(r=>r.enabled===true&&INTERACTIVE_TYPES.has(r.type));
+      for(let i=0;i<interactive.length;i++) for(let j=i+1;j<interactive.length;j++){
+        const a=interactive[i],b=interactive[j], ratio=overlapRatio(a.interaction_rect||a.live,b.interaction_rect||b.live);
+        if(ratio>maxOverlap) problems.push({severity:'RED',code:'INTERACTIVE_OVERLAP',a:a.name,b:b.name,ratio:round(ratio)});
+      }
+      let status='GREEN'; for(const p of problems) status=severityMax(status,p.severity);
+      out.profiles.push({name:profile.name||`${profile.width}x${profile.height}`,status,transform:{mode:t.mode,scale_x:round(t.scale_x,6),scale_y:round(t.scale_y,6),offset_x:round(t.offset_x),offset_y:round(t.offset_y),anisotropy_pct:round(t.anisotropy_pct)},regions:pregions,problems});
+    }
+    let overall='GREEN'; for(const p of out.global_problems) overall=severityMax(overall,p.severity); for(const p of out.profiles) overall=severityMax(overall,p.status);
+    out.result=overall;
+    out.capabilities={
+      frozen_source_contract:true,
+      semantic_region_contract:true,
+      portable_uniform_scale:true,
+      safe_area_transform:true,
+      multi_profile_qualification:true,
+      route_audit:true,
+      touch_target_gate:true,
+      dense_grid_policy:true,
+      safe_transparent_hitbox_repair:true,
+      overlap_gate:true,
+      dynamic_render_policy:true,
+      deterministic_json_report:true
+    };
+    return out;
+  }
+
+  return {VERSION,normalizeManifest,fitTransform,transformRect,qualify};
+});
+
+</script><script>
+/* GPOS UI Forge M8.0-alpha.1 — additive semantic preview contract.
+ * Isolated experiment: does not change UI Forge M7.1 or any existing application.
+ * No authentication, playback, browser networking, key creation or local persistence.
+ */
+(function(root,factory){const api=factory();if(typeof module==='object'&&module.exports)module.exports=api;else root.UIForgeM8Alpha=api;})(typeof globalThis!=='undefined'?globalThis:this,function(){
+'use strict';
+const VERSION='M8.0-alpha.1';
+const STATES=new Set(['GREEN','YELLOW','ORANGE','RED','PURPLE','UNKNOWN']);
+const CLASSES=new Set(['observed','bench','reported','candidate','unknown']);
+function fail(code){throw new Error(code)}
+function string(v,k){if(typeof v!=='string'||!v.trim())fail(k+'_REQUIRED');return v.trim()}
+function status(x){if(!x||typeof x!=='object')fail('STATUS_OBJECT_REQUIRED');const verdict=string(x.verdict,'VERDICT').toUpperCase();if(!STATES.has(verdict))fail('INVALID_VERDICT');const evidence=string(x.evidence,'EVIDENCE').toLowerCase();if(!CLASSES.has(evidence))fail('INVALID_EVIDENCE_CLASS');const reason=string(x.reason,'REASON');const source=string(x.source,'SOURCE');if(verdict==='GREEN'&&['candidate','reported','unknown'].includes(evidence))fail('UNPROVEN_GREEN');return {type:'evidence_status',verdict,evidence,reason,source};}
+function metric(x){if(!x||typeof x!=='object')fail('METRIC_OBJECT_REQUIRED');const label=string(x.label,'LABEL');const unit=string(x.unit,'UNIT');const source=string(x.source,'SOURCE');if(typeof x.value!=='number'||!Number.isFinite(x.value))fail('INVALID_NUMERIC_VALUE');return {type:'metric_card',label,value:x.value,unit,source};}
+function comparison(x){if(!x||typeof x!=='object'||!Array.isArray(x.rows)||x.rows.length<2||x.rows.length>4)fail('COMPARISON_ROWS_2_TO_4_REQUIRED');return {type:'responsive_comparison',label:string(x.label,'LABEL'),rows:x.rows.map((r)=>({label:string(r.label,'ROW_LABEL'),before:string(r.before,'ROW_BEFORE'),after:string(r.after,'ROW_AFTER')})),source:string(x.source,'SOURCE')};}
+function chooseLayout(data,width){if(!Number.isInteger(width)||width<240)fail('INVALID_VIEWPORT');if(!data||!data.type)fail('TYPE_REQUIRED');let layout,reason;if(data.type==='metric_card'){layout='metric_card';reason='A sourced numeric value is clearer as a labelled measure.';}else if(data.type==='evidence_status'){layout='status_line';reason='Evidence and reason must remain next to verdict.';}else if(data.type==='responsive_comparison'){layout=width<600?'stacked_comparison':'two_column_comparison';reason=width<600?'Avoid narrow columns and horizontal scrolling.':'Enough width for direct side-by-side comparison.';}else fail('UNSUPPORTED_TYPE');return {layout,reason,viewport_width:width};}
+const SCENARIOS={
+ player:{title:'Media Player',subtitle:'Transport buttons · spectrum · ergonomics',source:'Existing Media Player visual-seam records',audit:'Prototype control geometry only'},
+ browser:{title:'Micrathene Browser',subtitle:'Toolbar · navigation · search field',source:'Existing S02/S04 corrective records',audit:'Prototype control geometry only'},
+ keygen:{title:'Key Generator',subtitle:'Field grouping · modes · primary action',source:'Owner feedback and v2.3 installed UI records',audit:'Prototype control geometry only'},
+ login:{title:'Member Login',subtitle:'Original experimental form · states · skin',source:'New synthetic specimen, not an installed product',audit:'Prototype control geometry only'}
+};
+function syntheticManifest(id){if(!Object.prototype.hasOwnProperty.call(SCENARIOS,id))fail('UNKNOWN_SCENARIO');const names={player:['PREVIOUS','PLAY_PAUSE','NEXT'],browser:['BACK','RELOAD','TABS'],keygen:['CREATE_TAB','RECOVER_TAB','PRIMARY_ACTION'],login:['EMAIL_FIELD','PASSWORD_FIELD','SIGN_IN']};const xs=[18,128,238];const regions=names[id].map((name,i)=>({name,type:'CLICKABLE',x:xs[i],y:550,width:104,height:56,z_order:1,action:'PREVIEW',target:name,enabled:true,source:'SYNTHETIC_M8_ALPHA'}));return {tool:'UI Forge',module:VERSION,version:'preview-fixture',reference:{file:null,sha256:null,canvas_px:{width:360,height:680},canonical_frozen:true,source_modified:false},regions};}
+const profiles=[{name:'360x800',width:360,height:800,safe:{top:24,right:0,bottom:24,left:0}},{name:'390x844',width:390,height:844,safe:{top:24,right:0,bottom:24,left:0}},{name:'412x915',width:412,height:915,safe:{top:24,right:0,bottom:24,left:0}}];
+const options={fit_mode:'contain',standard_min_touch:48,dense_grid_min_touch:40,max_anisotropy_pct:1,max_interactive_overlap_ratio:.15,auto_expand_safe_hitboxes:true};
+return {VERSION,SCENARIOS,profiles,options,status,metric,comparison,chooseLayout,syntheticManifest};
+});
+
+</script>
+<script>
+'use strict';
+const F=UIForgeM8Alpha,M7=UIForgeM7;let selected='player',mode='after',width=360,playing=false,position=0,tab='create',formState='ready',tabPage='home';
+const $=id=>document.getElementById(id);
+function el(tag,cls,text){const n=document.createElement(tag);if(cls)n.className=cls;if(text!==undefined)n.textContent=text;return n;}
+function choice(container,name,value,options,onChange){container.innerHTML='';options.forEach(o=>{const b=el('button',name,o.label);b.type='button';b.dataset.value=o.value;b.setAttribute('aria-pressed',String(value===o.value));b.onclick=()=>onChange(o.value);container.appendChild(b);});}
+function btn(label,fn,cls=''){const b=el('button','appbtn '+cls,label);b.type='button';b.onclick=fn;return b;}
+function card(parent,title){const c=el('section','innerCard');if(title)c.appendChild(el('h3','',title));parent.appendChild(c);return c;}
+function line(parent,label,value){const r=el('div','row');r.style.justifyContent='space-between';r.appendChild(el('span','faceText',label));r.appendChild(el('strong','',value));parent.appendChild(r);}
+function statusLine(parent,t,state){const n=el('div','status',t);if(state)n.dataset.state=state;parent.appendChild(n);}
+function appShell(root,title,desc){const header=el('div','apphead');const h=el('div');h.appendChild(el('strong','',title));h.appendChild(el('span','sub',desc));header.appendChild(h);header.appendChild(el('span','kicker','GPOS'));root.appendChild(header);}
+function renderPlayer(root){appShell(root,'GPOS / PLAYER','Original retro-inspired laboratory layout');const c=card(root);c.appendChild(el('div','kicker','LOCAL MUSIC'));c.appendChild(el('div','lcd','01:42 / 04:16'));c.appendChild(el('div','screenTitle','Workshop Session'));c.appendChild(el('p','faceText','Sample track · no real audio'));const sp=el('div','spectrum');[18,38,25,51,33,45,21,50,33,14,31,44,18].forEach(h=>{const n=el('i');n.style.setProperty('--h',h+'px');sp.appendChild(n)});c.appendChild(sp);const row=el('div','row');row.appendChild(btn('◀◀',()=>{position=Math.max(0,position-1);statusLineClear('Previous track simulated') }));row.appendChild(btn(playing?'Pause':'Play',()=>{playing=!playing;render()},'primary'));row.appendChild(btn('▶▶',()=>{position++;statusLineClear('Next track simulated')}));c.appendChild(row);line(c,'Queue position',String(position+1));const info=card(root,'Audio controls');const row2=el('div','row');row2.appendChild(btn('Equalizer',()=>statusLineClear('Equalizer control simulated')));row2.appendChild(btn('Spectrum',()=>statusLineClear('Spectrum display simulated')));info.appendChild(row2);statusLine(root,playing?'Playback state: simulated PLAYING':'Playback state: simulated PAUSED',playing?'success':null)}
+function statusLineClear(t){formState=t;render()}
+function renderBrowser(root){appShell(root,'MICRATHENE','Private browser layout study');const c=card(root);c.appendChild(el('label','appLabel','Address or search'));const input=el('input','appinput');input.type='text';input.value='example.test';input.autocomplete='off';input.setAttribute('aria-label','Sample address — no navigation');c.appendChild(input);const row=el('div','row');row.appendChild(btn('Back',()=>statusLineClear('Back navigation simulated')));row.appendChild(btn('Reload',()=>statusLineClear('Reload simulated')));row.appendChild(btn('Tabs',()=>{tabPage=tabPage==='tabs'?'home':'tabs';render()}));c.appendChild(row);const page=card(root,tabPage==='tabs'?'Open tabs':'Sample page');page.appendChild(el('div','screenTitle',tabPage==='tabs'?'Tab 1 · Demo page':'Welcome to Micrathene'));page.appendChild(el('p','faceText','A safe preview surface. No external requests or browser engine.'));const r=el('div','row');r.appendChild(btn('Bookmarks',()=>statusLineClear('Bookmarks control simulated')));r.appendChild(btn('Menu',()=>statusLineClear('Menu control simulated')));page.appendChild(r);statusLine(root,formState==='ready'?'All actions simulated locally':formState)}
+function renderKeygen(root){appShell(root,'GPOS KEY GENERATOR','Permanent · local preview only');const tabs=el('div','tabs');[['create','CREATE KEY'],['recover','RECOVER KEY']].forEach(([k,v])=>{let b=btn(v,()=>{tab=k;render()});b.setAttribute('aria-pressed',String(tab===k));tabs.appendChild(b)});root.appendChild(tabs);const c=card(root,tab==='create'?'Protect the key':'Recover saved key');if(tab==='create'){const a=el('label','appLabel','Signing password (demo)');c.appendChild(a);const input=el('input','appinput');input.type='password';input.placeholder='Enter sample password';input.autocomplete='off';c.appendChild(input);c.appendChild(el('label','appLabel','Backup password (demo)'));const b=el('input','appinput');b.type='password';b.placeholder='Enter sample backup password';b.autocomplete='off';c.appendChild(b);c.appendChild(btn('Generate example passwords',()=>statusLineClear('Preview only; no credentials generated'),'primary'));}else{c.appendChild(el('p','faceText','Choose an encrypted backup in the real application.'));c.appendChild(btn('Browse sample file',()=>statusLineClear('File selection simulated'),'primary'));}statusLine(root,formState==='ready'?'Preview-only: no keys, secrets or files created':formState)}
+function renderLogin(root){appShell(root,'MATERIAL WORKSHOP','Synthetic member-login specimen');const c=card(root);c.appendChild(el('div','screenTitle','Member access'));c.appendChild(el('p','faceText','Testing input alignment and error/success states.'));for(const [label,type] of [['Email','email'],['Password','password']]){const l=el('label','appLabel',label);const input=el('input','appinput');input.type=type;input.placeholder=type==='email'?'name@example.test':'Sample password';input.autocomplete='off';l.appendChild(input);c.appendChild(l)}c.appendChild(btn('Simulate sign in',()=>{formState='success';render()},'primary'));const row=el('div','row tight');row.appendChild(btn('Show error',()=>{formState='error';render()}));row.appendChild(btn('Reset',()=>{formState='ready';render()}));c.appendChild(row);statusLine(root,formState==='error'?'Error state — sample invalid credentials':formState==='success'?'Success state — simulation only':'Ready — no account service',formState)}
+function showQA(){const n=$('qa');n.replaceChildren();n.appendChild(el('strong','','M7.1 geometry engine / M8 fixture'));try{const report=M7.qualify(F.syntheticManifest(selected),F.profiles,F.options);const r=el('div',report.result==='GREEN'?'ok':'bad',report.result+' · '+report.profiles.length+' synthetic profiles');n.appendChild(r);n.appendChild(el('p','','This tests DECLARED preview rectangles, not the browser-rendered controls or a real phone.'));const st=F.status({verdict:'YELLOW',evidence:'candidate',reason:'isolated visual preview; no app integration',source:'M8 alpha sandbox'});n.appendChild(el('p','','Integration: '+st.verdict+' ('+st.evidence+')'));}catch(e){n.appendChild(el('div','bad','ERROR: '+e.message));}}
+function render(){const s=F.SCENARIOS[selected];$('appTitle').textContent=s.title;$('appInfo').textContent=s.subtitle;const dev=$('device');dev.classList.toggle('legacy',mode==='before');dev.style.setProperty('--phonewidth',width+'px');dev.dataset.skin=$('skin').value;const root=$('screen');root.replaceChildren();({player:renderPlayer,browser:renderBrowser,keygen:renderKeygen,login:renderLogin})[selected](root);if(formState!=='ready'&&selected==='player')statusLine(root,formState);const cmp=$('comparison');cmp.replaceChildren();const d=F.comparison({label:'Illustrative visual direction',source:'M8 isolated design study',rows:[{label:'Control sizing',before:'Legacy-style compact glyphs',after:'Readable controls with larger touch areas'},{label:'Grouping',before:'Taller separated sections',after:'Tighter related controls'},{label:'Visual polish',before:'Inconsistent emphasis',after:'Consistent hierarchy, spacing and tokens'}]});const layout=F.chooseLayout(d,window.innerWidth);cmp.appendChild(el('h2','','Visual comparison notes'));cmp.appendChild(el('p','',layout.reason));if(mode==='compare'){const grid=el('div','compareGrid');d.rows.forEach(r=>{const c=el('div','compareTile');c.appendChild(el('b','',r.label));c.appendChild(el('p','','Before: '+r.before));c.appendChild(el('p','','After: '+r.after));grid.appendChild(c)});cmp.appendChild(grid);}else cmp.appendChild(el('p','','Viewing '+(mode==='before'?'bulkier illustrative legacy-style spacing.':'compact M8 design direction.')+' These are not actual screenshots of either release.'));showQA();}
+choice($('menu'),'choice',selected,[{value:'player',label:'♫ Player'},{value:'browser',label:'◎ Browser'},{value:'keygen',label:'⚿ KeyGen'},{value:'login',label:'♙ Login'}],v=>{selected=v;formState='ready';playing=false;tabPage='home';tab='create';updateChoices();render()});
+function updateChoices(){choice($('menu'),'choice',selected,[{value:'player',label:'♫ Player'},{value:'browser',label:'◎ Browser'},{value:'keygen',label:'⚿ KeyGen'},{value:'login',label:'♙ Login'}],v=>{selected=v;formState='ready';playing=false;tabPage='home';tab='create';updateChoices();render()});}
+choice($('modes'),'smallchoice',mode,[{value:'before',label:'Before-style'},{value:'after',label:'M8 candidate'},{value:'compare',label:'Compare notes'}],v=>{mode=v;choice($('modes'),'smallchoice',mode,[{value:'before',label:'Before-style'},{value:'after',label:'M8 candidate'},{value:'compare',label:'Compare notes'}],modeChange);render()});
+function modeChange(v){mode=v;choice($('modes'),'smallchoice',mode,[{value:'before',label:'Before-style'},{value:'after',label:'M8 candidate'},{value:'compare',label:'Compare notes'}],modeChange);render();}
+choice($('widths'),'smallchoice',String(width),[360,390,412].map(n=>({value:String(n),label:n+'px'})),v=>widthChange(v));
+function widthChange(v){width=Number(v);choice($('widths'),'smallchoice',String(width),[360,390,412].map(n=>({value:String(n),label:n+'px'})),widthChange);render()}
+$('skin').onchange=render;render();
+</script></body></html>

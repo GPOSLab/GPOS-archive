@@ -1,0 +1,43 @@
+{
+  "date": "2026-11-20",
+  "workstream": "GPOS Universe R-014F additive graphical-app art routing",
+  "input_v062_sha256": "77147ab26f5fc34c1173d87381e4300325e9e996193e23fe04d54d847fb73e23",
+  "output_v063_sha256": "367b12abc2b3cfc2c3b23cf7e693d68a24a76bb469bd1f6bdb686a1f4ef19fd1",
+  "source_members": 52,
+  "candidate_members": 54,
+  "changed_existing_members": [
+    "plugin.json",
+    "skills/gpos-full-production-cycle/SKILL.md",
+    "skills/gpos-full-production-cycle/references/art-production-handoff-and-qualification.md",
+    "skills/gpos-universe-main/SKILL.md",
+    "skills/gpos-universe-main/references/need-trigger-index.md"
+  ],
+  "added_members": [
+    "README_V0_6_3_GRAPHICAL_APP_ART_LINE_ROUTING_REVIEW.md",
+    "skills/gpos-full-production-cycle/references/v0-6-3-graphical-art-route-acceptance.md"
+  ],
+  "identical_existing_members": 47,
+  "archive_crc": "PASS",
+  "local_targeted_positive_negative_checks": {
+    "passed": 11,
+    "total": 11,
+    "checks": {
+      "positive calculator no art word": true,
+      "positive Windows gui": true,
+      "positive minimalist": true,
+      "positive W\u00fcnderKinder optional": true,
+      "positive Main and Skill6 route": true,
+      "negative signer-only": true,
+      "negative read-only oven": true,
+      "negative CLI": true,
+      "negative no false engine": true,
+      "owner source/design preservation": true,
+      "no automatic native hook promise": true
+    }
+  },
+  "installed_plugin_changed": false,
+  "real_chat_first_pass_tested": false,
+  "R014F": "OPEN",
+  "deployment": "OWNER_HOLD",
+  "scope": "Prepared isolated candidate; no device/keys/app/phone folders/installed plugin modified"
+}

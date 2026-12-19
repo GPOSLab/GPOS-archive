@@ -1,0 +1,102 @@
+{
+  "date": "2026-11-21",
+  "scope": "read-only Tool Room dependency and Sanity review; selective fresh TOOL002 source repair",
+  "measured": [
+    "source file bytes and ZIP CRC",
+    "LAB02 24 local tests",
+    "independent 18 local source/receipt assertions",
+    "two real source ZIPs with 6+12 embedded hashes"
+  ],
+  "not_measured": [
+    "current Grandpa/Windows runtime",
+    "current Grandma S9 runtime",
+    "native TOOL006 ingress",
+    "automatic cross-chat routing",
+    "installed Skill upgrade",
+    "all app projects",
+    "restore and global library"
+  ],
+  "r014f": "OPEN",
+  "verification_tier": "LOCAL_SOURCE_ONLY",
+  "owner_gate": "HOLD_FOR_PROTECTED_HOST_OR_PRODUCT_CHANGES",
+  "sources": [
+    {
+      "id": "TOOL001",
+      "file": "GPOS_TOOL_001_PROTECTED_IMAGE_COMPOSER_v0.1.zip",
+      "bytes": 3367,
+      "sha256": "fbc127dcb683f337f8af1ba0cf652618ffa79348735a3ce7a63478cabb0fdd69",
+      "claim_limit": "Historical original deterministic HTML; repeated 2026-11-08 wrong-route incident remains OPEN; no repaired host hook.",
+      "zip_crc": "PASS"
+    },
+    {
+      "id": "TOOL002_v1_5",
+      "file": "TOOL002_ANDROID_READINESS_INSPECTOR_v1.5.zip",
+      "bytes": 7449,
+      "sha256": "60890a8a6a89804c2529695ee07b5ef6c20182690985a694d911a7a29fd70dba",
+      "claim_limit": "Historical Windows PowerShell inspector; Reminder-specific assumptions; unchanged baseline.",
+      "zip_crc": "PASS"
+    },
+    {
+      "id": "TOOL002_v1_6",
+      "file": "GPOS_TOOL002_v1.6_General_Project_Inspector_SOURCE_ONLY_2026-11-21.zip",
+      "bytes": 19763,
+      "sha256": "ed048fd985601baf624978ee38385881ab29a93b475707ab8e2b6f5495b28301",
+      "claim_limit": "2026-11-21 copied Windows PowerShell source candidate; PowerShell/native proof not run.",
+      "zip_crc": "PASS"
+    },
+    {
+      "id": "TOOL002_LAB01",
+      "file": "GPOS_TOOL002_Portable_Source_Adapter_LAB01_2026-11-21.zip",
+      "bytes": 71123,
+      "sha256": "8aeacedf7307d031bb5c7fa6394e18aa6cba8ece8a3020676619105d9b6322f3",
+      "claim_limit": "2026-11-21 Python read-only 15 local tests; preserved.",
+      "zip_crc": "PASS"
+    },
+    {
+      "id": "TOOL002_LAB02",
+      "file": "GPOS_TOOL002_Portable_Inspector_LAB02_Source_And_Proof_2026-11-21.zip",
+      "bytes": 111912,
+      "sha256": "c507843159e2f8e5e76e8346de26fa03aab9b3bd1ec3ef79e11bbaf17b65529e",
+      "claim_limit": "2026-11-21 Python read-only enhancement; 24 local tests + 18 independent assertions, two real ZIP inputs; not installed.",
+      "zip_crc": "PASS"
+    },
+    {
+      "id": "TOOL003",
+      "file": "TOOL003_PUMPKIN_v2.0_GUARDED_EXECUTION_ISOLATED_CANDIDATE.zip",
+      "bytes": 25650,
+      "sha256": "f0213bbbbe965f5eb639df9ae50bda142b6ff6c1604aeb22a0dfcbc417f0f17c",
+      "claim_limit": "2026-10-10 isolated v2.0 guarded execution source candidate; cryptography and true trusted host/Owner key absent.",
+      "zip_crc": "PASS"
+    },
+    {
+      "id": "TOOL004",
+      "file": "GPOS_Plastic_Surgeon_v3_LAB_CANDIDATE_2026-10-22.zip",
+      "bytes": 878797,
+      "sha256": "43c9f5ed45ea2bc2185f450b4b44b9aac7f97d86b424a6fb4bfa8f6578357425",
+      "claim_limit": "2026-10-22 Plastic Surgeon v3 lab candidate; 206 historical offline test reports; no native transplant approval.",
+      "zip_crc": "PASS"
+    },
+    {
+      "id": "TOOL005",
+      "file": "TOOL005_MEMORY_TORQUE_WRENCH_13_ACCESSORIES.md",
+      "bytes": 14829,
+      "sha256": "ce141bae3f4b501278d365faa9c8ee04058f362030b175e4a34e028d92c1e7e4",
+      "claim_limit": "Owner-accepted CURRENT exact target/currentness retrieval rules; method applied in chat; no autonomous memory service."
+    },
+    {
+      "id": "TOOL006_R02",
+      "file": "GPOS_TOOL006_Sanity_R02_Source_Proof_2026-11-21.zip",
+      "bytes": 5769018,
+      "sha256": "1cee8d497ce5ce8d2213f2f659e0e11b716cf5c9fe111471e90552f48d849571",
+      "claim_limit": "2026-11-21 protected local candidate; previous receipt check passed within sandbox only; no native chat ingress.",
+      "zip_crc": "PASS"
+    },
+    {
+      "id": "TOOL007",
+      "file": "TOOL007_SALVAGE_HARVESTER_v0.1.md",
+      "bytes": 3693,
+      "sha256": "b250898a6c59137c5ce733b54f509463fa9b1afb4cd491a58aeed94cbe521dd8",
+      "claim_limit": "Owner-accepted salvage and provenance method; Oct25 genuine archive audit, no automatic warehouse promotion."
+    }
+  ]
+}

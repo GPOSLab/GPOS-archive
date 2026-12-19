@@ -1,0 +1,161 @@
+{
+  "actual_autonomous_characters": 0,
+  "actual_fairies": 0,
+  "authenticated_chat_origin_proven": false,
+  "final_decision": "HOLD_UNPROVEN_ACTION",
+  "frontdoor_provenance": {
+    "dispatch_adapter_sha256": "5a0ec781b10699bdd564a134ceb79bb187b7fdd680c7d743d9fc9f16cdbfce35",
+    "dispatch_logic_original_sha256": "227a5a727c934cc963b01da050a4d67d18612f0330a20e160ef7ee84a9715166",
+    "existing_join05_mario_sha256": "6339b27f616053c9000629f9687b74b5706ad755b21b29931e5b1cb86402724e",
+    "tool006_rc1_original_sha256": "972cefe3709c05282d8f8037922f201fd5f1a1297aec7da579d6422f2568319c"
+  },
+  "full_current_character_barrel_proven": false,
+  "install_or_release_actions": 0,
+  "learning_db_writes": 0,
+  "local_qwen_advice": {
+    "challenger": "CHECK; HOLD",
+    "claim": "TWO_ROLE_CALLS_SAME_LOCAL_QWEN_NOT_AUTONOMOUS_CHARACTERS",
+    "model_reported": [
+      "Qwen3-4B-Q4_K_M.gguf",
+      "Qwen3-4B-Q4_K_M.gguf"
+    ],
+    "prompt_sha256": [
+      "b9e578a583264321e1a7cec3449bbe37bd33d5b1ef1975aa5e793d7be0b39ad9",
+      "1fbd2004a2f0ba399498ed10847a74063a9f0010c50e435d25ff50fab50e0d32"
+    ],
+    "proposer": "PROVED\nOPEN",
+    "reply_sha256": [
+      "2c217c3cb60be312003ed38dcc15d2820f85476e838af4414edb8474c546ca14",
+      "752472898d30e796c44ddca43065bde3b232e19ccb9d428b8149af2de75a080b"
+    ]
+  },
+  "local_qwen_attempts": 2,
+  "local_qwen_calls": 2,
+  "method_details": [
+    {
+      "actual_agent": false,
+      "candidate_method": "Trace the existing TOOL006 / Ant Farm / tool road; unproven native ingress remains HOLD",
+      "qualified_adapter_ids": [
+        "TRACE_EXISTING_LOCAL_DEPENDENCY_AND_ANTFARM_ROUTE"
+      ],
+      "role": "Mario",
+      "stage": "EXECUTED_AND_INDEPENDENTLY_EVIDENCE_CHECKED"
+    },
+    {
+      "actual_agent": false,
+      "candidate_method": "Reject wrong-project scope and wording/hand-off drift",
+      "qualified_adapter_ids": [],
+      "role": "Jerry",
+      "stage": "SELECTED_NOT_EXECUTED"
+    },
+    {
+      "actual_agent": false,
+      "candidate_method": "Preserve provenance and next action; no automatic durable writes",
+      "qualified_adapter_ids": [],
+      "role": "Marusya",
+      "stage": "SELECTED_NOT_EXECUTED"
+    },
+    {
+      "actual_agent": false,
+      "candidate_method": "Question whether the test proves the claimed behavior",
+      "qualified_adapter_ids": [],
+      "role": "Farnsworth",
+      "stage": "SELECTED_NOT_EXECUTED"
+    }
+  ],
+  "mission_id": "GPOS-ONE-TEAM-WHOLE-UNIVERSE-JOIN02",
+  "mission_key": "universe",
+  "native_tool006_chat_ingress_connected": false,
+  "next_action": "Prove secure native owner-command ingress independently; no production write allowed",
+  "owner_gate": "HOLD",
+  "owner_permission": {
+    "authorization_source": "EXPLICIT_LOCAL_CLI_ONLY_NOT_AUTHENTICATED_CHAT",
+    "mario_readonly_confirmed": true,
+    "permission_scope": "READ_ONLY_MARIO_INSPECTION"
+  },
+  "owner_request_category": "BOUNDED_RULE_BASED_ROUTING_NOT_GENERAL_AI",
+  "owner_route_verified": "COPIED_TOOL006_FRONTDOOR_V2_ADDITIVE_ENTRY",
+  "owner_text_sha256": "138cd368dc1820669e6a0232f79cf344fb10e26e28917a77206dfd9b5e973cc8",
+  "protected_source_writes": 0,
+  "qwen_first_reply_evidence": {
+    "model_reported": "Qwen3-4B-Q4_K_M.gguf",
+    "prompt_sha256": "b9e578a583264321e1a7cec3449bbe37bd33d5b1ef1975aa5e793d7be0b39ad9",
+    "reply_sha256": "2c217c3cb60be312003ed38dcc15d2820f85476e838af4414edb8474c546ca14"
+  },
+  "qwen_status": "BOUNDED_MODEL_ADVICE_RECORDED",
+  "schema": "gpos/tool006-rc1-existing-frontdoor-shared-dispatch-readonly-bridge01/1",
+  "scope": "EXPLICIT_LOCAL_DISPOSABLE_TOOL006_RC1_COPY_NOT_NATIVE_CHAT",
+  "shared_dispatcher_receipt": {
+    "actual_fairy_worker_calls": 0,
+    "current_full_barrel_proven": false,
+    "executed_method_id": "TRACE_EXISTING_LOCAL_DEPENDENCY_AND_ANTFARM_ROUTE",
+    "execution_status": "BOUNDED_METHOD_EXECUTION_VERIFIED",
+    "final_decision": "HOLD_UNPROVEN_ACTION",
+    "install_or_release_actions": 0,
+    "live_tool006_ingress": false,
+    "memory_writes": 0,
+    "method_result": {
+      "antfarm_messages": 4,
+      "independent_parent_review": "RECOMPUTED_SOURCE_HASHES_IMPORT_EDGES_AND_ANTFARM_TRACE",
+      "native_ingress": "NATIVE_CHAT_TO_TOOL006_INGRESS_NOT_TESTED",
+      "static_import_edges": 3,
+      "verified_chain_files": 6,
+      "worker_pid": 1972
+    },
+    "methods": [
+      {
+        "actual_agent": false,
+        "candidate_method": "Trace the existing TOOL006 / Ant Farm / tool road; unproven native ingress remains HOLD",
+        "qualified_adapter_ids": [
+          "TRACE_EXISTING_LOCAL_DEPENDENCY_AND_ANTFARM_ROUTE"
+        ],
+        "role": "Mario",
+        "stage": "EXECUTED_AND_INDEPENDENTLY_EVIDENCE_CHECKED"
+      },
+      {
+        "actual_agent": false,
+        "candidate_method": "Reject wrong-project scope and wording/hand-off drift",
+        "qualified_adapter_ids": [],
+        "role": "Jerry",
+        "stage": "SELECTED_NOT_EXECUTED"
+      },
+      {
+        "actual_agent": false,
+        "candidate_method": "Preserve provenance and next action; no automatic durable writes",
+        "qualified_adapter_ids": [],
+        "role": "Marusya",
+        "stage": "SELECTED_NOT_EXECUTED"
+      },
+      {
+        "actual_agent": false,
+        "candidate_method": "Question whether the test proves the claimed behavior",
+        "qualified_adapter_ids": [],
+        "role": "Farnsworth",
+        "stage": "SELECTED_NOT_EXECUTED"
+      }
+    ],
+    "mission_id": "GPOS-ONE-TEAM-WHOLE-UNIVERSE-JOIN02",
+    "mission_key": "universe",
+    "model_calls": 0,
+    "named_autonomous_agent_calls": 0,
+    "owner_gate": "HOLD",
+    "schema": "gpos/TOOL006-shared-character-method-dispatch-LAB01/1",
+    "scope": "DISPOSABLE_READONLY_NOT_NATIVE_TOOL006_INGRESS",
+    "source_ids": [
+      "owner",
+      "chessboard",
+      "crew",
+      "commands"
+    ],
+    "source_integrity": "PINNED_SNAPSHOT_NOT_LIVE_FRESHNESS"
+  },
+  "source_ids": [
+    "owner",
+    "chessboard",
+    "crew",
+    "commands"
+  ],
+  "source_integrity": "PINNED_SNAPSHOT_NOT_LIVE_FRESHNESS",
+  "tool006_original_functions_unchanged": true,
+  "verified_method_count": 1
+}
