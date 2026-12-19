@@ -1,0 +1,17 @@
+{
+  "status": "HOLD_RECOVER",
+  "pumpkin_score": 10,
+  "reasons": [
+    "Required GPOS method effects lack receipts: family_provenance",
+    "Current-source freshness is required but unverified."
+  ],
+  "required_recovery": [
+    "HOLD. Apply the missing established methods and provide actual verification/receipt references; naming methods is not execution.",
+    "Verify the governing/current source before relying on remembered or stale state."
+  ],
+  "max_recent_similarity": 0.0,
+  "anchor_complete": true,
+  "progress_present": true,
+  "source_first_required": false,
+  "source_first_verified": true
+}
