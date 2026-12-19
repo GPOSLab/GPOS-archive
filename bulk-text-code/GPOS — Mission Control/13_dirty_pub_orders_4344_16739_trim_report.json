@@ -1,0 +1,94 @@
+{
+  "schema": "gpos/data-steward-recovery01/report/1",
+  "version": "DataSteward-RECOVERY01-2026-11-21",
+  "mode": "export",
+  "source_format": "csv",
+  "input_file": "C:\\Users\\GPOS\\Desktop\\DATA STEWARD\\R01\\13_dirty_pub_orders.csv",
+  "input_sha256": "f8e06fd9e41b73e90d70e3d6c712e303ddae63ee307166a803300ce0e58d943a",
+  "output_file": "C:\\Users\\GPOS\\Desktop\\DATA STEWARD\\R01\\output\\13_dirty_pub_orders_4344_16739_trim_approved.csv",
+  "output_sha256": "0cdf7390edd51c9513b9daea8149263970bfe730f15a66048a136f9dd8a8e2a1",
+  "report_file": "C:\\Users\\GPOS\\Desktop\\DATA STEWARD\\R01\\output\\13_dirty_pub_orders_4344_16739_trim_report.json",
+  "data_rows": 13,
+  "columns": 7,
+  "trim_approved": true,
+  "proposed_trims": 2,
+  "applied_trims": 2,
+  "formula_guards": 1,
+  "issues": [
+    {
+      "level": "REVIEW",
+      "code": "WHITESPACE",
+      "row": 2,
+      "column": "customer_name",
+      "detail": "Leading/trailing whitespace; preserved unless explicitly approved"
+    },
+    {
+      "level": "REVIEW",
+      "code": "PRECISION_TAIL",
+      "row": 4,
+      "column": "amount",
+      "detail": "Decimal precision exceeds 2; no rounding or float conversion"
+    },
+    {
+      "level": "REVIEW",
+      "code": "NONSTANDARD_AMOUNT",
+      "row": 6,
+      "column": "amount",
+      "detail": "Money not automatically parsed or converted"
+    },
+    {
+      "level": "REVIEW",
+      "code": "DUPLICATE_ID",
+      "row": 8,
+      "column": "id",
+      "detail": "Repeated identifier; no automatic dedupe"
+    },
+    {
+      "level": "REVIEW",
+      "code": "WHITESPACE",
+      "row": 9,
+      "column": "customer_name",
+      "detail": "Leading/trailing whitespace; preserved unless explicitly approved"
+    },
+    {
+      "level": "REVIEW",
+      "code": "PRECISION_TAIL",
+      "row": 9,
+      "column": "amount",
+      "detail": "Decimal precision exceeds 2; no rounding or float conversion"
+    },
+    {
+      "level": "REVIEW",
+      "code": "FORMULA_LIKE_TEXT",
+      "row": 10,
+      "column": "notes",
+      "detail": "Export must escape for spreadsheet safety"
+    },
+    {
+      "level": "REVIEW",
+      "code": "NONSTANDARD_AMOUNT",
+      "row": 12,
+      "column": "amount",
+      "detail": "Money not automatically parsed or converted"
+    },
+    {
+      "level": "REVIEW",
+      "code": "MISSING_ID",
+      "row": 13,
+      "column": "id",
+      "detail": "Missing identifier"
+    },
+    {
+      "level": "REVIEW",
+      "code": "PRECISION_TAIL",
+      "row": 14,
+      "column": "amount",
+      "detail": "Decimal precision exceeds 2; no rounding or float conversion"
+    }
+  ],
+  "limitations": [
+    "New recovery source branch; original RC04/P02 unavailable",
+    "CSV export only; XLSX original never modified",
+    "No native Windows device result, no C LIGHT integration"
+  ]
+}

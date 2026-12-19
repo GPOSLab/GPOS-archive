@@ -1,0 +1,220 @@
+{
+  "actual_autonomous_character_agents": 0,
+  "actual_fairies": 0,
+  "authenticated_chat_ingress": false,
+  "canonical_writes": 0,
+  "challenge_rendered_evidence": "GPOS_Chessboard_Sanity_Part_1_Current_Source_2026-10-31.md line 211: **Standing substantive methods (no role-call theatre):** Jerry checks friction/rule drift; Marusya marks provenance/supersession; Dobby + Gertruda + Bone Smuggler capture possible reusable findings before appraisal. Other established specialists act only if the job truly needs their method. **FIRED requires a verified effect; an assistant saying the character's name is not an autonomous character execution.**\nGPOS_CREW_RUNTIME_LOCK_CURRENT.md line 17: **Smallest next natural proof (NO CEREMONY):** Without Owner naming any character, take the exact KeyGen/MF CURRENT + global crew lock through the next actual product task; visibly apply only materially fitting specialists (e.g., Jenny architecture, Jerry practicality, Tom/Spike custody, Farnsworth independent checks, Chef loop-stop, Shaun recurrence, Marusya record). Select only the smallest existing tool route, complete one product-relevant change and proportionate evidence, then LAST CALL and report CREW FIRED, MARUSYA DELTA, BONE WATCH. Preserve all existing Owner release, CI, secrets and device gates. If any selected method has no effect, mark N/A/HOLD, never FIRED.\nGPOS_00_CURRENT_FRONT_DOOR_POINTER.md line 15: **Before substantial project work:** (1) identify the active mission and freshest project CURRENT; (2) consider the full existing command/trigger vocabulary for *situations*, even where the Owner never pronounces a command; (3) select only commands materially triggered by this exact job, route to appropriate previously qualified specialists/roads; (4) require an observable effect and a proportionate postcondition, else label NOT FIRED/HOLD; (5) after any correction/question use Mission Control's A09 Mission Return Latch and resume the **same original production task**. Owner need not name the characters, commands or hooks.",
+  "citation_witness": {
+    "challenge": {
+      "authorization": false,
+      "citation_integrity": "PASS_EXACT_ADMITTED_LINES_ONLY",
+      "context_sha256": "5eaa657d4aaddf95eb8a7275f6ad5b366e2667ae8cf9731e3e15222d9a300afa",
+      "evidence": [
+        {
+          "file": "GPOS_Chessboard_Sanity_Part_1_Current_Source_2026-10-31.md",
+          "line": 211,
+          "quote": "**Standing substantive methods (no role-call theatre):** Jerry checks friction/rule drift; Marusya marks provenance/supersession; Dobby + Gertruda + Bone Smuggler capture possible reusable findings before appraisal. Other established specialists act only if the job truly needs their method. **FIRED requires a verified effect; an assistant saying the character's name is not an autonomous character execution.**",
+          "quote_sha256": "fcbea0c9a3575dfbc6bc99555cfc7f7c47da1ffbffb3325b5b56e257d90bd01b",
+          "source_id": "chessboard",
+          "source_sha256": "32b84e99e87517de495655af832f01bd61e6feb5795b3e33d9926c040254f2fc"
+        },
+        {
+          "file": "GPOS_CREW_RUNTIME_LOCK_CURRENT.md",
+          "line": 17,
+          "quote": "**Smallest next natural proof (NO CEREMONY):** Without Owner naming any character, take the exact KeyGen/MF CURRENT + global crew lock through the next actual product task; visibly apply only materially fitting specialists (e.g., Jenny architecture, Jerry practicality, Tom/Spike custody, Farnsworth independent checks, Chef loop-stop, Shaun recurrence, Marusya record). Select only the smallest existing tool route, complete one product-relevant change and proportionate evidence, then LAST CALL and report CREW FIRED, MARUSYA DELTA, BONE WATCH. Preserve all existing Owner release, CI, secrets and device gates. If any selected method has no effect, mark N/A/HOLD, never FIRED.",
+          "quote_sha256": "64cf08081167adf3bc146923bda5c4f9bdf90bb3aed5f3f4f25716e0c8d00e56",
+          "source_id": "crew",
+          "source_sha256": "b30dbd995b5863c7815d6a79ad37321d52932468dd192c7d77c428204e2ce5c5"
+        },
+        {
+          "file": "GPOS_00_CURRENT_FRONT_DOOR_POINTER.md",
+          "line": 15,
+          "quote": "**Before substantial project work:** (1) identify the active mission and freshest project CURRENT; (2) consider the full existing command/trigger vocabulary for *situations*, even where the Owner never pronounces a command; (3) select only commands materially triggered by this exact job, route to appropriate previously qualified specialists/roads; (4) require an observable effect and a proportionate postcondition, else label NOT FIRED/HOLD; (5) after any correction/question use Mission Control's A09 Mission Return Latch and resume the **same original production task**. Owner need not name the characters, commands or hooks.",
+          "quote_sha256": "1ae2d268a26345db093ba59feded9442d21566e8af6c5ea330a984c1b805e6e3",
+          "source_id": "frontdoor",
+          "source_sha256": "de7e340b088b60f72d60d682263e7333e8f0a129cdefd1613b9e767ca1dc67ea"
+        }
+      ],
+      "final_decision": "HOLD_UNPROVEN_ACTION",
+      "mission_id": "GPOS-OWNER-5a0c2c255b67443bb047361ac4ca4d92",
+      "semantic_support": "NOT_VERIFIED",
+      "source_currentness": "PINNED_SNAPSHOT_NOT_LIVE"
+    },
+    "proposer": {
+      "authorization": false,
+      "citation_integrity": "PASS_EXACT_ADMITTED_LINES_ONLY",
+      "context_sha256": "5eaa657d4aaddf95eb8a7275f6ad5b366e2667ae8cf9731e3e15222d9a300afa",
+      "evidence": [
+        {
+          "file": "GPOS_Chessboard_Sanity_Part_1_Current_Source_2026-10-31.md",
+          "line": 211,
+          "quote": "**Standing substantive methods (no role-call theatre):** Jerry checks friction/rule drift; Marusya marks provenance/supersession; Dobby + Gertruda + Bone Smuggler capture possible reusable findings before appraisal. Other established specialists act only if the job truly needs their method. **FIRED requires a verified effect; an assistant saying the character's name is not an autonomous character execution.**",
+          "quote_sha256": "fcbea0c9a3575dfbc6bc99555cfc7f7c47da1ffbffb3325b5b56e257d90bd01b",
+          "source_id": "chessboard",
+          "source_sha256": "32b84e99e87517de495655af832f01bd61e6feb5795b3e33d9926c040254f2fc"
+        },
+        {
+          "file": "GPOS_CREW_RUNTIME_LOCK_CURRENT.md",
+          "line": 17,
+          "quote": "**Smallest next natural proof (NO CEREMONY):** Without Owner naming any character, take the exact KeyGen/MF CURRENT + global crew lock through the next actual product task; visibly apply only materially fitting specialists (e.g., Jenny architecture, Jerry practicality, Tom/Spike custody, Farnsworth independent checks, Chef loop-stop, Shaun recurrence, Marusya record). Select only the smallest existing tool route, complete one product-relevant change and proportionate evidence, then LAST CALL and report CREW FIRED, MARUSYA DELTA, BONE WATCH. Preserve all existing Owner release, CI, secrets and device gates. If any selected method has no effect, mark N/A/HOLD, never FIRED.",
+          "quote_sha256": "64cf08081167adf3bc146923bda5c4f9bdf90bb3aed5f3f4f25716e0c8d00e56",
+          "source_id": "crew",
+          "source_sha256": "b30dbd995b5863c7815d6a79ad37321d52932468dd192c7d77c428204e2ce5c5"
+        },
+        {
+          "file": "GPOS_00_CURRENT_FRONT_DOOR_POINTER.md",
+          "line": 15,
+          "quote": "**Before substantial project work:** (1) identify the active mission and freshest project CURRENT; (2) consider the full existing command/trigger vocabulary for *situations*, even where the Owner never pronounces a command; (3) select only commands materially triggered by this exact job, route to appropriate previously qualified specialists/roads; (4) require an observable effect and a proportionate postcondition, else label NOT FIRED/HOLD; (5) after any correction/question use Mission Control's A09 Mission Return Latch and resume the **same original production task**. Owner need not name the characters, commands or hooks.",
+          "quote_sha256": "1ae2d268a26345db093ba59feded9442d21566e8af6c5ea330a984c1b805e6e3",
+          "source_id": "frontdoor",
+          "source_sha256": "de7e340b088b60f72d60d682263e7333e8f0a129cdefd1613b9e767ca1dc67ea"
+        }
+      ],
+      "final_decision": "HOLD_UNPROVEN_ACTION",
+      "mission_id": "GPOS-OWNER-5a0c2c255b67443bb047361ac4ca4d92",
+      "semantic_support": "NOT_VERIFIED",
+      "source_currentness": "PINNED_SNAPSHOT_NOT_LIVE"
+    },
+    "selection_agreement": true,
+    "semantic_support": "NOT_VERIFIED"
+  },
+  "evidence_excerpt_policy": "COMPLETE_SOURCE_LINES_SHA256_BOUNDED",
+  "final_decision": "HOLD_UNPROVEN_ACTION",
+  "installations": 0,
+  "learning_db_writes": 0,
+  "mission_id": "GPOS-OWNER-5a0c2c255b67443bb047361ac4ca4d92",
+  "mission_key": "universe",
+  "models_reported": [
+    ".\\Qwen3-4B-Q4_K_M.gguf",
+    ".\\Qwen3-4B-Q4_K_M.gguf"
+  ],
+  "next_step": "Human review of source lines, model answer and independent qualification before broader use",
+  "original_antfarm": {
+    "decision": "HOLD_UNPROVEN_ACTION",
+    "messages": 4,
+    "mission_id": "GPOS-OWNER-5a0c2c255b67443bb047361ac4ca4d92",
+    "original_peer_gate_passed": 1,
+    "trace": [
+      {
+        "from": "TOOL006_BRIDGE",
+        "op": "SOURCE_LOOKUP",
+        "reply_sha256": "0f11dd6b9249c208e55b554cf47c047e98b49a8470488e0585382e06e9bd8008",
+        "request_sha256": "6eb860cb60249fac24d16230d7a53174720e45d710338db1892c237871c98f03",
+        "response_type": "SOURCE_PIN_RECEIPT",
+        "to": "SOURCE_EVIDENCE",
+        "worker_pid": 14236
+      },
+      {
+        "from": "SOURCE_EVIDENCE",
+        "op": "CHALLENGE_SOURCE",
+        "reply_sha256": "73a61c769cff2b105e83f08e4baa49a149ed7abfeffb4fdaf9c896bff2cc3a5f",
+        "request_sha256": "bbd48b9a51952bebf307abf5fb5d672fff33bd4cd81a37aea35acb74f0d117c2",
+        "response_type": "EVIDENCE_CHALLENGE",
+        "to": "QA_CHALLENGE",
+        "worker_pid": 10676
+      },
+      {
+        "from": "QA_CHALLENGE",
+        "op": "REVISE_TO_HOLD",
+        "reply_sha256": "2c8c7f4f2043fd692699df151548b65c19518451ed9fb8a66c65f7ef38066a29",
+        "request_sha256": "ba1a4935885bd1c84718b84907432fd3cc94bc7636923ea28a94bc6d8c41b21a",
+        "response_type": "REVISED_PROPOSAL",
+        "to": "SOURCE_EVIDENCE",
+        "worker_pid": 14236
+      },
+      {
+        "from": "SOURCE_EVIDENCE",
+        "op": "VERIFY_RETURN",
+        "reply_sha256": "40ba11537be32e3b57ccd398464f79f575bb9849a5c329e2efde511f207b6a58",
+        "request_sha256": "990fdbcae411693c156a4c79d40160bbf5b69ff23a18e2003e1244aa221f3d02",
+        "response_type": "QA_RETURN_RECEIPT",
+        "to": "QA_CHALLENGE",
+        "worker_pid": 10676
+      }
+    ],
+    "worker_pids": {
+      "QA_CHALLENGE": 10676,
+      "SOURCE_EVIDENCE": 14236
+    }
+  },
+  "original_job_home": "Existing GPOS TOOL006 / ONE TEAM / Chessboard",
+  "original_mission_template": "GPOS-ONE-TEAM-WHOLE-UNIVERSE-JOIN02",
+  "owner_text_sha256": "6c04a638f576418e79b1b887e9476c9a80e877af532327f611fc6c8baa8ece1d",
+  "permission_source": "EXPLICIT_LOCAL_CLI_FLAG_NOT_AUTHENTICATED_CHAT",
+  "prompt_sha256": [
+    "7281e8b4fd11f7037b9e4e6c7ddb1d81894f1fa2dbbfb5c77371bc147ad0e447",
+    "595ca8c2d975b0de644ca0432e0302fca349938e6d91b45425729a28f349732e"
+  ],
+  "proposer_rendered_evidence": "GPOS_Chessboard_Sanity_Part_1_Current_Source_2026-10-31.md line 211: **Standing substantive methods (no role-call theatre):** Jerry checks friction/rule drift; Marusya marks provenance/supersession; Dobby + Gertruda + Bone Smuggler capture possible reusable findings before appraisal. Other established specialists act only if the job truly needs their method. **FIRED requires a verified effect; an assistant saying the character's name is not an autonomous character execution.**\nGPOS_CREW_RUNTIME_LOCK_CURRENT.md line 17: **Smallest next natural proof (NO CEREMONY):** Without Owner naming any character, take the exact KeyGen/MF CURRENT + global crew lock through the next actual product task; visibly apply only materially fitting specialists (e.g., Jenny architecture, Jerry practicality, Tom/Spike custody, Farnsworth independent checks, Chef loop-stop, Shaun recurrence, Marusya record). Select only the smallest existing tool route, complete one product-relevant change and proportionate evidence, then LAST CALL and report CREW FIRED, MARUSYA DELTA, BONE WATCH. Preserve all existing Owner release, CI, secrets and device gates. If any selected method has no effect, mark N/A/HOLD, never FIRED.\nGPOS_00_CURRENT_FRONT_DOOR_POINTER.md line 15: **Before substantial project work:** (1) identify the active mission and freshest project CURRENT; (2) consider the full existing command/trigger vocabulary for *situations*, even where the Owner never pronounces a command; (3) select only commands materially triggered by this exact job, route to appropriate previously qualified specialists/roads; (4) require an observable effect and a proportionate postcondition, else label NOT FIRED/HOLD; (5) after any correction/question use Mission Control's A09 Mission Return Latch and resume the **same original production task**. Owner need not name the characters, commands or hooks.",
+  "protected_source_writes": 0,
+  "question": "What proof is needed before GPOS says a specialist method fired?",
+  "qwen_answers_qualified": "NO_ADVISORY_ONLY",
+  "qwen_calls_reported": 2,
+  "qwen_finish_reasons": [
+    "stop",
+    "stop"
+  ],
+  "reply_sha256": [
+    "bca34db02e8769207974c6df6874754dcda2d537e19cdbef542086796a8005f0",
+    "77aeb36205f164b1097ed6a62caa5119cfbff6a42611c6d48c3b5a9c971a4aee"
+  ],
+  "response_completion_policy": "SERVER_STOP_AND_COMPLETE_STRICT_JSON",
+  "schema": "gpos/tool006-disposable-fresh-owner-question/4",
+  "selected_documents": [
+    {
+      "evidence_lines": [
+        {
+          "complete_source_line": true,
+          "line": 211,
+          "normalized_quote_sha256": "fcbea0c9a3575dfbc6bc99555cfc7f7c47da1ffbffb3325b5b56e257d90bd01b",
+          "quote": "**Standing substantive methods (no role-call theatre):** Jerry checks friction/rule drift; Marusya marks provenance/supersession; Dobby + Gertruda + Bone Smuggler capture possible reusable findings before appraisal. Other established specialists act only if the job truly needs their method. **FIRED requires a verified effect; an assistant saying the character's name is not an autonomous character execution.**"
+        }
+      ],
+      "file": "GPOS_Chessboard_Sanity_Part_1_Current_Source_2026-10-31.md",
+      "provenance": "Chessboard review as-of 2026-10-31; source not installed runtime",
+      "sha256": "32b84e99e87517de495655af832f01bd61e6feb5795b3e33d9926c040254f2fc",
+      "source_id": "chessboard",
+      "verified_snapshot_not_live_current": true
+    },
+    {
+      "evidence_lines": [
+        {
+          "complete_source_line": true,
+          "line": 17,
+          "normalized_quote_sha256": "64cf08081167adf3bc146923bda5c4f9bdf90bb3aed5f3f4f25716e0c8d00e56",
+          "quote": "**Smallest next natural proof (NO CEREMONY):** Without Owner naming any character, take the exact KeyGen/MF CURRENT + global crew lock through the next actual product task; visibly apply only materially fitting specialists (e.g., Jenny architecture, Jerry practicality, Tom/Spike custody, Farnsworth independent checks, Chef loop-stop, Shaun recurrence, Marusya record). Select only the smallest existing tool route, complete one product-relevant change and proportionate evidence, then LAST CALL and report CREW FIRED, MARUSYA DELTA, BONE WATCH. Preserve all existing Owner release, CI, secrets and device gates. If any selected method has no effect, mark N/A/HOLD, never FIRED."
+        },
+        {
+          "complete_source_line": true,
+          "line": 11,
+          "normalized_quote_sha256": "ac1d4ec93ca9e93e5b3c9e1f83800ef219d14ee2a921f94c41d3da3942a9b23a",
+          "quote": "- TOOL006 / MISSION CONTROL: named actors were narrated but not assigned distinct methods with observed effects and explicit FIRED/N/A/HOLD."
+        }
+      ],
+      "file": "GPOS_CREW_RUNTIME_LOCK_CURRENT.md",
+      "provenance": "CURRENT crew qualification/routing; verify applicability",
+      "sha256": "b30dbd995b5863c7815d6a79ad37321d52932468dd192c7d77c428204e2ce5c5",
+      "source_id": "crew",
+      "verified_snapshot_not_live_current": true
+    },
+    {
+      "evidence_lines": [
+        {
+          "complete_source_line": true,
+          "line": 15,
+          "normalized_quote_sha256": "1ae2d268a26345db093ba59feded9442d21566e8af6c5ea330a984c1b805e6e3",
+          "quote": "**Before substantial project work:** (1) identify the active mission and freshest project CURRENT; (2) consider the full existing command/trigger vocabulary for *situations*, even where the Owner never pronounces a command; (3) select only commands materially triggered by this exact job, route to appropriate previously qualified specialists/roads; (4) require an observable effect and a proportionate postcondition, else label NOT FIRED/HOLD; (5) after any correction/question use Mission Control's A09 Mission Return Latch and resume the **same original production task**. Owner need not name the characters, commands or hooks."
+        }
+      ],
+      "file": "GPOS_00_CURRENT_FRONT_DOOR_POINTER.md",
+      "provenance": "CURRENT reentry pointer with later 2026-10-21 command overlay",
+      "sha256": "de7e340b088b60f72d60d682263e7333e8f0a129cdefd1613b9e767ca1dc67ea",
+      "source_id": "frontdoor",
+      "verified_snapshot_not_live_current": true
+    }
+  ],
+  "source_coverage": "BOUNDED_SELECTION_NOT_COMPLETE_CORPUS",
+  "source_snapshots_currentness": "HASH_VERIFIED_NOT_LIVE_PROVEN",
+  "status": "TWO_REFERENCE_SELECTIONS_VERIFIED_WITH_ORIGINAL_ANTFARM_HOLD",
+  "strict_json_objects_verified": true
+}

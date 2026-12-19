@@ -1,0 +1,56 @@
+{
+  "cartridge_source_path": "/mnt/data/GPOS_Mission_Control_Cartridge_RGY_2026-11-02/fixtures/GPOS_Teen_Mission_Control_RGY_LAB01/mission_control_rgy.py",
+  "cartridge_source_sha256": "aba4daf78c3b38dcb7c01c46462bacdb0be3368122e1f119d30cb9522db7c358",
+  "checks": {
+    "actual_rgy_orange": true,
+    "disposable_tamper_red": true,
+    "false_green_detected": true,
+    "false_green_stable_on_recheck": true,
+    "missing_command_receipts_detected": true,
+    "missing_stages_detected": true,
+    "no_dispatch_claim": true,
+    "plugin_offline_detected": true,
+    "retained_source_hash": true,
+    "tamper_detection_reason": true,
+    "tamper_false_green_alert": true,
+    "unchanged_recheck_stable": true
+  },
+  "checks_passed": 12,
+  "checks_total": 12,
+  "execution": "LOCAL_PYTHON_CARTRIDGE_SENSOR_DIRECT; NOT REMOTE TEEN PLUGIN; NO GO BENCH EXECUTION THIS TURN",
+  "files_sha256": {
+    "01_ACTUAL_CONNECTION_ASSESSMENT.json": "90a71c6cadcfcc9758225ffab56b117d8a038a15b7c87911d57d010cce0bdd39",
+    "02_QUICK_RECHECK_UNCHANGED.json": "b2f0d5be3b684371dcb18395ce9a4c4260c4a379f7da853b404a54a9836ded8c",
+    "03_INJECTED_FALSE_GREEN_ASSESSMENT.json": "b1c812f56086ae39ba4a82bea62a61cd8a6c311b77ab795a6da5cd717848f29a",
+    "04_FALSE_GREEN_QUICK_RECHECK.json": "49d02745e50dcd9b55af7d7be3afe4628d2fccb491fd367ecfa8805d24e89857",
+    "05_TAMPER_RECHECK.json": "24d25be2a3a922567aa799507326f0c25b08b8555f10ab43f5d21b98f6f9ce32",
+    "CHECKS.json": "a8008978b9e30f68c257341d0fdc812ec701754777b9663cb9403a1e9cd7ada5",
+    "LIVE_STATUS_RESPONSE_TRANSCRIPTION.json": "c9b2a3489f5eca895c36cc6db712fdd94dc68b3ca1c7d1bc89374c6614042bfb",
+    "false_green_challenge/mission_bundle.json": "1ea350c76f32d63dfb07da79e1f7b7348f50d73cdfe02a8a0c182a75aab94935",
+    "false_green_challenge/owner_work_order.txt": "7d5a01880cb17ba1977ec0124a9676f87a96561446a257360820ab75bef00251",
+    "observation/mission_bundle.json": "07e06843defc47433f367b35cfb2e4061d1300ec28eb0636f79a5d678c257929",
+    "observation/owner_work_order.txt": "36c870284659b680413b3afc6c2b964386cca0474e9ae80b00aad198d719cf02"
+  },
+  "limitations": [
+    "No original real stage receipts in this mission",
+    "No persistent Teen dispatch",
+    "No real Art Pipe tool executions",
+    "Work order and status transcription are not independently authenticated worker attestations",
+    "No proof of natural automatic crew routing"
+  ],
+  "live_status_source": "direct read-only plugin call within this chat; transcribed into JSON",
+  "no_synthetic_worker_claims": true,
+  "observed_authenticated_stage_receipts": 0,
+  "observed_utc": "2026-11-03T02:55:21.662069+00:00",
+  "owner_systems_modified": false,
+  "real_chain_codes": [
+    "LOCAL_EVIDENCE_NOT_AUTHENTICATED_OR_INDEPENDENT",
+    "MISSING_REQUIRED_COMMAND",
+    "STAGE_COUNT_INCOMPLETE"
+  ],
+  "real_chain_sensor": "YELLOW",
+  "real_chain_verdict": "ORANGE",
+  "schema": "gpos.disposable_teen.mission_control.rgy.field_readonly/1",
+  "target": "ACTUAL_CURRENT_MISSION_EVIDENCE_AVAILABILITY; NO LIVE ART_PIPE_EXECUTION",
+  "total_expected_stages": 10
+}

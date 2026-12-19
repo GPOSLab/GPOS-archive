@@ -1,0 +1,210 @@
+{
+  "schema": "gpos/data-steward-ds-monogram-revision/1",
+  "date": "2026-11-16",
+  "scope": "isolated design-only DS monogram revision and material-board refresh; no product source, EXE, installer, device or canonical C LIGHT source changed",
+  "method": {
+    "wunderkinder_engine": "Original WünderKinder Lesson 002 Canvas / polyline stroke renderer",
+    "wk002_sha256": "9fdf60bd8096e218c894ea4c1e988956e1073a2eeb54187ccd42a8819cbc8ce5",
+    "wk001_dependency": "explicit compatibility bridge, NOT recovered original Lesson 001",
+    "wk001_sha256": "28dd0788ae334b85d8754b3273974f8381eea636353bc5a0010b85a79a7da10a",
+    "lettering": "Product-specific D/S straight-segment geometry rendered by existing WK002 Canvas; no font, SVG text or image-generation model",
+    "no_new_wunderkinder_engine_or_lesson": true
+  },
+  "material_factory": {
+    "gecko": "0.2.0",
+    "chameleon": "0.2.0",
+    "outputs_reused_from_prior_verified_receipt": true,
+    "output_hashes": {
+      "dark_oak": "685434697a05d9d8a28a457220a22e5d1453b63b3c25d66b8550ea75caf74568",
+      "forest_fabric": "2e54e3da9ffe23131d7ccbce92eaa122f4bf8ffa47ecf0009bff9ebc87486683",
+      "restrained_brass": "29a61a694418bd517a75af544fec5fe4ef684f19bb187a7b779870c49eedaa66"
+    },
+    "assets_match": {
+      "dark_oak": true,
+      "forest_fabric": true,
+      "restrained_brass": true
+    },
+    "engines_not_rerun_in_this_revision": true
+  },
+  "design": {
+    "palette": {
+      "paper": "#F8F8F3",
+      "forest_green": "#274838",
+      "brass": "#A7834B",
+      "ink": "#203128",
+      "rules": "#D8DDD4",
+      "dark_oak": "#503626"
+    },
+    "dark_oak": "kept from REV00 study; proposed only",
+    "forest_green": "kept as dominant identity; fine woven velvet-inspired material, not physical velvet simulation",
+    "light_work_surface": "kept",
+    "brass": "kept restrained",
+    "ds_geometry": {
+      "D": [
+        [
+          112,
+          132
+        ],
+        [
+          176,
+          132
+        ],
+        [
+          219,
+          148
+        ],
+        [
+          250,
+          176
+        ],
+        [
+          270,
+          216
+        ],
+        [
+          278,
+          256
+        ],
+        [
+          270,
+          296
+        ],
+        [
+          250,
+          336
+        ],
+        [
+          219,
+          364
+        ],
+        [
+          176,
+          380
+        ],
+        [
+          112,
+          380
+        ],
+        [
+          112,
+          132
+        ]
+      ],
+      "S": [
+        [
+          416,
+          158
+        ],
+        [
+          389,
+          137
+        ],
+        [
+          354,
+          128
+        ],
+        [
+          322,
+          138
+        ],
+        [
+          296,
+          160
+        ],
+        [
+          283,
+          190
+        ],
+        [
+          286,
+          218
+        ],
+        [
+          307,
+          240
+        ],
+        [
+          341,
+          255
+        ],
+        [
+          377,
+          269
+        ],
+        [
+          403,
+          290
+        ],
+        [
+          414,
+          318
+        ],
+        [
+          406,
+          345
+        ],
+        [
+          384,
+          367
+        ],
+        [
+          352,
+          381
+        ],
+        [
+          319,
+          379
+        ],
+        [
+          286,
+          363
+        ],
+        [
+          266,
+          345
+        ]
+      ],
+      "baseline": [
+        [
+          96,
+          420
+        ],
+        [
+          420,
+          420
+        ]
+      ],
+      "stroke_width_512": 16
+    },
+    "owner_art_approval": "OPEN"
+  },
+  "checks": {
+    "wk002_exact_sha": true,
+    "wk001_compatibility_bridge_labelled": true,
+    "three_material_assets_match_existing_receipt": true,
+    "pngs_all_expected_sizes": true,
+    "pngs_all_rgba": true,
+    "distinct_native_size_payloads": true,
+    "deterministic_256_replay": true,
+    "svg_valid_xml": true,
+    "svg_uses_paths_not_fonts": true,
+    "ico_opens": true,
+    "ico_contains_16_32_48_64_256": true,
+    "all_pngs_have_visible_ink": true
+  },
+  "passed": 12,
+  "total": 12,
+  "process_controls": {
+    "protected_C_LIGHT_source_write_operations": 0,
+    "html_or_image_generator_used": false,
+    "EXE_installer_or_device_touched": false,
+    "Material_Factory_engines_rerun": false,
+    "Material_Factory_static_assets_reused_read_only": true
+  },
+  "limitations": [
+    "Static design study, not a running native Windows screenshot.",
+    "C LIGHT remains protected and was not modified; its original SVG bytes were not materialized in this revision.",
+    "No 019A source module was imported; this revision pins and executes WK002 Canvas only. The exact WK001 dependency remains an explicitly labelled compatibility bridge.",
+    "Owner visual acceptance remains open; native Windows integration, DPI/keyboard QA, signing, installation and release remain HOLD."
+  ]
+}

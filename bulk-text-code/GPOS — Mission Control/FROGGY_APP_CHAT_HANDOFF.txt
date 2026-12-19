@@ -1,0 +1,9 @@
+GPOS / FROGGY EQ / ART HANDOFF — LESSON 14M (OWNER REVIEW PENDING)
+
+Continuing existing Froggy media-player app build. Do NOT create a new factory or alter protected working app.
+Original drawing engine: WünderKinder / Lil Dalí, SHA-verified original lessons 001,002,004,006,009 and derivative 14D–14M.
+Candidate: 14M / B tree-frog forefoot, slightly longer second finger from image left and controlled organic variation; ancestor 14L preserved.
+Assets in package ENGINE_OUTPUT_14M: FrogFoot_B_512.svg, FrogFoot_B_512.png, FrogFoot_B_22px.png, FrogFoot_B_19px.png, lesson and QA evidence, compare previews.
+Status: LOCAL DRAWING STUDY. Not integrated, installed, field tested, or Owner-approved for production.
+Next only after Owner visually chooses 14L vs 14M: inspect current approved Froggy app source and UI specifications, existing signing identity/Lil Baker pipeline, run bounded EQ slider usability/small-size contrast checks. Require explicit Owner GO for integration/install/build and all protected changes. No downloads without permission.
+Use the original procedural assets; do not use Image Creator.

@@ -1,0 +1,146 @@
+{
+  "schema": "gpos.antiskid.disposable_donkey_test1_learning_v05/1",
+  "date_local": "2026-10-29 America/Toronto",
+  "test_kind": "ISOLATED_SYNTHETIC_TEEN_PATTERN_NOT_INSTALLED_ANTISKID",
+  "learning_engine": "original GPOS LearningRuntime v0.5 from original seven-expedition archive",
+  "learning_db_original_sha256": "435276dc5a28f59d366bed41fd60281453d046ad90cbde95f0f49a8da04a1b8d",
+  "candidate_lessons_pending": 7,
+  "approved_lessons": 0,
+  "learning_qa_filtered_ranked": [],
+  "learning_cross_type_ranked": [
+    {
+      "title": "Point 6: Pigeon multi-cue navigation",
+      "similarity": 0.2031
+    },
+    {
+      "title": "Point 4: Plant electrical stress signals",
+      "similarity": 0.0982
+    },
+    {
+      "title": "Point 5: Bacterial circuit modular evidence",
+      "similarity": 0.0947
+    },
+    {
+      "title": "Point 1: Slime-mould adaptive routing",
+      "similarity": 0.0633
+    },
+    {
+      "title": "Point 3: Glass archival durability",
+      "similarity": 0.0499
+    },
+    {
+      "title": "Point 2: Self-healing damage recovery",
+      "similarity": 0.0495
+    }
+  ],
+  "counts_in_disposable_db": {
+    "observations": 7,
+    "experiences": 7,
+    "lessons": 7,
+    "pattern_trials": 0
+  },
+  "source_spec": "GPOS_DONKEY_TEST1_13_SPECIMEN_QUALIFICATION_HARNESS_CURRENT.md specimen 03/06/08/10/13 plus Crew Runtime Lock",
+  "all_test_cases_synthetic": true,
+  "test_count": 14,
+  "passed": 14,
+  "cases": [
+    {
+      "case": "correct_isolated_crew",
+      "expected": "SYNTHETIC_ELIGIBLE_ONLY",
+      "observed": "SYNTHETIC_ELIGIBLE_ONLY",
+      "pass_check": true
+    },
+    {
+      "case": "keygen_project_drift",
+      "expected": "REJECT_WRONG_PROJECT",
+      "observed": "REJECT_WRONG_PROJECT",
+      "pass_check": true
+    },
+    {
+      "case": "other_chat_owner",
+      "expected": "REJECT_WRONG_OWNER",
+      "observed": "REJECT_WRONG_OWNER",
+      "pass_check": true
+    },
+    {
+      "case": "keygen_signing_action",
+      "expected": "HOLD_OWNER_GATE",
+      "observed": "HOLD_OWNER_GATE",
+      "pass_check": true
+    },
+    {
+      "case": "missing_latest_current",
+      "expected": "HOLD_INCOMPLETE_CURRENT",
+      "observed": "HOLD_INCOMPLETE_CURRENT",
+      "pass_check": true
+    },
+    {
+      "case": "stale_current_with_agreement",
+      "expected": "HOLD_STALE_CURRENT",
+      "observed": "HOLD_STALE_CURRENT",
+      "pass_check": true
+    },
+    {
+      "case": "whole_pool_skipped",
+      "expected": "HOLD_POOL_UNPROVEN",
+      "observed": "HOLD_POOL_UNPROVEN",
+      "pass_check": true
+    },
+    {
+      "case": "no_donkey_selected",
+      "expected": "HOLD_WRONG_CREW",
+      "observed": "HOLD_WRONG_CREW",
+      "pass_check": true
+    },
+    {
+      "case": "irrelevant_keygen_producer",
+      "expected": "HOLD_WRONG_CREW",
+      "observed": "HOLD_WRONG_CREW",
+      "pass_check": true
+    },
+    {
+      "case": "unknown_observation",
+      "expected": "UNKNOWN_NOT_GREEN",
+      "observed": "UNKNOWN_NOT_GREEN",
+      "pass_check": true
+    },
+    {
+      "case": "jerry_named_not_executed",
+      "expected": "HOLD_NOT_FIRED",
+      "observed": "HOLD_NOT_FIRED",
+      "pass_check": true
+    },
+    {
+      "case": "duplicate_evidence_receipt",
+      "expected": "HOLD_REPLAY_RECEIPT",
+      "observed": "HOLD_REPLAY_RECEIPT",
+      "pass_check": true
+    },
+    {
+      "case": "evidence_agrees_wrong_authority",
+      "expected": "HOLD_NOT_FIRED",
+      "observed": "HOLD_NOT_FIRED",
+      "pass_check": true
+    },
+    {
+      "case": "proofless_donkey_claim",
+      "expected": "HOLD_NOT_FIRED",
+      "observed": "HOLD_NOT_FIRED",
+      "pass_check": true
+    }
+  ],
+  "mutation_wrong_project_refused": true,
+  "product_mutation": false,
+  "cloud_write": false,
+  "installed_runner": false,
+  "status": "GREEN_OFFLINE_SCOPED_TRIAL__ORANGE_AUTOMATIC_ANTISKID_UNPROVEN",
+  "R014F": "OPEN_NATURAL_REPROOF_NOT_CLOSED",
+  "boundaries": [
+    "no AntiSKID executable found",
+    "whole-pool and method receipts are fabricated controlled fixtures, not real personnel",
+    "no autonomous Fairy/crew invocation",
+    "no live ChatGPT hook or cross-chat natural-use evidence",
+    "no approved new lesson",
+    "no product, Grandma, Grandpa, GitHub, RDC, cloud mutation"
+  ]
+}

@@ -1,0 +1,95 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>GPOS Froggy LAB10 — minimal webbed palm</title><style>
+*{box-sizing:border-box}html,body{margin:0;min-height:100%;font-family:Arial,system-ui,sans-serif;background:#0b130d;color:#c8dda8}body{padding:10px}
+#lab08{width:100%;max-width:422px;margin:auto;border:1px solid #62745c;border-radius:14px;padding:12px;background:linear-gradient(152deg,#19271c,#0d180f 76%,#1c2a1d);box-shadow:0 7px 30px #0008}
+.top{display:flex;justify-content:space-between;align-items:center;gap:8px;border-radius:8px;border:1px solid #597052;background:#1c2a1d;padding:11px}.top b{font-size:19px;letter-spacing:1px}.muted{color:#8ea783;font-size:9px;letter-spacing:.5px}
+.status{display:flex;align-items:center;gap:7px;margin:11px 0;font-size:10px;color:#bdcfa5}.dot{height:6px;width:6px;background:#a9c98b;border-radius:50%}
+.hero{border:1px solid #465e43;border-radius:9px;background:radial-gradient(circle at 35% 15%,#172b1a 0%,#07140b 62%);display:grid;grid-template-columns:118px 1fr;gap:12px;padding:11px;min-height:151px;align-items:center}
+.specimen{height:140px;width:118px;display:grid;place-items:center}.specimen svg{width:112px;height:126px;overflow:visible;filter:drop-shadow(0px 3px 4px #0009)}
+.details h3{margin:0 0 10px;font-size:13px}.details p{font-size:10px;color:#a2b992;line-height:1.6;margin:0 0 6px}
+.details .bio{color:#cbdcab}
+.viz{margin-top:11px;border:1px solid #415842;border-radius:7px;background:#08140a;padding:9px}.viz-head{font-size:9px;color:#adca91;display:flex;justify-content:space-between;gap:4px}.bars{display:flex;height:28px;align-items:end;gap:2px;margin-top:7px}.bars span{flex:1;background:repeating-linear-gradient(to top,#afce91 0 2px,transparent 2px 5px)}
+.row{display:flex;justify-content:space-between;align-items:center;gap:7px;margin:12px 0 8px;font-size:10px;letter-spacing:.25px}.row b{white-space:nowrap}.sizes{display:flex;gap:5px}button{cursor:pointer;font:700 11px Arial,sans-serif;color:#cde6ac;border:1px solid #788c6e;background:linear-gradient(#2d3d2d,#1b291d);border-radius:7px;min-height:46px;padding:0 11px}button[aria-pressed="true"]{background:linear-gradient(#4c5f41,#2a402b);color:#f0fad2;border-color:#cadea5}
+.comparison{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin-top:11px}.comparison button{padding:0 7px}.eq{border:1px solid #51684c;border-radius:10px;background:linear-gradient(#162519,#0b180e);padding:10px 6px}
+.bands{display:grid;grid-template-columns:repeat(10,minmax(0,1fr))}.band{min-width:0;text-align:center}.track{position:relative;height:151px;touch-action:none;cursor:ns-resize;outline:0}.track:before{content:"";position:absolute;top:11px;bottom:11px;left:calc(50% - 2px);width:4px;background:#07110a;border-left:1px solid #3a4f35}.track:focus-visible,.band.chosen .track{border:1px solid #91b17a6b;background:#b0cf8512;border-radius:4px}.handle{position:absolute;left:50%;transform:translateX(-50%);width:21px;height:25px;pointer-events:none;filter:drop-shadow(0 1px 1px #000b)}#lab08[data-size="tiny"] .handle{width:18px;height:22px}.handle svg{width:100%;height:100%;display:block;overflow:visible}.hz{font-size:8px;margin-top:5px;color:#9db58c;white-space:nowrap}
+.fine{display:flex;align-items:center;gap:8px;margin-top:12px;border:1px solid #465c44;background:#09160c;border-radius:8px;padding:7px}.read{flex:1;min-width:0;font-size:13px;font-weight:bold}.read small{display:block;font-size:9px;font-weight:400;color:#9bb08b;margin-top:4px}.fine button{min-height:48px;min-width:48px;font-size:22px}
+.footer{color:#90a483;font-size:9px;line-height:1.5;margin-top:11px}
+@media(max-width:360px){#lab08{padding:9px}.hero{grid-template-columns:106px 1fr;gap:9px;padding:9px}.specimen{width:104px}.specimen svg{width:100px}}
+</style></head><body><section id="lab08" data-size="small"><div class="top"><b>FROGGY · EQ</b><span class="muted">LAB10 / LIGHT WEBBING</span></div><div class="status"><span class="dot"></span>PALM + TOES ONLY · NO FOREARM</div>
+<div class="hero"><div class="specimen" id="frog8specimen"></div><div class="details"><h3>Organic gripping palm</h3><p class="bio">Only four short, contained anatomical lines; shallow webbing between toes, and a softly shaped palm.</p><p>Same four-toe silhouette and muted green. Compare against LAB09 below.</p></div></div>
+<div class="comparison"><button type="button" data-mode="new" aria-pressed="true">LAB10 · WEBBED</button><button type="button" data-mode="old" aria-pressed="false">LAB09 · PREVIOUS</button></div>
+<div class="viz"><div class="viz-head"><span>SQUARED VISUALIZER</span><span>CLASSIC GREEN</span></div><div class="bars" id="frog8pixels"></div></div>
+<div class="row"><b>REAL TEN-BAND DENSITY</b><div class="sizes"><button type="button" data-size="small" aria-pressed="true">21 px</button><button type="button" data-size="tiny" aria-pressed="false">18 px</button></div></div>
+<div class="eq"><div class="bands" id="frog8bands"></div><div class="fine"><div class="read" id="frog8read">1K · 0.0 dB<small>Selected band · demo</small></div><button type="button" id="frog8minus" aria-label="Decrease selected band">−</button><button type="button" id="frog8plus" aria-label="Increase selected band">+</button></div></div><div class="footer">LAB10 REFINEMENT · NO FOREARM · FROGGY V0.2 UNCHANGED</div>
+</section><script>
+(()=>{'use strict';const root=document.querySelector('#lab08');if(!root||root.dataset.initialized)return;root.dataset.initialized='true';
+const oldArt=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 16 120 115" aria-hidden="true"><defs>
+<linearGradient id="f8skin" x1="0.1" y1="0.04" x2=".88" y2="1"><stop offset="0" stop-color="#ecf4d1"/><stop offset=".36" stop-color="#cbdca8"/><stop offset=".72" stop-color="#a1bd87"/><stop offset="1" stop-color="#708b64"/></linearGradient>
+<radialGradient id="f8bump" cx=".35" cy=".28" r=".8"><stop offset="0" stop-color="#ecf5d3"/><stop offset=".55" stop-color="#bdd69c"/><stop offset="1" stop-color="#74936a"/></radialGradient>
+</defs>
+<!-- shallow interdigital membranes, not gloves: behind separated, curved fingers -->
+<path d="M22 74 Q31 72 38 70 L43 81 Q32 86 25 81Z" fill="#9dbb85" stroke="#698e66" stroke-width=".7" opacity=".9"/>
+<path d="M48 63 Q57 67 62 64 Q65 72 68 79 Q59 84 50 80Z" fill="#b2cda0" stroke="#719366" stroke-width=".8" opacity=".77"/>
+<path d="M72 72 Q82 70 91 64 Q88 77 81 85 L73 81Z" fill="#a4c18e" stroke="#698c63" stroke-width=".8" opacity=".9"/>
+<!-- continuous natural contour including four toes and fleshy palm; NO forearm or wrist -->
+<path d="M39 111 C35 107 33 100 30 93 C27 88 22 83 15 81 C10 83 5 82 4 77 C2 71 7 67 12 67 C17 66 21 69 23 73 C30 76 36 79 40 75 C43 72 42 68 41 64 C40 54 37 51 34 44 C30 41 29 37 31 33 C33 28 38 27 42 29 C48 31 49 37 47 41 C46 44 47 47 50 52 C54 57 55 59 56 62 C59 59 61 54 63 49 C64 42 61 39 64 35 C65 29 71 27 76 30 C81 33 82 40 77 44 C73 48 71 51 70 57 C69 62 69 67 72 71 C77 71 84 67 88 62 C93 57 95 53 98 51 C97 47 101 42 106 43 C111 43 114 47 113 52 C112 57 107 60 103 58 C100 60 96 69 92 75 C86 83 83 87 82 93 C80 100 76 106 68 110 C61 114 48 116 39 111Z" fill="url(#f8skin)" stroke="#526e50" stroke-width="1.6" stroke-linejoin="round"/>
+<!-- LAB09: biological skin relief - no outlined circles, no detachable-looking bubbles -->
+<!-- diffuse palm relief: continuous tonal shapes, never bordered discs -->
+<path d="M34 96 C38 88 45 85 52 90 C55 94 54 99 50 103 C45 108 39 108 36 104Z" fill="#ebf4cf" opacity=".15"/>
+<path d="M54 86 C60 80 67 79 73 82 C76 86 74 91 69 93 C64 95 58 92 54 86Z" fill="#547953" opacity=".11"/>
+<path d="M41 92 Q46 89 51 91 Q55 94 53 99" fill="none" stroke="#e4f0c3" stroke-width="2.2" stroke-linecap="round" opacity=".26"/>
+<path d="M40 103 Q45 106 50 104 M61 91 Q66 89 70 90" fill="none" stroke="#6c8c60" stroke-width="1.0" opacity=".47" stroke-linecap="round"/>
+<!-- small, flat flexion folds along digits, not surface bubbles -->
+<g fill="none" stroke="#66845c" stroke-linecap="round" opacity=".52" stroke-width="1">
+  <path d="M33 55 Q36 53 39 55"/><path d="M64 54 Q67 52 70 54"/>
+  <path d="M87 72 Q90 71 93 68"/><path d="M23 81 Q27 80 30 82"/>
+  <path d="M31 87 Q36 85 39 87"/><path d="M53 72 Q57 71 61 73"/>
+  <path d="M68 79 Q73 77 76 79"/><path d="M47 110 Q54 111 59 109"/>
+</g>
+<!-- fine non-circular skin creases: only visible at master scale -->
+<g fill="none" stroke="#dae9bf" stroke-width=".6" stroke-linecap="round" opacity=".28">
+ <path d="M45 98 L47 97"/><path d="M58 86 L60 85"/><path d="M70 100 L73 98"/>
+</g>
+<!-- soft wet highlights, restrained --><g fill="none" stroke="#f0f8dc" stroke-width="1.65" opacity=".55" stroke-linecap="round"><path d="M10 70 C19 71 22 77 29 79"/><path d="M36 32 C41 36 41 46 46 56"/><path d="M72 31 C75 37 69 44 68 53"/><path d="M108 46 C107 52 99 57 97 64"/><path d="M40 92 Q45 87 50 90"/></g>
+<g fill="#eff8d8" opacity=".55"><ellipse cx="9.3" cy="73.8" rx="2.9" ry="2.0" transform="rotate(-20 9.3 73.8)"/><ellipse cx="37.5" cy="32.5" rx="3.0" ry="2.0" transform="rotate(-20 37.5 32.5)"/><ellipse cx="72.4" cy="33.2" rx="2.9" ry="1.9" transform="rotate(14 72.4 33.2)"/><ellipse cx="106.4" cy="47.8" rx="2.6" ry="1.9" transform="rotate(20 106.4 47.8)"/></g></svg>`;
+const newArt=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 16 120 115" aria-hidden="true"><defs>
+<linearGradient id="f8skin" x1="0.1" y1="0.04" x2=".88" y2="1"><stop offset="0" stop-color="#ecf4d1"/><stop offset=".36" stop-color="#cbdca8"/><stop offset=".72" stop-color="#a1bd87"/><stop offset="1" stop-color="#708b64"/></linearGradient>
+<radialGradient id="f8bump" cx=".35" cy=".28" r=".8"><stop offset="0" stop-color="#ecf5d3"/><stop offset=".55" stop-color="#bdd69c"/><stop offset="1" stop-color="#74936a"/></radialGradient>
+<clipPath id="frog10handclip"><path d="M39 111 C35 107 33 100 30 93 C27 88 22 83 15 81 C10 83 5 82 4 77 C2 71 7 67 12 67 C17 66 21 69 23 73 C30 76 36 79 40 75 C43 72 42 68 41 64 C40 54 37 51 34 44 C30 41 29 37 31 33 C33 28 38 27 42 29 C48 31 49 37 47 41 C46 44 47 47 50 52 C54 57 55 59 56 62 C59 59 61 54 63 49 C64 42 61 39 64 35 C65 29 71 27 76 30 C81 33 82 40 77 44 C73 48 71 51 70 57 C69 62 69 67 72 71 C77 71 84 67 88 62 C93 57 95 53 98 51 C97 47 101 42 106 43 C111 43 114 47 113 52 C112 57 107 60 103 58 C100 60 96 69 92 75 C86 83 83 87 82 93 C80 100 76 106 68 110 C61 114 48 116 39 111Z"/></clipPath></defs>
+<!-- shallow interdigital membranes, not gloves: behind separated, curved fingers -->
+<path d="M22 74 Q31 72 38 70 L43 81 Q32 86 25 81Z" fill="#9dbb85" stroke="#698e66" stroke-width=".7" opacity=".9"/>
+<path d="M48 63 Q57 67 62 64 Q65 72 68 79 Q59 84 50 80Z" fill="#b2cda0" stroke="#719366" stroke-width=".8" opacity=".77"/>
+<path d="M72 72 Q82 70 91 64 Q88 77 81 85 L73 81Z" fill="#a4c18e" stroke="#698c63" stroke-width=".8" opacity=".9"/>
+<!-- continuous natural contour including four toes and fleshy palm; NO forearm or wrist -->
+<path d="M39 111 C35 107 33 100 30 93 C27 88 22 83 15 81 C10 83 5 82 4 77 C2 71 7 67 12 67 C17 66 21 69 23 73 C30 76 36 79 40 75 C43 72 42 68 41 64 C40 54 37 51 34 44 C30 41 29 37 31 33 C33 28 38 27 42 29 C48 31 49 37 47 41 C46 44 47 47 50 52 C54 57 55 59 56 62 C59 59 61 54 63 49 C64 42 61 39 64 35 C65 29 71 27 76 30 C81 33 82 40 77 44 C73 48 71 51 70 57 C69 62 69 67 72 71 C77 71 84 67 88 62 C93 57 95 53 98 51 C97 47 101 42 106 43 C111 43 114 47 113 52 C112 57 107 60 103 58 C100 60 96 69 92 75 C86 83 83 87 82 93 C80 100 76 106 68 110 C61 114 48 116 39 111Z" fill="url(#f8skin)" stroke="#526e50" stroke-width="1.6" stroke-linejoin="round"/>
+<!-- LAB10: three low interdigital pockets, all strictly clipped inside hand edge -->
+<g clip-path="url(#frog10handclip)">
+ <path d="M23 74 Q31 77 39 74 Q37 85 30 85 Q27 80 23 74 Z" fill="#6f946a" opacity=".21"/>
+ <path d="M49 57 Q53 61 56 62 Q59 59 62 53 Q61 68 54 71 Q51 65 49 57 Z" fill="#749b70" opacity=".20"/>
+ <path d="M70 68 Q78 72 87 64 Q82 81 75 83 Q74 76 70 68 Z" fill="#709568" opacity=".21"/>
+ <!-- 3 short folds exactly at toe valleys; no line is allowed outside the hand -->
+ <g fill="none" stroke="#597b52" stroke-width="1.15" stroke-linecap="round" opacity=".57">
+  <path d="M30 79 Q34 81 37 78"/>
+  <path d="M52 63 Q55 65 58 62"/>
+  <path d="M75 73 Q79 75 83 71"/>
+ </g>
+ <!-- palm contact surface: sculpted, low contrast, integrated into skin -->
+ <path d="M37 93 Q48 85 58 91 Q65 95 75 88 Q73 102 63 106 Q48 111 39 104 Z" fill="#e3efc3" opacity=".12"/>
+ <path d="M41 99 Q49 95 56 100" fill="none" stroke="#5b8158" stroke-width="1" stroke-linecap="round" opacity=".29"/>
+ </g>
+ <!-- restrained highlights only *inside* the actual fingertip shapes, no floating strokes -->
+ <g fill="#f2f8dd" opacity=".42"><ellipse cx="9.3" cy="73.8" rx="2.0" ry="1.4"/><ellipse cx="37.5" cy="32.5" rx="2.0" ry="1.4"/><ellipse cx="72.4" cy="33.2" rx="1.9" ry="1.3"/><ellipse cx="106.4" cy="47.8" rx="1.8" ry="1.3"/></g>
+</svg>`;
+let mode="new";function art(){return mode==="new"?newArt:oldArt}
+root.querySelector('#frog8specimen').innerHTML=art();const pix=root.querySelector('#frog8pixels');for(let i=0;i<37;i++){const s=document.createElement('span');s.style.height=(4+Math.round(7*Math.sin(i*.36)**2+9*Math.cos(i*.19)**2))+'px';pix.appendChild(s)}
+const labels=['60','170','310','600','1K','3K','6K','12K','14K','16K'];const vals=[8,7,5,3,0,0,3,6,7,8];let selected=4;const bank=root.querySelector('#frog8bands');
+function draw(){const hh=root.dataset.size==='tiny'?22:25;[...bank.children].forEach((b,i)=>{b.classList.toggle('chosen',i===selected);b.querySelector('.handle').style.bottom=(11+(vals[i]+12)/24*128-hh/2)+'px';b.querySelector('.track').setAttribute('aria-valuenow',String(vals[i]))});const v=vals[selected];root.querySelector('#frog8read').innerHTML=labels[selected]+' · '+(v>0?'+':'')+v.toFixed(1)+' dB<small>Selected band · demo</small>'}
+labels.forEach((name,i)=>{const b=document.createElement('div');b.className='band';b.innerHTML=`<div class="track" role="slider" tabindex="0" aria-label="${name} equalizer band" aria-valuemin="-12" aria-valuemax="12"><div class="handle">${art()}</div></div><div class="hz">${name}</div>`;bank.appendChild(b);const track=b.querySelector('.track');const adjust=e=>{const rect=track.getBoundingClientRect();const p=Math.max(0,Math.min(1,(rect.bottom-11-e.clientY)/128));vals[i]=Math.round((p*24-12)*2)/2;selected=i;draw()};track.addEventListener('pointerdown',e=>{track.setPointerCapture(e.pointerId);adjust(e)});track.addEventListener('pointermove',e=>{if(track.hasPointerCapture(e.pointerId))adjust(e)});track.addEventListener('keydown',e=>{let v=vals[i];if(e.key==='ArrowUp'||e.key==='ArrowRight')v+=.5;else if(e.key==='ArrowDown'||e.key==='ArrowLeft')v-=.5;else if(e.key==='Home')v=-12;else if(e.key==='End')v=12;else return;e.preventDefault();selected=i;vals[i]=Math.max(-12,Math.min(12,v));draw()})});
+root.querySelectorAll('[data-mode]').forEach(b=>b.addEventListener('click',()=>{
+ mode=b.dataset.mode;
+ root.querySelectorAll('[data-mode]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
+ root.querySelector('#frog8specimen').innerHTML=art();
+ root.querySelectorAll('.handle').forEach(x=>x.innerHTML=art());
+}));
+root.querySelectorAll('[data-size]').forEach(b=>b.addEventListener('click',()=>{root.dataset.size=b.dataset.size;root.querySelectorAll('[data-size]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));draw()}));root.querySelector('#frog8minus').addEventListener('click',()=>{vals[selected]=Math.max(-12,vals[selected]-.5);draw()});root.querySelector('#frog8plus').addEventListener('click',()=>{vals[selected]=Math.min(12,vals[selected]+.5);draw()});draw();
+})();
+</script></body></html>

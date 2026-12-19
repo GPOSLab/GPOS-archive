@@ -1,0 +1,52 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>GPOS Froggy · Tree-Foot LAB05</title><style>
+*{box-sizing:border-box}html,body{margin:0;background:#0a100c;color:#c6dda1;font:12px/1.4 Arial,Helvetica,sans-serif}body{padding:10px 7px 28px}
+#frog5{width:100%;max-width:415px;margin:auto;padding:12px;background:linear-gradient(140deg,#152019,#1d281f 70%,#121c15);border:1px solid #64765d;border-radius:12px;box-shadow:inset 0 1px #b9cba022}
+#frog5 .top{display:flex;justify-content:space-between;gap:8px;align-items:center;border:1px solid #61705b;background:linear-gradient(#1e2a20,#151e17);padding:10px 11px;border-radius:8px}
+#frog5 .top strong{font-size:18px;letter-spacing:1px}#frog5 .top span{font-size:9px;color:#96ac82}
+#frog5 .display{border:1px solid #425741;background:#071209;border-radius:8px;margin:11px 0;padding:9px 11px;box-shadow:inset 0 4px 9px #0007}
+#frog5 .display header{display:flex;justify-content:space-between;font-size:10px;letter-spacing:.7px;font-weight:bold;color:#bad49c}
+#frog5 .matrix{display:grid;grid-template-columns:repeat(38,minmax(0,1fr));height:30px;gap:1px;align-items:end;margin-top:8px}
+#frog5 .matrix span{background:repeating-linear-gradient(to top,#a3c182 0,#a3c182 2px,transparent 2px,transparent 5px)}
+#frog5 .intro{margin:10px 0 7px;display:flex;justify-content:space-between;gap:8px;align-items:center}#frog5 .intro strong{font-size:10px;letter-spacing:.7px}#frog5 .intro small{font-size:9px;color:#9cae8f}
+#frog5 .sample{display:flex;align-items:center;gap:11px;background:#0a150d;border:1px solid #425742;border-radius:10px;padding:9px 12px}
+#frog5 .sample .large{width:71px;height:80px;flex:0 0 71px;filter:drop-shadow(0 3px 4px #0008)}
+#frog5 .sample b{font-size:11px;color:#d3e6ae}#frog5 .sample p{color:#9dad8f;font-size:10px;margin:4px 0 0}
+#frog5 .choices{display:flex;gap:8px;margin:12px 0}#frog5 .choices button{flex:1;min-height:48px;border:1px solid #6d8061;color:#c5d8a5;background:#1b2a1d;border-radius:7px;cursor:pointer;font-size:11px;font-weight:bold}#frog5 .choices button[aria-pressed=true]{border-color:#c3d5a0;background:linear-gradient(#3e5036,#223123);color:#e3f2b6}
+#frog5 .eq{border:1px solid #5f7259;border-radius:9px;background:linear-gradient(#18241a,#0f1a12);padding:10px 5px 9px;box-shadow:inset 0 3px 8px #0006}
+#frog5 .grid{display:grid;grid-template-columns:repeat(10,minmax(0,1fr))}#frog5 .band{text-align:center;min-width:0}
+#frog5 .lane{height:157px;position:relative;touch-action:none;cursor:ns-resize;outline:none;border-radius:4px}
+#frog5 .band.active .lane{box-shadow:inset 0 0 0 1px #b3ca8970}#frog5 .lane:focus-visible{outline:1px solid #ccdda1}
+#frog5 .rail{width:4px;position:absolute;top:9px;bottom:9px;left:calc(50% - 2px);background:#060e07;border:1px solid #253c28}
+#frog5 .fill{width:2px;position:absolute;bottom:9px;left:calc(50% - 1px);height:35%;background:#b5cf9477}
+#frog5 .paw{position:absolute;left:50%;transform:translateX(-50%);width:22px;height:26px;pointer-events:none;filter:drop-shadow(0 2px 1px #000a)}#frog5[data-size=compact] .paw{width:19px;height:22px}
+#frog5 .paw svg{display:block;width:100%;height:100%;overflow:visible}#frog5 .hz{font-size:8px;color:#9eaf85;margin:6px 0 1px;white-space:nowrap}#frog5 .band.active .hz{color:#d9efab;font-weight:bold}
+#frog5 .adjust{display:flex;gap:8px;align-items:center;background:#0c170e;border:1px solid #4a6148;border-radius:8px;margin-top:10px;padding:7px}#frog5 .adjust .read{flex:1}#frog5 .adjust strong{font-size:13px}#frog5 .adjust small{display:block;color:#94a980;font-size:9px}#frog5 .adjust button{width:49px;height:49px;background:linear-gradient(#30402d,#1b281c);border:1px solid #748869;color:#d9e8b2;border-radius:8px;font-size:21px;cursor:pointer}
+#frog5 .note{font-size:10px;color:#93a784;margin-top:10px}
+@media(max-width:360px){#frog5{padding:9px}#frog5 .eq{padding:8px 3px}#frog5 .hz{font-size:7.5px}}
+</style></head><body><section id="frog5" data-size="small"><div class="top"><strong>FROGGY · EQ</strong><span>TREE-FOOT / LAB05</span></div>
+<div class="display"><header><span>CLASSIC SQUARED VISUALIZER</span><span>ORIGINAL GREEN</span></header><div class="matrix" id="pix5"></div></div>
+<div class="intro"><strong>REFINED TREE-FROG FOOT</strong><small>ANATOMY + SIZE STUDY</small></div>
+<div class="sample"><div class="large" id="zoom5"></div><div><b>Longer toes. Real toe pads.</b><p>Curved gripping fingers, lightly webbed roots, layered skin shading and fine palm lines.</p></div></div>
+<div class="choices" role="group" aria-label="Handle size"><button data-size="small" aria-pressed="true">SMALL · 22px</button><button data-size="compact" aria-pressed="false">TINY · 19px</button></div>
+<div class="eq"><div class="grid" id="bands5"></div><div class="adjust"><div class="read"><strong id="read5">1K · 0.0 dB</strong><small>Selected band · precision adjust</small></div><button id="minus5" aria-label="Decrease band">−</button><button id="plus5" aria-label="Increase band">+</button></div></div>
+<div class="note">FROGGY ORIGINAL PALETTE · EXPERIMENT ONLY · NOT INSTALLED</div></section>
+<script>
+(()=>{'use strict';const root=document.querySelector('#frog5');if(!root||root.dataset.ready)return;root.dataset.ready='true';
+// Hand-authored procedural SVG. No image generation, imported graphics, or external requests.
+const paw=`<svg viewBox="0 0 64 74" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><linearGradient id="fmG" x1=".15" y1=".04" x2=".85" y2="1"><stop stop-color="#e6f1c3"/><stop offset=".38" stop-color="#c6dc9f"/><stop offset=".79" stop-color="#9ebc7c"/><stop offset="1" stop-color="#718d5e"/></linearGradient><radialGradient id="fmP" cx=".35" cy=".18" r=".9"><stop stop-color="#ecf5d4"/><stop offset=".48" stop-color="#cce1a8"/><stop offset="1" stop-color="#83a66b"/></radialGradient></defs>
+<!-- Four tapered fingers bend outward; terminal adhesive pads, typical of tree frog -->
+<g fill="none" stroke="#68875d" stroke-linejoin="round" stroke-linecap="round"><path d="M28 49 Q20 41 10 28" stroke-width="11"/><path d="M30 44 Q25 26 23 14" stroke-width="10"/><path d="M36 44 Q39 27 43 13" stroke-width="10"/><path d="M40 49 Q51 38 55 30" stroke-width="11"/></g>
+<g fill="none" stroke="url(#fmG)" stroke-linejoin="round" stroke-linecap="round"><path d="M28 49 Q20 41 10 28" stroke-width="7"/><path d="M30 44 Q25 26 23 14" stroke-width="6.5"/><path d="M36 44 Q39 27 43 13" stroke-width="6.5"/><path d="M40 49 Q51 38 55 30" stroke-width="7"/></g>
+<path d="M23 45 C19 40 15 41 13 43 C17 44 21 48 23 50" fill="#a2bf81" opacity=".9"/><path d="M40 46 Q46 40 51 41 Q46 46 43 52" fill="#a2bf81" opacity=".9"/>
+<path d="M30 42 C24 39 19 46 19 54 C18 63 25 69 34 69 C45 68 50 58 46 50 C44 44 39 41 34 42 Z" fill="url(#fmP)" stroke="#63825a" stroke-width="1.5"/>
+<g fill="url(#fmP)" stroke="#6d895e" stroke-width="1.25"><ellipse cx="9" cy="26" rx="7" ry="6.6" transform="rotate(-25 9 26)"/><ellipse cx="22" cy="12" rx="7.1" ry="7" transform="rotate(-8 22 12)"/><ellipse cx="44" cy="11" rx="7.1" ry="7" transform="rotate(12 44 11)"/><ellipse cx="56" cy="28" rx="7" ry="6.6" transform="rotate(28 56 28)"/></g>
+<g fill="none" stroke="#f1f6d8" stroke-width="1.35" opacity=".95" stroke-linecap="round"><path d="M7 23 Q10 21 13 24"/><path d="M19 9 Q23 7 26 10"/><path d="M41 8 Q45 6 48 9"/><path d="M53 25 Q56 23 59 25"/><path d="M24 52 Q29 48 36 49"/></g>
+<g fill="none" stroke="#678b5a" stroke-width="1.3" opacity=".75" stroke-linecap="round"><path d="M27 55 Q32 52 38 54"/><path d="M24 57 Q25 61 29 63"/><path d="M41 54 Q43 58 41 61"/><path d="M22 36 Q25 37 26 40"/><path d="M39 36 Q42 35 44 33"/></g><ellipse cx="31" cy="54" rx="3" ry="1.5" fill="#d5e7b1" opacity=".45"/></svg>`;
+const labels=['60','170','310','600','1K','3K','6K','12K','14K','16K'],values=[9,8,6,4,0,0,4,7,8,9];let chosen=4;
+root.querySelector('#zoom5').innerHTML=paw;const matrix=root.querySelector('#pix5');for(let i=0;i<38;i++){const s=document.createElement('span');s.style.height=(8+Math.round(10*Math.sin(i*.27)**2+8*Math.cos(i*.17)**2))+'px';matrix.appendChild(s)}
+const bands=root.querySelector('#bands5');function update(i,v){v=Math.max(-12,Math.min(12,Math.round(v*2)/2));values[i]=v;const b=bands.children[i],ratio=(v+12)/24,ph=root.dataset.size==='small'?26:22;const h=b.querySelector('.paw');h.style.bottom=(9+ratio*134-ph/2)+'px';b.querySelector('.fill').style.height=(ratio*134)+'px';b.querySelector('.lane').setAttribute('aria-valuenow',String(v));if(chosen===i)root.querySelector('#read5').textContent=labels[i]+' · '+(v>0?'+':'')+v.toFixed(1)+' dB'}
+function choose(i){chosen=i;[...bands.children].forEach((b,k)=>b.classList.toggle('active',k===i));update(i,values[i])}
+labels.forEach((label,i)=>{const b=document.createElement('div');b.className='band';b.innerHTML=`<div class="lane" tabindex="0" role="slider" aria-label="${label} EQ gain" aria-valuemin="-12" aria-valuemax="12"><div class="rail"></div><div class="fill"></div><div class="paw">${paw}</div></div><div class="hz">${label}</div>`;bands.appendChild(b);const lane=b.querySelector('.lane');function move(e){const r=lane.getBoundingClientRect(),y=Math.min(1,Math.max(0,(r.bottom-9-e.clientY)/134));update(i,y*24-12)}lane.addEventListener('pointerdown',e=>{choose(i);lane.setPointerCapture(e.pointerId);move(e)});lane.addEventListener('pointermove',e=>{if(lane.hasPointerCapture(e.pointerId))move(e)});lane.addEventListener('keydown',e=>{let v=values[i];if(e.key==='ArrowUp'||e.key==='ArrowRight')v+=.5;else if(e.key==='ArrowDown'||e.key==='ArrowLeft')v-=.5;else if(e.key==='Home')v=-12;else if(e.key==='End')v=12;else return;e.preventDefault();choose(i);update(i,v)});update(i,values[i])});
+root.querySelectorAll('[data-size]').forEach(btn=>btn.addEventListener('click',()=>{root.dataset.size=btn.dataset.size;root.querySelectorAll('[data-size]').forEach(b=>b.setAttribute('aria-pressed',String(b===btn)));labels.forEach((_,i)=>update(i,values[i]))}));root.querySelector('#plus5').onclick=()=>update(chosen,values[chosen]+.5);root.querySelector('#minus5').onclick=()=>update(chosen,values[chosen]-.5);choose(chosen)
+})();
+</script></body></html>

@@ -1,0 +1,62 @@
+{
+  "schema": "gpos.disposable_teen.apk_signing_lab/1",
+  "date_local": "2026-10-27 America/Toronto",
+  "product": "Existing KeyGen LAB06 / temporary-key engine independent JVM sign test",
+  "qualifications": {
+    "jar_v1": "PASS",
+    "android_v2_v3": "NOT_TESTED",
+    "official_apksigner": "UNAVAILABLE",
+    "android_install": "NOT_TESTED",
+    "production_signing": "PURPLE_HOLD"
+  },
+  "scope": "No phone activity, no release, no installed app modified, no permanent key; all generated private keys disposed",
+  "checks": [
+    {
+      "check": "Source ZIP CRC and original KeyCreator SHA-256 pin",
+      "result": "PASS",
+      "hash": "e763e660f562ae743141722281ba257bc960f61341f56b96259aeb0149580b7d"
+    },
+    {
+      "check": "Compile authentic KeyCreator with pinned BouncyCastle 1.80",
+      "result": "PASS"
+    },
+    {
+      "check": "Generate disposable RSA3072 encrypted PKCS12 via original KeyCreator",
+      "result": "PASS",
+      "alias": "gpos-disposable-teen-signing-proof",
+      "certificate_sha256": "2274ffbd831f5ae3f375b04a6ce882543f053753e109bc9b278f7b78d9343110"
+    },
+    {
+      "check": "Independent keytool reads exact same PKCS12 certificate fingerprint",
+      "result": "PASS"
+    },
+    {
+      "check": "Construct harmless Android APK structure with binary AXML and no code",
+      "result": "PASS",
+      "source_apk_sha256": "c8f3a1de6e32f09fd2a124238a802dc51fd3b92296248e7f47d69f5f369072b8"
+    },
+    {
+      "check": "Sign disposable APK ZIP with original KeyCreator private key (JAR / Android v1 scheme)",
+      "result": "PASS",
+      "signed_sha256": "74a20845c6ce26e237096c6b4d7fa2fbc2114d52e1004d9138f7194d325d0f23"
+    },
+    {
+      "check": "Independent JDK jarsigner verifies the signed APK entries and signature",
+      "result": "PASS",
+      "verified_scheme": "JAR/v1 only"
+    },
+    {
+      "check": "Independent OpenSSL signature certificate SHA-256 equals original KeyCreator output",
+      "result": "PASS"
+    },
+    {
+      "check": "Altered signed APK refused by independent JDK signature verifier",
+      "result": "PASS",
+      "negative_error": "jarsigner: java.lang.SecurityException: SHA-256 digest error for assets/TEST_ONLY.txt"
+    },
+    {
+      "check": "No signing private key or password exported into evidence folder",
+      "result": "PASS"
+    }
+  ]
+}

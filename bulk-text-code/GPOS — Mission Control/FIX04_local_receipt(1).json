@@ -1,0 +1,78 @@
+{
+  "scope": "local disposable Java crypto and Python component fixtures; no Android signing/phone execution or production custody",
+  "candidate_sha256": "eb7ce3dbd535c194f9ad70b4a94929bc03cab0dd65ec6a42744351938e7c9c47",
+  "cases": [
+    {
+      "case": "01 real Java synthetic restore and pin",
+      "result": "PASS"
+    },
+    {
+      "case": "02 wrong key password",
+      "result": "PASS"
+    },
+    {
+      "case": "03 wrong backup password",
+      "result": "PASS"
+    },
+    {
+      "case": "04 wrong cert pin",
+      "result": "PASS"
+    },
+    {
+      "case": "05 package restriction",
+      "result": "PASS"
+    },
+    {
+      "case": "06 encrypted backup tamper",
+      "result": "PASS"
+    },
+    {
+      "case": "07 missing custody",
+      "result": "PASS"
+    },
+    {
+      "case": "08 synthetic ZIP clean vs damaged signature/gap/CRC",
+      "result": "PASS"
+    },
+    {
+      "case": "09 extra jar excluded and wrong pin rejected",
+      "result": "PASS"
+    },
+    {
+      "case": "10 symlink ancestor/final and same-inode backups",
+      "result": "PASS"
+    },
+    {
+      "case": "11 existing output preserved",
+      "result": "PASS"
+    },
+    {
+      "case": "12 second lock and injected competing output race",
+      "result": "PASS"
+    },
+    {
+      "case": "13 injected interruption / atomic publish",
+      "result": "PASS"
+    }
+  ],
+  "report_parser_pass": 11,
+  "report_parser_total": 11,
+  "cli_disabled": true,
+  "test_workspace_removed": true,
+  "android_signing": "NOT_RUN",
+  "production": "HOLD",
+  "original_stock_7_of_7_unchanged": true,
+  "java_and_bc_6_of_6_unchanged": true,
+  "legacy_prefix_unchanged": true,
+  "source_delta_sha256": "48aa76de498699ecbbfd583646033a7c63609276f39a42204d1164e8d5979d1d",
+  "test_source_sha256": "d7d7da535b2c8a6dbb42e79af5c4d08c80e0cebd81a9cb38cd2ab7a17499b772",
+  "limits": [
+    "local component fixtures, not end-to-end native signing",
+    "strict unsigned ZIP profile may refuse legitimate APKs",
+    "same-UID hostile directory mutation and hard crash/power loss not tested",
+    "advisory lock only coordinates cooperating FIX04 callers",
+    "no independently authenticated owner/custody receipt",
+    "legacy signing branch not repaired or admitted",
+    "CLI explicitly disabled"
+  ]
+}

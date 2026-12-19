@@ -1,0 +1,266 @@
+{
+  "schema": "gpos/material-factory-barrymore-isolated-study/1",
+  "date": "2026-11-16",
+  "scope": "isolated texture generation only; no Data Steward source, EXE, installer or device touched",
+  "sources": {
+    "geckoV01": "1bd9179503697f9d4765690b450fa9d96379b7dd83be25069048247253039716",
+    "geckoV02": "def032e57fc58371010db3a3f160d23c4d8a0c88b7ffa69b373f426527f33938",
+    "chameleonV01": "749140c1573eecb0cb9d75ce63870203380768ee2e0e6b3076f08b78b816550d",
+    "chameleonV02": "8e55acc7ed00afd9fc2a89230f5fb74538a11e1f180e5fbbbbf19ab6c23b96e9"
+  },
+  "engineVersions": {
+    "gecko": "0.2.0",
+    "chameleon": "0.2.0"
+  },
+  "jobs": [
+    {
+      "id": "dark_oak",
+      "geckoRecipe": {
+        "schema": "material-workshop.gecko-recipe/1",
+        "engineVersion": "0.2.0",
+        "generator": "gecko",
+        "settings": {
+          "material": "wood",
+          "style": "realistic",
+          "color": "#503626",
+          "scale": 58,
+          "contrast": 58,
+          "variation": 39,
+          "direction": "horizontal",
+          "seed": "GPOS-DATASTEWARD-DARK-OAK-01",
+          "size": 256
+        }
+      },
+      "chameleon": {
+        "matte": {
+          "finish": "matte",
+          "strength": 100,
+          "warmth": 5,
+          "saturation": 96,
+          "lightStrength": 2,
+          "lightAngle": 35
+        },
+        "satin": {
+          "finish": "satin",
+          "strength": 100,
+          "warmth": 5,
+          "saturation": 96,
+          "lightStrength": 14,
+          "lightAngle": 35
+        },
+        "mix": {
+          "matte": 0.82,
+          "satin": 0.18
+        }
+      },
+      "outputs": {
+        "raw": {
+          "file": "dark_oak_gecko_raw.rgba",
+          "width": 256,
+          "height": 256,
+          "bytes": 262144
+        },
+        "finished": {
+          "file": "dark_oak_finished.rgba",
+          "width": 256,
+          "height": 256,
+          "bytes": 262144
+        }
+      },
+      "rawBytes": 262144,
+      "finishedBytes": 262144,
+      "changedPixels": 64743
+    },
+    {
+      "id": "forest_fabric",
+      "geckoRecipe": {
+        "schema": "material-workshop.gecko-recipe/1",
+        "engineVersion": "0.2.0",
+        "generator": "gecko",
+        "settings": {
+          "material": "fabric",
+          "style": "realistic",
+          "color": "#254a39",
+          "scale": 52,
+          "contrast": 24,
+          "variation": 20,
+          "direction": "horizontal",
+          "seed": "GPOS-DATASTEWARD-FOREST-VELVET-01",
+          "size": 256
+        }
+      },
+      "chameleon": {
+        "matte": {
+          "finish": "matte",
+          "strength": 100,
+          "warmth": -2,
+          "saturation": 91,
+          "lightStrength": 0,
+          "lightAngle": 42
+        },
+        "satin": {
+          "finish": "satin",
+          "strength": 100,
+          "warmth": -2,
+          "saturation": 91,
+          "lightStrength": 8,
+          "lightAngle": 42
+        },
+        "mix": {
+          "matte": 0.9,
+          "satin": 0.1
+        }
+      },
+      "outputs": {
+        "raw": {
+          "file": "forest_fabric_gecko_raw.rgba",
+          "width": 256,
+          "height": 256,
+          "bytes": 262144
+        },
+        "finished": {
+          "file": "forest_fabric_finished.rgba",
+          "width": 256,
+          "height": 256,
+          "bytes": 262144
+        }
+      },
+      "rawBytes": 262144,
+      "finishedBytes": 262144,
+      "changedPixels": 65536
+    },
+    {
+      "id": "restrained_brass",
+      "geckoRecipe": {
+        "schema": "material-workshop.gecko-recipe/1",
+        "engineVersion": "0.2.0",
+        "generator": "gecko",
+        "settings": {
+          "material": "metal",
+          "style": "realistic",
+          "color": "#9e7948",
+          "scale": 53,
+          "contrast": 28,
+          "variation": 18,
+          "direction": "horizontal",
+          "seed": "GPOS-DATASTEWARD-RESTRAINED-BRASS-01",
+          "size": 256
+        }
+      },
+      "chameleon": {
+        "finish": {
+          "finish": "satin",
+          "strength": 78,
+          "warmth": 8,
+          "saturation": 88,
+          "lightStrength": 16,
+          "lightAngle": 38
+        }
+      },
+      "outputs": {
+        "raw": {
+          "file": "restrained_brass_gecko_raw.rgba",
+          "width": 256,
+          "height": 256,
+          "bytes": 262144
+        },
+        "finished": {
+          "file": "restrained_brass_finished.rgba",
+          "width": 256,
+          "height": 256,
+          "bytes": 262144
+        }
+      },
+      "rawBytes": 262144,
+      "finishedBytes": 262144,
+      "changedPixels": 65536
+    }
+  ],
+  "checks": {
+    "geckoVersion": true,
+    "chameleonVersion": true,
+    "allThreeMaterialsRendered": true,
+    "allOutputs256RGBA": true,
+    "allFinishesChangedPixels": true,
+    "deterministicReplay": true,
+    "total": 9,
+    "passed": 9,
+    "wk002SourceHashMatches": true,
+    "dsMonogram512RGBA": true,
+    "dsSmallIconsExist": true
+  },
+  "outputs": {
+    "dark_oak": {
+      "png": "dark_oak_finished.png",
+      "sha256": "685434697a05d9d8a28a457220a22e5d1453b63b3c25d66b8550ea75caf74568"
+    },
+    "forest_fabric": {
+      "png": "forest_fabric_finished.png",
+      "sha256": "2e54e3da9ffe23131d7ccbce92eaa122f4bf8ffa47ecf0009bff9ebc87486683"
+    },
+    "restrained_brass": {
+      "png": "restrained_brass_finished.png",
+      "sha256": "29a61a694418bd517a75af544fec5fe4ef684f19bb187a7b779870c49eedaa66"
+    }
+  },
+  "composition": {
+    "file": "Barrymore_Oak_Forest_Material_Identity_Study.png",
+    "sha256": "d978d10450b0b00b90ba128d1bf0a1816dbc5680267b5954d47ca9d384edbdb0",
+    "method": "Pillow composition from authored material/layout swatches + actual Gecko/Chameleon texture outputs + W\u00fcnderKinder WK002 Canvas DS monogram",
+    "html_used": false,
+    "image_generation_model_used": false,
+    "product_source_modified": false,
+    "executable_modified": false,
+    "grandpa_touched": false,
+    "material_factory_runtime_inside_exe": false,
+    "wunderkinder_runtime_inside_exe": false
+  },
+  "limitations": [
+    "Protected C LIGHT SVG bytes were not available in this lab; the study uses its known palette only and does not redraw its layout.",
+    "Dark oak remains a proposed material delta, not Marge Final Cut or Owner freeze.",
+    "Forest texture is fine woven fabric, velvet-inspired matte; not physically simulated velvet.",
+    "W\u00fcnderKinder DS monogram geometry is a study candidate; Owner art approval open.",
+    "Static design board is not a running native Windows screenshot.",
+    "Texture/DS resource integration into Win32/GDI is not implemented or qualified."
+  ],
+  "wunderkinder": {
+    "engine": "Original W\u00fcnderKinder Lesson 002 Canvas",
+    "source_sha256": "9fdf60bd8096e218c894ea4c1e988956e1073a2eeb54187ccd42a8819cbc8ce5",
+    "expected_sha256": "9fdf60bd8096e218c894ea4c1e988956e1073a2eeb54187ccd42a8819cbc8ce5",
+    "source_verified": true,
+    "contribution": "Procedural rasterization of authored D/S monogram paths; not AI-generated and not an autonomous character action",
+    "outputs": {
+      "512": {
+        "file": "WunderKinder_DS_Monogram_Candidate_512.png",
+        "sha256": "b6a7f641f777f26cb96b252575072fc45a9c04364f67f40a3518ca3590c2399a"
+      },
+      "64": {
+        "file": "WunderKinder_DS_Monogram_Candidate_64.png",
+        "sha256": "cfc5f0814e9c79976172b8afe7bb989e0c814d1e78e09e50ee5a94b9619e5d8d"
+      },
+      "48": {
+        "file": "WunderKinder_DS_Monogram_Candidate_48.png",
+        "sha256": "2ec6d925c371ea0b539fc5fea8915119b5d67ce570eee4e2f2cbf4a52ca99505"
+      },
+      "32": {
+        "file": "WunderKinder_DS_Monogram_Candidate_32.png",
+        "sha256": "4bf6f901ab936a22fa6d813abb44dc7b15ff8c94012949dad5ec825efd7e25db"
+      }
+    },
+    "owner_art_approval": "OPEN"
+  },
+  "c_light_reference": {
+    "palette": {
+      "paper": "#F8F8F3",
+      "forest_green": "#274838",
+      "brass": "#A7834B",
+      "ink": "#203128",
+      "rules": "#D8DDD4"
+    },
+    "protected_source_name": "GPOS_DataSteward_Barrymore_Office_Design_C_LIGHT.svg",
+    "known_sha256": "c4e83f5a55ca745576ce075ab2d89f3ed61f692d777c123758884a44dab2ac8c",
+    "source_bytes_available_in_this_lab": false,
+    "touched": false,
+    "hash_verification_this_lab": "NOT POSSIBLE \u2014 original SVG bytes were not available"
+  }
+}

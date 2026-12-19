@@ -1,0 +1,79 @@
+{
+  "actual_lab06_binary_sha256": "06b663b039f77e685f56eae2e8a97253f6ca03e3a07b122c28e4638d0a11ec84",
+  "authority": "Owner go for bounded AntiSKID next integration slice",
+  "candidate_frontdoor_sha256": "b500062188982a408f8a00b2af0941c4fd3a0c4554a5a14a9218a57b2673fe7b",
+  "changed_protected_source_count": 0,
+  "changed_working_copy_modules": [
+    "gpos_tool006_frontdoor_slice03.py"
+  ],
+  "date": "2026-10-29 America/Toronto",
+  "diff_sha256": "6b6cbed788cd01bae66705dcfbee560c3c0a60889d6c339979fde98fab6fdfb8",
+  "lessons": {
+    "approved": 0,
+    "promoted": 0,
+    "selected_pending_candidates": [
+      5,
+      6,
+      3,
+      4,
+      1
+    ]
+  },
+  "negative_real_run": {
+    "anti_skid_effect_check": {
+      "chat_wide_automatic_activation": false,
+      "lesson_approval_claim": false,
+      "lesson_candidates": [
+        5,
+        6,
+        3,
+        4,
+        1
+      ],
+      "negative_qa_incident_remains_open": true,
+      "receipt_postcondition": "WORKER_IDENTITY_PARENT_CHAIN_AND_ACTUAL_FILE_SHA256",
+      "scope": "OFFLINE_DISPOSABLE_LAB_ONLY",
+      "source": "EXISTING_SLICE02_LAB06_REAL_WORKER",
+      "state": "PASS_VERIFIED_LOCAL_EFFECTS",
+      "verified_material_effects": 4
+    },
+    "expected_qa_hold": 1,
+    "qa_incident_unresolved": true,
+    "real_worker_successes": 5,
+    "slice03_receipt_sha256": "090d349cd3b88b66f16d7e145c4095f42701a1df6c55882c441a66976911952f",
+    "worker_receipt_sha256": "9cfc8339278c4123b16607c87409e4253e2c6a626b9fadcd877c705a0c45af2e"
+  },
+  "next_action": "Recover/qualify a real supported GPOS entrypoint that can reliably submit current mission + workstream owner to existing TOOL006; stage this source-only postcondition check with original protected package, then test unprompted invocation on an authorized non-KeyGen task. Do not declare all-chat hook from local CLI.",
+  "normal_real_run": {
+    "note": "Observed during first real run. Output receipt overwritten by separate negative run; not independent preserved normal snapshot.",
+    "observed_console": "SLICE02 PASS: 4 real effects; 0 expected fault; command intent resolved / SLICE03 EXPLICIT_ENTRYPOINT_PASS 4 FAIRY_SUCCESS 1 NEW_LEARNING_OBSERVATIONS"
+  },
+  "offline_adversarial": {
+    "challenge_sha256": "c8d4a58d0667c4778f124297b077ec1393df7e102f976805d1947de526da2dc4",
+    "mutations_rejected": 22,
+    "negative_probe_wrong_project_and_auto_chat_activation": 2,
+    "physical_disposable_file_tamper_rejected_and_restored": true,
+    "probe_side_effects": 0
+  },
+  "original_chat_catcher_sha256": "b403aebe8006b07b7334dc74bd85316c0ed79dcd9c5438d7c83dc2818ad43aee",
+  "original_frontdoor_sha256": "dd5ed1ed393450eb04a793835e46ea9d03948159fd9d4adf527bc60b063833e6",
+  "original_slice03_zip_sha256": "611bc27d8f816dee24fa185f51fd2dd4a4f91e05822f1c5df8f21a83ff96b769",
+  "original_v05_runtime_sha256": "edaf72c3f47351bb388763d7e5e60fe79e0c1be1ba313f7ff1a0a13249e53adc",
+  "qualification": {
+    "R-014F": "OPEN",
+    "automatic_all_chat_antis_kid": "NOT_PROVEN",
+    "independent_mutation_refusals": "PASS",
+    "local_explicit_cli": "PASS",
+    "posteffect_real_worker_validation": "PASS"
+  },
+  "schema": "gpos.antis_kid.tool006_slice03_local_connection_qualification/1",
+  "source_protection": {
+    "cloud_deployment": false,
+    "new_fairy_executable": false,
+    "official_chat_auto_hook": false,
+    "original_archive_bytes_unchanged": true,
+    "owner_device_or_personal_keys_touched": false,
+    "production_keygen_chat_touched": false
+  },
+  "target": "EXISTING TOOL006 Slice03 explicit local CLI; no new dispatcher"
+}

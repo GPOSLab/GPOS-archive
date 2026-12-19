@@ -1,0 +1,133 @@
+{
+  "actual_autonomous_characters": 0,
+  "actual_fairies": 0,
+  "antfarm_exchange": {
+    "mission_id": "GPOS-OWNER-713f91ad72aa479d9b45ef32e2e75b43",
+    "original_peer_review_accepted": 1,
+    "proven_source_pins": [
+      {
+        "file": "GPOS_NDT_FULL_COURSE_FIELD_MAP_CURRENT_2026-11-01.md",
+        "sha256": "3e2017adf5551a11b796a312505d37e1921e34453cb9124d3cd4271b8a6ca3e1",
+        "size_bytes": 7559,
+        "verified_literal_anchor": "a researched student PDF exists"
+      }
+    ],
+    "result": "READ_ONLY_CHALLENGE_RETURNED_WITH_HOLD",
+    "trace": [
+      {
+        "from": "TOOL006_BRIDGE",
+        "op": "SOURCE_LOOKUP",
+        "reply_sha256": "124da895f8a10be4a083f3befa8feeff822deb979175819fd6e29d39a34c4bec",
+        "request_sha256": "15c07d4280409f45847138c6ccb4518cc8ee838ea860afbafc1fac83aba92cb2",
+        "response_type": "SOURCE_PIN_RECEIPT",
+        "to": "SOURCE_EVIDENCE",
+        "worker_pid": 10580
+      },
+      {
+        "from": "SOURCE_EVIDENCE",
+        "op": "CHALLENGE_SOURCE",
+        "reply_sha256": "d2180cd0825b912ed936d63d1a0388f680e319a2092d60dc91f0a8cfaef26213",
+        "request_sha256": "41c651da6965282dbcabf777e4272750cb0236e910e952ebba3271a67c461cb6",
+        "response_type": "EVIDENCE_CHALLENGE",
+        "to": "QA_CHALLENGE",
+        "worker_pid": 12000
+      },
+      {
+        "from": "QA_CHALLENGE",
+        "op": "REVISE_TO_HOLD",
+        "reply_sha256": "39329182b32125d63bdea8fff367d1b95a3e8278cc665a26d4de83a77438b8e7",
+        "request_sha256": "bbc9a4324a49f14a6ab7bc6e1eefad9653cded9a7b89714eeb1c405556ee1602",
+        "response_type": "REVISED_PROPOSAL",
+        "to": "SOURCE_EVIDENCE",
+        "worker_pid": 10580
+      },
+      {
+        "from": "SOURCE_EVIDENCE",
+        "op": "VERIFY_RETURN",
+        "reply_sha256": "5d700f104e67a012eade5867a75c825d5a8045154ed360c10a25167bd10f880a",
+        "request_sha256": "33b712a6a454d1b6ea6ff3320c4fc29f457f74da0db06b9c7cc19844aa6c99b8",
+        "response_type": "QA_RETURN_RECEIPT",
+        "to": "QA_CHALLENGE",
+        "worker_pid": 12000
+      }
+    ],
+    "worker_pids": {
+      "QA_CHALLENGE": 12000,
+      "SOURCE_EVIDENCE": 10580
+    }
+  },
+  "decision": "HOLD_UNPROVEN_ACTION",
+  "historical_template_id_NOT_ACTIVE": "GPOS-ONE-TEAM-NDT-LEARNING",
+  "install_release_actions": 0,
+  "learning_db_writes": 0,
+  "local_review_approval": {
+    "confirmed": true,
+    "scope": "TWO_READONLY_ANTFARM_WORKERS",
+    "source": "EXPLICIT_LOCAL_CLI_ONLY"
+  },
+  "mission_category": "ndt",
+  "mission_id": "GPOS-OWNER-713f91ad72aa479d9b45ef32e2e75b43",
+  "native_chat_ingress_proven": false,
+  "original_card_sha256": "22889e729d74aab0eb1b32242ff449a031d1127c26427b16c8078c5c53486f48",
+  "originals_modified": false,
+  "owner_gate": "HOLD",
+  "owner_request": "Assess the readiness of NDT Lesson 1A and next study step",
+  "owner_text_sha256": "6f8efbee5ac7afaa4413d1fa48d664748315257e68906ed812729c7bd1c32c22",
+  "project_home": "Existing GPOS NDT course research and study",
+  "protected_source_writes": 0,
+  "qa_return": {
+    "decision": "HOLD_UNPROVEN_ACTION",
+    "mission_id": "GPOS-OWNER-713f91ad72aa479d9b45ef32e2e75b43",
+    "next_action": "Offer read-only 1A study review; keep all RTO and certification claims unproven until official evidence",
+    "return_home": "Existing GPOS NDT course research and study"
+  },
+  "qualification": "DISPOSABLE_LOCAL_SOURCE_BENCH_NOT_GRANDPA_FIELD_QUALIFIED",
+  "schema": "gpos/TOOL006-one-owner-mission-original-antfarm-v3/1",
+  "shared_dispatch_selection": {
+    "method_stages": [
+      {
+        "actual_agent": false,
+        "candidate_method": "Check the exact NDT study/certification source and wording",
+        "qualified_adapter_ids": [],
+        "role": "Bookworm Jim",
+        "stage": "SELECTED_NOT_EXECUTED"
+      },
+      {
+        "actual_agent": false,
+        "candidate_method": "Check revision, currency and applicability of course evidence",
+        "qualified_adapter_ids": [],
+        "role": "Ray",
+        "stage": "SELECTED_NOT_EXECUTED"
+      },
+      {
+        "actual_agent": false,
+        "candidate_method": "Reject wrong-project scope and wording/hand-off drift",
+        "qualified_adapter_ids": [],
+        "role": "Jerry",
+        "stage": "SELECTED_NOT_EXECUTED"
+      },
+      {
+        "actual_agent": false,
+        "candidate_method": "Preserve provenance and next action; no automatic durable writes",
+        "qualified_adapter_ids": [],
+        "role": "Marusya",
+        "stage": "SELECTED_NOT_EXECUTED"
+      }
+    ],
+    "mission_id": "GPOS-OWNER-713f91ad72aa479d9b45ef32e2e75b43",
+    "source_ids": [
+      "ndt",
+      "frontdoor",
+      "commands"
+    ],
+    "source_integrity": "PINNED_SNAPSHOT_NOT_LIVE_FRESHNESS",
+    "status": "SOURCE_AND_METHOD_PREVIEW_NOT_EXECUTED"
+  },
+  "status": "BOUNDED_TWO_WORKER_EXCHANGE_VERIFIED",
+  "tool006_admission": {
+    "mission_id": "GPOS-OWNER-713f91ad72aa479d9b45ef32e2e75b43",
+    "scope": "LOCAL_REVIEW",
+    "source": "PINNED_ORIGINAL_TOOL006_V2_ADMISSION",
+    "status": "ADMITTED_EXACT_READ_ONLY_REQUEST"
+  }
+}
