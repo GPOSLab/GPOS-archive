@@ -1,0 +1,24 @@
+{
+  "status": "SOURCE_ONLY_CANDIDATE_NOT_DEPLOYED",
+  "function_slug": "gpos-s8-cdu-test-bake-v1",
+  "edge_source_bytes": 119341,
+  "edge_source_sha256": "f4b9923ca3237ad2e239c442838559cf5594f54f3ed2ad5afb6dc8761402ceb8",
+  "client_sha256": "e8cf9ca39c3f79aa2d1052e78cd37c79a09389667d2020299583d727bb93fa77",
+  "client_bytes": 2768,
+  "source_sha256": "f03beeb0ae1b5b66bcfbd71753bf5ca66df12e27f54e3e9c1eebe64af9e91505",
+  "bake_script_sha256": "a6fa702ab91e2ebd90ce5544d8413befda8abb0c3ea561742c01e4d3693ca347",
+  "routes": {
+    "/health": "public metadata",
+    "/client.sh": "public no credentials, must be independently SHA pinned",
+    "/bundle": "existing device-key auth",
+    "/bake.sh": "existing device-key auth"
+  },
+  "explicitly_forbidden_actions": [
+    "no new phone command queue",
+    "no automatic work on Grandma",
+    "no app install",
+    "no original package update",
+    "no production signer"
+  ],
+  "authorization_gate": "deploy into existing GPOS Grandma Relay is a separate live cloud change"
+}

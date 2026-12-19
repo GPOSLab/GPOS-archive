@@ -1,0 +1,50 @@
+python3 - <<'PY'
+from pathlib import Path
+import hashlib,zlib,base64,json
+r=Path.home()/'GPOS/LilBaker/FROGGY_V02_CLEAN/CDUMediaPlayerTEST'
+j=r/'src/com/gpos/mediaplayer/cdu'
+a=j/'MainActivity.java'
+m=r/'AndroidManifest.xml';x=r/'res/layout/activity_main.xml';q=j/'QueueAdapter.java'
+if not all(f.is_file() and not f.is_symlink() for f in (a,m,x,q)):
+    raise SystemExit('HOLD=SOURCE_FILES')
+t=a.read_text()
+if not all((key in txt for key,txt in [
+ ('android:versionCode="2"',m.read_text()),
+ ('android:name=".FroggyInstallReceiver"',m.read_text()),
+ ('android:id="@+id/settings_button"',x.read_text()),
+ ('open.setText("+ SONGS");',t),
+ ('Intent.EXTRA_ALLOW_MULTIPLE',t),
+ ('String prefix = "";',q.read_text())])):
+    raise SystemExit('HOLD=PRIOR_PATCH_MISSING')
+if 'FroggyOfflineUpdater' in t or 'showSettings()' in t:
+    raise SystemExit('HOLD=UPDATER_ALREADY_INSERTED')
+blob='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'
+raw=zlib.decompress(base64.b64decode(blob))
+if hashlib.sha256(raw).hexdigest()!='61a592ad169a2ea519a43d78aa2fb6bb19ccd2a57e68a00fdb5e9967aaed5965':
+    raise SystemExit('HOLD=APPROVED_SOURCE_HASH')
+p=json.loads(raw)
+if set(p)!={'__method__','FroggyOfflineUpdater.java','FroggyInstallReceiver.java','FroggyUpdatePolicy.java'}:
+    raise SystemExit('HOLD=SOURCE_MEMBERS')
+for name in p:
+    if name!='__method__' and ((j/name).exists() or (j/name).is_symlink()):
+        raise SystemExit('HOLD=SOURCE_COLLISION')
+changes=[
+ ('import android.app.Activity;','import android.app.Activity;\nimport android.app.AlertDialog;\nimport android.graphics.Color;'),
+ ('    private static final int REQ_ANALYZER_AUDIO = 5003;',
+  '    private static final int REQ_ANALYZER_AUDIO = 5003;\n    private FroggyOfflineUpdater offlineUpdater;\n    private AlertDialog settingsDialog;'),
+ ('        forgeEntry.setText("CDU EDITION");',
+  '        forgeEntry.setText("CDU EDITION");\n        findViewById(R.id.settings_button).setOnClickListener(v -> showSettings());'),
+ ('        super.onActivityResult(requestCode, resultCode, data);',
+  '        super.onActivityResult(requestCode, resultCode, data);\n        if (requestCode == FroggyOfflineUpdater.PICK_APK) {\n            if (offlineUpdater != null) offlineUpdater.onPicked(resultCode, data);\n            return;\n        }'),
+ ('    private void bindViews() {',p['__method__']+'    private void bindViews() {')]
+for before,after in changes:
+    if t.count(before)!=1:raise SystemExit('HOLD=MAINACTIVITY_ANCHOR')
+    t=t.replace(before,after)
+backup=r.parent/'.GPOS_BEFORE_UPDATER_MainActivity.java'
+if backup.exists() or backup.is_symlink():raise SystemExit('HOLD=BACKUP_COLLISION')
+backup.write_text(a.read_text())
+for name in ('FroggyOfflineUpdater.java','FroggyInstallReceiver.java','FroggyUpdatePolicy.java'):
+    with (j/name).open('x') as f:f.write(p[name])
+a.write_text(t)
+print('FROGGY_UPDATER_SOURCE=PASS; JAVA_CLASSES=19; INSTALL=NOT_RUN')
+PY

@@ -1,0 +1,19 @@
+{
+  "scope": "source-only bounded finish route; no phone execution",
+  "source_old_identical_after_removing_new_route_and_constants": true,
+  "finish_body_exact_readback": true,
+  "finish_SHA256": "f0ee0b8e636ea2c2c18bd3a356f99f8d7c6ef57d1cc058609308af8b898614e8",
+  "new_edge_route_authenticated": true,
+  "new_edge_route_hash_gate": true,
+  "existing_client_bake_bundle_auth_logic_unchanged": true,
+  "bash_syntax": "PASS",
+  "negative_local_qa": {
+    "missing_native": true,
+    "missing_source": true,
+    "wrong_size": true,
+    "ambiguous_source": true,
+    "no_keys_or_test_shelf_on_hold": true
+  },
+  "native_alignment_proof": "Owner screenshot 2026-11-04 15:14 CDUNATIVE_ZIPALIGN=PASS (no phone action performed here)",
+  "remaining_proof": "actual TEST APK signing and staging on Grandma NOT RUN, install HOLD"
+}

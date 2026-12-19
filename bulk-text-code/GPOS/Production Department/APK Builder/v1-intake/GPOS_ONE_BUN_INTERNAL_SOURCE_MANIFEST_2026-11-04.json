@@ -1,0 +1,92 @@
+{
+  "status": "SOURCE_ONLY_APP_AND_SHELF_CANDIDATE_NOT_DEPLOYED",
+  "zip_path": "/mnt/data/GPOS_CDU_Real_Source_Recovery_2026-11-04/RC05_SAFE_TEST_BAKE/GPOS_CDU_CODE16_REAL_SOURCE_ONE_BUN_READY_FOR_AUTH_SHELF_SOURCE_ONLY_2026-11-04.zip",
+  "size": 236749,
+  "sha256": "4505d5a7e1ff2deac21eb62a199bb30397222c8ab209429c24644f4a81e554ef",
+  "members": {
+    "MARUSYA_CODE16_REAL_SOURCE_TO_ONE_BUN_HANDOFF_2026-11-04.md": {
+      "size": 8832,
+      "sha256": "46f1ee44fce3774c52a36b5194d45264c20288b60322a91769c300957cfca2da"
+    },
+    "README_BAKERY_HANDOFF.md": {
+      "size": 2861,
+      "sha256": "646b13243fda628e2c0c7622b165ff543d45ab9da20de6c8fb69d16492c59b00"
+    },
+    "build/bake_cdu_one_bun_termux.sh": {
+      "size": 9444,
+      "sha256": "62fe64b0f782f46411b8bf0301d069fa8b82614784d6059b7010f220c001ef2f"
+    },
+    "build/create_authenticated_cdu_shelf_candidate.py": {
+      "size": 8114,
+      "sha256": "1b07a4d3c7f5f2c2ddf37646a72af169ad034f5629f069055ae2f12be2599ef6"
+    },
+    "build/make_cdu_parallel_test.py": {
+      "size": 10170,
+      "sha256": "57e543ce8dcdeed5927a29c7f618fc769c7c239231fd4795531010e0b49ff914"
+    },
+    "build/seal_cdu_test_input.py": {
+      "size": 2581,
+      "sha256": "cb58df9b4ff89880dbc396bd3d099c62657e0d1c84c156abf5bab831c8b651a5"
+    },
+    "provenance/CDU_MEDIA_PLAYER_ANDROID_BAKERY_RC03_SOURCE_TEST_2026-11-03.zip": {
+      "size": 28916,
+      "sha256": "39ae6657268f072e93109dc0cab0efee30d93b758285903d8253bd1c88383dcb"
+    },
+    "provenance/source_code16(1).zip": {
+      "size": 57139,
+      "sha256": "f9673593ed2b8c068d155797daeba3f86fa4f726d61da493b2b94e3cd5903215"
+    },
+    "qa/LOCAL_EDGE_TEST_RECEIPT.json": {
+      "size": 161,
+      "sha256": "ed89a724c9adf66d2caff50ae58ed9272ed3b72d471ab5f56ab580fb231625bc"
+    },
+    "qa/LOCAL_TEST_RC05.log": {
+      "size": 972,
+      "sha256": "3d37f88a4018410526731af7276bf7880b337f98277fa027e89fc850762937c4"
+    },
+    "qa/PARALLEL_APP_SOURCE_PASS.json": {
+      "size": 9172,
+      "sha256": "c62eceb1299932e15cb55d57c1b1377c6835b142073fdd1c2b4f6116da93773e"
+    },
+    "qa/RC05_REAL_SOURCE_ADMISSION_RECEIPT.json": {
+      "size": 722,
+      "sha256": "e7a6f94ab6a327903364a0807b96f9839efdf4e3817846e27a434a7038e1367a"
+    },
+    "qa/test_local_edge_shelf.cjs": {
+      "size": 3636,
+      "sha256": "82928d163a8ec7afe1e09d4b106dcb4553e26658a729d2e927cd79ee1d829076"
+    },
+    "qa/test_ready_archive.py": {
+      "size": 3914,
+      "sha256": "551e31739300ef3148eb8ff3483722960bb363542afd569926fe498c4d629fe7"
+    },
+    "qa/test_real_cdu_bake_input.py": {
+      "size": 5158,
+      "sha256": "5900c7fc55d401197fcc525174499e84e54b6e438776a94e827965660acd271d"
+    },
+    "shelf_candidate/SHELF_BUILD_RECEIPT.json": {
+      "size": 1022,
+      "sha256": "e5ef88ec007b75d41e2bb7193c17f16ad80ed7b71b787f4ed2e5ef891ed0479b"
+    },
+    "shelf_candidate/SHELF_CANDIDATE_PINS.json": {
+      "size": 1022,
+      "sha256": "e5ef88ec007b75d41e2bb7193c17f16ad80ed7b71b787f4ed2e5ef891ed0479b"
+    },
+    "shelf_candidate/client.sh": {
+      "size": 2768,
+      "sha256": "21fbba595812e78630aba7cbda9efb43295b9398fd1f89a6ce58d50431b20251"
+    },
+    "shelf_candidate/index.ts": {
+      "size": 107332,
+      "sha256": "976f8ca318640e0e2229a641501e4d6f6bedc7fbedc796279a2f4284a7e5f2eb"
+    },
+    "source/CDU_CARRIER_AND_BAKE_PINS.json": {
+      "size": 974,
+      "sha256": "119613fcddeb0cfa16ca88b5c97c48a2282764bb31ffffca2640e6805844fdc1"
+    },
+    "source/CDU_Media_Player_CODE16_Parallel_TEST_SOURCE_CARRIER.zip": {
+      "size": 68560,
+      "sha256": "f03beeb0ae1b5b66bcfbd71753bf5ca66df12e27f54e3e9c1eebe64af9e91505"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "status": "LOCAL_TEST_ONLY_NOT_PHONE",
+  "checks": {
+    "first_both_create": "PASS",
+    "both_already_exact": "PASS",
+    "first_reuse_second_create": "PASS",
+    "second_reuse_first_create": "PASS",
+    "first_collision_mismatch_no_overwrite": "PASS",
+    "second_collision_mismatch_no_overwrite": "PASS",
+    "symlink_collision_rejected": "PASS",
+    "directory_collision_rejected": "PASS",
+    "changed_input_rejected_before_copy": "PASS"
+  },
+  "test_count": 9,
+  "original_script_sha256": "a71fdaec6018737a86269b3a945ada5e726e576120c7e8f50f7cff3e5e36a6c4",
+  "new_script_sha256": "59b6c1380c29c06ddb7307d76c72f9410f624de1abfaafa42dfb55cb21259548",
+  "new_index_sha256": "996d488398b13b822e6b1941d70e49efcd23b4e056678b145b2844be1f6e3fdf",
+  "original_index_sha256": "edefe33d1910dd9d849d0606ab38fd2e3755d001b56e06a46dccc7f75fa85c51",
+  "new_script_bytes": 7147,
+  "new_index_bytes": 129837,
+  "preservation": {
+    "other_endpoint_pins": "unchanged",
+    "original_player": "not_touched",
+    "CDU_TEST_signer": "reused_by_existing_script",
+    "two_destinations": "expected_sha_verified_existing_or_EXCL_create"
+  }
+}

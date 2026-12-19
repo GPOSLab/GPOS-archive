@@ -1,0 +1,29 @@
+{
+  "date": "2026-11-05",
+  "workstream": "Existing Froggy v0.2 / Lil Baker / Termux on Grandma",
+  "stage": "LOCAL_SOURCE_AND_RECIPE_ALIGNMENT_ONLY",
+  "prior_script_sha256": "4f30d127a49054a6820435ce366ec80389ba2e6f8db5626379bee2f7c490c0c0",
+  "prior_embedded_source_sha256": "5b6d3ad014c6611c4a4972eb406e19fc9f07d177a37f9348a3902f90f680ef6c",
+  "current_script_sha256": "a9226e8c49e1a420b6a9be4dc0fae9c32b113e32e5f90bd9f54a48899be95e97",
+  "current_embedded_source_sha256": "0101e348024524bc003b225fc035c4072589a629e1cba37d42dc261d73f6ea56",
+  "source_member_count": 78,
+  "source_manifest_verified": true,
+  "checks": [
+    "original recipe recognized and preserved",
+    "new Ant Farm current source exact SHA matched",
+    "native recipe Bash syntax PASS",
+    "existing embedded-source admission Python PASS",
+    "existing source-file extraction+all 78 individual source hash/size checks PASS",
+    "manifest versionCode=2 and package preserved",
+    "QueueAdapter triangle removed",
+    "wrong old SHA pin rejected",
+    "tampered embedded source rejected"
+  ],
+  "actual_android_compiler_run": false,
+  "apk_built": false,
+  "native_phone_run": false,
+  "device_changed": false,
+  "cloud_deployed": false,
+  "delivery": "HOLD, existing authenticated v0.2 path unavailable; do not route around prior deployment safety block",
+  "crew_interpretation": "Mario cross-check source/recipe; Luigi finds stale pinned source; Jenny maintains existing recipe; Maya rejects wrong pin and tampered source; Jerry prevents wrong build claim; Marusya preserves original and next stage. Methods, not independent agents."
+}

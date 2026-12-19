@@ -1,0 +1,17 @@
+{
+  "date": "2026-11-07",
+  "work_card": "GPOS/Production Department/APK Builder/v1-intake/RC15_Froggy_v02_Authenticated_Shelf_2026-11-04",
+  "owner_go": "reuse historical v0.1 approved authenticated delivery and Grandma oven for Froggy v0.2",
+  "original_service": "gpos-s8-cdu-test-bake-v1 (ACTIVE v8 when checked, preserved, not deployed)",
+  "original_local_v8_source_sha256": "996d488398b13b822e6b1941d70e49efcd23b4e056678b145b2844be1f6e3fdf",
+  "additive_service_candidate_sha256": "a2843b352a2cfac0e6e1aba0a2004cbaf259f6269c05aaa2e09271f038d515bc",
+  "v02_source_zip_sha256": "0101e348024524bc003b225fc035c4072589a629e1cba37d42dc261d73f6ea56",
+  "v02_bake_sha256": "836a2a8b9ef81d317b8636954a855bb4fe828da819fdd9312956b584ab16d1c4",
+  "v02_client_sha256": "6e9d1ffa50d169a9f546eeb489ea7af95201ace455669b73c896b49eef4981bc",
+  "local_test": "22/22 PASS, Node VM mock credential/database, no real network",
+  "proven": "offline default-v01 compatibility and version2 body/header integrity, auth/deny conditions",
+  "not_proven": "deployed source, successful GET from Grandma, native v0.2 bake, signer cert, installed/app QA",
+  "permission": "no live deploy, phone action, key read, release or installation performed",
+  "safety_gate": "prior cloud deploy tool-safety block remains BINDING; do not retry or bypass",
+  "next": "resolve blocked cloud-deployment authorization through permitted process, then real same-endpoint v02 readback and native bake; no Owner file courier"
+}

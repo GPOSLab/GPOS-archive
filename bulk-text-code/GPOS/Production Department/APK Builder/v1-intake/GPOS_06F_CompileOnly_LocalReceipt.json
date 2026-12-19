@@ -1,0 +1,40 @@
+{
+  "scope": "local x86_64 compile-only, not phone",
+  "positive": {
+    "stage": "06F-COMPILE-ONLY",
+    "result": "PASS",
+    "archive_sha256": "c9704c87d230f4f7d0361e7b0bbd42cd466a11f283a43b8f0749b1a3cbd45558",
+    "stock": {
+      "gpos_keydrainer_FIX04_SOURCE_ONLY.py": "eb7ce3dbd535c194f9ad70b4a94929bc03cab0dd65ec6a42744351938e7c9c47",
+      "GposKeygenEncryptedSignerPort.java": "b4552c2372d61b599ee95086da3bb9563c665222c90d1f0619e70e0c76e19b24",
+      "recovered_qualified/KeyCreator.java": "57ffe870900005d4e63dd65ab7571296b99f667298dcd6a655460c7afbc7a1dd",
+      "recovered_original/DonkeyEncryptedBackup.java": "349d877be738aa8a7796a38317ae5884682d3fc8b07fd5cad2f7894685eb7edc",
+      "deps/bcprov-1.80.jar": "caaf68a5fdf4a8e039b7e2623aa8370038614b14fbcd20ab4835db2f1c7e823d",
+      "deps/bcpkix-1.80.jar": "c4cc7873eda3b123859fc8c6aaa4c0afbb25131e2f796dcfc51beadb54d84993",
+      "deps/bcutil-1.80.jar": "278f097ff10af9b8f0ae317750fcd831f9a0122f5f1be844d2fd9de972d05c94"
+    },
+    "not_run": [
+      "key access",
+      "key creation",
+      "signing",
+      "installation",
+      "release"
+    ],
+    "classes": {
+      "com/gpos/keymakerlab/KeyCreator.class": "a178a8c786e9cb84c42ce59ef497f10920f837b1d444a4c757a64be75d259ab8",
+      "com/gpos/keymakerlab/KeyCreator$Result.class": "893bf19e3a113a46c420061dae07d63dcd10e791d3e422c0e6761e0377cb0766",
+      "com/gpos/keymakerlab/KeyCreator$WipeableOutput.class": "6350301a85ecaa7cb52a0f1ce1a232f2f1e6f2302917515275b5a81d0f5ca541",
+      "com/gpos/keymakerlab/KeyCreator$PermanentBackup.class": "bebe41e4c11f9ec950ea5e44e4488e64b344161a05726807dae2f2dda29b9dbe",
+      "com/gpos/keymakerlab/DonkeyEncryptedBackup.class": "2db15d88125da4bb007b8032a26a7d6980389527c35a04bacaef0914b15655c6",
+      "com/gpos/keymakerlab/GposKeygenEncryptedSignerPort.class": "51d3981350393607a13fc45409dbe89fc65932b73fe7c32b2ffda802213db15a"
+    },
+    "device": {},
+    "host": "x86_64",
+    "s9": false,
+    "javac": "javac 21.0.12.1"
+  },
+  "duplicate_exact_archive": "PASS",
+  "retry_guard": "PASS",
+  "tamper_guard": "PASS",
+  "vault_created": false
+}

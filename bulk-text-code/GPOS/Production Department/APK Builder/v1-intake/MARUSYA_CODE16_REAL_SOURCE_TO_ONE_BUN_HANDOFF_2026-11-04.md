@@ -1,0 +1,44 @@
+# Marusya — CDU Media Player Android | actual code-16 recovery, RC03 skin and TEST Bakery handoff
+
+**Date:** 2026-11-04 · **CURRENT original job:** GPOS CDU Media Player Android via existing Pocket Bakery/Lil Baker, not new application factory. **Owner authorization:** existing bounded GO TO BAKE for protected TEST source/build work. **Not authorization:** install/replace original app, production signing, paid CI, RDC, or unspecific live-cloud service mutation. **Owner operating requirement:** do the available engineering first; involve Owner only for a real gate; no manual ZIP/Python shuttle.
+
+## My English: genuine outcome
+
+The supposedly missing real **52-file** original code-16 source ZIP was recovered from the **personal Library root**, `source_code16(1).zip`, file id `file_00000000059481f5b0673fb154ff8eae`. Materialized exact SHA-256 `f9673593ed2b8c068d155797daeba3f86fa4f726d61da493b2b94e3cd5903215`, 57,139 bytes, ZIP CRC PASS, 52 ordinary files / 16 Java classes. Historical manifest, three core Java files, wrapper and .gpos-apk.conf SHA match. Previously reported `f4ea...` layout pin is a *different historical revision*; recovered 32,013-byte layout SHA `6a4f22927ed5bfd6bdd85e0e8149daabcfb2fe8b809aeeb258368890da20df7f`, **matches RC03's original-later-layout provenance**. Do not replace recovered layout with the other version merely to force the incorrect pin.
+
+The existing original `CDU_MEDIA_PLAYER_ANDROID_BAKERY_RC03_SOURCE_TEST_2026-11-03.zip` was recovered from `/GPOS/Production Department/Field Tests/` into a disposable sandbox, and **its actual original-source `apply_cdu_skin.py` succeeded**, reporting `original_unchanged=true`, original `PlaybackController` stable and protected layout ID set stable. This application is real-source scope, not synthetic fixture scope. Source original snapshot remains byte-unchanged.
+
+The next isolated clone creates **parallel Android TEST app `com.gpos.mediaplayer.cdu`, versionCode=1**, separate from installed original `com.gpos.mediaplayer` v16. It has `MAIN`/`LAUNCHER`, native custom vector launcher icon `res/drawable/ic_cdu_launcher.xml`, matching new `gposcdu://sync-test` debug deep link + corresponding Java handler, CDU screen skin, and unchanged playback algorithm modulo necessary Java `package` namespace. Six local changed-seam unit tests PASS; 73 generated files independently checksum matched, 52 XML files parse, 179 resource references resolve. Frozen original and RC03 sources not modified. Original destructive `build-media-player.sh` disabled **inside TEST clone only**.
+
+The new `bake_cdu_one_bun_termux.sh` is a real **prepared native build recipe, NOT yet executed**, for existing Grandma Termux Android35/AAPT2/JDK/D8/zipalign/apksigner tools. Uses only SHA-pinned original libVLC AAR `6b438ab75eb3b307d9699f4594c043f46b0a9a697521bd03729c02c0a400eb8a` from its historic path as read-only dependency; builds under unique private GPOS/LilBaker scratch, never in original source; signs with a new private **CDU TEST-only** identity retained for test-update continuity, never the original debug/production signer. Intended verified output shelves: `Internal storage/GPOS/APKs/TEST/CDUMediaPlayer/` and a hash-checked installer copy in existing `Internal storage/GPOS/Downloads/`. **DO NOT INSTALL automatically.** Historical installed original code16 APK SHA `ccaeeadf06286032ac7eef326ad041b6e5e91cda744309ac0210e49594db3c2b` remains protected.
+
+## Actual source transport repair (not deployed)
+
+A small, **additive and isolated Supabase authenticated source shelf candidate** for the existing GPOS Grandma Relay project `jovkiokgorpwfblcmyce` is prepared under proposed slug `gpos-s8-cdu-test-bake-v1`. Only fixed `/bundle` and `/bake.sh` routes are restricted by existing S8 Hands device-ID + SHA256-key verification; public `/client.sh` contains zero private credentials and must be independently pinned before execution. No generic shell/phone command queue; no installation endpoint; no schema migrations; no production signing key. The bundled `client.sh` automatically downloads *internally* only its SHA-pinned source/bake ingredients into private Termux scratch, verifies them, and runs **the bounded TEST bake**. Owner has no manual file shuttling. The client is NOT auto-running; real Grandma worker's admitted actions remain PING/TOOLS only, historical last phone heartbeat 2026-10-30 23:07 Toronto, and its later PING remained unclaimed.
+
+Actual 107,332-byte Edge function source parses with Node JS syntax check, and **10/10 executable fake-DB/HTTP isolated source-serving tests PASS**, including 401 no/wrong device credentials, 405 wrong method, 404 wrong route, disabled device, correct ZIP/script fingerprints. `client.sh`/`bake_cdu_one_bun_termux.sh` both `bash -n` PASS. This does NOT prove Deno live cloud deployment, real public HTTP, device connectivity, live native Android compile, installation, app launcher appearance or audio playback.
+
+**Prepared carrier:** `CDU_Media_Player_CODE16_Parallel_TEST_SOURCE_CARRIER.zip`, 68,560 bytes, SHA `f03beeb0ae1b5b66bcfbd71753bf5ca66df12e27f54e3e9c1eebe64af9e91505`, 74 members, CRC PASS. This is **an internal authenticated Bakery ingredient**, NOT a user-download request and NOT an APK.
+
+**Prepared build script:** SHA `62fe64b0f782f46411b8bf0301d069fa8b82614784d6059b7010f220c001ef2f`, 9,444 bytes.
+
+**Prepared source client:** SHA `21fbba595812e78630aba7cbda9efb43295b9398fd1f89a6ce58d50431b20251`, 2,768 bytes.
+
+**Prepared Edge source:** SHA `976f8ca318640e0e2229a641501e4d6f6bedc7fbedc796279a2f4284a7e5f2eb`, 107,332 bytes.
+
+## Exactly one next human gate — not an unbounded new project
+
+**Before any live Supabase change**, Owner must explicitly authorize deploy of the **single additive, authenticated, TEST-only** source shelf `gpos-s8-cdu-test-bake-v1` into the existing GPOS Grandma Relay project, `verify_jwt=false` because existing S8 Hands device secret is validated by the function itself. All existing deployed functions, secrets, worker actions, installed apps and original sources remain untouched. After that authorized deployment, independently verify source readback/hash and endpoint behavior; then the actual phone (no worker auto-build contract) will need **one** approved Termux launch action with out-of-band pinned bootstrap. No manual Python or ZIP downloads. Do not tell Owner to press buttons before the shelf is live and validated. If Owner does not authorize the protected cloud deployment, retain this source-only artifact as prepared, no background promises.
+
+**GPOS opinion:** 🟢 real original source and protected candidate / 🟡 prepared one-bun toolchain+authenticated shelf / 🟠 no running Grandma build execution / 🟣 cloud and device/install Owner gates. **DM opinion:** Agree. No more source inventory loops. The next discriminating operation is authenticated TEST source delivery and native compiler, not new visual mockups, parallel factory or another local synthetic suite.
+
+**Jerry:** Separate an installable test APK from the installed app's actual launcher icon; `MAIN/LAUNCHER` is source configuration, not installed-icon proof. Avoid Owner file shuttle. **Hermes:** Return original job and evidence-backed route learning to CDU → existing Bone Appraisal / GPOS Learning Runtime candidates; no Pit Stop coupling. **Dobby/Gertruda/Bone Smuggler:** Recoverable root Library artifact supersedes claimed missing original; dedupe with existing R-014F/source-recovery and environment capability classification. No new Bone ID, XP, worker or independent GPOS character claimed.
+
+## 🦴 BONE WATCH / MINING FINDINGS
+
+- **Candidate A:** A plain filename inventory restricted to `/GPOS` missed `source_code16(1).zip` in Library root; full-surface root search succeeded. Record provenance, not another standalone discovery tool.
+- **Candidate B:** Existing real-source skin may pass with a later original-layout hash while a different `GPOS_WRITE` pin is stale; pin version/provenance, do not force false checksum repair.
+- **Candidate C:** A separate-package app requires deep-link handler + manifest coherence, and a stable isolated TEST signer, not only a cosmetic icon and modified manifest. These were detected/fixed in isolated source stage.
+- **Candidate D:** Existing authenticated S8 worker currently accepts PING/TOOLS only; do not mistake it for an APK compiler dispatch route. Additive authenticated source shelf is a prepared separate cloud gate, not actual deployed behavior.
+
+**Status:** ORIGINAL REAL SOURCE + CDU TEST SOURCE + SAFE BUILD RECIPE + AUTH SOURCE SHELF CANDIDATE PREPARED / all local scoped evidence above / **NATIVE APK 0, PHONE PLAYBACK 0**. **Owner action right now:** explicit additive cloud-source-shelf deployment approval at next needed gate, not any download or screenshot.

@@ -1,0 +1,19 @@
+{
+  "ppf_version": "0.1.0",
+  "schema": 1,
+  "project": "PPF Smoke Lamb",
+  "action": "build",
+  "started_at": "2026-10-01T21:36:10.434408+00:00",
+  "completed_at": "2026-10-01T21:36:11.296678+00:00",
+  "duration_ms": 862,
+  "exit_code": 0,
+  "stdout_tail": "build-ok\n",
+  "stderr_tail": "",
+  "artifacts": [
+    {
+      "path": "out/hello.txt",
+      "bytes": 19,
+      "sha256": "5ebcd3338a9a121df31b29fa90f2d8bf38fe32ef86f5c482af3c8897e89ed2ba"
+    }
+  ]
+}

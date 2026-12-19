@@ -1,0 +1,17 @@
+{
+  "sha256": "240f041634f2a9bfce6d037d7f156737fa9d427b1019922e1ffd9caebae004ed",
+  "source_bundle_sha256": "f03beeb0ae1b5b66bcfbd71753bf5ca66df12e27f54e3e9c1eebe64af9e91505",
+  "tests": [
+    "SHELL_PARSE",
+    "BUNDLE_PIN_UNCHANGED",
+    "KNOWN_HELPER_SHA",
+    "EMBEDDED_HELPER_WHOLE",
+    "NO_INSTALLED_APP_OR_KEY_MUTATION",
+    "FAKE_APK_ZIPALIGN_POSITIVE_OFFSETS",
+    "ZIPALIGN_WRONG_ARGS_REFUSED",
+    "ZIPALIGN_OVERWRITE_REFUSED",
+    "EDGE_FAKE_DB_10_CASES"
+  ],
+  "native_phone_compile": "NOT_RUN",
+  "cloud_deploy": "NOT_YET"
+}

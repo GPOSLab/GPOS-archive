@@ -1,0 +1,72 @@
+{
+  "schema": "gpos.bakery.xp-prior-receipts/1",
+  "source": "GPOS_LAB06_XP_CATCHUP_RECEIPT_2026-10-25.md",
+  "source_sha256": "f74d92c712c4f7e064ed259dfcc86aae9c6df2593080ae3b9c26dbb1397c3c7d",
+  "classification": "PREVIOUSLY_EARNED_RECEIPTS_NOT_GLOBAL_BALANCES",
+  "earned_receipts": [
+    {
+      "job_id": "LAB06-KEYGEN-SOURCE-HANDOFF-2026-10-24",
+      "seat": "Luigi",
+      "method_key": "zip-handoff-repair",
+      "sha256": "29f88f4c9eecc9fc969dff732d5aaa46948a37071bf59c0deaa845fd611976c9",
+      "xp": 1,
+      "source_receipt": "GPOS_LAB06_XP_CATCHUP_RECEIPT_2026-10-25.md"
+    },
+    {
+      "job_id": "LAB06-KEYGEN-SOURCE-HANDOFF-2026-10-24",
+      "seat": "Source Fairy",
+      "method_key": "real-keygen-source-zip",
+      "sha256": "29f88f4c9eecc9fc969dff732d5aaa46948a37071bf59c0deaa845fd611976c9",
+      "xp": 1,
+      "source_receipt": "GPOS_LAB06_XP_CATCHUP_RECEIPT_2026-10-25.md"
+    },
+    {
+      "job_id": "LAB06-KEYGEN-SOURCE-HANDOFF-2026-10-24",
+      "seat": "Evidence Fairy",
+      "method_key": "hash-evidence-report",
+      "sha256": "29f88f4c9eecc9fc969dff732d5aaa46948a37071bf59c0deaa845fd611976c9",
+      "xp": 1,
+      "source_receipt": "GPOS_LAB06_XP_CATCHUP_RECEIPT_2026-10-25.md"
+    },
+    {
+      "job_id": "LAB06-KEYGEN-SOURCE-HANDOFF-2026-10-24",
+      "seat": "Archive Fairy",
+      "method_key": "archive-roundtrip",
+      "sha256": "29f88f4c9eecc9fc969dff732d5aaa46948a37071bf59c0deaa845fd611976c9",
+      "xp": 1,
+      "source_receipt": "GPOS_LAB06_XP_CATCHUP_RECEIPT_2026-10-25.md"
+    },
+    {
+      "job_id": "LAB06-KEYGEN-SOURCE-HANDOFF-2026-10-24",
+      "seat": "Delivery Fairy",
+      "method_key": "local-delivery-no-overwrite",
+      "sha256": "29f88f4c9eecc9fc969dff732d5aaa46948a37071bf59c0deaa845fd611976c9",
+      "xp": 1,
+      "source_receipt": "GPOS_LAB06_XP_CATCHUP_RECEIPT_2026-10-25.md"
+    },
+    {
+      "job_id": "LAB06-KEYGEN-SOURCE-HANDOFF-2026-10-24",
+      "seat": "Donkey",
+      "method_key": "negative-regression-qa",
+      "sha256": "29f88f4c9eecc9fc969dff732d5aaa46948a37071bf59c0deaa845fd611976c9",
+      "xp": 1,
+      "source_receipt": "GPOS_LAB06_XP_CATCHUP_RECEIPT_2026-10-25.md"
+    },
+    {
+      "job_id": "LAB06-KEYGEN-SOURCE-HANDOFF-2026-10-24",
+      "seat": "Farnsworth",
+      "method_key": "independent-source-audit",
+      "sha256": "29f88f4c9eecc9fc969dff732d5aaa46948a37071bf59c0deaa845fd611976c9",
+      "xp": 1,
+      "source_receipt": "GPOS_LAB06_XP_CATCHUP_RECEIPT_2026-10-25.md"
+    },
+    {
+      "job_id": "LAB06-KEYGEN-SOURCE-HANDOFF-2026-10-24",
+      "seat": "Barrymore Fairy",
+      "method_key": "missing-supervisor-watch",
+      "sha256": "29f88f4c9eecc9fc969dff732d5aaa46948a37071bf59c0deaa845fd611976c9",
+      "xp": 1,
+      "source_receipt": "GPOS_LAB06_XP_CATCHUP_RECEIPT_2026-10-25.md"
+    }
+  ]
+}

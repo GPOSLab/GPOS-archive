@@ -1,0 +1,48 @@
+{
+  "crew_checks": [
+    {
+      "effect": "coin SVG/PNG specimen exists with verifiable source pin; not final artwork",
+      "result": "PASS",
+      "seat": "Material Factory source check",
+      "tool": "Gecko v0.2 + Chameleon v0.1 historical engine build"
+    },
+    {
+      "effect": "preserve source hash and unapproved art boundaries",
+      "result": "PASS",
+      "seat": "Marusya source continuity",
+      "tool": "existing original receipt"
+    },
+    {
+      "result": "HOLD_OWNER_OR_RUNTIME_GATE",
+      "seat": "Blue Dragon v0.5 final vector production"
+    },
+    {
+      "result": "HOLD_OWNER_OR_RUNTIME_GATE",
+      "seat": "Donkey actual Android-size visual QA"
+    },
+    {
+      "result": "HOLD_OWNER_OR_RUNTIME_GATE",
+      "seat": "Owner design acceptance"
+    },
+    {
+      "result": "HOLD_OWNER_OR_RUNTIME_GATE",
+      "seat": "Spike/Owner release authorization"
+    }
+  ],
+  "cumulative_global_xp_claimed": false,
+  "historical_earned_receipts_count": 8,
+  "job_id": "MICRATHENE-OWL-V03-DESIGN-2026-10-25",
+  "new_xp_issued": 0,
+  "no_archival": true,
+  "no_auto_dispatch": true,
+  "no_cleanup": true,
+  "no_install": true,
+  "no_release": true,
+  "no_signer_authority": true,
+  "note": "Read-only assessment; eligible XP requires independent receipt review. Prior earned receipts are not issued again.",
+  "preflight": "HOLD",
+  "project": "Micrathene",
+  "schema": "gpos.bakery.preflight-result/1",
+  "target": "SOURCE_ONLY",
+  "xp_review": []
+}

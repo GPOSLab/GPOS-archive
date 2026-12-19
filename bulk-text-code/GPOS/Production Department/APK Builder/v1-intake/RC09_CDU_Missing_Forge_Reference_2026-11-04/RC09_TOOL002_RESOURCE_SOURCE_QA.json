@@ -1,0 +1,89 @@
+{
+  "date": "2026-11-04",
+  "project": "Existing GPOS CDU Media Player TEST",
+  "result": "PASS_LOCAL_SOURCE_AND_SYNTHETIC_R_TEST_ONLY",
+  "checks": [
+    {
+      "name": "unaltered historical original source carrier",
+      "pass": true
+    },
+    {
+      "name": "only private build changes",
+      "pass": true
+    },
+    {
+      "name": "documented Android drawable alias syntax",
+      "pass": true
+    },
+    {
+      "name": "no original source or keystore changes",
+      "pass": true
+    },
+    {
+      "name": "generator uses true AAPT2 R.java",
+      "pass": true
+    },
+    {
+      "name": "no unapproved install",
+      "pass": true
+    },
+    {
+      "name": "Bash parse",
+      "pass": true
+    },
+    {
+      "name": "carrier 74 entries CRC",
+      "pass": true
+    },
+    {
+      "name": "original missing ref reproduced",
+      "pass": true
+    },
+    {
+      "name": "main CDU launcher unmodified in carrier",
+      "pass": true
+    },
+    {
+      "name": "referent drawable exists",
+      "pass": true
+    },
+    {
+      "name": "alias references existing drawable",
+      "pass": true
+    },
+    {
+      "name": "all Java R.* refs present in resource inventory after alias",
+      "pass": true
+    },
+    {
+      "name": "source missing exactly one resource before fallback",
+      "pass": true
+    },
+    {
+      "name": "real generated-R guard positive",
+      "pass": true
+    },
+    {
+      "name": "real generated-R guard blocks absent drawable",
+      "pass": true
+    },
+    {
+      "name": "real generated-R guard emits all missing symbols",
+      "pass": true
+    },
+    {
+      "name": "guard holds when no generated R.java",
+      "pass": true
+    }
+  ],
+  "count": 18,
+  "source_carrier_sha256": "f03beeb0ae1b5b66bcfbd71753bf5ca66df12e27f54e3e9c1eebe64af9e91505",
+  "bake_script_sha256": "1d506d9b03dab43774dc2b691f11ebd4297957f4f539f77e7e71395a0a3160aa",
+  "source_java_R_reference_count": 103,
+  "first_missing_symbol": "drawable.ui_forge_player_ref",
+  "mitigation": "inject existing cdu_background drawable alias in isolated TEST scratch (not protected original); preserve disconnected experimental UI Forge visual-fidelity HOLD",
+  "android_aapt2_real_run": false,
+  "phone_native_apk_compiled": false,
+  "apksigner_installed": false,
+  "original_player_changed": false
+}

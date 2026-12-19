@@ -1,0 +1,154 @@
+{
+  "admission": {
+    "artifact": "GPOS_Pocket_Reader_TEST05_FIX05_SOURCE.zip",
+    "sha256": "c4eabca98009f3364c37d0e87949988f2332d1bc8d04bcb0c7d7cb19c0f7e3dd",
+    "size": 103137,
+    "members": 62,
+    "manifest": "BAKE_SOURCE_SHA256SUMS.txt"
+  },
+  "delivery": {
+    "state": "LOCAL_EVIDENCE_COPY_VERIFIED",
+    "sha256": "c4eabca98009f3364c37d0e87949988f2332d1bc8d04bcb0c7d7cb19c0f7e3dd",
+    "bytes": 103137,
+    "target": "DISPOSABLE_LOCAL_SCRATCH",
+    "publication": "NOT_RUN",
+    "installation": "NOT_RUN"
+  },
+  "retest_plan": [
+    "delivery",
+    "family",
+    "icon_geometry",
+    "integration",
+    "layout",
+    "material_render",
+    "micro_raster",
+    "package_integrity"
+  ],
+  "release_gate": {
+    "release": "HOLD",
+    "blockers": [
+      "visual",
+      "rollback",
+      "native",
+      "signature",
+      "owner",
+      "LOCAL_ADAPTER_NO_RELEASE_AUTHORITY"
+    ],
+    "publication": "NOT_RUN"
+  },
+  "tool002": {
+    "adapter": "portable-source-probe-candidate-0.2",
+    "apk": "NOT_INSPECTED",
+    "build": "NOT_RUN",
+    "current_target_device": "NOT_CLAIMED",
+    "dependencies": [
+      "Python 3 standard library"
+    ],
+    "device_function": "NOT_TESTED",
+    "embedded_sha256s": {
+      "reason": "NO_EMBEDDED_MANIFEST",
+      "status": "NOT_PRESENT"
+    },
+    "file_count": 63,
+    "host_readiness": "NOT_TESTED",
+    "install": "NOT_RUN",
+    "proof_tier": "LOCAL_SOURCE_INSPECTION_ONLY",
+    "qualified_host": "NOT_CLAIMED",
+    "read_only": true,
+    "source": {
+      "filename": "GPOS_Pocket_Reader_TEST05_FIX05_SOURCE.zip",
+      "source_hash": "c4eabca98009f3364c37d0e87949988f2332d1bc8d04bcb0c7d7cb19c0f7e3dd",
+      "type": "zip"
+    },
+    "source_checks": [
+      {
+        "check": "project_manifest",
+        "limitation": "Multiple manifests require an exact selected Android module; a discovered file is not proof of validity",
+        "observed": [
+          "AndroidManifest.xml"
+        ],
+        "status": "OBSERVED"
+      },
+      {
+        "check": "project_sources",
+        "limitation": "Source files are not evidence of compilation",
+        "observed": {
+          "java_files": 23,
+          "kotlin_files": 0
+        },
+        "status": "OBSERVED"
+      },
+      {
+        "check": "build_method",
+        "limitation": "No Gradle wrapper is required for a direct build; no build was attempted",
+        "observed": "direct-source-candidate",
+        "status": "INVENTORIED"
+      },
+      {
+        "check": "gradle_wrapper",
+        "limitation": "No Gradle dependency was asserted",
+        "observed": [],
+        "status": "NOT_APPLICABLE"
+      },
+      {
+        "check": "manifest_parse",
+        "limitation": "Declared permissions do not equal runtime grants or application behavior",
+        "observed": [
+          {
+            "file": "AndroidManifest.xml",
+            "package": "gpos.pocketreader.test05fix05",
+            "permissions": [],
+            "status": "PARSED",
+            "uses_sdk": {
+              "minSdkVersion": "29",
+              "targetSdkVersion": "29"
+            }
+          }
+        ],
+        "status": "OBSERVED"
+      },
+      {
+        "check": "build_entrypoint_inventory",
+        "limitation": "Script existence is not execution or confirmation of host/toolchain compatibility",
+        "observed": [
+          "tools/S9_bake_signed_test.sh"
+        ],
+        "status": "INVENTORIED"
+      },
+      {
+        "check": "dependency_declarations",
+        "limitation": "Declarations are not resolved or installed versions. No network requests performed",
+        "observed": [],
+        "status": "INVENTORIED"
+      }
+    ],
+    "source_layout": "direct-source-candidate",
+    "static_source_result": "PASS_STATIC_BOUNDED",
+    "tool": "TOOL002"
+  },
+  "pack": {
+    "source": "GPOS_Pocket_Reader_TEST05_FIX05_SOURCE.zip",
+    "source_sha": "c4eabca98009f3364c37d0e87949988f2332d1bc8d04bcb0c7d7cb19c0f7e3dd",
+    "members": 63,
+    "same_original": 28,
+    "changed_original": [
+      "AndroidManifest.xml",
+      "BAKE_SOURCE_SHA256SUMS.txt",
+      "assets/icons/anchor.png",
+      "assets/icons/menu.png",
+      "assets/icons/minus.png",
+      "assets/icons/next.png",
+      "assets/icons/plus.png",
+      "assets/icons/prev.png",
+      "assets/icons/print.png",
+      "assets/icons/search.png",
+      "res/mipmap-xxxhdpi/reader_launcher.png",
+      "src/gpos/office/OfficeWidgets.java",
+      "src/gpos/pocketreader/MainActivity.java",
+      "tools/S9_bake_signed_test.sh",
+      "tools/admit_fonts.py"
+    ],
+    "recipe": "GPOS_Pocket_Reader_TEST05_FIX05_S9_ONE_PASTE.txt",
+    "recipe_sha": "c110c32132e156ff380ffe17b3846ee8b2b282ea249cec46d0ed35ca5f0c6439"
+  }
+}

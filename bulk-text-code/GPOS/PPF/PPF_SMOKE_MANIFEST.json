@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "name": "PPF Smoke Lamb",
+  "actions": {
+    "inspect": {
+      "command": ["python3", "-c", "print('inspect-ok')"],
+      "timeout_seconds": 10
+    },
+    "test": {
+      "command": ["python3", "-c", "print('tests-ok')"],
+      "timeout_seconds": 10
+    },
+    "build": {
+      "command": ["python3", "make_artifact.py"],
+      "timeout_seconds": 10,
+      "artifacts": ["out/hello.txt"]
+    },
+    "package": {
+      "command": ["python3", "-c", "print('package-ok')"],
+      "timeout_seconds": 10
+    }
+  }
+}

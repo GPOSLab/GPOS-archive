@@ -1,0 +1,20 @@
+{
+  "test": "CDU_Android35_RESOURCE_JAR_RC08",
+  "local_source_only": true,
+  "phone_execution": false,
+  "android_apk_built": false,
+  "jar_tests": [
+    "PASS",
+    "REJECTED",
+    "REJECTED"
+  ],
+  "edge_tests": "10/10 fake DB",
+  "bash_syntax": "PASS",
+  "maven_aar_ingestion_python_ast": "PASS",
+  "official_sdk_ingestion_python_ast": "PASS",
+  "byte_carrier_unchanged": true,
+  "bake_sha256": "a6fa702ab91e2ebd90ce5544d8413befda8abb0c3ea561742c01e4d3693ca347",
+  "client_sha256": "e8cf9ca39c3f79aa2d1052e78cd37c79a09389667d2020299583d727bb93fa77",
+  "edge_sha256": "f4b9923ca3237ad2e239c442838559cf5594f54f3ed2ad5afb6dc8761402ceb8",
+  "remote_deployment": "NOT_YET_IN_THIS_RECEIPT"
+}

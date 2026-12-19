@@ -1,0 +1,34 @@
+{
+  "schema": "gpos.bakery.preflight/1",
+  "project": "Micrathene",
+  "job_id": "MICRATHENE-OWL-V03-DESIGN-2026-10-25",
+  "purpose": "Owner review of isolated coin concept with proof of real local artifact; art/release HOLD",
+  "target": "SOURCE_ONLY",
+  "preflight_lanes": [
+    {
+      "seat": "Material Factory source check",
+      "tool": "Gecko v0.2 + Chameleon v0.1 historical engine build",
+      "effect": "coin SVG/PNG specimen exists with verifiable source pin; not final artwork",
+      "proof": {
+        "path": "Micrathene_Athenian_Owl_Icon_Concept_V03.png",
+        "sha256": "3281f3273c638d1ea79dfcc664cd680109a09dc31f77238e87c5392ae31bb65f"
+      }
+    },
+    {
+      "seat": "Marusya source continuity",
+      "tool": "existing original receipt",
+      "effect": "preserve source hash and unapproved art boundaries",
+      "proof": {
+        "path": "Micrathene_Owl_Concept_V03_Receipt.json",
+        "sha256": "3cc6e50f7fd9b2d88c9b13bada795827ad4465b23fe99487a82fc2339abca1af"
+      }
+    }
+  ],
+  "pending_owner_gates": [
+    "Blue Dragon v0.5 final vector production",
+    "Donkey actual Android-size visual QA",
+    "Owner design acceptance",
+    "Spike/Owner release authorization"
+  ],
+  "xp_candidates": []
+}

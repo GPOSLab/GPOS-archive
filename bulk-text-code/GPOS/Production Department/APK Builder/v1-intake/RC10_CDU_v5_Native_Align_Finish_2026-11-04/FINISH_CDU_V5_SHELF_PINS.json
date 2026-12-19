@@ -1,0 +1,11 @@
+{
+  "date": "2026-11-04",
+  "previous_version": 5,
+  "new_version_if_deployed": 6,
+  "intent": "auth-protected finish-v5.sh only, existing client bake carrier unchanged",
+  "finish_sha256": "f0ee0b8e636ea2c2c18bd3a356f99f8d7c6ef57d1cc058609308af8b898614e8",
+  "finish_bytes": 5305,
+  "source_sha256": "5fd743615de8804dde8841624731e64061beafa48c6d59af4fc0b1bd9544926d",
+  "source_chars": 127955,
+  "old_chars": 121885
+}

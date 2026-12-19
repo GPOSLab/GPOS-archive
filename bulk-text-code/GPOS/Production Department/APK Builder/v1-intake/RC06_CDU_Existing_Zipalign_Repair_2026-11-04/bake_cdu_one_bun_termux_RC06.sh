@@ -1,0 +1,237 @@
+#!/data/data/com.termux/files/usr/bin/bash
+# GPOS CDU Media Player -- one bounded original-code16-derived PARALLEL TEST bake.
+# Prepared source-only on 2026-11-04. DO NOT claim this script has run on Grandma.
+# Source project arrives via existing authenticated/pinned GPOS shelf, never a manual Owner ZIP.
+# No installed-app modification, no original source mutation, no production signing identity.
+set -euo pipefail
+umask 077
+hold(){ printf 'CDU_BAKE_HOLD=%s\n' "$*" >&2; exit 69; }
+[ "$#" -eq 1 ] || hold 'expected one admitted source directory'
+PROJECT="$1"
+[ -d "$PROJECT" ] && [ ! -L "$PROJECT" ] || hold 'source not a plain directory'
+[ -f "$PROJECT/GPOS_CDU_TEST_INPUT_RECEIPT.json" ] || hold 'missing source admission receipt'
+command -v python3 >/dev/null || hold 'python3 missing in existing Termux'
+command -v sha256sum >/dev/null || hold 'sha256sum missing'
+command -v unzip >/dev/null || hold 'unzip missing'
+command -v jar >/dev/null || hold 'jar missing'
+for c in aapt2 javac d8 apksigner keytool; do
+  command -v "$c" >/dev/null || hold "existing compiler missing $c"
+done
+# The original app and keystore live elsewhere; never read or write their signing key.
+BUILDER="$HOME/GPOS/Builder/APKBuilder"
+AAR="$HOME/GPOS/Projects/GPOSMediaPlayer/deps/libvlc-all-3.7.6.aar"
+AAR_PIN='6b438ab75eb3b307d9699f4594c043f46b0a9a697521bd03729c02c0a400eb8a'
+API="$BUILDER/cache/android-api35-official.jar"
+RESOURCE_JAR="$PREFIX/share/aapt/android.jar"
+[ -f "$API" ] && [ -s "$API" ] || hold 'official Android35 compilation jar absent'
+[ -s "$RESOURCE_JAR" ] || hold 'Termux Android resource jar absent'
+[ -s "$AAR" ] && [ ! -L "$AAR" ] || hold 'existing original libVLC AAR absent'
+ACTUAL_AAR="$(sha256sum "$AAR" | cut -d' ' -f1)"
+[ "$ACTUAL_AAR" = "$AAR_PIN" ] || hold 'libVLC AAR different from original pinned 3.7.6'
+unzip -tqq "$AAR" || hold 'libVLC AAR corrupted'
+# Validate exact digests for every staged source member, including the manifest, icon, code, and inert build wrapper.
+python3 - "$PROJECT" <<'PY' || hold 'source admission declined'
+import hashlib,json,pathlib,sys,xml.etree.ElementTree as ET
+p=pathlib.Path(sys.argv[1]); receipt=json.loads((p/'GPOS_CDU_TEST_INPUT_RECEIPT.json').read_text())
+if receipt.get('status')!='SOURCE_READY_BUILD_NOT_RUN' or receipt.get('parallel_test_package')!='com.gpos.mediaplayer.cdu':raise SystemExit(10)
+expected=receipt['generated_file_digests']
+found={}
+for f in p.rglob('*'):
+    if f.is_symlink():raise SystemExit(11)
+    if f.is_file() and f.name!='GPOS_CDU_TEST_INPUT_RECEIPT.json':
+        found[str(f.relative_to(p))]=hashlib.sha256(f.read_bytes()).hexdigest()
+if expected!=found:raise SystemExit(12)
+root=ET.parse(p/'AndroidManifest.xml').getroot();A='{http://schemas.android.com/apk/res/android}'
+if root.get('package')!='com.gpos.mediaplayer.cdu' or root.get(A+'versionCode')!='1':raise SystemExit(13)
+if (p/'build-media-player.sh').read_text().find('exit 69')<0:raise SystemExit(14)
+if len(list((p/'src/com/gpos/mediaplayer/cdu').glob('*.java')))!=16:raise SystemExit(15)
+print('CDU_SOURCE_ID_AND_HASHES_PASS',len(found))
+PY
+# Existing GPOS private Scratch; never stage in the old original project or normal Android Downloads.
+WORK_ROOT="$HOME/GPOS/LilBaker"
+[ -d "$HOME/GPOS" ] && [ ! -L "$HOME/GPOS" ] || hold 'private GPOS root unavailable'
+if [ -e "$WORK_ROOT" ] && [ -L "$WORK_ROOT" ]; then hold 'LilBaker path is symlink'; fi
+mkdir -p "$WORK_ROOT"
+WORK="$(mktemp -d "$WORK_ROOT/CDU_TEST_ONE_BUN_XXXXXXXX")"
+[ -n "$WORK" ] && [ -d "$WORK" ] || hold 'private scratch creation failed'
+mkdir -p "$WORK/project" "$WORK/classes" "$WORK/dex" "$WORK/native/lib/arm64-v8a" "$WORK/apk" "$WORK/gen" "$WORK/aar" "$WORK/out"
+# Reuse original Media Player/KeyGen zipalign compatibility helper when the native command is absent.
+# This is a DEBUG APK-only fallback, not proof of Android SDK zipalign equivalence.
+# Stored solely in this new, isolated Lil Baker scratch directory. Never changes PATH on Grandma permanently.
+if ! command -v zipalign >/dev/null 2>&1;then
+  mkdir -p "$WORK/bin"
+  cat > "$WORK/bin/zipalign_compat.py" <<'GPOS_ZIPALIGN_COMPAT_PINNED_SOURCE'
+#!/usr/bin/env python3
+"""GPOS isolated ZIP alignment adapter for a test APK, not the Android SDK zipalign binary.
+
+Supports exactly `-f -p 4 input.apk output.apk`, preserves compressed/STORED modes,
+aligns noncompressed members to 4 bytes and stored .so payloads to 4096.
+Remains explicitly a test/debug alternative, never a claim of official zipalign conformance.
+"""
+from pathlib import Path
+import struct, sys, zipfile
+
+
+def data_offset(fp, info):
+    fp.seek(info.header_offset)
+    header = fp.read(30)
+    if len(header) != 30 or header[:4] != b'PK\x03\x04':
+        raise ValueError('invalid ZIP local header')
+    name_len, extra_len = struct.unpack_from('<HH', header, 26)
+    return info.header_offset + 30 + name_len + extra_len
+
+
+def main(argv):
+    if len(argv) != 6 or argv[1:4] != ['-f', '-p', '4']:
+        raise ValueError('supported usage: zipalign -f -p 4 INPUT OUTPUT')
+    source, target = Path(argv[4]), Path(argv[5])
+    if source.resolve() == target.resolve():
+        raise ValueError('source and destination must differ')
+    if target.exists():
+        raise ValueError('output exists; no overwrite')
+    if not source.is_file():
+        raise ValueError('input missing')
+    with zipfile.ZipFile(source) as origin, zipfile.ZipFile(target, 'w', allowZip64=True) as dest:
+        if origin.testzip():
+            raise ValueError('source ZIP CRC failure')
+        for entry in origin.infolist():
+            # Reject Zip64 and suspicious paths for this isolated small APK.
+            if entry.file_size > 1024 * 1024 * 1024:
+                raise ValueError('unexpected large ZIP entry')
+            path = Path(entry.filename)
+            if path.is_absolute() or '..' in path.parts:
+                raise ValueError('path traversal in ZIP member')
+            z = zipfile.ZipInfo(entry.filename, date_time=entry.date_time)
+            z.compress_type = entry.compress_type
+            z.external_attr = entry.external_attr
+            z.create_system = entry.create_system
+            z.comment = entry.comment
+            z.extra = entry.extra
+            if not entry.is_dir() and entry.compress_type == zipfile.ZIP_STORED:
+                alignment = 4096 if entry.filename.startswith('lib/') and entry.filename.endswith('.so') else 4
+                encoded_name = entry.filename.encode('utf-8')
+                pad = (-(dest.fp.tell() + 30 + len(encoded_name) + len(z.extra))) % alignment
+                if pad and pad < 4:
+                    pad += alignment
+                if pad:
+                    z.extra += struct.pack('<HH', 0xA11E, pad - 4) + bytes(pad - 4)
+            dest.writestr(z, origin.read(entry))
+    with zipfile.ZipFile(target) as zf, target.open('rb') as fp:
+        if zf.testzip():
+            raise ValueError('output ZIP CRC failure')
+        for entry in zf.infolist():
+            if entry.is_dir() or entry.compress_type != zipfile.ZIP_STORED:
+                continue
+            align = 4096 if entry.filename.startswith('lib/') and entry.filename.endswith('.so') else 4
+            if data_offset(fp, entry) % align:
+                raise ValueError(f'offset unaligned {entry.filename}')
+    print('GPOS_ZIP_ALIGN_DEBUG_PASS')
+
+
+if __name__ == '__main__':
+    try:
+        main(sys.argv)
+    except (OSError, ValueError, zipfile.BadZipFile) as e:
+        print('ZIPALIGN_HOLD', e, file=sys.stderr)
+        sys.exit(69)
+GPOS_ZIPALIGN_COMPAT_PINNED_SOURCE
+  HELPER_SHA="$(sha256sum "$WORK/bin/zipalign_compat.py" | cut -d' ' -f1)"
+  [ "$HELPER_SHA" = '3712f3e2e12a0fb4b02a4e6ffa73a2b860e3dbacc10c46fcaba053ab4d4d06eb' ] || hold 'recovered zipalign compatibility helper failed SHA pin'
+  printf '#!/bin/sh\nexec python3 "%s" "$@"\n' "$WORK/bin/zipalign_compat.py" > "$WORK/bin/zipalign"
+  chmod 0700 "$WORK/bin/zipalign"
+  export PATH="$WORK/bin:$PATH"
+  printf 'CDU_BAKE_REUSED_EXISTING_ZIPALIGN_COMPAT=SHA_PIN_PASS\n'
+fi
+command -v zipalign >/dev/null 2>&1 || hold 'ZIP alignment tool unavailable after guarded fallback'
+cp -a "$PROJECT/." "$WORK/project/"
+# Use existing original AAR only as a READ-ONLY input. Extract in our unique disposable workspace.
+unzip -p "$AAR" classes.jar > "$WORK/libvlc.jar"
+[ -s "$WORK/libvlc.jar" ] || hold 'libVLC classes.jar absent'
+for so in libc++_shared.so libvlc.so libvlcjni.so; do
+  unzip -p "$AAR" "jni/arm64-v8a/$so" > "$WORK/native/lib/arm64-v8a/$so" || hold "AAR native lib absent $so"
+  [ -s "$WORK/native/lib/arm64-v8a/$so" ] || hold "AAR native lib empty $so"
+done
+unzip -q "$AAR" 'assets/*' -d "$WORK/aar" || hold 'AAR asset extraction failed'
+# Android resource link: the original API35 build recipe, but with entirely isolated output.
+aapt2 compile --dir "$WORK/project/res" -o "$WORK/apk/compiled-res.zip"
+LINK=(aapt2 link -o "$WORK/apk/base.apk" -I "$RESOURCE_JAR" --manifest "$WORK/project/AndroidManifest.xml" --java "$WORK/gen" --min-sdk-version 23 --target-sdk-version 35 "$WORK/apk/compiled-res.zip")
+if [ -d "$WORK/aar/assets" ]; then LINK+=(-A "$WORK/aar/assets"); fi
+"${LINK[@]}"
+mapfile -d '' SOURCES < <(find "$WORK/project/src" "$WORK/gen" -name '*.java' -type f -print0)
+[ "${#SOURCES[@]}" -ge 16 ] || hold 'Java sources missing after resource link'
+javac -encoding UTF-8 -Xlint:-options --release 8 -classpath "$API:$WORK/libvlc.jar" -d "$WORK/classes" "${SOURCES[@]}"
+mapfile -d '' CLASSFILES < <(find "$WORK/classes" -name '*.class' -type f -print0)
+[ "${#CLASSFILES[@]}" -gt 0 ] || hold 'no compiled classes'
+d8 --lib "$API" --min-api 23 --output "$WORK/dex" "${CLASSFILES[@]}" "$WORK/libvlc.jar"
+[ -s "$WORK/dex/classes.dex" ] || hold 'classes.dex absent'
+cp "$WORK/apk/base.apk" "$WORK/apk/with-dex.apk"
+(
+  cd "$WORK/dex"
+  mapfile -d '' dexfiles < <(find . -maxdepth 1 -name 'classes*.dex' -type f -print0)
+  [ "${#dexfiles[@]}" -gt 0 ] || exit 70
+  jar uf "$WORK/apk/with-dex.apk" "${dexfiles[@]}"
+)
+(
+  cd "$WORK/native"
+  jar uf "$WORK/apk/with-dex.apk" lib/arm64-v8a/libc++_shared.so lib/arm64-v8a/libvlc.so lib/arm64-v8a/libvlcjni.so
+)
+zipalign -f -p 4 "$WORK/apk/with-dex.apk" "$WORK/apk/aligned.apk"
+# TEST-only signer continuity: a NEW isolated private identity, NEVER the original media keystore.
+# It is created once for CDU TEST and reused so a later TEST build can update the TEST app.
+# Do not upload/export this keystore, do not use it for production or the installed code16 player.
+TEST_KEY_DIR="$WORK_ROOT/CDU_Test_Signer"
+[ ! -L "$TEST_KEY_DIR" ] || hold 'TEST signer dir symlink'
+mkdir -p "$TEST_KEY_DIR"
+TEST_KEY="$TEST_KEY_DIR/cdu-test-only.jks"
+if [ -e "$TEST_KEY" ]; then
+  [ -f "$TEST_KEY" ] && [ ! -L "$TEST_KEY" ] || hold 'TEST signer identity not a regular file'
+else
+  keytool -genkeypair -noprompt -keystore "$TEST_KEY" -storepass android -keypass android \
+    -alias cdutest -dname 'CN=GPOS CDU TEST ONLY,O=GPOS,C=CA' -keyalg RSA -keysize 2048 -validity 3650 >/dev/null 2>&1
+fi
+keytool -list -keystore "$TEST_KEY" -storepass android -alias cdutest >/dev/null 2>&1 || hold 'TEST signer admission refused'
+FINAL="$WORK/out/CDU-Media-Player-v0.1-TEST.apk"
+apksigner sign --ks "$TEST_KEY" --ks-pass pass:android --key-pass pass:android --ks-key-alias cdutest --out "$FINAL" "$WORK/apk/aligned.apk"
+apksigner verify --verbose "$FINAL"
+BADGING="$(aapt2 dump badging "$FINAL")"
+printf '%s\n' "$BADGING" | grep -q "package: name='com.gpos.mediaplayer.cdu' versionCode='1'" || hold 'signed APK wrong package/version'
+printf '%s\n' "$BADGING" | grep -q "launchable-activity: name='com.gpos.mediaplayer.cdu.MainActivity'" || hold 'signed APK missing launcher'
+for file in classes.dex lib/arm64-v8a/libvlc.so lib/arm64-v8a/libvlcjni.so lib/arm64-v8a/libc++_shared.so;do
+  unzip -Z1 "$FINAL" | grep -Fxq "$file" || hold "signed APK missing payload $file"
+done
+APK_HASH="$(sha256sum "$FINAL" | cut -d' ' -f1)"
+# Existing owner-visible shelves; no writes to RELEASED/ARCHIVE/INSTALLED or installed packages.
+VISIBLE="$HOME/storage/shared/GPOS"
+for parent in "$HOME/storage" "$HOME/storage/shared" "$VISIBLE" "$VISIBLE/APKs" "$VISIBLE/APKs/TEST";do
+  [ -d "$parent" ] && [ ! -L "$parent" ] || hold "existing GPOS visible parent unavailable or symlink: $parent"
+done
+DEST="$VISIBLE/APKs/TEST/CDUMediaPlayer"
+mkdir -p "$DEST"
+[ ! -L "$DEST" ] || hold 'TEST destination symlink'
+INBOX="$VISIBLE/Downloads"
+[ -d "$INBOX" ] && [ ! -L "$INBOX" ] || hold 'canonical GPOS Downloads unavailable'
+NAME="CDU-Media-Player-v0.1-TEST-${APK_HASH:0:12}.apk"
+# Exclusive no-overwrite delivery, checksum checked; only exact newly created files removed on failure.
+python3 - "$FINAL" "$DEST/$NAME" "$INBOX/$NAME" "$APK_HASH" <<'PY' || hold 'owner-visible TEST delivery failed'
+import hashlib,os,pathlib,shutil,sys
+source=pathlib.Path(sys.argv[1]); outputs=[pathlib.Path(s) for s in sys.argv[2:4]]; expected=sys.argv[4]
+if hashlib.sha256(source.read_bytes()).hexdigest()!=expected:raise SystemExit('HASH_CHANGED_IN_SCRATCH')
+created=[]
+try:
+ for p in outputs:
+  fd=os.open(str(p),os.O_WRONLY|os.O_CREAT|os.O_EXCL,0o600)
+  created.append(p)
+  with os.fdopen(fd,'wb') as out,source.open('rb') as src:
+   shutil.copyfileobj(src,out,1024*1024);out.flush();os.fsync(out.fileno())
+  if hashlib.sha256(p.read_bytes()).hexdigest()!=expected:raise ValueError('COPY_SHA_MISMATCH')
+except Exception:
+ for p in created:
+  try:p.unlink()
+  except OSError:pass
+ raise
+print('CDU_SHELVES_HASH_MATCH',len(created))
+PY
+# A receipt, not a claim of install/playback; signed TEST only.
+printf 'CDU_TEST_NATIVE_APK=PASS\nPACKAGE=com.gpos.mediaplayer.cdu\nVERSION_CODE=1\nSIGNER=CDU_PRIVATE_TEST_ONLY_REUSED\nAPK_SHA256=%s\nTEST_SHELF=%s\nINSTALLER_SHELF=%s\nINSTALL=NOT_RUN\nPLAYBACK=NOT_TESTED\n' \
+  "$APK_HASH" "$DEST/$NAME" "$INBOX/$NAME" | tee "$WORK/out/CDU_TEST_BAKE_RECEIPT.txt"
+printf 'CDU_BAKE_WORKSPACE=%s\n' "$WORK"

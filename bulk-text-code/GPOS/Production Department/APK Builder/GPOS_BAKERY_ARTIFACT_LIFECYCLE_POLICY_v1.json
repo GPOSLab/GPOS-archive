@@ -1,0 +1,25 @@
+{
+  "id": "GPOS_GRANDMA_APK_LIFECYCLE_2026-10-25_V1",
+  "canonical_visible_root": "Internal storage/GPOS",
+  "canonical_termux_root": "$HOME/storage/shared/GPOS",
+  "paths": {
+    "standalone_source": "Projects/STANDALONE/<Project>",
+    "gpos_system_source": "Projects/GPOS_SYSTEM/<Project>",
+    "test_apk": "APKs/TEST/<Project>",
+    "released_apk": "APKs/RELEASED/<Project>",
+    "archived_apk": "APKs/ARCHIVE/<Project>",
+    "installer_handoff": "Downloads"
+  },
+  "build_default": "TEST",
+  "debug_can_release": false,
+  "test_run_can_archive": false,
+  "automatic_delete_or_cleanup": false,
+  "requires": {
+    "test_delivery": ["source_pin", "apk_signature_verification", "apk_binary_package_id", "apk_sha256", "canonical_destination", "destination_sha256_readback"],
+    "release": ["authenticated_independent_qa", "spike_stage13_approval", "owner_explicit_release_approval", "production_signing_identity", "canonical_destination_and_readback"],
+    "archive": ["explicit_owner_cleanup_scope", "verified_successor_or_recovery_plan", "source_and_destination_sha256", "protected_last_known_good"],
+    "cleanup": ["scoped_owner_authorization", "dependency_and_rollback_inspection", "hash_verified_retention"]
+  },
+  "s02_last_known_good_protected": true,
+  "automatic_install": false
+}

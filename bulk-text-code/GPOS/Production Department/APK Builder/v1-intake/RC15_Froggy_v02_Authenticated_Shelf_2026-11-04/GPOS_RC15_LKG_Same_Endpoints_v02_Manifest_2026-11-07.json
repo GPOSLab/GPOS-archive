@@ -1,0 +1,31 @@
+{
+  "status": "SOURCE_ONLY_NOT_DEPLOYED_NOT_ON_PHONE",
+  "owner_direction": "reuse v0.1 original endpoint names for Froggy v0.2; no courier or parallel controller",
+  "live_existing_function": "gpos-s8-cdu-test-bake-v1 v8",
+  "live_default_v01": "PRESERVE_NO_WRITES",
+  "selected_v02_content": {
+    "package": "com.gpos.mediaplayer.cdu",
+    "versionCode": 2,
+    "source_bundle_sha256": "0101e348024524bc003b225fc035c4072589a629e1cba37d42dc261d73f6ea56",
+    "native_bake_sha256": "836a2a8b9ef81d317b8636954a855bb4fe828da819fdd9312956b584ab16d1c4",
+    "source_packet_sha256": "3c24c1fa6c05b70e3d8fdb99578bddad0480bb7100e396a915fca7804a5cee23",
+    "same_route_client_sha256": "6e9d1ffa50d169a9f546eeb489ea7af95201ace455669b73c896b49eef4981bc"
+  },
+  "unchanged_endpoint_names": [
+    "/client.sh",
+    "/bundle",
+    "/bake.sh"
+  ],
+  "proposed_selector": "?version=2",
+  "currently_supported_in_live_v8": false,
+  "prior_deploy_tool_safety_block": "BINDING_NO_RETRY_NO_BYPASS",
+  "phone_native_bake": "NOT_RUN",
+  "app_install": "OWNER_HOLD",
+  "current_next_gate": "permitted service content/version admission; then authenticated readback; then Grandma native build",
+  "checks": {
+    "source_bundle_sha256_match": true,
+    "bake_sha256_match": true,
+    "client_syntax": true,
+    "no_v02_extra_path": true
+  }
+}

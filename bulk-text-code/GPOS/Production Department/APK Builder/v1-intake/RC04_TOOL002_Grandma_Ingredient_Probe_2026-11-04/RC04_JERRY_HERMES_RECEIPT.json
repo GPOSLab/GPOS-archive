@@ -1,0 +1,26 @@
+{
+  "schema": "gpos.bakery.rc04.jerry-last-call-local-proof/1",
+  "date": "2026-11-04 America/Toronto",
+  "original_job": "CDU Media Player Android code16 / existing Pocket Bakery / TOOL002 RC04 Grandma ingredient inspection",
+  "original_probe_sha256": "260e05d9bc30e8c199c0a87166ff9c2d694e5eaefb4aa1250c3731528d516894",
+  "jerry_checked_probe_sha256": "d55914c555b7f730b84ff6131e26b109cc1d1552d42738cc31e4a08a7f618fc3",
+  "local_test_result": "12/12 PASS (9 inherited + 3 changed-seam checks)",
+  "original_first_reproduction": "unmodified RC04 inspect_aar reported SYMLINK_REFUSED but still read the linked ZIP directory and reported ARM64 components present",
+  "changes": [
+    "inspect_aar returns before opening refused symlink",
+    "inspect_manifest refuses symlink before XML read",
+    "--brief prints one-screen Owner report without writing output"
+  ],
+  "local_substitute_run": "missing-root disposable invocation; returned HOLD_FOR_QUALIFICATION, process exit 3 as designed",
+  "live_grandma_probe": "NOT RUN",
+  "auto_chat_to_phone_route": "NOT AVAILABLE / NOT CLAIMED",
+  "safety_gates": [
+    "No native Android build",
+    "No signing or key access",
+    "No install",
+    "No RDC",
+    "No release"
+  ],
+  "learning": "Hermes/Gertruda/Dobby/Bone Smuggler appraisal candidate only, no approval/XP/Bone/engine ingestion",
+  "next_action": "Owner-run one read-only Termux ingredient probe from downloaded single-file Python asset; return brief terminal result to original CDU Media Player work card"
+}

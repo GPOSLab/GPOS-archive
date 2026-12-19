@@ -1,0 +1,56 @@
+{
+  "result": "LOCAL_PASS",
+  "cases": {
+    "accept_android_primary_symlink": {
+      "pass": true,
+      "returncode": 0,
+      "output": "/tmp/tmpwb3aehsj/android-primary"
+    },
+    "reject_arbitrary_external_target": {
+      "pass": true,
+      "returncode": 69,
+      "output": ""
+    },
+    "reject_real_directory_not_expected_alias": {
+      "pass": true,
+      "returncode": 69,
+      "output": ""
+    },
+    "reject_dangling_symlink": {
+      "pass": true,
+      "returncode": 69,
+      "output": ""
+    },
+    "reject_subdirectory_of_primary": {
+      "pass": true,
+      "returncode": 69,
+      "output": ""
+    },
+    "reject_missing_alias": {
+      "pass": true,
+      "returncode": 69,
+      "output": ""
+    },
+    "code_guard_visible=\"$shared_root/": {
+      "pass": true
+    },
+    "code_guard_[ ! -L \"$parent\" ]": {
+      "pass": true
+    },
+    "code_guard_[ ! -L \"$dest\" ]": {
+      "pass": true
+    },
+    "code_guard_os.O_CREAT|os.O_EXCL|o": {
+      "pass": true
+    },
+    "code_guard_CDU_V5_UNSIGNED_SHA256": {
+      "pass": true
+    },
+    "code_guard_apksigner verify --min": {
+      "pass": true
+    }
+  },
+  "synthetic_only": true,
+  "live_phone_staging": false,
+  "native_apk_verified_on_screenshot": true
+}

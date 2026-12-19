@@ -1,0 +1,24 @@
+{
+  "scope": "local Linux component tests; not Android signing or full main execution",
+  "recipe_sha256": "109e641fd8cbd90e35d5c5391c38d30c8e863a93ce9fc46ebe15fceb0baa66a8",
+  "checks": [
+    "Exact FIX05 reconstruction and split source/helper binding",
+    "Wrong helper pin rejected",
+    "Missing fixture receipt evidence rejected",
+    "Unauthorized candidate delta rejected even with matching candidate hash",
+    "Recovered FIX05 source root compiles; real synthetic crypto harness passes",
+    "Exact loaded FIX05 publishes nonsecret fixture",
+    "Existing published output unchanged on collision",
+    "Injected post-commit fsync error leaves complete output intact",
+    "All original stock and FIX05 inputs unchanged",
+    "Disposable workspace removed"
+  ],
+  "count": 10,
+  "not_run": [
+    "Android API28/29 integrated APK signing",
+    "production enrollment",
+    "real custody",
+    "hard power loss",
+    "hostile same-UID manipulation"
+  ]
+}

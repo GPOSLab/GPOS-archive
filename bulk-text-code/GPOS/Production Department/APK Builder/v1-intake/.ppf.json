@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "name": "GPOS Universal APK Builder 1.0 — source-intake candidate",
+  "actions": {
+    "test": {
+      "command": ["python3", "-m", "unittest", "discover", "-s", "tests", "-v"],
+      "working_dir": ".",
+      "timeout_seconds": 120,
+      "artifacts": []
+    }
+  }
+}

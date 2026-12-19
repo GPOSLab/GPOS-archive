@@ -1,0 +1,10 @@
+{
+  "reference": "Owner supplied real Athenian owl coin 01460812.jpg, reconstructed shape (not photo pasted)",
+  "producer": "Hand-authored SVG paths + recovered GPOS Material Factory Gecko v0.2/Chameleon v0.1 output",
+  "original_art": "owner coin anatomical reference used",
+  "do_not_claim": "Not Blue Dragon/Icon Maker v0.5 execution, not Owner approval, not APK",
+  "input_material_sha256": "e36b31d81c83ededb9f3edd2c8833d6fd8a864876c7e71c38fe7bf02f7d41930",
+  "svg_sha256": "2203b03b2276c8680e2628d56b80e98313283d70c7b2bc654634d4993e77109a",
+  "png_sha256": "3281f3273c638d1ea79dfcc664cd680109a09dc31f77238e87c5392ae31bb65f",
+  "preview_sha256": "91646219981a02b03d54b1f19514917229c821b55937f8569f9f855b5ccbfef3"
+}

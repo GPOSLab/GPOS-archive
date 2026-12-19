@@ -1,0 +1,8 @@
+# GPOS Froggy v0.2 RC15 — Grandma source-file lookup HOLD (field)
+Date: 2026-11-07 America/Toronto ~00:45.
+Owner screenshot: Termux pasted the planned one-file handoff and returned `FROGGY_HOLD=SOURCE_FILE_NOT_FOUND_OR_UNSAFE`, prompt immediately. No `FROGGY_APPROVED_SOURCE=PASS`; script wasn't executed; no native build or APK evidenced. The generic HOLD does not distinguish missing vs symlink, but no file found at script's two expected paths `/data/data/com.termux/files/home/storage/downloads/GPOS_Froggy_v02_Bake.sh` and `/data/data/com.termux/files/home/storage/shared/Download/GPOS_Froggy_v02_Bake.sh` (or a symlink condition); file could be elsewhere/inaccessible.
+Actual ChatGPT container: `/mnt/data/GPOS_Froggy_v02_Bake.sh` exists, 153279 bytes, SHA-256 `9e363cfd08cc6f4520262c31ae4d5ca2877c1b8f408fa30637578e8cfc9f0d51`. Presence here does not prove phone download/storage grant.
+KEEP: original v0.1, existing signer, Froggy v0.2 original protected recipe, working Hands PING, existing Lil Baker oven.
+HOLD: native v0.2 source delivery and build; don't pretend Hands PING/TOOLS can bake.
+NEXT: Have Owner verify file really saved on S8 in My Files > Downloads; check Termux shared storage path/filename/permission read-only before repeating a build. Avoid another large code paste or alternative route. Never overwrite originals or install APK without Owner gate.
+Jerry: previous handoff silently relied on successful browser download and Termux storage mapping; catch usability seam. Marusya: this supersedes any 'recipe delivered to phone' claim. Bone candidate: download-link presence != on-device file visibility.

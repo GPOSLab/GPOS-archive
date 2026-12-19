@@ -1,0 +1,72 @@
+{
+  "product": "Froggy v0.2 TEST",
+  "scope": "isolated-source-only",
+  "source_sha256": "a9226e8c49e1a420b6a9be4dc0fae9c32b113e32e5f90bd9f54a48899be95e97",
+  "patched_sha256": "9e363cfd08cc6f4520262c31ae4d5ca2877c1b8f408fa30637578e8cfc9f0d51",
+  "sdk_zip_sha256_reference": "0988cacad01b38a18a47bac14a0695f246bc76c1b06c0eeb8eb0dc825ab0c8e0",
+  "checks": [
+    {
+      "name": "original exact 153283-byte SHA256 source verified",
+      "result": "PASS"
+    },
+    {
+      "name": "three small exact textual replacements only",
+      "result": "PASS"
+    },
+    {
+      "name": "published SHA256 pin retained",
+      "result": "PASS"
+    },
+    {
+      "name": "source identity, recipe embedded zip unchanged",
+      "result": "PASS"
+    },
+    {
+      "name": "embedded source SHA256 unchanged",
+      "result": "PASS"
+    },
+    {
+      "name": "source zip CRC and 78-member manifest verified",
+      "result": "PASS"
+    },
+    {
+      "name": "same package version 2",
+      "result": "PASS"
+    },
+    {
+      "name": "signer identity unchanged in script",
+      "result": "PASS"
+    },
+    {
+      "name": "no installation or phone package upgrade in recipe",
+      "result": "PASS"
+    },
+    {
+      "name": "bash syntax",
+      "result": "PASS"
+    },
+    {
+      "name": "SDK repair confined to correct heredoc",
+      "result": "PASS"
+    },
+    {
+      "name": "original SHA-1 regression reproduced (synthetic archive rejected)",
+      "result": "PASS"
+    },
+    {
+      "name": "repaired SHA-256 digest admits valid synthetic offline archive",
+      "result": "PASS"
+    },
+    {
+      "name": "repaired receipt rejects tampered download",
+      "result": "PASS"
+    }
+  ],
+  "total": 14,
+  "passed": 14,
+  "native_build": false,
+  "phone_involved": false,
+  "cloud_deployment": false,
+  "installed_app_changed": false,
+  "release": "HOLD_DELIVERY_NOT_QUALIFIED"
+}

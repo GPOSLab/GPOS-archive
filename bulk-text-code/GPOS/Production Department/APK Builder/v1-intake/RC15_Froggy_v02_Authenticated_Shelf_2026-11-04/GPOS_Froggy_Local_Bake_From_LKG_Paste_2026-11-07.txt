@@ -1,0 +1,81 @@
+(
+set -e
+python3 - <<'PY'
+from pathlib import Path
+import hashlib,json,xml.etree.ElementTree as ET
+home=Path.home()
+base=home/'GPOS/LilBaker'
+orig=base/'CDU_SOURCE_9JDfVJ63/bake.sh'
+project=base/'FROGGY_V02_CLEAN/CDUMediaPlayerTEST'
+output=base/'FROGGY_V02_CLEAN_BAKE.sh'
+signer=base/'CDU_Test_Signer/cdu-test-only.jks'
+inbox=home/'storage/shared/GPOS/Downloads'
+test=home/'storage/shared/GPOS/APKs/TEST'
+if not orig.is_file() or orig.is_symlink() or not project.is_dir() or project.is_symlink():
+    raise SystemExit('BAKE_HOLD=ORIGINAL_BAKER_OR_SOURCE')
+if not signer.is_file() or signer.is_symlink():
+    raise SystemExit('BAKE_HOLD=ORIGINAL_TEST_SIGNER')
+if not inbox.is_dir() or inbox.is_symlink() or not test.is_dir() or test.is_symlink():
+    raise SystemExit('BAKE_HOLD=GPOS_OWN_DOWNLOADS_OR_TEST_SHELF')
+if output.exists() or output.is_symlink():
+    raise SystemExit('BAKE_HOLD=LOCAL_BAKER_ALREADY_PREPARED')
+raw=orig.read_bytes()
+if hashlib.sha256(raw).hexdigest()!='1d506d9b03dab43774dc2b691f11ebd4297957f4f539f77e7e71395a0a3160aa':
+    raise SystemExit('BAKE_HOLD=ORIGINAL_BAKER_SHA')
+s=raw.decode()
+reps=[
+ ('# GPOS CDU Media Player -- one bounded original-code16-derived PARALLEL TEST bake.',
+  '# GPOS CDU Media Player Froggy v0.2 -- rebuilt from the EXACT v0.1 proven TEST bake.'),
+ ("root.get(A+'versionCode')!='1'", "root.get(A+'versionCode')!='2'"),
+ (".glob('*.java')))!=16", ".glob('*.java')))!=19"),
+ ('FINAL="$WORK/out/CDU-Media-Player-v0.1-TEST.apk"',
+  'FINAL="$WORK/out/CDU-Media-Player-v0.2-TEST.apk"'),
+ ("versionCode='1'\" || hold", "versionCode='2'\" || hold"),
+ ('NAME="CDU-Media-Player-v0.1-TEST-${APK_HASH:0:12}.apk"',
+  'NAME="CDU-Media-Player-v0.2-TEST-${APK_HASH:0:12}.apk"'),
+ ('VERSION_CODE=1\\nSIGNER=', 'VERSION_CODE=2\\nSIGNER=')]
+old_key='''if [ -e "$TEST_KEY" ]; then
+  [ -f "$TEST_KEY" ] && [ ! -L "$TEST_KEY" ] || hold 'TEST signer identity not a regular file'
+else
+  keytool -genkeypair -noprompt -keystore "$TEST_KEY" -storepass android -keypass android \\
+    -alias cdutest -dname 'CN=GPOS CDU TEST ONLY,O=GPOS,C=CA' -keyalg RSA -keysize 2048 -validity 3650 >/dev/null 2>&1
+fi'''
+new_key="[ -f \"$TEST_KEY\" ] && [ ! -L \"$TEST_KEY\" ] || hold 'existing CDU TEST signer missing or unsafe; DO NOT generate a replacement key'"
+reps.append((old_key,new_key))
+for old,new in reps:
+    if s.count(old)!=1:
+        raise SystemExit('BAKE_HOLD=UNEXPECTED_BAKER_SOURCE')
+    s=s.replace(old,new)
+if hashlib.sha256(s.encode()).hexdigest()!='8b03665396c1eb1ca9c976e888f9f1dd1668ab2430e5db010ee8cc2da94fa4e0':
+    raise SystemExit('BAKE_HOLD=V02_BAKER_SHA')
+manifest=project/'AndroidManifest.xml'
+if ET.parse(manifest).getroot().get('{http://schemas.android.com/apk/res/android}versionCode')!='2':
+    raise SystemExit('BAKE_HOLD=MANIFEST_VERSION')
+javas=list((project/'src/com/gpos/mediaplayer/cdu').glob('*.java'))
+if len(javas)!=19 or not all(p.is_file() and not p.is_symlink() for p in javas):
+    raise SystemExit('BAKE_HOLD=UPDATER_JAVA_NOT_READY')
+receipt=project/'GPOS_CDU_TEST_INPUT_RECEIPT.json'
+if not receipt.is_file() or receipt.is_symlink():
+    raise SystemExit('BAKE_HOLD=SOURCE_RECEIPT_MISSING')
+record=json.loads(receipt.read_text())
+if record.get('parallel_test_package')!='com.gpos.mediaplayer.cdu':
+    raise SystemExit('BAKE_HOLD=WRONG_PACKAGE')
+hashes={}
+for f in project.rglob('*'):
+    if f.is_symlink():raise SystemExit('BAKE_HOLD=SOURCE_SYMLINK')
+    if f.is_file() and f!=receipt:
+        hashes[str(f.relative_to(project))]=hashlib.sha256(f.read_bytes()).hexdigest()
+record.update(test_version_code=2,test_version_name='0.2-froggy-update-eq',
+              Java_classes=19,status='SOURCE_READY_BUILD_NOT_RUN',
+              generated_file_digests=hashes,
+              source='GPOS verified original v0.1 on-phone local rebase; EQ, Settings, updater, multi-song UI')
+record['no_phone_actions']=False
+record['no_native_apk_compiled']=True
+record['source_manifest_sha256']=hashes['AndroidManifest.xml']
+with output.open('x') as f:f.write(s)
+receipt.write_text(json.dumps(record,sort_keys=True,indent=2)+'\n')
+print('LOCAL_BAKE_INPUT=PASS; OWN_GPOS_DOWNLOADS=YES; INSTALL=NOT_RUN',flush=True)
+PY
+bash -n "$HOME/GPOS/LilBaker/FROGGY_V02_CLEAN_BAKE.sh"
+bash "$HOME/GPOS/LilBaker/FROGGY_V02_CLEAN_BAKE.sh" "$HOME/GPOS/LilBaker/FROGGY_V02_CLEAN/CDUMediaPlayerTEST"
+)
