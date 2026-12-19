@@ -1,0 +1,18 @@
+# WORKSHOP-01 / TOOL006 — Phase 6 P6 shift admission
+2026-12-15 Toronto. Owner ONE GO explicitly authorized preparation and launch of one shift of existing workers; independent useful tasks, GREEN apply, YELLOW investigate, Worker B HOLD, no completed-work replay.
+
+## Actual scheduler admission
+Recovered current Crew Lock v10 file_00000000aa5081f5b137a362a69722e7, previous shift admission file_000000008f7481f5ab83a24161dc0735, UI Forge receiving file_00000000851081f5b69ff0c63f633c33, TOOL002 JSON candidate file_00000000407081f5ac2feb9046bafd79. Five individual preflight peeks: Engineering, POIROT, Hermes, GENESIS disabled/finished; Worker B disabled/paused. Four updates succeeded; five post-update peeks verified actual schedule, card identifier, PG17 restriction in four new prompts, original model gpt-6.2-sol/ultra unchanged. One-shot DTSTART only, no RRULE. Assistant selected 5/10/25/40 minute offsets, not a guarantee of completion before downstream work. Actual Toronto schedule below.
+
+| Card | Existing automation ID | Local start | Task |
+|---|---|---|---|
+| P6-ENG01 | Automation_1494ba18c7508191a3b79009428f1592 | 18:05:23 | Inspect existing TOOL002 P01 receiving contract for explicit bounded MF JSON profile, minimal isolated compatible improvement only; fixed pins/default/protected originals retained. |
+| P6-QA01 | Automation_dec97cafef888191a42412c4607435ea | 18:10:24 | Separately examine one genuinely untested integrity/authority seam of exact JSON profile candidate; no repeat of 15 cases; bounded negative case only if useful and feasible. |
+| P6-LRN01 | Automation_e7bf9c3bda2c8191933c9123a296f408 | 18:25:42 | Dedupe new UI Forge and TOOL002 returns against existing five families and 34-experience parent; actual isolated native learning intake only if distinct useful knowledge; otherwise by-reference merge; no permanent promotion. |
+| P6-CHIEF01 | Automation_b68e6cab40f881918d3163327bb1b400 | 18:40:43 | Actual receiving peeks, match new card/run/result and sender/raw original pins, distinguish pending and missing custody; choose exact next admitted Phase6 action. |
+
+All four active, enabled at post-update peek, previous run IDs still unchanged (7653290f-16a4-832b-a6c1-916d1859ba9a; 85159249-97b8-832f-aafe-0c9384f2ebbd; cc940f27-1c70-832c-91c3-194052a807e5; 15dc20ab-d7fc-8326-ba39-285053f9a2bd respectively). No actual new run observed. Worker B Automation_73d5223e6de08191a9e6eade2b23cd61 verified disabled/paused, next=null, prior failure unchanged; diagnostic not modified. No other schedule modified.
+
+Expected receipts in existing TOOL006 Mission Control: Receipt_P6_ENG01_TOOL002_Receiver_2026-12-15.md; Receipt_P6_QA01_TOOL002_Evidence_2026-12-15.md; Receipt_P6_LRN01_Hermes_2026-12-15.md; Receipt_P6_CHIEF01_GENESIS_2026-12-15.md. Each prompt requires exact source scope, actual evidence and limits, additive original save/readback or explicit journal fallback, no replay/reschedule. Hermes and Chief must use only validated available results; scheduling does not establish dependencies or delivery. GREEN scoped authorized application, YELLOW investigate, RED reject, PURPLE preserve PG17/no live DB, v0.4, FREEZE01/Shuttle, protected apps, signing/install/release, permanent promotion. No new automation, spending or external dispatch. No authenticated binding, independent QA or completed shift claimed.
+
+GPOS/DM GREEN verified schedule admission; YELLOW actual results and custody. ORANGE R014F OPEN and known receipt risks. Jerry separates scheduled from running; Marusya this additive receipt; Dobby/Hermes preserve exact prior candidate and avoid duplicate learning. No new Bone/XP. Next actual receiving after new runs, no auto replay. Phase6 PARTIAL.

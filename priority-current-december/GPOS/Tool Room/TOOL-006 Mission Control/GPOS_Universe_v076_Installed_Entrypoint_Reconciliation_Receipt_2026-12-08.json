@@ -1,0 +1,134 @@
+{
+  "scope": "actual installed Skill entrypoint text readback versus Stage05 candidate; exact mounted Project R1 versus earlier Library readback; not full installed archive or natural firing proof",
+  "candidate_sha256": "ac8b5a674ec8d3ae3b0303489a74ef0624b65343b6ed6fc6dd34a8367347fef3",
+  "entrypoints": {
+    "gpos-absolute-brain": {
+      "installed": [
+        2475,
+        "a7af5df6"
+      ],
+      "candidate": [
+        2475,
+        "a7af5df6"
+      ],
+      "match": true
+    },
+    "gpos-antiskid-qa": {
+      "installed": [
+        8792,
+        "bc447e83"
+      ],
+      "candidate": [
+        8792,
+        "bc447e83"
+      ],
+      "match": true
+    },
+    "gpos-character-barrel": {
+      "installed": [
+        8729,
+        "ca844459"
+      ],
+      "candidate": [
+        8729,
+        "ca844459"
+      ],
+      "match": true
+    },
+    "gpos-commands-hooks": {
+      "installed": [
+        10506,
+        "cd8ab11f"
+      ],
+      "candidate": [
+        10506,
+        "cd8ab11f"
+      ],
+      "match": true
+    },
+    "gpos-full-production-cycle": {
+      "installed": [
+        15185,
+        "80855c7a"
+      ],
+      "candidate": [
+        15185,
+        "80855c7a"
+      ],
+      "match": true
+    },
+    "gpos-genesis": {
+      "installed": [
+        2916,
+        "10e62029"
+      ],
+      "candidate": [
+        2916,
+        "10e62029"
+      ],
+      "match": true
+    },
+    "gpos-grandma-hands": {
+      "installed": [
+        3898,
+        "8f202804"
+      ],
+      "candidate": [
+        3898,
+        "8f202804"
+      ],
+      "match": true
+    },
+    "gpos-hermes": {
+      "installed": [
+        4219,
+        "7573c9dc"
+      ],
+      "candidate": [
+        4219,
+        "7573c9dc"
+      ],
+      "match": true
+    },
+    "gpos-mission-control-antfarm": {
+      "installed": [
+        25683,
+        "b099cbea"
+      ],
+      "candidate": [
+        25683,
+        "b099cbea"
+      ],
+      "match": true
+    },
+    "gpos-poirot": {
+      "installed": [
+        2551,
+        "45c561ec"
+      ],
+      "candidate": [
+        2551,
+        "45c561ec"
+      ],
+      "match": true
+    },
+    "gpos-universe-main": {
+      "installed": [
+        21221,
+        "509af821"
+      ],
+      "candidate": [
+        21221,
+        "509af821"
+      ],
+      "match": true
+    }
+  },
+  "matches": 11,
+  "r1_sha256": "96d83c3578b63764bd8ad0437536a114a9f12b263c3be815e91d807a027aa9c3",
+  "r1_equal_library_readback": true,
+  "source_configuration": "two Project sources listed in previous turn; exact R1 mounted this turn",
+  "independent_fresh_chat_assessment": "not executed",
+  "owner_action_required": "only actual next Hands input/host dependency; no new approval for already authorized internal work",
+  "originals_changed": false
+}

@@ -1,0 +1,86 @@
+{
+  "cases": [
+    {
+      "expected": 200,
+      "name": "P1 submitted",
+      "observed": 200,
+      "passed": true
+    },
+    {
+      "expected": "acked + committed_at + acked_at + P2 queued",
+      "name": "P1 claimed -> committed+acked atomically with P2 inserted",
+      "observed": "acked/2026-12-08T00:00:00Z/2026-12-08T00:00:00Z/22cd546d-37e5-571f-af37-cd18a0eb2db1",
+      "passed": true
+    },
+    {
+      "expected": 2,
+      "name": "no third packet exists",
+      "observed": 2,
+      "passed": true
+    },
+    {
+      "expected": "committed/2 packets",
+      "name": "P2 claimed -> committed, no P3",
+      "observed": "committed/2",
+      "passed": true
+    },
+    {
+      "expected": "acked",
+      "name": "P2 acked by Kyzya (T3)",
+      "observed": "acked",
+      "passed": true
+    },
+    {
+      "expected": "RETURNED",
+      "name": "A09 latch on P2 return -> RETURNED",
+      "observed": "RETURNED",
+      "passed": true
+    },
+    {
+      "expected": "reconciled/closed",
+      "name": "A10 reconciliation -> reconciled, thread closed only after A10",
+      "observed": "reconciled/closed",
+      "passed": true
+    },
+    {
+      "expected": 0,
+      "name": "image invocations = 0 throughout",
+      "observed": 0,
+      "passed": true
+    }
+  ],
+  "clock": {
+    "after": "2026-12-08T00:00:00Z",
+    "before": "2026-12-08T00:00:00Z"
+  },
+  "inputs": "fixtures.json (see file); fresh in-memory store, fake clock T0",
+  "rule": "Per-packet ack completeness, end-to-end (FREEZE-01 \u00a75, \u00a715.2 L11)",
+  "store_state": {
+    "ack_handler_executions": 1,
+    "effect_executions": 2,
+    "handler_executions": 2,
+    "image_invocations": 0,
+    "packets": {
+      "14ab546d-37e5-571f-af37-cd18a0eb2db0": {
+        "acked_at": "2026-12-08T00:00:00Z",
+        "committed_at": "2026-12-08T00:00:00Z",
+        "fencing_token": 1,
+        "status": "acked"
+      },
+      "22cd546d-37e5-571f-af37-cd18a0eb2db1": {
+        "acked_at": "2026-12-08T00:00:00Z",
+        "committed_at": "2026-12-08T00:00:00Z",
+        "fencing_token": 1,
+        "status": "acked"
+      }
+    },
+    "threads": {
+      "test-thread-001": {
+        "packets": 2,
+        "status": "closed"
+      }
+    }
+  },
+  "test": "L11",
+  "verdict": "PASS"
+}

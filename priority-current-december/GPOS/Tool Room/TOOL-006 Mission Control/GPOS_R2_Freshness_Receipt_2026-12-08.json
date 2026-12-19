@@ -1,0 +1,58 @@
+{
+  "scope": "source preparation, normalized fingerprints not full installed archive proof; attachment and behavior pending",
+  "checks": {
+    "13_entrypoint_matches": true,
+    "candidate_sha": true,
+    "R1_sha": true,
+    "chess_sha": true,
+    "21_prior_pins_preserved": true,
+    "continuity_preserved": true,
+    "no_stale_install_state": true,
+    "negative_stage04_preserved": true,
+    "LAB19_hold_preserved": true,
+    "image_ban_preserved": true,
+    "examination_primary": true,
+    "GENESIS_hold": true,
+    "one_companion": true
+  },
+  "entrypoints": {
+    "gpos-absolute-brain": "2475 a7af5df6",
+    "gpos-antiskid-qa": "8792 bc447e83",
+    "gpos-character-barrel": "8729 ca844459",
+    "gpos-commands-hooks": "10506 cd8ab11f",
+    "gpos-full-production-cycle": "15185 80855c7a",
+    "gpos-genesis": "2916 10e62029",
+    "gpos-mission-control-antfarm": "26633 03510e9f",
+    "gpos-poirot": "2551 45c561ec",
+    "gpos-universe-main": "22930 3a7d3198",
+    "gpos-hermes": "4219 7573c9dc",
+    "gpos-grandma-hands": "3898 8f202804",
+    "gpos-lil-dali-wagon": "3531 d4f59fa9",
+    "gpos-mission-continuation": "3377 18f26aee"
+  },
+  "preserved_input_sha256": {
+    "GPOS_Mission_Control_Project_Sources_v078_R2_CANDIDATE_2026-12-08.md": "b293addf867648b136e015c4888e1ab5a30294391660a5a60a258d51e4503686",
+    "GPOS_Universe_v0_7_8_Stage07_Continuation.zip": "136add777114ebe257ba1fdbadbb7185426a6b51b739535ec06ab39b82b0f4ef",
+    "GPOS_Mission_Control_Project_Sources_CURRENT_v076_R1_2026-12-08.md": "96d83c3578b63764bd8ad0437536a114a9f12b263c3be815e91d807a027aa9c3",
+    "GPOS_Chessboard_Sanity_Part_1_Current_Source_2026-10-31.md": "32b84e99e87517de495655af832f01bd61e6feb5795b3e33d9926c040254f2fc"
+  },
+  "output": "GPOS_Mission_Control_Project_Sources_CURRENT_v078_R2_2026-12-08.md",
+  "output_sha256": "e8ffa56828ae02da54acb332d899db18c0aa495adef8e4e36f255b34ae29539a",
+  "bytes": 31242,
+  "changed_clauses": [
+    "**2026-12-08 Toronto \u00b7 Universe v0.7.8 staged target \u00b7 R2 candidate source navigation**",
+    "## 2. Universe Skills: eleven accessible, thirteen target",
+    "The following Skill entrypoints were listed and the new Hands entrypoint and updated Main ",
+    "Stage06 candidate: bounded creative exploration",
+    "Stage07 candidate: outcome-based batches",
+    "GREEN: observed advisory selection/cooperation; eleven accessible Skills.",
+    "## 6. Owner source maintenance / attachment \u2014 freshness review R1",
+    "This R2 candidate supersedes R1 **for active navigation only after verified Stage07 instal",
+    "Do not call R1 Part 2.",
+    "After staged Skill readback, Owner attaches R2;",
+    "Recovered selected source bytes were freshly checked against earlier recorded hashes.",
+    "### Existing Project originals \u2014 preserved, no detach",
+    "Owner selected both modules on Dec8. Prior eleven accessible; no new installation or natur",
+    "GPOS GREEN prepared packages and source navigation; YELLOW staged installation, creative s"
+  ]
+}

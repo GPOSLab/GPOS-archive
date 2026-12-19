@@ -1,0 +1,16 @@
+{
+  "card": "NS010",
+  "source_id": "file_000000000ad881f594b29d72963fe6fb",
+  "observed_bytes": 4542,
+  "sha256": "6eb1b8f58d8eacefafb50317f354a6d1ea75ce4d01fb4ab17567477069b3d664",
+  "direct_read": "PASS lines 1-13, has_more=false",
+  "skill_list": [],
+  "skill_read": "NOT VERIFIED: reader contract only permits listed URIs",
+  "method": "APPLIED_IN_CHAT",
+  "destination_check": "paginated listing, no matching receipt, final cursor null",
+  "nonce": "f1ad1738d264238cab9c70cd4f43f979",
+  "timestamp": "2026-12-11T11:33:42.548545+00:00",
+  "runtime_model": "UNKNOWN",
+  "runtime_effort": "UNKNOWN",
+  "upload_readback": "pending at receipt creation"
+}

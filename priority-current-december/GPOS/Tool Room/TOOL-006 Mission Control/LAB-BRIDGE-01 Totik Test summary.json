@@ -1,0 +1,21 @@
+{
+  "fail_count": 0,
+  "fake_clock_T0": "2026-12-08T00:00:00Z",
+  "mutations_detected": 13,
+  "mutations_total": 13,
+  "mutations_undetected": 0,
+  "pass_count": 11,
+  "tests": {
+    "L1": "PASS",
+    "L10": "PASS",
+    "L11": "PASS",
+    "L2": "PASS",
+    "L3": "PASS",
+    "L4": "PASS",
+    "L5": "PASS",
+    "L6": "PASS",
+    "L7": "PASS",
+    "L8": "PASS",
+    "L9": "PASS"
+  }
+}

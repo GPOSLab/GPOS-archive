@@ -1,0 +1,44 @@
+{
+  "scope": "static/package checks only; no fresh natural activation, installation, operational connection or execution",
+  "parent_sha256": "fead52c4287c6fec6aee852d3edb84aa5a9bf3d1a36d5b7987004848af4ae307",
+  "donor_sha256": "3df6b7e5ee484c1e1815ff82cea6a643168f35201383ba0c3ba159d503690f80",
+  "candidate_sha256": "0fc41a19b10c173c9cbde1fad574341bb138f9b030b36745490a4c94895eba3f",
+  "bytes": 170000,
+  "entries": 73,
+  "changed": [
+    ".codex-plugin/plugin.json",
+    "plugin.json",
+    "skills/gpos-full-production-cycle/SKILL.md",
+    "skills/gpos-hermes/SKILL.md",
+    "skills/gpos-hermes/references/source-and-proof.md",
+    "skills/gpos-mission-control-antfarm/SKILL.md",
+    "skills/gpos-mission-control-antfarm/references/v0-7-5-compact-closeout.md",
+    "skills/gpos-universe-main/SKILL.md",
+    "skills/gpos-universe-main/references/need-trigger-index.md"
+  ],
+  "added": [
+    "README_V0_7_6_STAGE05_HANDS.md",
+    "skills/gpos-grandma-hands/SKILL.md",
+    "skills/gpos-grandma-hands/references/source-and-proof.md",
+    "skills/gpos-universe-main/references/v0-7-6-routing-repair.md"
+  ],
+  "checks": {
+    "parent/donor unchanged and pinned": true,
+    "CRC and exact map": true,
+    "all parent members retained": true,
+    "exact scoped changes and additions": true,
+    "existing Skill text append-only": true,
+    "three qualified advisory module subtrees unchanged": true,
+    "eleven exact Skill identities": true,
+    "manifest identity/version and retained metadata": true,
+    "source pins and failure evidence pinned": true,
+    "early Hermes and DAD-001 scope": true,
+    "receipt placement and honest return": false,
+    "Hands boundaries and staged reference corrected": true,
+    "no executable or connector addition; target refs exist": true
+  },
+  "passed": 12,
+  "total": 13,
+  "stage04": "partial: reported Hermes omitted, DAD-001 not explicitly checked, FIX01 cited; later receipt reported omissions. Preserve negative evidence.",
+  "stage05": "prepared; installation, targeted Hermes/Hands behavior and compact receipt still pending"
+}

@@ -1,0 +1,119 @@
+{
+  "date": "2026-12-08",
+  "candidate": "GPOS_Universe_v0_7_0_REVIEW_CANDIDATE.zip",
+  "sha256": "6ef8957b1407372b2193dd330d07863faec8e2784ff6b0190539298ae514f50b",
+  "size": 153845,
+  "baseline_sha256": "367b12abc2b3cfc2c3b23cf7e693d68a24a76bb469bd1f6bdb686a1f4ef19fd1",
+  "baseline_members": 54,
+  "candidate_members": 65,
+  "original_unchanged_members": 46,
+  "changed_original_members": [
+    "plugin.json",
+    "skills/gpos-antiskid-qa/SKILL.md",
+    "skills/gpos-character-barrel/SKILL.md",
+    "skills/gpos-commands-hooks/SKILL.md",
+    "skills/gpos-full-production-cycle/SKILL.md",
+    "skills/gpos-mission-control-antfarm/SKILL.md",
+    "skills/gpos-universe-main/SKILL.md",
+    "skills/gpos-universe-main/references/need-trigger-index.md"
+  ],
+  "new_members": [
+    "README_V0_7_0_ROUTING_REVIEW.md",
+    "skills/gpos-absolute-brain/SKILL.md",
+    "skills/gpos-absolute-brain/references/source-and-proof.md",
+    "skills/gpos-genesis/SKILL.md",
+    "skills/gpos-genesis/references/source-and-proof.md",
+    "skills/gpos-grandma-hands/SKILL.md",
+    "skills/gpos-grandma-hands/references/source-and-proof.md",
+    "skills/gpos-hermes/SKILL.md",
+    "skills/gpos-hermes/references/source-and-proof.md",
+    "skills/gpos-poirot/SKILL.md",
+    "skills/gpos-poirot/references/source-and-proof.md"
+  ],
+  "checks": {
+    "CRC": true,
+    "unique archive names": true,
+    "safe member paths": true,
+    "all baseline members retained": true,
+    "11 skill entrypoints": true,
+    "manifest identity preserved": true,
+    "no executable or network registration added": true,
+    "exact intended changed set": true,
+    "original index byte prefix": true,
+    "base SHA unchanged": true,
+    "gpos-universe-main: reversible insertion": true,
+    "gpos-mission-control-antfarm: reversible insertion": true,
+    "gpos-antiskid-qa: reversible insertion": true,
+    "gpos-commands-hooks: reversible insertion": true,
+    "gpos-character-barrel: reversible insertion": true,
+    "gpos-full-production-cycle: reversible insertion": true,
+    "gpos-genesis: exact frontmatter": true,
+    "gpos-genesis: reference pins": true,
+    "gpos-genesis: authority statement": true,
+    "gpos-absolute-brain: exact frontmatter": true,
+    "gpos-absolute-brain: reference pins": true,
+    "gpos-absolute-brain: authority statement": true,
+    "gpos-poirot: exact frontmatter": true,
+    "gpos-poirot: reference pins": true,
+    "gpos-poirot: authority statement": true,
+    "gpos-hermes: exact frontmatter": true,
+    "gpos-hermes: reference pins": true,
+    "gpos-hermes: authority statement": true,
+    "gpos-grandma-hands: exact frontmatter": true,
+    "gpos-grandma-hands: reference pins": true,
+    "gpos-grandma-hands: authority statement": true
+  },
+  "passed": 31,
+  "total": 31,
+  "source_pins": {
+    "GPOS_Abominations_Both_Parents_Routing_Delta_CURRENT_2026-11-30.md": [
+      8784,
+      "d24711c65d6630d108995bed0c26607efa4640ae5aa080e5f90b1f55971e0165"
+    ],
+    "GPOS_Artificial_DNA_Specimen08_LAB_CHECKPOINT_2026-12-02.md": [
+      5874,
+      "5bcb15e7ece03b993bdfbfb9bd36d0e0bcad3b8b8808e9cba4d75fe3f88e7555"
+    ],
+    "GPOS_Bone_Notebook_Cargo02_Appraisal_Owner_Approved_2026-12-07.md": [
+      7853,
+      "f6290a92fbf424a6b13052988a29ec86816be1994679823cd394b179d767691e"
+    ],
+    "GPOS_Dads_Door_GREEN_Runtime_Restoration_CURRENT_2026-12-07.md": [
+      2815,
+      "7aa1d3088e510d27bf190cbd21dab6f1e887eb533b0e074f97bdfbb0cea181a8"
+    ],
+    "GPOS_GENESIS_V011_CURRENT_2026-12-05.md": [
+      2246,
+      "3b6cff22fd037d105ac7244948bb49ef04167e631c51e71d6286065639b3c06b"
+    ],
+    "GPOS_Hands_POIROT_Zero_Courier_Diagnosis_CURRENT_2026-12-08.md": [
+      4722,
+      "fccd5c39e458ed3b39d8eba15dcaa000230f075f7427d8cdfdbbfe9e775b3b88"
+    ],
+    "GPOS_Hands_Preview_Picker_Field_Result_CURRENT_2026-12-08.md": [
+      1530,
+      "23c5a99b5965d9034e35c46de2291957158fc1666438ee3ad726e1134424e3e6"
+    ],
+    "GPOS_Hands_Universe_Plugin_Extension_CURRENT_2026-12-08.md": [
+      3308,
+      "0fa6994b1de2387a7ccf8714a0b0030d79ac75e11bc9db815c88ce957d1ea3ce"
+    ],
+    "GPOS_Intelligence_Expedition_FINAL_Marusya_2026-11-27.md": [
+      6996,
+      "529c93123e81a3220b18f4ecec6e93ebdcd76c2a6fd66cf64c2e1327a88a67d8"
+    ],
+    "GPOS_Mission_Control_Project_Source_Refresh_2026-12-08.md": [
+      7137,
+      "876c9085194cf1b220a9ae4660f74749b970f5d78f1d7cbf70a7a5a9027dfdf1"
+    ],
+    "GPOS_POIROT_9_Rabbits_Case_CURRENT_2026-11-30.md": [
+      1840,
+      "913772d117d33d547ecac96060ad5098327024f94702601867eb57fa1654701f"
+    ],
+    "GPOS_POIROT_Whole_Pool_Mixture01_Marusya_2026-12-06.md": [
+      2832,
+      "5461332bd653fda8bfdd85db4a3c49630b5e5fced2b7ddb964e1f9eb18db2e5d"
+    ]
+  },
+  "scope": "Static archive and source checks only; no installed/native/automatic routing or tool execution."
+}

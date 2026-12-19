@@ -1,0 +1,14 @@
+# TFWR archaeology — GREEN receiving return / DAD-001
+2026-12-13 Toronto. Existing TOOL006 mission; Owner correction: «Опять зелёные не ешь сам...».
+
+## Existing sources and authority
+Front Door CURRENT file_00000000496c81f5ae618c7de05f73f6 (Dec9 standing delegation); TFWR salvage file_00000000398481f59404edab1cd05a1d; WORKSHOP-01 economic MERGE original file_00000000b42081f5ac250892ec0c1369. All three read this turn. DAD-001 admits safe working-method KEEP/MERGE without repeated Owner approval; no permanent lesson, executable promotion, protected mutation or installed change.
+
+## Accepted and applied now
+- GREEN KEEP: updates between completed cycles, existing production change controls. Applied to this mission: separate current read-only archaeology from any future recipient code modification; preserve previous source receipts and archive. No mid-cycle replacement, no reopening protected implementation.
+- GREEN KEEP: reproducible equal-input/equal-acceptance comparison, existing Donkey/Farnsworth. Applied to the next recipient comparison admission: use exact existing source pins and baseline; include full QA and return costs; do not count game simulation as native evidence, or rerun already proven cases just for counts. No new A/B test run; this is an applied planning method.
+- GREEN MERGE: resource preflight/operating reserve, existing WORKSHOP-01/Worth-It/Lazarus. Prior merge actually read back; apply to this mission: keep resource cost and capacity UNKNOWN where unmeasured; reuse four already verified donor blobs and existing source reviews instead of refetching them merely for count. Only remaining distinct source recovery and receiver comparison have decision value. No invented savings, reserve bypass or authorization inferred. Keep original MERGE file as reference, not duplicate (1).
+- GREEN KEEP: source custody and static defect screening, existing Dobby/Gertruda/Hibbert. Preserve actual four archived originals and licenses; do not run game scripts as native Python or import unlicensed code. No new code or artifact mutation.
+
+## Continuity and disposition
+Previous response harvested YELLOW and reported GREEN without explicitly completing their routine receiving disposition: visible DAD-001 application/return seam. No proof all earlier GREEN work was absent: economic MERGE had already been documented. R-014F remains OPEN; no claim global auto-trigger fixed. All previous YELLOW candidates remain research-only, not discarded or promoted. BENDER Grandpa HOLD, LAB19 RED, protected gates unchanged. GPOS/DM GREEN scoped acceptance and in-chat application. A11 VERIFIED documentary/in-chat scope only; no runtime test, independent agent or permanent Bone/XP. A09 same archaeology parent: recover remaining distinct licensed source blobs and compare existing receivers. Marusya append in existing TOOL006 home, verify readback. No new approval required for already-admitted GREEN reuse.

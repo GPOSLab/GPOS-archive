@@ -1,0 +1,52 @@
+{
+  "scope": "static package checks only; not installed/natural-use/native proof",
+  "parent": "GPOS_Universe_v0_7_6_Stage05_Hands.zip",
+  "parent_sha256": "ac8b5a674ec8d3ae3b0303489a74ef0624b65343b6ed6fc6dd34a8367347fef3",
+  "candidate": "GPOS_Universe_v0_7_7_Stage06_Wagon.zip",
+  "candidate_sha256": "db8a802b48d84a261843c7ba922e93f04017e7d3e68fc746402e47a2d724794c",
+  "bytes": 173995,
+  "entries": 76,
+  "skills": [
+    "gpos-absolute-brain",
+    "gpos-antiskid-qa",
+    "gpos-character-barrel",
+    "gpos-commands-hooks",
+    "gpos-full-production-cycle",
+    "gpos-genesis",
+    "gpos-grandma-hands",
+    "gpos-hermes",
+    "gpos-lil-dali-wagon",
+    "gpos-mission-control-antfarm",
+    "gpos-poirot",
+    "gpos-universe-main"
+  ],
+  "changed": [
+    ".codex-plugin/plugin.json",
+    "plugin.json",
+    "skills/gpos-mission-control-antfarm/SKILL.md",
+    "skills/gpos-universe-main/SKILL.md",
+    "skills/gpos-universe-main/references/need-trigger-index.md"
+  ],
+  "added": [
+    "README_V0_7_7_STAGED.md",
+    "skills/gpos-lil-dali-wagon/SKILL.md",
+    "skills/gpos-lil-dali-wagon/references/source-and-proof.md"
+  ],
+  "checks": {
+    "parent unchanged": true,
+    "CRC and byte map": true,
+    "all parent members retained": true,
+    "exact change allowlist": true,
+    "exact addition allowlist": true,
+    "all existing skill trees unchanged except routing append": true,
+    "routing append preserves original bytes": true,
+    "skill identities and count": true,
+    "manifest version identity and schema": true,
+    "reference targets and frontmatter": true,
+    "no executable or connector added": true,
+    "source limits and protected boundaries present": true,
+    "current exam routing and compact return": true
+  },
+  "passed": 13,
+  "total": 13
+}

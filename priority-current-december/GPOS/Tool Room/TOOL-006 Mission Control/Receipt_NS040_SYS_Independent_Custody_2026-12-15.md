@@ -1,0 +1,20 @@
+# NS040-SYS — independent custody source comparison
+2026-12-15 Toronto | WORKSHOP-01 / TOOL006 | Recipient POIROT NS042 / GENESIS NS044. APPLIED_IN_CHAT; source inspection only. PENDING_RETURN_READBACK.
+
+Decision: no established eligible independent current-head/floor custodian demonstrated in recovered records. ORANGE gap, PURPLE operational branch HOLD; GREEN retain bounded local compatibility, YELLOW candidate. No global absence claim.
+
+Exact raw sources recovered and SHA256 measured (not independently supplied pins):
+- DNA02C return file_00000000e05081f5bda63b83312c71f2: ccd31118869a78a0135570d7c21cfb40e6a311a87eff23e5e9e2dae2ac73db3f (5234 B).
+- Prior checkpoint file_00000000a0b481f59fd1f1fc7e352c78: 9a8e5fdb44df7a228f52829988e54eac6925eb98f07c6b45a07bc853f7239bac (4362 B).
+- Cargo02 appraisal file_0000000056e481f5ac76c07679e40741: f6290a92fbf424a6b13052988a29ec86816be1994679823cd394b179d767691e (7853 B).
+- Hermes Owner-approved role file_0000000023d481f598fedea4bc2d0af0: c5647543b29c32d509c1f54451abfd79ffb9f1ae9369d8e458cc4a5ea596acde.
+- Totik continuity file_00000000a99881f5b712dd7e99098d8a: 8f6953e74b226186d926b3e4aa220f975fd737bbfa63a94b40399aa1d089f143.
+- FREEZE-01 file_00000000235481f5a1c3e5f28e6e7a83: 66bd0da88373aeba15354624c90e074c1c3e1141694ddfed9b12150542cc3c71.
+
+Comparison beyond same-host fixtures: Cargo02 item 3 explicitly proposes Owner or independent evaluator holding expected digest outside mutable packet; approved method, not assignment of operational custody. Owner is the decision authority and best candidate, but no actual separately maintained DFR head/floor, update procedure, read permission or recovery interface evidenced. Totik/Kuzya is a distinct collaborator with historical independent review; Dec8 continuity records proposed capabilities, not qualified custody. FREEZE-01 §§9,12 restrict external authority and specify authentication proof, not granted credentials or live access. Hermes role is learning liaison, explicitly not independent tester or sole truth source. Library receipt storage proves bytes, not independent floor advancement or anti-rollback. Protected branch search did not establish DFR-specific independent authority; no repository accessed. Thus no eligible operational recipient, no transfer. Existing POIROT/GENESIS are review recipients only.
+
+Reason: prior return reports old journal + old checkpoint + old signer/floor still MATCH. A fresh nonce or separate same-host process does not fix rollback of all trusted state. Needed evidence is an existing separately controlled record binding mission/run, head, count/version and non-regressing floor, with actual authorized update/read scope and recovery behavior. No new issuer or key proposed for execution.
+
+Different useful branch: existing Material Factory production-consumer receiving evidence, read-only gap review before any test. Mindustry LKG v20 file_00000000b95081f5b24e6a815f003ebe parsed search explicitly lists Material Factory production consumer as not connected by Dec14 receiver join; raw materialization refused: Project file does not have an authorized raw-byte materialization path. No hash claimed for it. This is proposed next branch, not admission or completed work. Day shift admission file_000000008f7481f5ab83a24161dc0735 located by search, confirms NS040 scope. No scheduler action or own run status claimed.
+
+GPOS and DM agree: preserve current compatibility, park independent custody until real authority evidence, no repeat same-host experiments. Jerry separates custody, freshness and authorization; Marusya preserves original and separate readback. Bone Watch: existing External Pin lesson applied, no new Bone/XP or promotion. Core v0.3+AM001 only; v0.4 HOLD; LAB19 RED; STOP-I unqualified; R014F OPEN; FREEZE01/Shuttle HOLD; RWOB/HighLevel PARKED; PG17 HOLD. No tests, external contact, credentials, repo/DB/device/service action, spend, deployment, schedule changes or protected edits. Authenticated run binding UNKNOWN; independent acceptance pending.

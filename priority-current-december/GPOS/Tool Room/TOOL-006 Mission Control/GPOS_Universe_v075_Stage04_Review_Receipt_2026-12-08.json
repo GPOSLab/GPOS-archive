@@ -1,0 +1,40 @@
+{
+  "scope": "static/package only; not independent or natural-use qualification, no install, execution or learning promotion",
+  "parent_sha256": "6ff5fd950db053f027805ba4e8331df5c479e842ff41f297ae17184d65d98175",
+  "donor_sha256": "3df6b7e5ee484c1e1815ff82cea6a643168f35201383ba0c3ba159d503690f80",
+  "candidate_sha256": "fead52c4287c6fec6aee852d3edb84aa5a9bf3d1a36d5b7987004848af4ae307",
+  "bytes": 161396,
+  "entries": 69,
+  "changed": [
+    ".codex-plugin/plugin.json",
+    "plugin.json",
+    "skills/gpos-mission-control-antfarm/SKILL.md",
+    "skills/gpos-universe-main/SKILL.md",
+    "skills/gpos-universe-main/references/need-trigger-index.md"
+  ],
+  "added": [
+    "README_V0_7_5_STAGE04_HERMES.md",
+    "skills/gpos-hermes/SKILL.md",
+    "skills/gpos-hermes/references/source-and-proof.md",
+    "skills/gpos-mission-control-antfarm/references/v0-7-5-compact-closeout.md"
+  ],
+  "checks": {
+    "parent/donor unchanged and pinned": true,
+    "CRC and bytes match planned map": true,
+    "all parent members retained": true,
+    "exact changes only": true,
+    "exact additions only": true,
+    "original routing preserved": true,
+    "POIROT, Absolute Brain, GENESIS byte unchanged": true,
+    "ten exact Skill identities": true,
+    "manifest identity and version": true,
+    "platform metadata unchanged except version/description": true,
+    "Hermes source pins and explicit Owner boundary": true,
+    "closeout schema, A11 statuses and authority limits": true,
+    "new references exist, no executable or connector addition": true
+  },
+  "passed": 13,
+  "total": 13,
+  "stage03_evidence": "Owner screenshot shows GENESIS conceptual coordination; Owner reports absent closeout; no full response inspected",
+  "stage04": "prepared; Owner installation and fresh natural-use pending"
+}

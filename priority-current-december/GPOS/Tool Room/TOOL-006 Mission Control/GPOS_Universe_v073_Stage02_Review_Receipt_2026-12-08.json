@@ -1,0 +1,37 @@
+{
+  "scope": "static only; no install, actual natural activation, executable worker, independent model or rollback run",
+  "parent_sha256": "c837d1c855dc888863c28ac38bf1f899d283558f2244b9cef50b072248e4169c",
+  "review_sha256": "3df6b7e5ee484c1e1815ff82cea6a643168f35201383ba0c3ba159d503690f80",
+  "candidate_sha256": "144935d30ee6e1d0ff289e91178575c4f5d7e503ae1e03e1a90a7211827e5eb3",
+  "bytes": 148832,
+  "entries": 61,
+  "changed": [
+    ".codex-plugin/plugin.json",
+    "plugin.json",
+    "skills/gpos-mission-control-antfarm/SKILL.md",
+    "skills/gpos-universe-main/SKILL.md",
+    "skills/gpos-universe-main/references/need-trigger-index.md"
+  ],
+  "added": [
+    "README_V0_7_3_STAGE02_ABSOLUTE_BRAIN.md",
+    "skills/gpos-absolute-brain/SKILL.md",
+    "skills/gpos-absolute-brain/references/source-and-proof.md"
+  ],
+  "checks": {
+    "parent pinned and unchanged": true,
+    "review pinned and unchanged": true,
+    "CRC and byte map": true,
+    "all parent members retained": true,
+    "exact changed set": true,
+    "exact added set": true,
+    "original text preserved": true,
+    "POIROT unchanged": true,
+    "eight skill identities": true,
+    "manifest version and identity": true,
+    "platform metadata retained": true,
+    "Brain source exact and reference inherited": true,
+    "no new executable/connection": true
+  },
+  "passed": 13,
+  "total": 13
+}

@@ -1,0 +1,39 @@
+{
+  "scope": "static package audit only; no installation, independent model, actual natural activation, or rollback test",
+  "export_sha256": "3701dcea6484aff1980a5a99624552a74502555d2da1b4ffed78ad8c781b2861",
+  "review_sha256": "3df6b7e5ee484c1e1815ff82cea6a643168f35201383ba0c3ba159d503690f80",
+  "candidate_sha256": "c837d1c855dc888863c28ac38bf1f899d283558f2244b9cef50b072248e4169c",
+  "candidate_bytes": 145150,
+  "entries": 58,
+  "unchanged": 49,
+  "changed": [
+    ".codex-plugin/plugin.json",
+    "plugin.json",
+    "skills/gpos-antiskid-qa/SKILL.md",
+    "skills/gpos-mission-control-antfarm/SKILL.md",
+    "skills/gpos-universe-main/SKILL.md",
+    "skills/gpos-universe-main/references/need-trigger-index.md"
+  ],
+  "added": [
+    "README_V0_7_2_STAGE01_POIROT.md",
+    "skills/gpos-poirot/SKILL.md",
+    "skills/gpos-poirot/references/source-and-proof.md"
+  ],
+  "checks": {
+    "export matches 54 baseline entries": true,
+    "export unchanged": true,
+    "full review unchanged": true,
+    "candidate CRC and exact byte map": true,
+    "all export members retained": true,
+    "only expected changed members": true,
+    "only expected additions": true,
+    "original four modified instruction texts preserved": true,
+    "original six skill identities plus one": true,
+    "both manifests synchronized, same identity": true,
+    "platform metadata preserved": true,
+    "POIROT module exact review source and reference exists": true,
+    "no new code or connections": true
+  },
+  "passed": 13,
+  "total": 13
+}
