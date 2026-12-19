@@ -1,0 +1,49 @@
+{
+  "source": "qualified existing Gecko v0.2, Chameleon v0.2 satin-aluminium, Gecko v0.3 inspector",
+  "engines": {
+    "gecko": "0.2.0",
+    "chameleon": "0.2.0",
+    "quality": "0.3.0"
+  },
+  "settings": {
+    "material": "metal",
+    "style": "realistic",
+    "color": "#a8abb0",
+    "scale": 52,
+    "contrast": 54,
+    "variation": 66,
+    "direction": "horizontal",
+    "seed": "MICRATHENE-OWL-V05S-AGED-SILVER-001",
+    "size": 512
+  },
+  "preset": {
+    "id": "satin-aluminium",
+    "name": "Satin aluminium",
+    "finish": "satin",
+    "strength": 94,
+    "warmth": -17,
+    "saturation": 47,
+    "lightStrength": 13,
+    "lightAngle": 62
+  },
+  "materialSha256": "17d3ce76e673254fe5f76d587635cf955b1de166d6c3e9bb3c4f9989a9522a30",
+  "deterministic": true,
+  "inspection": {
+    "schema": "gpos.gecko.tile-audit/1",
+    "engineVersion": "0.3.0",
+    "width": 512,
+    "height": 512,
+    "horizontal": "PASS",
+    "vertical": "PASS",
+    "xRatio": 0.287,
+    "yRatio": 1.236,
+    "seamX": 0.016,
+    "seamY": 10.463,
+    "localX": 0.054,
+    "localY": 8.464,
+    "grade": "PASS",
+    "note": "2D edge-continuity estimate; inspect 3×3 preview before production. Not a guarantee of visual perfection."
+  },
+  "width": 512,
+  "height": 512
+}

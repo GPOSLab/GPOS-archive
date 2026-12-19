@@ -1,0 +1,27 @@
+{
+  "project": "Micrathene S07R corrective C02",
+  "date": "2026-10-25",
+  "proof_level": "read-only cloud status + offline extracted source tests; not native Android APK",
+  "source_sha256": "0aeff211163eb737f534c46f5aeec19d4ec663241ad042b92512d06efdde9a09",
+  "archive_entries": 24,
+  "crc": "PASS",
+  "host_tests": {
+    "legacy_search_navigation": 80,
+    "independent_media_shield": 73,
+    "total": 153,
+    "result": "PASS"
+  },
+  "android_native_apk_compiled_here": false,
+  "reason": "No Android platform android.jar, aapt2 or d8 available in the isolated audit workspace",
+  "supabase_edge_function": {
+    "slug": "gpos-s8-micrathene-s07r-lilbaker-v1",
+    "state": "ACTIVE",
+    "version": 7,
+    "sha256": "3178294a1500c110a2fd1e9996a9eba28e8abe6edd861235cff2f373d67b2eac"
+  },
+  "s8_hands_queue": "Latest known PING/TOOLS jobs dated 2026-10-23; no newer job found since 2026-10-24. Diagnostic actions do not permit Android bake.",
+  "test_package": "com.gpos.micrathene.s07test",
+  "s02": "NOT TOUCHED; existing working S02 must not be replaced",
+  "release": "HOLD",
+  "next": "Owner invoked authenticated existing v7 Lil Baker client on Grandma using existing pinned one-line command; capture actual build receipt and Android9 field results"
+}

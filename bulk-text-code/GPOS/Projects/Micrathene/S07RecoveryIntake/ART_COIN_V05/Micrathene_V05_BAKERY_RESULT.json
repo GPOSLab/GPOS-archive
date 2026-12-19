@@ -1,0 +1,66 @@
+{
+  "crew_checks": [
+    {
+      "effect": "Verified C02 15 source files read only",
+      "result": "PASS",
+      "seat": "Gertruda / Reanimator",
+      "tool": "reanimator-v30-surgical-theatre.py"
+    },
+    {
+      "effect": "Reused deterministic seam-PASS bronze material",
+      "result": "PASS",
+      "seat": "Gecko + Chameleon",
+      "tool": "original JS engines + Gecko v03 quality inspector"
+    },
+    {
+      "effect": "Actual V04 and V05 quantified visual deltas",
+      "result": "PASS",
+      "seat": "Plastic Surgeon",
+      "tool": "original v3 screenshot comparator"
+    },
+    {
+      "effect": "Verified original V04 pin and head/branch-only source delta",
+      "result": "PASS",
+      "seat": "Dobby / Source Preservation",
+      "tool": "read-only V04 source and bounded delta comparer"
+    },
+    {
+      "effect": "Verified integrity, structure, engine, raster sizes and protection",
+      "result": "PASS",
+      "seat": "Donkey",
+      "tool": "independent_donkey_v05.py"
+    },
+    {
+      "result": "HOLD_OWNER_OR_RUNTIME_GATE",
+      "seat": "Original Blue Dragon v0.5 export requires Grandpa online"
+    },
+    {
+      "result": "HOLD_OWNER_OR_RUNTIME_GATE",
+      "seat": "Owner art appearance signoff"
+    },
+    {
+      "result": "HOLD_OWNER_OR_RUNTIME_GATE",
+      "seat": "Android 9 launcher visual test"
+    },
+    {
+      "result": "HOLD_OWNER_OR_RUNTIME_GATE",
+      "seat": "Spike/Owner signing and release"
+    }
+  ],
+  "cumulative_global_xp_claimed": false,
+  "historical_earned_receipts_count": 8,
+  "job_id": "MICRATHENE-OWL-V05-LAB-20261025",
+  "new_xp_issued": 0,
+  "no_archival": true,
+  "no_auto_dispatch": true,
+  "no_cleanup": true,
+  "no_install": true,
+  "no_release": true,
+  "no_signer_authority": true,
+  "note": "Read-only assessment; eligible XP requires independent receipt review. Prior earned receipts are not issued again.",
+  "preflight": "HOLD",
+  "project": "Micrathene",
+  "schema": "gpos.bakery.preflight-result/1",
+  "target": "SOURCE_ONLY",
+  "xp_review": []
+}

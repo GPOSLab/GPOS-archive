@@ -1,0 +1,19 @@
+{
+  "status": "SOURCE_ICON_FIX_COMPLETED_BUT_NO_NATIVE_ANDROID_BUILD",
+  "archive": "GPOS_Micrathene_S07R_C02_ART01_Silver_Owl_FIXED_Ingredients.zip",
+  "sha256": "d2f49903b970ffdc0ba1d4b009059f8f2a59d237663ccef8f2bc1601b5570048",
+  "size_bytes": 831688,
+  "files": 37,
+  "verified_pins": 36,
+  "original_C02_sha256": "0aeff211163eb737f534c46f5aeec19d4ec663241ad042b92512d06efdde9a09",
+  "technical_source_unexpected_mutations": [],
+  "changed_legacy_icons": 5,
+  "added_adaptive_layers": 10,
+  "android_adaptive_descriptor": true,
+  "blue_dragon_safe_zone_pass": true,
+  "donkey_13": "PASS",
+  "old_cartoon_icon_in_candidate": false,
+  "protected_S02": "NOT_ACCESSED",
+  "requires": "Native Android 9 build and device test; Bakery relay pin update or approved bounded transfer; visual signoff",
+  "caveat": "Blue Dragon export-wrapper namespace repair applied only to isolated generated SVGs"
+}

@@ -1,0 +1,61 @@
+{
+  "schema": "gpos.bakery.preflight/1",
+  "project": "Micrathene",
+  "job_id": "MICRATHENE-OWL-V04-2026-10-25",
+  "purpose": "Bounded real-world owl art factory verification and Owner preview, no APK changes",
+  "target": "SOURCE_ONLY",
+  "preflight_lanes": [
+    {
+      "seat": "Gertruda / Reanimator v3",
+      "tool": "reanimator-v30-surgical-theatre.py",
+      "effect": "Actual source intake 15/15, five existing placeholder icons verified without mutation",
+      "proof": {
+        "path": "Micrathene_C02_Reanimator_v3_Readonly_Receipt.json",
+        "sha256": "951c15966bc44cd8264a853ddf5aba7d77d27e55dd0d2827e180f2773feac53f"
+      }
+    },
+    {
+      "seat": "Material Factory / Gecko + Chameleon",
+      "tool": "gecko-v02-extension.js + chameleon-v02-engine.js",
+      "effect": "Generated deterministic aged bronze v02 treatment; v03 quality PASS",
+      "proof": {
+        "path": "Micrathene_Aged_Bronze_v04_Engine_Receipt.json",
+        "sha256": "6135bfc315cc86a8944920d282a47386180b32f95dd1bb635d2ca7130962c6f2"
+      }
+    },
+    {
+      "seat": "Art desk / geometry reconstruction",
+      "tool": "protected V03 SVG + manually edited V04 SVG",
+      "effect": "Preserved V03 identity; separately authored V04 eyes and engravings",
+      "proof": {
+        "path": "Micrathene_Athenian_Owl_Icon_Concept_V04.svg",
+        "sha256": "d5aeaed3e800e62d29494d895eca006853ccbe48a7041593c8a374b7cb39f66f"
+      }
+    },
+    {
+      "seat": "Plastic Surgeon v3",
+      "tool": "pixel-comparator",
+      "effect": "Checked original 0-change identity and 317k changed pixels on V04; Owner acceptance still HOLD",
+      "proof": {
+        "path": "Micrathene_V04_PlasticSurgeon_v3_PixelAudit.json",
+        "sha256": "6375169647b9fa4b27c7a359631de641e0959399388c273ad7cca2b6cffff1b2"
+      }
+    },
+    {
+      "seat": "Donkey independent method",
+      "tool": "independent_donkey_v04.py",
+      "effect": "13/13 independent file-integrity and guard tests PASS",
+      "proof": {
+        "path": "Micrathene_V04_Independent_Donkey_Preflight.json",
+        "sha256": "6657ab03d80376981e9f3f70a9e26618c8b4a252b9f1414391ee1392b7d7de7f"
+      }
+    }
+  ],
+  "pending_owner_gates": [
+    "Blue Dragon final production export",
+    "Owner appearance approval",
+    "Android launcher installation/runtime",
+    "Spike and Owner release gate"
+  ],
+  "xp_candidates": []
+}

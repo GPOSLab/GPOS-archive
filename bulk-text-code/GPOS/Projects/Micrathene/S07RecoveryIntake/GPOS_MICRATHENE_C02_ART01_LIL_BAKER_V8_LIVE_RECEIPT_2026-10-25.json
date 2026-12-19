@@ -1,0 +1,37 @@
+{
+  "date": "2026-10-25 America/Toronto",
+  "workstream": "GPOS Micrathene S07R C02 ART01 launcher correction",
+  "authority": "Owner fix request; no install or release",
+  "original_s02": "protected; unchanged",
+  "original_c02": "protected; unchanged",
+  "original_relay": {
+    "slug": "gpos-s8-micrathene-s07r-lilbaker-v1",
+    "version": 7,
+    "source_sha256": "0aeff211163eb737f534c46f5aeec19d4ec663241ad042b92512d06efdde9a09"
+  },
+  "current_relay": {
+    "slug": "gpos-s8-micrathene-s07r-lilbaker-v1",
+    "version": 8,
+    "status": "ACTIVE",
+    "deployed_function_sha256": "47663cb01f4e11a260220c136bb5bd4e96fd91bc6c081317f12478484617d07c",
+    "embedded_zip_sha256": "d2f49903b970ffdc0ba1d4b009059f8f2a59d237663ccef8f2bc1601b5570048",
+    "embedded_zip_bytes": 831688,
+    "new_client_sha256": "a73d23062b92c03aa9be4cac2e820adea4217245db0b90295bc936370e45ab76",
+    "zip_members": 37,
+    "maximum_source_download_bytes": 1000000,
+    "authenticated_intake": "preserved",
+    "test_package": "com.gpos.micrathene.s07test",
+    "no_auto_install": true,
+    "no_auto_release": true,
+    "no_auto_cleanup": true
+  },
+  "artwork": "Preserved GPOS V05S worn silver Athenian owl; Blue Dragon v0.5 exporter, 5 density PNGs + Android API26+ adaptive launcher resources",
+  "packaged_sources_checked": 37,
+  "zip_crc": "PASS",
+  "native_android9_compilation": "NOT PERFORMED IN THIS CHAT",
+  "apk_delivered_to_grandma": "NOT PERFORMED IN THIS CHAT",
+  "runtime_ads_playback": "NOT VERIFIED",
+  "release_gate": "HOLD",
+  "next_action": "Owner invokes single hash-pinned v8 Termux client (v7 pin obsolete), obtains APK in TEST/Micrathene, then on-device QA. Do not install automatically.",
+  "bone_watch": "Client hash pin and 400KB download bound required update when asset bundle enlarged; current ART01 build input is 831688 bytes; no Bone/XP claimed."
+}

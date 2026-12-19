@@ -1,0 +1,499 @@
+{
+  "tool": "UI_FORGE",
+  "module": "M7_ADAPTIVE_RUNTIME_GATE",
+  "version": "M7.1",
+  "generated_utc": "2026-10-25T18:22:49.674Z",
+  "reference": {
+    "file": "MicratheneBrowser_S07_RECOVERY_Source/app/src/main/java/com/gpos/micrathene/local/MainActivity.java",
+    "sha256": null,
+    "canonical_frozen": false,
+    "source_modified": false,
+    "canvas_px": {
+      "width": 412,
+      "height": 915
+    }
+  },
+  "summary": {
+    "regions": 11,
+    "enabled_actions": 9
+  },
+  "route_audit": {
+    "enabled_routes": 9,
+    "day_routes": 0,
+    "non_day_routes": 9,
+    "problems": []
+  },
+  "profiles": [
+    {
+      "name": "WIDE_412x915",
+      "status": "GREEN",
+      "transform": {
+        "mode": "contain",
+        "scale_x": 1,
+        "scale_y": 1,
+        "offset_x": 0,
+        "offset_y": 0,
+        "anisotropy_pct": 0
+      },
+      "regions": [
+        {
+          "name": "HEADER",
+          "type": "DYNAMIC_CONTAINER",
+          "x": 0,
+          "y": 24,
+          "width": 412,
+          "height": 42,
+          "z_order": 1,
+          "action": null,
+          "target": null,
+          "enabled": false,
+          "source": "MICRATHENE_S07R_UI_DOCK_SRC",
+          "live": {
+            "x": 0,
+            "y": 24,
+            "width": 412,
+            "height": 42
+          },
+          "policy": {
+            "render_mode": "LIVE_CONTAINER",
+            "touch_policy": "NONE"
+          },
+          "interaction_rect": {
+            "x": 0,
+            "y": 24,
+            "width": 412,
+            "height": 42
+          },
+          "touch_repair": {
+            "status": "NOT_NEEDED",
+            "rect": {
+              "x": 0,
+              "y": 24,
+              "width": 412,
+              "height": 42
+            },
+            "max_overlap": 0,
+            "conflicts": []
+          }
+        },
+        {
+          "name": "WEB_VIEWPORT",
+          "type": "DYNAMIC_CONTAINER",
+          "x": 0,
+          "y": 66,
+          "width": 412,
+          "height": 727,
+          "z_order": 1,
+          "action": null,
+          "target": null,
+          "enabled": false,
+          "source": "MICRATHENE_S07R_UI_DOCK_SRC",
+          "live": {
+            "x": 0,
+            "y": 66,
+            "width": 412,
+            "height": 727
+          },
+          "policy": {
+            "render_mode": "LIVE_CONTAINER",
+            "touch_policy": "NONE"
+          },
+          "interaction_rect": {
+            "x": 0,
+            "y": 66,
+            "width": 412,
+            "height": 727
+          },
+          "touch_repair": {
+            "status": "NOT_NEEDED",
+            "rect": {
+              "x": 0,
+              "y": 66,
+              "width": 412,
+              "height": 727
+            },
+            "max_overlap": 0,
+            "conflicts": []
+          }
+        },
+        {
+          "name": "SHIELD",
+          "type": "CLICKABLE",
+          "x": 8,
+          "y": 793,
+          "width": 54,
+          "height": 48,
+          "z_order": 1,
+          "action": "OPEN_SHIELD",
+          "target": "SHIELD",
+          "enabled": true,
+          "source": "MICRATHENE_S07R_UI_DOCK_SRC",
+          "live": {
+            "x": 8,
+            "y": 793,
+            "width": 54,
+            "height": 48
+          },
+          "policy": {
+            "render_mode": "TRANSPARENT_HITBOX",
+            "touch_policy": "STANDARD"
+          },
+          "interaction_rect": {
+            "x": 8,
+            "y": 793,
+            "width": 54,
+            "height": 48
+          },
+          "touch_repair": {
+            "status": "NOT_NEEDED",
+            "rect": {
+              "x": 8,
+              "y": 793,
+              "width": 54,
+              "height": 48
+            },
+            "max_overlap": 0,
+            "conflicts": []
+          }
+        },
+        {
+          "name": "ADDRESS",
+          "type": "CLICKABLE",
+          "x": 62,
+          "y": 793,
+          "width": 242,
+          "height": 48,
+          "z_order": 1,
+          "action": "EDIT_ADDRESS",
+          "target": "ADDRESS",
+          "enabled": true,
+          "source": "MICRATHENE_S07R_UI_DOCK_SRC",
+          "live": {
+            "x": 62,
+            "y": 793,
+            "width": 242,
+            "height": 48
+          },
+          "policy": {
+            "render_mode": "TRANSPARENT_HITBOX",
+            "touch_policy": "STANDARD"
+          },
+          "interaction_rect": {
+            "x": 62,
+            "y": 793,
+            "width": 242,
+            "height": 48
+          },
+          "touch_repair": {
+            "status": "NOT_NEEDED",
+            "rect": {
+              "x": 62,
+              "y": 793,
+              "width": 242,
+              "height": 48
+            },
+            "max_overlap": 0,
+            "conflicts": []
+          }
+        },
+        {
+          "name": "GO",
+          "type": "CLICKABLE",
+          "x": 304,
+          "y": 793,
+          "width": 48,
+          "height": 48,
+          "z_order": 1,
+          "action": "NAVIGATE",
+          "target": "GO",
+          "enabled": true,
+          "source": "MICRATHENE_S07R_UI_DOCK_SRC",
+          "live": {
+            "x": 304,
+            "y": 793,
+            "width": 48,
+            "height": 48
+          },
+          "policy": {
+            "render_mode": "TRANSPARENT_HITBOX",
+            "touch_policy": "STANDARD"
+          },
+          "interaction_rect": {
+            "x": 304,
+            "y": 793,
+            "width": 48,
+            "height": 48
+          },
+          "touch_repair": {
+            "status": "NOT_NEEDED",
+            "rect": {
+              "x": 304,
+              "y": 793,
+              "width": 48,
+              "height": 48
+            },
+            "max_overlap": 0,
+            "conflicts": []
+          }
+        },
+        {
+          "name": "SAVE",
+          "type": "CLICKABLE",
+          "x": 352,
+          "y": 793,
+          "width": 52,
+          "height": 48,
+          "z_order": 1,
+          "action": "SAVE_BOOKMARK",
+          "target": "SAVE",
+          "enabled": true,
+          "source": "MICRATHENE_S07R_UI_DOCK_SRC",
+          "live": {
+            "x": 352,
+            "y": 793,
+            "width": 52,
+            "height": 48
+          },
+          "policy": {
+            "render_mode": "TRANSPARENT_HITBOX",
+            "touch_policy": "STANDARD"
+          },
+          "interaction_rect": {
+            "x": 352,
+            "y": 793,
+            "width": 52,
+            "height": 48
+          },
+          "touch_repair": {
+            "status": "NOT_NEEDED",
+            "rect": {
+              "x": 352,
+              "y": 793,
+              "width": 52,
+              "height": 48
+            },
+            "max_overlap": 0,
+            "conflicts": []
+          }
+        },
+        {
+          "name": "DOCK_BACK",
+          "type": "CLICKABLE",
+          "x": 0,
+          "y": 841,
+          "width": 82.4,
+          "height": 50,
+          "z_order": 1,
+          "action": "OPEN_BACK",
+          "target": "DOCK_BACK",
+          "enabled": true,
+          "source": "MICRATHENE_S07R_UI_DOCK_SRC",
+          "live": {
+            "x": 0,
+            "y": 841,
+            "width": 82.4,
+            "height": 50
+          },
+          "policy": {
+            "render_mode": "TRANSPARENT_HITBOX",
+            "touch_policy": "STANDARD"
+          },
+          "interaction_rect": {
+            "x": 0,
+            "y": 841,
+            "width": 82.4,
+            "height": 50
+          },
+          "touch_repair": {
+            "status": "NOT_NEEDED",
+            "rect": {
+              "x": 0,
+              "y": 841,
+              "width": 82.4,
+              "height": 50
+            },
+            "max_overlap": 0,
+            "conflicts": []
+          }
+        },
+        {
+          "name": "DOCK_RELOAD",
+          "type": "CLICKABLE",
+          "x": 82.4,
+          "y": 841,
+          "width": 82.4,
+          "height": 50,
+          "z_order": 1,
+          "action": "OPEN_RELOAD",
+          "target": "DOCK_RELOAD",
+          "enabled": true,
+          "source": "MICRATHENE_S07R_UI_DOCK_SRC",
+          "live": {
+            "x": 82.4,
+            "y": 841,
+            "width": 82.4,
+            "height": 50
+          },
+          "policy": {
+            "render_mode": "TRANSPARENT_HITBOX",
+            "touch_policy": "STANDARD"
+          },
+          "interaction_rect": {
+            "x": 82.4,
+            "y": 841,
+            "width": 82.4,
+            "height": 50
+          },
+          "touch_repair": {
+            "status": "NOT_NEEDED",
+            "rect": {
+              "x": 82.4,
+              "y": 841,
+              "width": 82.4,
+              "height": 50
+            },
+            "max_overlap": 0,
+            "conflicts": []
+          }
+        },
+        {
+          "name": "DOCK_TABS",
+          "type": "CLICKABLE",
+          "x": 164.8,
+          "y": 841,
+          "width": 82.4,
+          "height": 50,
+          "z_order": 1,
+          "action": "OPEN_TABS",
+          "target": "DOCK_TABS",
+          "enabled": true,
+          "source": "MICRATHENE_S07R_UI_DOCK_SRC",
+          "live": {
+            "x": 164.8,
+            "y": 841,
+            "width": 82.4,
+            "height": 50
+          },
+          "policy": {
+            "render_mode": "TRANSPARENT_HITBOX",
+            "touch_policy": "STANDARD"
+          },
+          "interaction_rect": {
+            "x": 164.8,
+            "y": 841,
+            "width": 82.4,
+            "height": 50
+          },
+          "touch_repair": {
+            "status": "NOT_NEEDED",
+            "rect": {
+              "x": 164.8,
+              "y": 841,
+              "width": 82.4,
+              "height": 50
+            },
+            "max_overlap": 0,
+            "conflicts": []
+          }
+        },
+        {
+          "name": "DOCK_MEDIA",
+          "type": "CLICKABLE",
+          "x": 247.2,
+          "y": 841,
+          "width": 82.4,
+          "height": 50,
+          "z_order": 1,
+          "action": "OPEN_MEDIA",
+          "target": "DOCK_MEDIA",
+          "enabled": true,
+          "source": "MICRATHENE_S07R_UI_DOCK_SRC",
+          "live": {
+            "x": 247.2,
+            "y": 841,
+            "width": 82.4,
+            "height": 50
+          },
+          "policy": {
+            "render_mode": "TRANSPARENT_HITBOX",
+            "touch_policy": "STANDARD"
+          },
+          "interaction_rect": {
+            "x": 247.2,
+            "y": 841,
+            "width": 82.4,
+            "height": 50
+          },
+          "touch_repair": {
+            "status": "NOT_NEEDED",
+            "rect": {
+              "x": 247.2,
+              "y": 841,
+              "width": 82.4,
+              "height": 50
+            },
+            "max_overlap": 0,
+            "conflicts": []
+          }
+        },
+        {
+          "name": "DOCK_MENU",
+          "type": "CLICKABLE",
+          "x": 329.6,
+          "y": 841,
+          "width": 82.4,
+          "height": 50,
+          "z_order": 1,
+          "action": "OPEN_MENU",
+          "target": "DOCK_MENU",
+          "enabled": true,
+          "source": "MICRATHENE_S07R_UI_DOCK_SRC",
+          "live": {
+            "x": 329.6,
+            "y": 841,
+            "width": 82.4,
+            "height": 50
+          },
+          "policy": {
+            "render_mode": "TRANSPARENT_HITBOX",
+            "touch_policy": "STANDARD"
+          },
+          "interaction_rect": {
+            "x": 329.6,
+            "y": 841,
+            "width": 82.4,
+            "height": 50
+          },
+          "touch_repair": {
+            "status": "NOT_NEEDED",
+            "rect": {
+              "x": 329.6,
+              "y": 841,
+              "width": 82.4,
+              "height": 50
+            },
+            "max_overlap": 0,
+            "conflicts": []
+          }
+        }
+      ],
+      "problems": []
+    }
+  ],
+  "global_problems": [],
+  "result": "GREEN",
+  "capabilities": {
+    "frozen_source_contract": true,
+    "semantic_region_contract": true,
+    "portable_uniform_scale": true,
+    "safe_area_transform": true,
+    "multi_profile_qualification": true,
+    "route_audit": true,
+    "touch_target_gate": true,
+    "dense_grid_policy": true,
+    "safe_transparent_hitbox_repair": true,
+    "overlap_gate": true,
+    "dynamic_render_policy": true,
+    "deterministic_json_report": true
+  }
+}

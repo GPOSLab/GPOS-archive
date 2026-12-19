@@ -1,0 +1,8 @@
+{
+  "schema":"TOOL006/A06_existing", "job":"MICRATHENE_V05S_AGED_SILVER", "owner_authorized":true,
+  "target":"V05R icon artwork source, read-only", "delta":["silver material", "worn-chipped coin rim", "blank embossed eyes without pupils"],
+  "protected":["V05R/V04 source", "Micrathene S02 app", "signing and release"],
+  "crew":[{"role":"Reanimator","method":"original source SHA pin","required":true}, {"role":"Gecko & Chameleon","method":"real existing node engines","required":true}, {"role":"Plastic Surgeon","method":"original compare_screenshots + anatomy and perimeter guards","required":true}, {"role":"Donkey","method":"independent 13-check","required":true}, {"role":"Bakery","method":"A10/A11 output reconciliation","required":true}, {"role":"Blue Dragon","method":"original desktop editor offline","state":"HOLD"}],
+  "proof":"original hash preserved; real engines executed; exact 1024 image and actual 16px; no pupil objects; demonstrably chipped edge; real independent checks; no APK",
+  "scope":"art concept only; Owner visual approval pending", "authority":"Owner instructed silver aged broken coin and no pupils"
+}

@@ -1,0 +1,52 @@
+{
+  "parent_svg_sha256": "5b290c988237f9e95f1a9f41b5ce74af6932cec0cb5865924294dae4011df77f",
+  "parent_png_sha256": "56736f80ee46f011fff0e6cdd0ccfe954ed05bcde72e5370673b5cd64aa96c6e",
+  "material_receipt": "17d3ce76e673254fe5f76d587635cf955b1de166d6c3e9bb3c4f9989a9522a30",
+  "candidate_svg_sha256": "baffb983c8141fa84532814e56f8c56954204b987d527db7918bd6d1d6b4c21c",
+  "candidate_png_sha256": "0672dcaa944527c1dcbd93655b81ce5d3901216506abb1fdb95ede92d55df470",
+  "removed_iris_and_pupil_circles": [
+    [
+      "539",
+      "406",
+      "24"
+    ],
+    [
+      "667",
+      "399",
+      "24"
+    ],
+    [
+      "531",
+      "394",
+      "5.5"
+    ],
+    [
+      "660",
+      "387",
+      "5.5"
+    ]
+  ],
+  "deformed_only_five_coin_contours": true,
+  "chipped_contour_indices": [
+    [
+      10,
+      19
+    ],
+    [
+      28,
+      23
+    ],
+    [
+      54,
+      27
+    ],
+    [
+      75,
+      17
+    ]
+  ],
+  "unchanged_body_wing_legs_paths": true,
+  "installed_or_signed": false,
+  "art_owner_approval": "HOLD",
+  "blue_dragon": "NOT_RUN_OFFLINE"
+}

@@ -1,0 +1,39 @@
+{
+  "schema": "TOOL006_A06_PRE_ACTION",
+  "target": "Micrathene isolated V05 owl artwork",
+  "authorized_delta": [
+    "review and finish EXISTING head/branch scratch geometry using existing specialist engines",
+    "re-render V05 art and inspect read-only source, material, icon sizes"
+  ],
+  "protected": {
+    "v04_sha256": "50eb0fb547fc09267a93999d36aef5d8d4d4c3ae4f4b4a96cebad363acbd7b30",
+    "c02_installed": "UNCHANGED",
+    "v05_scratch_sha256": "d9ce3b7cc1ab95566b0e63fd3a6905de4c0ff5cbcc90ecd6084a9023aa3046d3"
+  },
+  "machine_seats": [
+    {
+      "seat": "Reanimator v3",
+      "work": "verify C02 source read-only"
+    },
+    {
+      "seat": "Plastic Surgeon v3",
+      "work": "actual comparator V04 geometry and V05, bounded branch and head changes"
+    },
+    {
+      "seat": "Gecko v0.2 + Chameleon v0.2 + Gecko v0.3",
+      "work": "run actual aged-bronze renderer and quality inspector"
+    },
+    {
+      "seat": "Donkey",
+      "work": "independent SVG and raster size QA"
+    },
+    {
+      "seat": "Bakery",
+      "work": "real preflight handoff receipts"
+    }
+  ],
+  "on_hold": [
+    "Blue Dragon original 95% runtime offline; no final launcher export",
+    "real phone visual check and release"
+  ]
+}

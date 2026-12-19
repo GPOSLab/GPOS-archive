@@ -1,0 +1,26 @@
+{
+  "result": "PASS",
+  "checks": 15,
+  "test_methods": [
+    "01 protected V04 art remains byte-identical",
+    "02 V05 scratch source preserved",
+    "03 distinct V05 artwork candidate produced",
+    "04 corrected geometry XML valid",
+    "05 material-composited SVG XML valid",
+    "06 no remote artwork references; embedded material only",
+    "07 exact qualified Gecko/Chameleon/inspector versions",
+    "08 Gecko inspector both axes pass",
+    "09 material deterministic and pinned",
+    "10 head + olive only region surgical change",
+    "11 Reanimator verified real C02 source without writes",
+    "12 actual 1024 master and 8 raster sizes",
+    "13 no launcher APK/signing material output in working dir",
+    "14 surgeon comparator protected V04 0 changes",
+    "15 surgeon observed bounded V05 geometry differences"
+  ],
+  "V05_sha256": "4842522ea4f597935b3871dcde5b78ca12956bfcb9af3278c3e631e7e4ffd623",
+  "owner_visual_approval": "PENDING",
+  "blue_dragon": "NOT_EXECUTED_OFFLINE",
+  "phone_install": "NOT_ATTEMPTED",
+  "C02_release": "HOLD"
+}

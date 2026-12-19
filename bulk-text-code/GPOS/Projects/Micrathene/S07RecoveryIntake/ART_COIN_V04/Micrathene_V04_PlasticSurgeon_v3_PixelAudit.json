@@ -1,0 +1,33 @@
+{
+  "method": "GPOS Plastic Surgeon v3 real pixel comparator, not artwork generator",
+  "identity": {
+    "pixels": 1048576,
+    "changed_pixels": 0,
+    "changed_fraction": 0.0,
+    "mean_absolute_channel_error": 0.0,
+    "change_bbox_xyxy": null,
+    "pixel_tolerance": 0,
+    "gate": "PASS_PIXEL_THRESHOLD",
+    "owner_visual_approval": "HOLD",
+    "android_rendering_proven": false
+  },
+  "v03_to_v04": {
+    "pixels": 1048576,
+    "changed_pixels": 332463,
+    "changed_fraction": 0.31706142,
+    "mean_absolute_channel_error": 3.397829,
+    "change_bbox_xyxy": [
+      127,
+      126,
+      900,
+      891
+    ],
+    "pixel_tolerance": 6,
+    "gate": "FAIL_PIXEL_THRESHOLD",
+    "owner_visual_approval": "HOLD",
+    "android_rendering_proven": false
+  },
+  "decision": "VISUAL_DIFF_EXPECTED_OWNER_REVIEW",
+  "source_protected": true,
+  "release": "HOLD"
+}

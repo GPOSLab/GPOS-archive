@@ -1,0 +1,51 @@
+{
+  "result": "PASS",
+  "count": 13,
+  "checks": [
+    "01 Reanimator preserved exact original SVG",
+    "02 Reanimator preserved exact original PNG",
+    "03 XML exact SVG parse",
+    "04 GPOS material SHA engine validated",
+    "05 actual Gecko Chameleon quality PASS",
+    "06 original body wing leg and branch geometry retained",
+    "07 silver artwork contains no iris or pupil shapes",
+    "08 ancient coin contour visibly chipped",
+    "09 no external artwork links",
+    "10 1024x1024 genuine raster",
+    "11 all eight sample sizes decode",
+    "12 no APK/signature or device mutation",
+    "13 original Plastic Surgeon deterministic identity and real material delta"
+  ],
+  "original_PlasticSurgeon_v3": {
+    "identity": {
+      "pixels": 1048576,
+      "changed_pixels": 0,
+      "changed_fraction": 0.0,
+      "mean_absolute_channel_error": 0.0,
+      "change_bbox_xyxy": null,
+      "pixel_tolerance": 0,
+      "gate": "PASS_PIXEL_THRESHOLD",
+      "owner_visual_approval": "HOLD",
+      "android_rendering_proven": false
+    },
+    "parent_to_silver": {
+      "pixels": 1048576,
+      "changed_pixels": 558403,
+      "changed_fraction": 0.5325346,
+      "mean_absolute_channel_error": 12.784311,
+      "change_bbox_xyxy": [
+        90,
+        87,
+        938,
+        930
+      ],
+      "pixel_tolerance": 7,
+      "gate": "FAIL_PIXEL_THRESHOLD",
+      "owner_visual_approval": "HOLD",
+      "android_rendering_proven": false
+    }
+  },
+  "release": "HOLD",
+  "BlueDragon": "NOT_RUN_OFFLINE",
+  "Owner_art_approval": "PENDING"
+}

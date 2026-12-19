@@ -1,0 +1,66 @@
+{
+  "crew_checks": [
+    {
+      "effect": "Actual source intake 15/15, five existing placeholder icons verified without mutation",
+      "result": "PASS",
+      "seat": "Gertruda / Reanimator v3",
+      "tool": "reanimator-v30-surgical-theatre.py"
+    },
+    {
+      "effect": "Generated deterministic aged bronze v02 treatment; v03 quality PASS",
+      "result": "PASS",
+      "seat": "Material Factory / Gecko + Chameleon",
+      "tool": "gecko-v02-extension.js + chameleon-v02-engine.js"
+    },
+    {
+      "effect": "Preserved V03 identity; separately authored V04 eyes and engravings",
+      "result": "PASS",
+      "seat": "Art desk / geometry reconstruction",
+      "tool": "protected V03 SVG + manually edited V04 SVG"
+    },
+    {
+      "effect": "Checked original 0-change identity and 317k changed pixels on V04; Owner acceptance still HOLD",
+      "result": "PASS",
+      "seat": "Plastic Surgeon v3",
+      "tool": "pixel-comparator"
+    },
+    {
+      "effect": "13/13 independent file-integrity and guard tests PASS",
+      "result": "PASS",
+      "seat": "Donkey independent method",
+      "tool": "independent_donkey_v04.py"
+    },
+    {
+      "result": "HOLD_OWNER_OR_RUNTIME_GATE",
+      "seat": "Blue Dragon final production export"
+    },
+    {
+      "result": "HOLD_OWNER_OR_RUNTIME_GATE",
+      "seat": "Owner appearance approval"
+    },
+    {
+      "result": "HOLD_OWNER_OR_RUNTIME_GATE",
+      "seat": "Android launcher installation/runtime"
+    },
+    {
+      "result": "HOLD_OWNER_OR_RUNTIME_GATE",
+      "seat": "Spike and Owner release gate"
+    }
+  ],
+  "cumulative_global_xp_claimed": false,
+  "historical_earned_receipts_count": 8,
+  "job_id": "MICRATHENE-OWL-V04-2026-10-25",
+  "new_xp_issued": 0,
+  "no_archival": true,
+  "no_auto_dispatch": true,
+  "no_cleanup": true,
+  "no_install": true,
+  "no_release": true,
+  "no_signer_authority": true,
+  "note": "Read-only assessment; eligible XP requires independent receipt review. Prior earned receipts are not issued again.",
+  "preflight": "HOLD",
+  "project": "Micrathene",
+  "schema": "gpos.bakery.preflight-result/1",
+  "target": "SOURCE_ONLY",
+  "xp_review": []
+}

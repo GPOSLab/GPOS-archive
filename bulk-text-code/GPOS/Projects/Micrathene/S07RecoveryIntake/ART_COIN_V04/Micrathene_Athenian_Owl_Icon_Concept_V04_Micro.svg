@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs><linearGradient id="back" x2=".7" y2="1"><stop stop-color="#18364c"/><stop offset="1" stop-color="#071522"/></linearGradient><radialGradient id="gold" cx=".3" cy=".2"><stop stop-color="#efcd8e"/><stop offset=".7" stop-color="#ad8350"/><stop offset="1" stop-color="#4e3422"/></radialGradient></defs>
+<rect x="16" y="16" width="480" height="480" rx="112" fill="url(#back)"/>
+<path d="M252 44 C367 39 457 133 468 241 C483 366 377 466 245 464 C135 466 46 375 45 254 C41 138 132 43 252 44Z" fill="url(#gold)" stroke="#291e18" stroke-width="15"/>
+<path d="M251 74 C353 71 430 143 439 241 C448 354 364 437 248 439 C147 435 79 359 76 253 C73 154 149 79 251 74Z" fill="#88653e" stroke="#e2bc7d" stroke-width="5"/>
+<!-- olive --> <path d="M124 170 Q137 212 158 236" fill="none" stroke="#35291e" stroke-width="10"/><path d="M130 188 Q97 174 99 150 Q129 151 130 188 M145 211 Q114 213 114 246 Q150 233 145 211" fill="#d0a16b" stroke="#34281c" stroke-width="5"/>
+<!-- ancient owl body side on, wing swept left -->
+<path d="M277 217 C333 223 365 273 340 339 Q318 389 251 406 Q218 404 205 373 L228 304 Q225 267 247 238Z" fill="#c69a5c" stroke="#483021" stroke-width="12"/>
+<path d="M264 267 Q230 300 159 346 Q147 361 159 368 Q211 360 267 327 Q299 310 302 286 Z" fill="#d8ac6b" stroke="#49321f" stroke-width="11"/>
+<path d="M258 280 Q216 328 173 350" fill="none" stroke="#ffe0a0" stroke-width="8"/>
+<!-- feet --> <path d="M238 377 L234 416 M311 374 L316 414 M236 414 l-21 10 m21 -10 l17 10 m65 -10 l-19 12 m19 -12 l17 8" stroke="#e4b675" stroke-width="12" fill="none" stroke-linecap="round"/>
+<!-- owl face with bold Greek disc eyes -->
+<path d="M237 225 C230 169 248 150 282 148 Q317 139 337 153 Q367 143 391 169 Q409 200 389 235 Q367 264 334 253 Q309 263 279 254 Q249 246 237 225Z" fill="#b88e53" stroke="#422d20" stroke-width="11"/>
+<circle cx="283" cy="201" r="41" fill="#f8dfad" stroke="#3d2a20" stroke-width="13"/><circle cx="367" cy="200" r="40" fill="#f8dfad" stroke="#3d2a20" stroke-width="13"/>
+<circle cx="285" cy="202" r="20" fill="#31423d"/><circle cx="369" cy="200" r="19" fill="#31423d"/>
+<path d="M326 228 L347 229 L336 252Z" fill="#f4cd81" stroke="#4b311c" stroke-width="5"/>
+<circle cx="401" cy="338" r="17" fill="none" stroke="#d5a668" stroke-width="7"/>
+</svg>

@@ -1,0 +1,48 @@
+{
+  "engine": {
+    "gecko": "0.2.0",
+    "chameleon": "0.2.0",
+    "geckoQuality": "0.3.0"
+  },
+  "preset": {
+    "id": "aged-bronze",
+    "name": "Aged bronze",
+    "finish": "matte",
+    "strength": 86,
+    "warmth": 24,
+    "saturation": 89,
+    "lightStrength": 9,
+    "lightAngle": 45
+  },
+  "settings": {
+    "material": "metal",
+    "style": "realistic",
+    "color": "#b39061",
+    "scale": 52,
+    "contrast": 50,
+    "variation": 56,
+    "direction": "horizontal",
+    "seed": "MICRATHENE-OWL-V04-AGED-BRONZE-001",
+    "size": 512
+  },
+  "materialSha256": "c949353a363c61c341149a7c5044122b7d7e4936fddbb8cebe2d64208d6eb294",
+  "width": 512,
+  "height": 512,
+  "quality": {
+    "schema": "gpos.gecko.tile-audit/1",
+    "engineVersion": "0.3.0",
+    "width": 512,
+    "height": 512,
+    "horizontal": "PASS",
+    "vertical": "PASS",
+    "xRatio": 0.231,
+    "yRatio": 1.01,
+    "seamX": 0.012,
+    "seamY": 6.992,
+    "localX": 0.051,
+    "localY": 6.922,
+    "grade": "PASS",
+    "note": "2D edge-continuity estimate; inspect 3×3 preview before production. Not a guarantee of visual perfection."
+  },
+  "deterministic": true
+}

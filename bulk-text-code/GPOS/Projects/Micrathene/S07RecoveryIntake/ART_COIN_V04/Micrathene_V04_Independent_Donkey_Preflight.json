@@ -1,0 +1,32 @@
+{
+  "result": "PASS",
+  "checks": 13,
+  "proof_depth": "source_material_render_visual_diff_static_qa_ONLY",
+  "cases": [
+    "01 preserved V03 SVG pinned",
+    "02 preserved V03 PNG pinned",
+    "03 new V04 master distinct from V03",
+    "04 new V04 master SVG valid XML and offline safe",
+    "05 new master renders to 1024 square",
+    "06 micro SVG and PNG preserved by receipts",
+    "07 micro is valid and 512px authored",
+    "08 actual Gecko v03 audit PASSED both seams",
+    "09 actual Chameleon v02 deterministic material pinned",
+    "10 reanimator v03 inspected actual Micrathene C02 safely",
+    "11 Plastic Surgeon v03 visual delta real & source preserved",
+    "12 preview output hash pinned",
+    "13 Owner and release gates remain HOLD"
+  ],
+  "confirmed_limits": {
+    "gpos_crew": "Actual Gecko, Chameleon, Reanimator, Plastic Surgeon and tests; manual SVG geometry",
+    "original_plastic_tool_applied": "Pixel comparator only; no surgery of Android XML",
+    "blue_dragon_runtime": "NOT_EXECUTED",
+    "owner_art_acceptance": "HOLD",
+    "android_apk_or_phone": "NOT_CHANGED"
+  },
+  "sha256": {
+    "V03SVG": "2203b03b2276c8680e2628d56b80e98313283d70c7b2bc654634d4993e77109a",
+    "V04PNG": "50eb0fb547fc09267a93999d36aef5d8d4d4c3ae4f4b4a96cebad363acbd7b30",
+    "V04Preview": "e284a15a44a546e601f045e4c17fe3ef6c40e390b363af188e2147041e2044f6"
+  }
+}

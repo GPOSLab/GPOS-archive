@@ -1,0 +1,57 @@
+{
+  "schema": "gpos.reanimator.v3.preop",
+  "project": "Micrathene",
+  "generation": "S07R-C02",
+  "source_archive_sha256": "0aeff211163eb737f534c46f5aeec19d4ec663241ad042b92512d06efdde9a09",
+  "source_file_count": 15,
+  "java_file_count": 9,
+  "inventory_expected_count": 15,
+  "inventory_present_count": 15,
+  "missing_explicit_files": [],
+  "mismatched_expected_hashes": [],
+  "unlisted_files_count": 0,
+  "unlisted_files": [],
+  "unlisted_files_truncated": false,
+  "manifest_missing_java": [],
+  "resource_missing_count": 0,
+  "binary_probe_results": [
+    {
+      "path": "res/mipmap-hdpi/ic_launcher.png",
+      "format": "png",
+      "result": "STRUCTURE_PASS",
+      "check": "PNG_HEADER_ONLY"
+    },
+    {
+      "path": "res/mipmap-mdpi/ic_launcher.png",
+      "format": "png",
+      "result": "STRUCTURE_PASS",
+      "check": "PNG_HEADER_ONLY"
+    },
+    {
+      "path": "res/mipmap-xhdpi/ic_launcher.png",
+      "format": "png",
+      "result": "STRUCTURE_PASS",
+      "check": "PNG_HEADER_ONLY"
+    },
+    {
+      "path": "res/mipmap-xxhdpi/ic_launcher.png",
+      "format": "png",
+      "result": "STRUCTURE_PASS",
+      "check": "PNG_HEADER_ONLY"
+    },
+    {
+      "path": "res/mipmap-xxxhdpi/ic_launcher.png",
+      "format": "png",
+      "result": "STRUCTURE_PASS",
+      "check": "PNG_HEADER_ONLY"
+    }
+  ],
+  "blockers": [],
+  "gate": "STATIC_REVIEW_ONLY",
+  "read_only": true,
+  "source_changed": false,
+  "build_proven": false,
+  "runtime_proven": false,
+  "release_approved": false,
+  "warning": "Source classification and declared inventory are caller assertions. Structural probes are NOT full binary verification. A clean static report is NOT proof of compile, playback or install."
+}

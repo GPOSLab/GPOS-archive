@@ -1,0 +1,61 @@
+{
+  "schema": "gpos.bakery.preflight/1",
+  "project": "Micrathene",
+  "job_id": "MICRATHENE-OWL-V05-LAB-20261025",
+  "purpose": "Owner-directed isolated V05 owl factory proof from preexisting scratch; no phone or APK changes",
+  "target": "SOURCE_ONLY",
+  "preflight_lanes": [
+    {
+      "seat": "Gertruda / Reanimator",
+      "tool": "reanimator-v30-surgical-theatre.py",
+      "effect": "Verified C02 15 source files read only",
+      "proof": {
+        "path": "REANIMATOR_V3_C02_LIVE_INTAKE.json",
+        "sha256": "951c15966bc44cd8264a853ddf5aba7d77d27e55dd0d2827e180f2773feac53f"
+      }
+    },
+    {
+      "seat": "Gecko + Chameleon",
+      "tool": "original JS engines + Gecko v03 quality inspector",
+      "effect": "Reused deterministic seam-PASS bronze material",
+      "proof": {
+        "path": "QUALIFIED_MATERIAL/Micrathene_Aged_Bronze_v05_Engine_Receipt.json",
+        "sha256": "6135bfc315cc86a8944920d282a47386180b32f95dd1bb635d2ca7130962c6f2"
+      }
+    },
+    {
+      "seat": "Plastic Surgeon",
+      "tool": "original v3 screenshot comparator",
+      "effect": "Actual V04 and V05 quantified visual deltas",
+      "proof": {
+        "path": "PLASTIC_SURGEON_V3_LIVE_COMPARE.json",
+        "sha256": "062b4d4f64107081220e878ef0d13df5852737000f38ce3449a38879e8ec54cd"
+      }
+    },
+    {
+      "seat": "Dobby / Source Preservation",
+      "tool": "read-only V04 source and bounded delta comparer",
+      "effect": "Verified original V04 pin and head/branch-only source delta",
+      "proof": {
+        "path": "PLASTIC_SURGEON_REGION_CONTROL.json",
+        "sha256": "b07ff8a354f30d1f06a252f21be39db446d603484b732b703f7725e9b76e29b9"
+      }
+    },
+    {
+      "seat": "Donkey",
+      "tool": "independent_donkey_v05.py",
+      "effect": "Verified integrity, structure, engine, raster sizes and protection",
+      "proof": {
+        "path": "INDEPENDENT_DONKEY_V05.json",
+        "sha256": "bf833cd8301d68ec7c12ebb535c456e83a896e0b6c95086b89658b2d5dc12e09"
+      }
+    }
+  ],
+  "pending_owner_gates": [
+    "Original Blue Dragon v0.5 export requires Grandpa online",
+    "Owner art appearance signoff",
+    "Android 9 launcher visual test",
+    "Spike/Owner signing and release"
+  ],
+  "xp_candidates": []
+}

@@ -1,0 +1,26 @@
+{
+  "status": "OWNER_VISUAL_REVIEW_ONLY",
+  "toolchain": {
+    "gecko_renderer": "0.2.0",
+    "chameleon_finish": "0.2.0",
+    "gecko_quality": "0.3.0",
+    "reanimator_intake": "3.0",
+    "plastic_surgeon_visual_delta": "3.0"
+  },
+  "v03_svg_sha256": "2203b03b2276c8680e2628d56b80e98313283d70c7b2bc654634d4993e77109a",
+  "v03_png_sha256": "3281f3273c638d1ea79dfcc664cd680109a09dc31f77238e87c5392ae31bb65f",
+  "v04_svg_sha256": "d5aeaed3e800e62d29494d895eca006853ccbe48a7041593c8a374b7cb39f66f",
+  "v04_png_sha256": "50eb0fb547fc09267a93999d36aef5d8d4d4c3ae4f4b4a96cebad363acbd7b30",
+  "micro_svg_sha256": "80ee03873a3966d6f54b22bb60287bf8ee8d1499b950fbed4acd00b49dd9f569",
+  "micro_png_sha256": "b019f51eeb21d1d985f3cf665c952a39d91153bf08209ad36ba394024e10e8b8",
+  "preview_sha256": "e284a15a44a546e601f045e4c17fe3ef6c40e390b363af188e2147041e2044f6",
+  "material_sha256": "c949353a363c61c341149a7c5044122b7d7e4936fddbb8cebe2d64208d6eb294",
+  "status_gates": {
+    "s02": "PROTECTED_NO_CHANGES",
+    "c02_apk": "UNCHANGED",
+    "blue_dragon": "EXECUTION_HOLD",
+    "owner_art_approval": "PENDING",
+    "release": "HOLD"
+  },
+  "method": "V03 hand-authored SVG surgical refinements + source-verifiable Gecko and Chameleon native JS; not Image Creator"
+}

@@ -1,0 +1,47 @@
+{
+  "tool": "plastic_surgeon_v3.compare_screenshots",
+  "baseline_identity": {
+    "pixels": 1048576,
+    "changed_pixels": 0,
+    "changed_fraction": 0.0,
+    "mean_absolute_channel_error": 0.0,
+    "change_bbox_xyxy": null,
+    "pixel_tolerance": 0,
+    "gate": "PASS_PIXEL_THRESHOLD",
+    "owner_visual_approval": "HOLD",
+    "android_rendering_proven": false
+  },
+  "geometry_v04_to_v05": {
+    "pixels": 1048576,
+    "changed_pixels": 54647,
+    "changed_fraction": 0.05211544,
+    "mean_absolute_channel_error": 2.528986,
+    "change_bbox_xyxy": [
+      228,
+      299,
+      738,
+      523
+    ],
+    "pixel_tolerance": 7,
+    "gate": "PASS_PIXEL_THRESHOLD",
+    "owner_visual_approval": "HOLD",
+    "android_rendering_proven": false
+  },
+  "finished_v04_to_v05": {
+    "pixels": 1048576,
+    "changed_pixels": 119707,
+    "changed_fraction": 0.11416149,
+    "mean_absolute_channel_error": 3.379795,
+    "change_bbox_xyxy": [
+      128,
+      127,
+      900,
+      891
+    ],
+    "pixel_tolerance": 7,
+    "gate": "PASS_PIXEL_THRESHOLD",
+    "owner_visual_approval": "HOLD",
+    "android_rendering_proven": false
+  },
+  "approved": false
+}

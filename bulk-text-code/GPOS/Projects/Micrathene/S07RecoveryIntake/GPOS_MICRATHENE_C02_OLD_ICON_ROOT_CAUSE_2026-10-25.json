@@ -1,0 +1,39 @@
+{
+  "project": "GPOS Micrathene Browser",
+  "finding": "C02 launcher icon is outdated provisional cartoon owl",
+  "date": "2026-10-25",
+  "observed_from": "Owner My Files screenshot showing repeated cartoon owl on Micrathene APK entries",
+  "verified_source": "C02 preserved ingredients source directory",
+  "master_provisional_asset": {
+    "file": "MICRATHENE_OWL_PROVISIONAL_512.png",
+    "sha256": "d1549632b5791f98adfbee00604d2cf375c91ee829763d41849b0d4fb0244a16"
+  },
+  "android_manifest_ref": "<application android:icon=\"@mipmap/ic_launcher\">",
+  "manifest_source_file": "app/src/main/AndroidManifest.xml",
+  "launcher_resources": [
+    {
+      "file": "app/src/main/res/mipmap-hdpi/ic_launcher.png",
+      "sha256": "e91e28fbfd3be900fb0decac8b3e0ede44a17513210af424e0032b510261ef4a"
+    },
+    {
+      "file": "app/src/main/res/mipmap-mdpi/ic_launcher.png",
+      "sha256": "2abadfd29173c05c4a768090852b5ffdfdf734485c141cb19477f2246596a232"
+    },
+    {
+      "file": "app/src/main/res/mipmap-xhdpi/ic_launcher.png",
+      "sha256": "ed9fb63e2d28604805bd0e325e325b3408a51b841dbf0e719dde50f399d61ff7"
+    },
+    {
+      "file": "app/src/main/res/mipmap-xxhdpi/ic_launcher.png",
+      "sha256": "652962ce0120c0ceeede39ae2c1da17b3695f68d8ade4387d4bb417d30071fee"
+    },
+    {
+      "file": "app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "sha256": "330b558801b64ea8023c98bff1be526a4dbb1afd0ca4b6e92150b4dac9072887"
+    }
+  ],
+  "cause": "C02 Bakery input retains old cartoon-owl ic_launcher PNG resources; newer silver aged-coin artwork is isolated and never integrated into this pinned ingredient package. No evidence of phone icon rendering/cache defect.",
+  "newer_art_direction": "Athenian worn cracked silver coin, blank embossed owl eyes, as expressed by Owner; qualified launcher export and Owner visual final cut remain pending",
+  "scope": "test APK only; original S02 untouched; no replacement, overwrite, release or new APK build",
+  "next": "Use recovered Blue Dragon with art/Gecko/Chameleon to generate size-safe Android icon set in isolated candidate; inspect, then explicitly version and re-pin Bakery inputs for a new test build; never silently mutate preserved C02 baseline."
+}
