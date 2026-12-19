@@ -1,0 +1,8 @@
+# Music Lab — Ska-Punk references / Owner delta
+2026-12-07 Toronto. Additive reference note, not reopening archaeology or initiating development.
+
+Owner recalled two groups: “The Weapon of Brass Destruction” and Streetlight Manifesto. Streetlight Manifesto is explicitly named; likely normalization of first name is Weapons of Brass Destruction (plural), pending Owner confirmation. No specific favorite tracks asserted.
+
+Public verification: Weapons of Brass Destruction, reported Weymouth England ska-punk/skacore band, releases From Ocean Sights to City Lights and Greatest Hits Vol II. Contemporary review notes horn lines and bass solo: https://www.punktastic.com/album-reviews/weapons-of-brass-destruction-greatest-hits-vol-ii/ ; profile https://spinnradio.com/artist/weapons-of-brass-destruction . Concert archive records shared bill with Sonic Boom Six in Reading on 2007-04-08: https://cdn.concertarchives.org/concerts/sonic-boom-six-ella-weapons-of-brass-destruction-random-hand-anon-pickled-dick-young-guns-catch-it-kebabs-phinius-gage-disarm-mea-culpa-illuminatus-chronicles-of-adam-west-amenti-plastic-toys-soulfracture-castor-tro . Streetlight Manifesto, New Jersey ska-punk, associated with Tomas Kalnoky and Catch 22: https://www.allmusic.com/artist/streetlight-manifesto-mn0000940246 .
+
+Potential listening references: brass as independent melodic/ rhythmic voice rather than mere ornament; cross-genre interplay. This is assistant interpretation, not an Owner-confirmed reason for preference or a direct audio analysis. Add to existing ska/skacore reference branch; no new method, award, XP, qualification or build. Preserve archaeology closure.

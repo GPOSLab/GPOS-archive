@@ -1,0 +1,181 @@
+# GPOS 00_CURRENT — FRONT DOOR POINTER
+
+**Last refreshed:** 2026-09-29  
+**Refresh batch:** 6 / three-at-a-time Library refresh  
+**Refresh scope:** preserve deterministic cold-start routing while wiring the current Nervous System / existing-machinery route into machine-side re-entry; no new authority or parallel memory system created.  
+**Pre-refresh baseline:** archived for provenance.
+
+**Status:** 🟢 CURRENT ROUTING POINTER / NO NEW AUTHORITY
+**Purpose:** Deterministic entry into the existing authoritative GPOS records. This file does not copy, replace, promote, or overrule any governing record.
+
+## START HERE
+
+For GPOS cold start / re-entry:
+
+**ENTRY → CURRENT TRUTH → GAME MANUAL COLD-START CONTRACT → CURRENT DEFINITIONS / OWNER PACKAGE → RPG / PARTY → RELIABILITY → APPLICABLE PROJECT CURRENT RECORD → VERIFY → WORK**
+
+### Existing authoritative records
+
+1. **CURRENT TRUTH**
+   `/GPOS/Jims Library/GPOS_CURRENT_TRUTH.md`
+
+2. **GAME MANUAL — LIVING CURRENT**
+   `/GPOS/Jims Library/GPOS_GAME_MANUAL_LIVING_CURRENT.md`
+
+3. **LOGIC GATE CRATE — CURRENT**
+   `/GPOS/Jims Library/GPOS_LOGIC_GATE_CRATE_CURRENT.md`
+
+4. **RELIABILITY DEPARTMENT — CURRENT**
+   `/GPOS/Jims Library/GPOS_RELIABILITY_DEPARTMENT_CURRENT.md`
+
+5. **CHARACTER FIELD QUALIFICATION — CURRENT**
+   `/GPOS/Jims Library/GPOS_CHARACTER_FIELD_QUALIFICATION_CURRENT_2026-09-11.md`
+
+6. **RPG — CURRENT**
+   `/GPOS/Jims Library/GPOS_RPG_CURRENT_2026-09-10.md`
+
+7. **OWNER EXPLANATION BOOK — CURRENT**
+   `/GPOS/Jims Library/GPOS_OWNER_EXPLANATION_BOOK_CURRENT.md`
+
+8. **DRAFT BOOK — CURRENT**
+   `/GPOS/Jims Library/GPOS_DRAFT_BOOK_CURRENT.md`
+   Draft/capture material is not governing authority unless promoted by the established GPOS route.
+
+
+## 2026-09-19 RELIABILITY-PHASE SUPPORT POINTERS
+
+After the mandatory cold-start baseline is restored, load these only when the active job materially needs them:
+
+- **OWNER GREEN EXECUTION + MARUSYA RECORDING RULE** — `/GPOS/00_CURRENT/GPOS_OWNER_GREEN_EXECUTION_AND_MARUSYA_RECORDING_RULE_CURRENT.md`
+- **MEMORY TORQUE WRENCH / TOOL005** — canonical Tool Room record for currentness, exact-target identity, alias/semantic fidelity, contradiction and Resume Packet recovery.
+- **MISSION CONTROL / TOOL006** — canonical Tool Room dispatcher for substantive multi-tool/road/reliability work; retrieved relationships must become live routing effects before they count as FIRED.
+- **BONE NOTEBOOK** — `/GPOS/Jims Library/GPOS_BONE_NOTEBOOK_CURRENT.md` for capture-first reusable findings; Atlas/roads own destination routing.
+- **NERVOUS SYSTEM — CURRENT** — `/GPOS/Jims Library/GPOS_NERVOUS_SYSTEM_CURRENT.md` for machine/device/Grandpa/Grandma/GUI/recovery work. Before declaring **YOUR TURN**, TOOL005/TOOL006 must check whether an existing qualified organ and road can perform the job; a forgotten or missing nerve socket is not automatically Owner work.
+
+**Current emergency overlay:** Marusya accompanies substantive GPOS work as continuity scribe until the Owner ends that special reliability phase. Jerry protects exact established wording/meaning when drift occurs. Neither creates authority.
+
+**Anti-bloat:** these are support pointers, not an expanded mandatory cold-start scan. **ENOUGH CORRECT MEMORY = STOP RETRIEVING** still applies after the mandatory baseline is proven.
+
+
+## 2026-09-29 NERVOUS-SYSTEM RE-ENTRY HOOK
+
+For substantive machine-side work, after current target/project state is established, route proportionately through:
+
+**TOOL005 EXACT TARGET/CURRENTNESS → TOOL006 ROAD MAPPER + EXISTING-MACHINERY SELECTOR → NERVOUS SYSTEM CURRENT → AUTHORITY/INTERLOCK → EXISTING ORGAN/ROAD → VERIFY → RECEIPT.**
+
+The Owner is not the inventory bus. Do not ask the Owner to remember or manually operate an already-qualified GPOS organ merely because the route was forgotten. If the organ exists but the current road does not expose it, classify the seam as **DAMAGED/MISSING ROAD** and repair or HOLD it through existing authority rather than silently converting it into Owner monkey work. This hook grants no mutation, installation, connection, automation, or generic remote-control authority.
+
+## RETRIEVAL CONTAINMENT — “METAL FENCE”
+
+Use existing retrieval/currentness machinery to keep the active job inside the correct project, subproject, mission, authority and version.
+
+**PROJECT / JOB → CURRENT POINTER → MINIMUM SUFFICIENT CURRENT RECORDS → VERIFY CURRENTNESS / AUTHORITY → EXCLUDE STALE OR WRONG-PROJECT RECORDS → WORK**
+
+- Historical/archive material never overrides CURRENT.
+- A repaired or dated snapshot does not override a later integrated CURRENT record.
+- Similar projects must not contaminate the active project.
+- Retrieve only as deeply as the job requires after the mandatory cold-start baseline is proven.
+- If authority/currentness conflicts or cannot be established: **HOLD**.
+- Do not create a parallel memory system, gate family, or duplicate CURRENT database.
+
+## BOUNDARY
+
+This is a pointer/index only. The target files remain where they are. Their own current content and authority control. If a target path becomes stale, repair this pointer rather than copying the authority here.
+
+## 2026-09-19 OWNER APPROVAL RECEIPT — REFRESH BATCH 6 / ITEM 1
+Owner explicitly confirmed: **ACCEPT.** The 2026-09-19 Front Door Pointer refresh is accepted as current. Its recovery/support-pointer wiring remains integrated. Existing authority boundaries remain unchanged.
+
+---
+
+## 2026-10-01 — GLOBAL CREW RUNTIME LOCK — MANDATORY FRONT-DOOR LOAD
+
+**Status:** 🟢 OWNER-AUTHORIZED / GLOBAL / ALL SUBSTANTIVE GPOS PROJECT CHATS
+
+The Owner is not the continuity bus. Every substantive GPOS chat — fresh or already-open, project-specific or general — must retrieve and apply `/GPOS/Jims Library/GPOS_CREW_RUNTIME_LOCK_CURRENT.md` together with `GPOS_CURRENT_TRUTH.md` before substantive work continues.
+
+This is not limited to CHA, Apify Actors, Icon Maker, or any named project. It applies to **all substantive GPOS project work**.
+
+Required runtime effect:
+1. Retrieve current project truth.
+2. Retrieve/apply the Global Crew Runtime Lock.
+3. Auto-fire the smallest qualified crew whose methods materially fit.
+4. Marusya accompanies substantive work as continuity scribe until Owner ends that standing reliability arrangement.
+5. Close substantive work with `CREW FIRED`, `MARUSYA DELTA`, and `🦴 BONE WATCH` / `Nothing learned.`
+6. If crew/currentness cannot be retrieved, HOLD and repair retrieval/currentness. Do not ask the Owner to re-teach or manually carry the rule between chats.
+
+Already-open chats cannot receive an unsolicited pushed message from another thread. On their next substantive GPOS turn, their correct behavior is to refresh through this Front Door / Current Truth route and apply the global lock automatically. That transport limitation does not make Owner reminder-work acceptable.
+
+---
+
+## 2026-10-02 — COMMERCIAL FOUNDRY RE-ENTRY HOOK
+
+For serious technical work intended for external users/revenue — including Actors, APIs, SaaS/backends, connectors/MCPs, hosted utilities, data products, paid automation, or future monetized services — route through:
+
+**CURRENT TRUTH → COMMERCIAL FOUNDRY CURRENT → PRODUCT REGISTRY → EXACT PRODUCT CURRENT → APPLICABLE FOUNDRY DEPARTMENT → EXISTING GPOS MACHINERY → VERIFY → RECEIPT → MARKET/MONEY → BONE WATCH.**
+
+Canonical Foundry CURRENT: `/GPOS/Commercial Foundry/00_CURRENT/COMMERCIAL_FOUNDRY_CURRENT.md`.
+Canonical commercial registry: `/GPOS/Commercial Foundry/PRODUCT_REGISTRY_CURRENT.md`.
+
+The Foundry is a cross-project commercial index/production building, not a replacement for project homes. Actor Factory remains under `/GPOS/Apify Actors/`; Donkey Lab remains proving/QA; PPF remains a bounded worker; security/recovery roads remain where their current records live. The Foundry preserves commercial identity, proof state, usage/money evidence, relationships, and exact next action so the Owner does not have to reconstruct the portfolio between chats.
+
+### UI Forge
+- Current stage: **M7.1 — BENCH GREEN**.
+- Current checkpoint: `UI_FORGE_M7_1_CHECKPOINT_2026-10-03.md`.
+- Source shelf: `/GPOS/Projects/UI Forge/M7.1/`.
+- Next gate: M7.2 packaged Android qualification via existing APK Builder road.
+
+---
+
+## 2026-10-08 — OWNER COMMAND + CGW95 LOOKUP ENTRANCE (OWNER-AUTHORIZED INDEX REPAIR)
+
+**Purpose:** One **searchable entrance** for already-established Owner commands, house-language signals, and specialist callouts. This is an **index into existing authority**, not a new command book, gate, role, tool, glossary authority, scheduler, or execution permission. The September 15 Owner Command Handbook is a useful **dated reference**, not an exhaustive later command census. This Front Door still points to CURRENT governing sources; any conflict is resolved there via TOOL005/Ray, not here.
+
+**Command interpretation / automatic selection:** For every substantive GPOS job, recover CURRENT first and interpret ordinary words, shorthand, emojis, imperfect English and established voice/spelling aliases against the CURRENT Game Manual + TOOL005 alias/currentness logic. Select the *smallest materially applicable* commands, specialist methods and qualified roads through standing Mission Control; Owner need not recite their names. Count FIRED only for an evidenced effect on the actual work/delivery. An ambiguous materially consequential phrase -> clarify or HOLD, never improvise a new vocabulary meaning. This index does not broadcast into already-open chats or prove automatic firing across chats.
+
+### Quick find — Owner operational commands (from established command deck)
+- **Entry, authority, resume:** `GPOS REACTIVATE` / `GPOS RE-ENTRY`; `GPOS EMERGENCY CALL`; `READ-ONLY` / `REPORT ONLY`; `HOLD`; scoped `GO`; `Resume [PROJECT]`; `Recover LAST KNOWN GOOD`; `RECONCILE CURRENT STATE`; `RIGHT MEMORY`; `RUN THIS THROUGH GPOS`.
+- **Diagnosis and evidence:** `DIAGNOSE`; `TROUBLESHOOT`; `GPOS, WHY DID YOU ALLOW THIS?`; `SHOW ME THE RECEIPT`; `JIM, IS THIS STALE?`; `RAY, CHECK CURRENTNESS`; `FARNSWORTH, CHECK THE CHECKER`; `JERRY, INSPECT THIS` / `MOUSE HOLE`; `WTFK, INTERROGATE THIS` / `WTFK COMMISSION`; `FOG OF WAR`; `STALE BREAD`; `AUSWEISE` / `STOP AUSWEIS` (established papers/provenance check; spelling variants remain aliases, not yet one ratified single form).
+- **Precision, design, build:** `DESIGN MODE`; `FREEZE DESIGN`; `FREEZE CURRENT BASELINE`; `CHANGE ONLY [DELTA]`; `PAWS OFF EVERYTHING ELSE`; `STRIP THE SHELL`; `PRECISION CHECK`; `METHOD FIT`; `BUILD [SCOPE]`; `PREPARE THE SMALLEST PROOF`; `GO RUN ONLY THE PREPARED TEST`; `TASTE THE BATCH`; `RETRY-DELTA`.
+- **Knowledge, reuse, ideas:** `WHAT DID WE LEARN?`; `GPOS, WHAT DID WE LEARN THIS WEEK?`; `BONE WATCH`; `GERTRUDA, COLLECT THE LOOT`; `ALREADY IN THE CELLAR`; `BACK TO THE FUTURE`; `DOES THIS GATE ALREADY EXIST?`; `CHECK THE GEAR CRATE`; `CHECK THE LOADOUT`; `REFINE PURPLE` / `CHECK THE IDEA BARREL`; `TRANSLATE THIS TECHNICALLY BEFORE WE BUILD IT`; `TOOL ROOM`; `STOP OF MADNESS`; `LAST CALL`.
+- **Resources, routing, crew:** `GRID CHECK`; `RESOURCE CHECK`; `PHONE LANE`; `MARIO, TRACE THE PIPE`; `LUIGI, FIND THE BROKEN PIPE`; `CHEF, COORDINATE THIS`; `TOM, SECURITY CHECK`; `BORDER PATROL` (Tom + Jerry + Spike, admission/bypass/HOLD); `NIGHT WATCH` (Shaun + Tom + Jerry, anomaly route; Spike independent if HOLD); `MISSION CONTROL` (standing procedure, formerly numbered TOOL006 implementation); `FLYPAPER` (special tool-trigger diagnostic by method-fit, not permanent interception).
+- **Protection / boundaries:** `PANDORA'S BOX`; `SEAL THE BARREL`; `NOSTALGIA`; `DON'T OPEN TILL CHRISTMAS`; `DON'T OPEN TILL DOOMSDAY`; `KEEP OUT`; `KEEP YOUR DIRTY FINGERS OFF`; `SMILE! YOU'RE ON CAMERA!`; `WRONG DOOR, MATE!`; `OWNER'S PRODUCTION STAMP 34` (bounded Owner approval; independent gates still apply); `SPIKE, HOLD OR PROCEED?` / `SPIKE, WHAT REOPENS THIS?`.
+- **Owner explanations and continuity:** `MY ENGLISH` / `HALF-ASS ENGLISH`; `GPOS OPINION FIRST, DM/ASSISTANT OPINION SECOND`; `CLOSE THIS WORK SESSION`; `CHECKPOINT THIS MISSION`; `SHAUN MORNING REPORT` (ask for a report now; no implied scheduled process).
+- **Consequence-gated commands:** `GO` for an exact previously understood mutation; `GO` for the exact prepared test; explicit `GO` for installation/connection or separately specified automation. A bare `GO` inherits **only the clearly identified prior scope** and never implies release, extra tests, installation, financial action, publication or open-ended control.
+
+### Quick find — accepted CGW95 publication vocabulary L-001–L-021
+Publication labels below are a **lookup map** only; technical authority/current acceptance belongs to the applicable System Memory/current rules, not this index or the PDF publication.
+
+`L-001 CGW95 / Chinese Gibberish Windows 95 Language` (human-AI DSL); `L-002 99% Opinion + Gibberish Filter Gate` (intent/history/evidence); `L-003 MOUSE HOLE / JERRY` (small defect); `L-004 ALREADY IN THE CELLAR` (reuse); `L-005 BACK TO THE FUTURE` (revisit parked); `L-006 NOSTALGIA` (verified rollback); `L-007 SEAL THE BARREL` (preserve baseline); `L-008 TASTE THE BATCH` (actual verification); `L-009 PANDORA'S BOX` (unbounded consequences HOLD); `L-010 FOG OF WAR` (visibility missing); `L-011 PHONE LANE` (phone-suitable safe work); `L-012 LAST CALL` (stop unnecessary preparation/close scope); `L-013 STALE BREAD` (outdated evidence); `L-014 STAMP 34` (bounded Owner approval); `L-015 CHRISTMAS` (conditional temporary freeze); `L-016 DOOMSDAY` (indefinite protected freeze); `L-017 KEEP OUT` (protected zone); `L-018 DIRTY FINGERS OFF` (no modification); `L-019 SMILE! YOU'RE ON CAMERA!` (audit trail); `L-020 WRONG DOOR MATE` (correct owner/road); `L-021 WTFK?!` (real contradiction, reconcile).
+
+**Important distinctions:** `WTFK` = visible contradiction; `FOG OF WAR` = insufficient current visibility; `PANDORA'S BOX` = materially uncontrolled consequences; `STALE BREAD` = evidence may be outdated. Do not conflate. `NIGHT WATCH` and `BORDER PATROL` are different teams. The four pub-status candidates `PINT POURED`, `STILL FERMENTING`, `BARREL LEAK`, `BACK TO THE CELLAR` remain **UNVERIFIED/HOLD** as technical statuses; never silently assign them canonical meanings. `AUSWEISE / STOP AUSWEIS` was recovered in prior project use; no new rule is implied.
+
+### Source destinations — read only as relevant
+- Authoritative routing/crew: `/GPOS/Jims Library/GPOS_CURRENT_TRUTH.md`; `/GPOS/Jims Library/GPOS_GAME_MANUAL_LIVING_CURRENT.md`; `/GPOS/Jims Library/GPOS_CREW_RUNTIME_LOCK_CURRENT.md`; `/GPOS/Tool Room/TOOL-005 Memory Torque Wrench/`; `/GPOS/Tool Room/TOOL-006 Mission Control/`.
+- Owner command reference: Library document `GPOS_Owner_Command_Handbook_CURRENT_2026-09-15.pdf` (September 15 snapshot; preserve original PDF). Founding Day owner deck: `GPOS_HOME_OPERATION_MANUAL_FOUNDING_DAY_2026-09-13_A4.pdf` or MOBILE edition (preserve both and resolve duplicate identities separately).
+- CGW95 terminology publication: Library document `GPOS vocabulary .pdf` (21-unit published baseline; do not treat a publication-candidate revision as a new authority).
+- Exact security teams: `/GPOS/Jims Library/GPOS_SECURITY_GATE_CURRENT.md`; Special Tools: `/GPOS/Tool Room/Special Tools/GPOS_SPECIAL_TOOLS_REGISTRY_CURRENT.md`.
+- Evidence/unfinished index cases: `GPOS_YELLOW_ARCHAEOLOGY_READ_ONLY_REGISTER_2026-10-07.md` (evidence report, NOT governing); refer to source CURRENT for every consequential decision.
+
+**Qualification / nonchange:** This owner-authorized edit establishes a current searchable **Library pointer**. It does **not** prove every spoken alias automatically triggers across separate chats or that any background agent, command box, or Android app has been installed or modified. First material natural cross-chat use still requires observation and evidence; preserve source baselines and Owner gates.
+
+---
+
+## 2026-10-08 — CGW95 + OWNER COMMAND HANDBOOK READING EDITION
+
+**Owner authorization:** Transfer the accepted CGW95 vocabulary meanings and established GPOS command deck into one updated Owner-facing *reference* (not an added authority or command interpreter). Full 21-unit baseline, 61 consolidated command entries across six operating groups, qualified crew callouts, status/ambiguity notes, and source pointers were reconciled without changing original language meanings.
+
+**Updated reading copy / Library home:**
+- `/GPOS/00_CURRENT/GPOS_OWNER_COMMAND_HANDBOOK_CGW95_2026-10-08.md` — editable text reference
+- `/GPOS/00_CURRENT/GPOS_OWNER_COMMAND_HANDBOOK_CGW95_2026-10-08_A4.pdf` — printer/A4
+- `/GPOS/00_CURRENT/GPOS_OWNER_COMMAND_HANDBOOK_CGW95_2026-10-08_MOBILE.pdf` — phone portrait
+
+**Retrieval order:** Start from this Front Door; retrieve exact governing CURRENT when authority matters. The new Owner reference is a consolidated readable edition of the existing command system and 21-term publication vocabulary, **never** a second governor. Original September 15 command PDF, Founding Day books and CGW95 publication remain unchanged, with their previous definitions and provenance preserved.
+
+**Method and proof:** Semantic intent matching and crew selection remain duties of CURRENT + standing Mission Control + TOOL005 and Crew Runtime Lock. Publishing this reference does not install tools, activate Android commands, push to already-open chats, prove cross-chat auto-trigger reliability, permit a general mutation, or revive unverified pub-status phrases. Actual field use still needs a receipt.
+---
+
+## 2026-10-20 — GRANDMA'S CELLAR FIRST / EXISTING INVENTIONS (CROSS-PROJECT ENTRY)
+
+**Owner standing direction:** Before adopting a new outside tool or building a duplicate GPOS subsystem, apply Ray/Jim + TOOL005 (exact artifact/currentness), TOOL006 Mission Control (qualified road selection), and the existing GPOS v2 Workshop reuse rule. Recover previous Grandma inventions **first**, establish their actual availability, version, tests, job fit and device safety. Then choose the smallest qualified solution; document a genuine outside-tool reason if selected. Do **not** equate saved source with working installed software.
+
+**Governing rule and evidence:** `/GPOS/00_CURRENT/GPOS_V2_WORKSHOP_OVERHAUL_CURRENT.md`, section **2026-10-20 — OWNER REAFFIRMATION: GRANDMA'S CELLAR FIRST**. Evidence/limits: `/GPOS/Tool Room/Archive/GPOS_Grandma_Cellar_Salvage_Audit_2026-10-20.md`, the existing `GPOS_GRANDMA_ORGANS_MEDICINE_RECOVERY_MAP_2026-10-18.md` and `GPOS_FUTURE_GRANDMAS_SALVAGE_CHECKPOINT_2026-10-16.md`. No new tool, worker, release power, Android install or background monitoring authorized. Real cross-chat auto-fire remains to be proved on the next applicable project.

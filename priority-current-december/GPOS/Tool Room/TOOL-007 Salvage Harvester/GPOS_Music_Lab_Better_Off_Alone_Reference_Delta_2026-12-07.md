@@ -1,0 +1,8 @@
+# Music Lab — Better Off Alone / reference delta
+Date: 2026-12-07. Additive to GPOS_Music_Lab_Emotional_Acceptance_OWNER_CURRENT_2026-12-07.md and Eurodance Farewell Candidate. No supersession, build or release.
+
+Owner reports enduring chills and voluntary repeat listening to Alice Deejay — Better Off Alone, despite the apparently simple synth motif. This is Owner listening evidence, not DM independent audio analysis. Original release 1998; wider reissue 1999. Writers Eelke Kalberg and Sebastiaan Molijn (Pronti & Kalmani). Metadata: https://music.apple.com/ge/song/1631125587 and https://musicbrainz.org/release/c3b6443e-6fd6-34db-a806-361810a13575 .
+
+Reference trio: Let It Go (B-laze Remix): emotional release; Come Take My Hand (2 Brothers on the 4th Floor): vocal/high synth emotional interplay; Better Off Alone: economical recurring melodic hook and lasting listener attachment. These are Owner-described aesthetic references, not independently verified arrangement analyses or material to copy.
+
+TOOL007 candidate refinement, not a new doctrine or awarded Bone: test an original short memorable motif in a sparse arrangement before layering; compare the same motif in a fuller arrangement with Owner listening feedback. Preserve musical identity and expressive space rather than equating instrument count with emotional quality. Proposed descriptive label: Minimal Hook / Emotional Economy. Dedupe against Emotional Acceptance and Emotional Synth Ostinato; no XP. GPOS GREEN on preserving the reference; DM GREEN agrees with the experiment, YELLOW on proof. No audio or original assets changed.

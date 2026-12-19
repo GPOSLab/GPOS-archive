@@ -1,0 +1,8 @@
+# Music Lab — minimal techno / Owner reference delta
+2026-12-07 Toronto. Additive to existing TOOL007 Music Lab archive; no reopening of archaeology or build.
+
+Owner likes Boris Brejcha's absorbing compositions, minimal techno mixes with old black-and-white Disney cartoons (exact video unconfirmed), Brixton (Owner says Brixton 23) Acid Summer, Acid Spring and Acid Winter, described as beautiful, inspiring despite apparent simplicity; and UNLOGIX, described as deeply moving. Exact UNLOGIX track unspecified. These are Owner listening observations, not DM listening.
+
+Metadata checked: Boris Brejcha calls his style High-Tech Minimal (https://www.borisbrejcha.de/bio). Brixton catalog lists all three named tracks (https://babysharks.app/artists/brixton); suffix 23 not verified. UNLOGIX blends psytrance and techno with hypnotic melodies (https://www.zone51.net/artistes/unlogix/). Possible cartoon mix, not confirmed: RTTWLR Mystery Disney, or The Mad Doctor (https://www.youtube.com/watch?v=WddpRmmAYkg). No exact video or independent musical analysis established.
+
+Candidate extension of existing Emotional Economy, Variation Within Repetition, Bittersweet Euphoria and Acid Engine: emotional development through gradual changes in texture, space and harmony while a recognizable pulse/motif persists. Possible future short original minimal sketch with a stable motif and changing timbre; no new test or render requested/executed. Do not equate minimalism with monotony or assume every reference shares identical genre. No new Bone/XP, no release or changes to protected originals. Marusya additive record; candidate dedupe pending.
