@@ -1,0 +1,62 @@
+python3 - <<'PY'
+import pathlib as p, hashlib, subprocess as s, shutil, tempfile, os, re, sys
+H=p.Path.home(); APP='com.gpos.micrathene.mlu03test'
+NAME='Micrathene-MLU03B-TEST-UNSIGNED.apk'
+PIN='9620464a8fe2ace88f3e5f5da10915d89833c8401e65237aed440ce0adf13944'
+def need(ok,msg):
+    if not ok: raise RuntimeError(msg)
+def digest(f): return hashlib.sha256(f.read_bytes()).hexdigest()
+def run(*a): s.run([str(x) for x in a],check=True)
+def badging(f):
+    return s.check_output(['aapt2','dump','badging',str(f)],text=True)
+try:
+    root=H/'storage/shared/GPOS/APKs'
+    shelves=[root/'TEST/Micrathene',root/'TEST',root]
+    hits=[]
+    for base in (H/'GPOS/LilBaker',H/'GPOS/Micrathene/LocalBuilds'):
+        for r in base.glob('Micrathene_MLU03B_*/BAKE_RECEIPT.txt'):
+            if r.is_symlink(): continue
+            lines=r.read_text().splitlines()
+            if not lines or lines[0]!='GPOS_MLU03B_UNSIGNED_BAKE_PASS': continue
+            d=dict(x.split('=',1) for x in lines[1:] if '=' in x)
+            if d.get('PACKAGE')!=APP or d.get('SIGNING')!='HOLD': continue
+            if not re.fullmatch('[0-9a-f]{64}',d.get('SHA256','')): continue
+            dest=p.Path(d.get('APK',''))
+            if dest not in [x/NAME for x in shelves]: continue
+            m=r.parent/'INPUT_SHA256SUMS.txt'
+            if not m.is_file() or digest(m)!=PIN: continue
+            src=r.parent/NAME
+            for f in (src,dest):
+                if f.is_file() and not f.is_symlink() and digest(f)==d['SHA256']:
+                    hits.append((d['SHA256'],f,dest,r.parent)); break
+    need(hits,'NO_MATCHING_BAKE_RECEIPT_OR_APK')
+    need(len({x[0] for x in hits})==1,'AMBIGUOUS_APK_HASHES')
+    h,src,dest,work=hits[0]
+    need(dest.parent.is_dir(),'TEST_SHELF_MISSING')
+    out=dest.with_name('Micrathene-MLU03B-TEST-SIGNED.apk')
+    need(not os.path.lexists(out),'SIGNED_DESTINATION_EXISTS')
+    for t in ('aapt2','zipalign','apksigner','keytool'):
+        need(shutil.which(t),'MISSING_TOOL_'+t)
+    need("package: name='"+APP+"'" in badging(src),'WRONG_PACKAGE')
+    key=H/'GPOS/Micrathene/S07RecoveryTest/DebugSigner/micrathene-s07r-only-debug.jks'
+    need(key.is_file() and not key.is_symlink(),'EXISTING_MICRATHENE_TEST_KEY_MISSING')
+    run('keytool','-list','-keystore',key,'-storepass','android','-alias','micrathene_s07r_lab')
+    tmp=p.Path(tempfile.mkdtemp(prefix='SignOnly_',dir=work))
+    aligned=tmp/'aligned.apk'; signed=tmp/'signed.apk'
+    print('INPUT_SHA256='+h,flush=True)
+    run('zipalign','-f','-p','4',src,aligned)
+    run('apksigner','sign','--ks',key,'--ks-key-alias','micrathene_s07r_lab','--ks-pass','pass:android','--key-pass','pass:android','--out',signed,aligned)
+    run('apksigner','verify','--verbose','--print-certs',signed)
+    run('zipalign','-c','4',signed)
+    need("package: name='"+APP+"'" in badging(signed),'SIGNED_PACKAGE_MISMATCH')
+    sh=digest(signed); need(digest(src)==h,'ORIGINAL_CHANGED')
+    with signed.open('rb') as a,out.open('xb') as b:
+        shutil.copyfileobj(a,b); b.flush(); os.fsync(b.fileno())
+    need(digest(out)==sh,'DELIVERY_HASH_MISMATCH')
+    run('apksigner','verify',out)
+    receipt='GPOS_MLU03B_SIGNED_APK_PASS\nPACKAGE='+APP+'\nSHA256='+sh+'\nAPK='+str(out)+'\nINSTALL=HOLD\nRELEASE=HOLD\n'
+    (tmp/'SIGN_RECEIPT.txt').write_text(receipt)
+    print(receipt,flush=True)
+except Exception as e:
+    print('GPOS_MLU03B_SIGN_HOLD='+str(e),flush=True); sys.exit(1)
+PY

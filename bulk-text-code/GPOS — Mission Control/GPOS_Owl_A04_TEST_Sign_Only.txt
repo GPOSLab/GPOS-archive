@@ -1,0 +1,112 @@
+#!/usr/bin/env python3
+"""Existing Lil Baker: sign only the pinned Owl A04 isolated TEST APK.
+No compile, no install, no package-manager query, no network, no existing signer access.
+Uses dedicated retained local TEST key; private password never printed/exported.
+"""
+import pathlib as P, hashlib, subprocess as S, re, os, shutil, zipfile, sys, platform, json, tempfile, secrets
+H=P.Path.home()
+APP='com.gpos.micrathene.owl.a04test'
+NAME='Owl-A04-ACCEPTANCE-UNSIGNED.apk'
+OUT='Owl-A04-TEST-SIGNED.apk'
+SHA='22ca182c8cc2f4319baa604994763e7e2cfaa03254b31f504e1db3684805d230'
+PARENT='3d2d8ea2213c8fde484955b01016bcd8920d022f5264b18d3a6a17e78d96ff36'
+ALIAS='owl_a04_test'
+def need(x,m):
+    if not x: raise RuntimeError(m)
+def digest(p): return hashlib.sha256(p.read_bytes()).hexdigest()
+def regular(p): return p.is_file() and not p.is_symlink()
+def output(*a):
+    return S.check_output([str(x) for x in a],stderr=S.STDOUT,env=dict(os.environ,LC_ALL='C'),timeout=180)
+def exclusive(p,b):
+    with p.open('xb') as f:
+        f.write(b); f.flush(); os.fsync(f.fileno())
+def verify_report(report,expected):
+    need(re.fullmatch(r'[0-9a-f]{64}',expected),'PIN_FORMAT')
+    need(re.search(r'^\s*Verifies\s*$',report,re.M),'VERIFY_REPORT_HOLD')
+    need(re.findall(r'^\s*Number of signers\s*:\s*(\d+)\s*$',report,re.M|re.I)==['1'],'SIGNER_COUNT_HOLD')
+    records=[]
+    for line in report.splitlines():
+        if not re.search(r'certificate\s+SHA-256\s+digest\s*:',line,re.I): continue
+        m=re.fullmatch(r'\s*(Signer\s+#1|V3\.0\s+Signer)\s*:\s*certificate\s+SHA-256\s+digest\s*:\s*(.*?)\s*',line,re.I)
+        if not m: m=re.fullmatch(r'\s*(Signer\s+#1)\s+certificate\s+SHA-256\s+digest\s*:\s*(.*?)\s*',line,re.I)
+        need(m,'SIGNER_REPORT_FORMAT_HOLD'); raw=m[2]
+        need(re.fullmatch(r'[0-9a-fA-F]{64}|(?:[0-9a-fA-F]{2}:){31}[0-9a-fA-F]{2}',raw),'DIGEST_FORMAT_HOLD')
+        records.append((m[1],raw.replace(':','').lower()))
+    need(len(records)==1,'SIGNER_REPORT_FORMAT_OR_COUNT_HOLD')
+    if records[0][0].lower().startswith('v3.0'):
+        need([x.lower() for x in re.findall(r'^\s*Verified using v3 scheme\s*\(APK Signature Scheme v3\)\s*:\s*(true|false)\s*$',report,re.M|re.I)]==['true'],'V3_VERIFICATION_HOLD')
+    need(records[0][1]==expected,'ACTUAL_CERT_MISMATCH')
+def payload(p):
+    with zipfile.ZipFile(p) as z:
+        names=z.namelist(); need(len(names)==len(set(names)) and z.testzip() is None,'APK_ZIP_HOLD')
+        return {n:hashlib.sha256(z.read(n)).hexdigest() for n in names if not re.fullmatch(r'META-INF/(?:MANIFEST\.MF|[^/]+\.(?:SF|RSA|DSA|EC))',n,re.I)}
+
+def locate(home):
+    hits=[]
+    for r in sorted(home.glob('GPOS_Owl_A04_acceptance_*/receipt.json')):
+        if not regular(r) or r.parent.is_symlink(): continue
+        try: d=json.loads(r.read_text())
+        except (ValueError,OSError): continue
+        src=r.parent/NAME
+        if (d.get('status')=='ISOLATED_RELINK_PASS_UNSIGNED' and d.get('apk_sha256')==SHA
+            and d.get('parent_apk_sha256')==PARENT and d.get('package')==APP
+            and d.get('apk')==str(src) and d.get('sign')=='HOLD' and d.get('install')=='HOLD'
+            and regular(src) and digest(src)==SHA): hits.append(src)
+    need(len(hits)==1,'EXACT_UNSIGNED_RECEIPT_MISSING_OR_AMBIGUOUS')
+    return hits[0]
+def package_check(p):
+    b=output('aapt2','dump','badging',p).decode()
+    need("package: name='"+APP+"' versionCode='11'" in b and "application-label:'Owl A04 TEST'" in b,'WRONG_PACKAGE_OR_LABEL')
+def main():
+    os.umask(0o077)
+    need(platform.system() in ('Android','Linux'),'SYSTEM_HOLD')
+    need(platform.machine() in ('aarch64','arm64'),'ARCH_HOLD')
+    need(os.environ.get('PREFIX','').startswith('/data/data/com.termux/'),'TERMUX_PREFIX_HOLD')
+    for t in ('aapt2','zipalign','apksigner','keytool'): need(shutil.which(t),'MISSING_TOOL_'+t)
+    src=locate(H); package_check(src)
+    dest=H/'storage/shared/GPOS/APKs/TEST/Micrathene'/OUT
+    need(dest.parent.is_dir(),'EXISTING_TEST_SHELF_MISSING')
+    need(not os.path.lexists(dest),'SIGNED_DESTINATION_EXISTS_DO_NOT_OVERWRITE')
+    src_payload=payload(src)
+    with zipfile.ZipFile(src) as z:
+        need(not any(n.startswith('META-INF/') for n in z.namelist()),'INPUT_SIGNATURE_FILES_HOLD')
+    print('INPUT_SHA256='+SHA+'\nPACKAGE='+APP,flush=True)
+    tmp=P.Path(tempfile.mkdtemp(prefix='SignOnly_',dir=src.parent)); aligned=tmp/'aligned.apk'; signed=tmp/'signed.apk'
+    output('zipalign','-f','-p','4',src,aligned)
+    output('zipalign','-c','-p','4',aligned)
+    need(payload(aligned)==src_payload,'ALIGNED_PAYLOAD_CHANGED')
+    # Separate retained signer, never access old Micrathene/KeyGen keys.
+    base=H/'GPOS'; need(base.is_dir() and not base.is_symlink(),'PRIVATE_GPOS_ROOT_HOLD')
+    sd=base/'Owl_A04_TEST_Signer'; key=sd/'owl-a04-test.p12'; pw=sd/'password.txt'; pin=sd/'CERT_SHA256.txt'
+    def cert_hash():
+        der=output('keytool','-exportcert','-keystore',key,'-storetype','PKCS12','-storepass:file',pw,'-alias',ALIAS)
+        need(bool(der),'EMPTY_CERTIFICATE'); return hashlib.sha256(der).hexdigest()
+    if not os.path.lexists(sd):
+        sd.mkdir(mode=0o700)
+        exclusive(pw,(secrets.token_urlsafe(32)+'\n').encode())
+        output('keytool','-genkeypair','-noprompt','-keystore',key,'-storetype','PKCS12','-storepass:file',pw,'-keypass:file',pw,'-alias',ALIAS,'-keyalg','RSA','-keysize','2048','-validity','3650','-dname','CN=Owl A04 TEST,OU=GPOS LAB,O=GPOS,C=CA')
+        key.chmod(0o600); exclusive(pin,(cert_hash()+'\n').encode())
+        print('DEDICATED_TEST_SIGNER_CREATED',flush=True)
+    need(sd.is_dir() and not sd.is_symlink() and not (sd.stat().st_mode & 0o077),'SIGNER_DIR_HOLD')
+    need(all(regular(p) and not (p.stat().st_mode & 0o077) for p in (key,pw,pin)),'RETAINED_SIGNER_INCOMPLETE_OR_UNSAFE_DO_NOT_RECREATE')
+    cert=cert_hash(); need(pin.read_text().strip()==cert,'RETAINED_CERT_MISMATCH')
+    print('TEST_CERT_SHA256='+cert,flush=True)
+    output('apksigner','sign','--ks',key,'--ks-key-alias',ALIAS,'--ks-pass','file:'+str(pw),'--key-pass','file:'+str(pw),'--out',signed,aligned)
+    def verify(p):
+        need(payload(p)==src_payload,'SIGNED_PAYLOAD_CHANGED'); package_check(p)
+        report=output('apksigner','verify','--min-sdk-version','29','--max-sdk-version','29','--verbose','--print-certs',p).decode()
+        verify_report(report,cert); output('zipalign','-c','-p','4',p)
+    verify(signed); sh=digest(signed); need(digest(src)==SHA,'ORIGINAL_CHANGED')
+    with signed.open('rb') as a,dest.open('xb') as b:
+        shutil.copyfileobj(a,b); b.flush(); os.fsync(b.fileno())
+    need(digest(dest)==sh,'DELIVERY_HASH_MISMATCH'); verify(dest)
+    receipt={'status':'SIGNED_TEST_APK_PASS','package':APP,'input_sha256':SHA,'signed_sha256':sh,'cert_sha256':cert,'apk':str(dest),'package_collision':'NOT_CHECKED','install':'HOLD','runtime':'NOT_TESTED','release':'HOLD','signer':'DEDICATED_RETAINED_LOCAL_TEST_ONLY'}
+    exclusive(tmp/'SIGN_RECEIPT.json',(json.dumps(receipt,indent=2)+'\n').encode())
+    print(json.dumps(receipt,indent=2),flush=True)
+    print('GPOS_OWL_A04_SIGNED_TEST_PASS; install/runtime/release HOLD',flush=True)
+if __name__=='__main__':
+    try: main()
+    except S.CalledProcessError as e:
+        # Avoid printing tool output containing local signer/password details.
+        print('GPOS_OWL_A04_SIGN_HOLD=TOOL_FAILED '+str(e.cmd[0])+' '+str(e.returncode),flush=True); sys.exit(1)
+    except Exception as e: print('GPOS_OWL_A04_SIGN_HOLD='+str(e),flush=True); sys.exit(1)

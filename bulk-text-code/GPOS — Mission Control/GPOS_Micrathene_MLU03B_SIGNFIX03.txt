@@ -1,0 +1,73 @@
+python3 - <<'PY'
+import pathlib as P, hashlib, subprocess as S, re, os, shutil, zipfile, sys
+H=P.Path.home(); A='com.gpos.micrathene.mlu03test'
+U='Micrathene-MLU03B-TEST-UNSIGNED.apk'; N='Micrathene-MLU03B-TEST-SIGNED.apk'
+SHA='d4722170e40a0777636e05d5bfbd69b9a90f370e81ca623ed68e4139206550e0'
+PIN='9620464a8fe2ace88f3e5f5da10915d89833c8401e65237aed440ce0adf13944'
+def need(x,m):
+    if not x: raise RuntimeError(m)
+def digest(p): return hashlib.sha256(p.read_bytes()).hexdigest()
+def regular(p): return p.is_file() and not p.is_symlink()
+def output(*a): return S.check_output([str(x) for x in a],stderr=S.STDOUT,env=dict(os.environ,LC_ALL='C'))
+def verify_report(report,expected):
+    need(re.fullmatch(r'[0-9a-f]{64}',expected),'PIN_FORMAT')
+    need(re.search(r'^\s*Verifies\s*$',report,re.M),'VERIFY_REPORT_HOLD')
+    need(re.findall(r'^\s*Number of signers\s*:\s*(\d+)\s*$',report,re.M|re.I)==['1'],'SIGNER_COUNT_HOLD')
+    records=[]
+    for line in report.splitlines():
+        if not re.search(r'certificate\s+SHA-256\s+digest\s*:',line,re.I): continue
+        m=re.fullmatch(r'\s*(Signer\s+#1|V3\.0\s+Signer)\s*:\s*certificate\s+SHA-256\s+digest\s*:\s*(.*?)\s*',line,re.I)
+        if not m: m=re.fullmatch(r'\s*(Signer\s+#1)\s+certificate\s+SHA-256\s+digest\s*:\s*(.*?)\s*',line,re.I)
+        need(m,'SIGNER_REPORT_FORMAT_HOLD'); raw=m[2]
+        need(re.fullmatch(r'[0-9a-fA-F]{64}|(?:[0-9a-fA-F]{2}:){31}[0-9a-fA-F]{2}',raw),'DIGEST_FORMAT_HOLD')
+        records.append((m[1],raw.replace(':','').lower()))
+    need(len(records)==1,'SIGNER_REPORT_FORMAT_OR_COUNT_HOLD')
+    if records[0][0].lower().startswith('v3.0'):
+        need([x.lower() for x in re.findall(r'^\s*Verified using v3 scheme\s*\(APK Signature Scheme v3\)\s*:\s*(true|false)\s*$',report,re.M|re.I)]==['true'],'V3_VERIFICATION_HOLD')
+    need(records[0][1]==expected,'ACTUAL_CERT_MISMATCH')
+def payload(p):
+    with zipfile.ZipFile(p) as z:
+        names=z.namelist(); need(len(names)==len(set(names)) and z.testzip() is None,'APK_ZIP_HOLD')
+        return {n:hashlib.sha256(z.read(n)).hexdigest() for n in names if not re.fullmatch(r'META-INF/(?:MANIFEST\.MF|[^/]+\.(?:SF|RSA|DSA|EC))',n,re.I)}
+def main():
+    root=H/'storage/shared/GPOS/APKs/TEST/Micrathene'; dest=root/N
+    bases=[H/'GPOS/LilBaker',H/'GPOS/Micrathene/LocalBuilds']
+    keys=[b/'Micrathene_MLU_TEST_Signer' for b in bases if os.path.lexists(b/'Micrathene_MLU_TEST_Signer')]
+    need(len(keys)==1 and keys[0].is_dir() and not keys[0].is_symlink(),'RETAINED_SIGNER_LOCATION_HOLD')
+    k=keys[0]/'micrathene-mlu-test.p12'; pin=keys[0]/'CERT_SHA256.txt'
+    need(regular(k) and regular(pin),'RETAINED_SIGNER_INCOMPLETE')
+    cert=hashlib.sha256(output('keytool','-exportcert','-keystore',k,'-storetype','PKCS12','-storepass','android','-alias','micrathene_mlu_test')).hexdigest()
+    need(pin.read_text().strip()==cert,'RETAINED_CERT_MISMATCH'); print('EXPECTED_CERT_SHA256='+cert,flush=True)
+    hits=[]
+    for b in bases:
+        for r in b.glob('Micrathene_MLU03B_*/BAKE_RECEIPT.txt'):
+            if not regular(r): continue
+            lines=r.read_text().splitlines(); d=dict(x.split('=',1) for x in lines[1:] if '=' in x)
+            if not lines or lines[0]!='GPOS_MLU03B_UNSIGNED_BAKE_PASS' or d.get('PACKAGE')!=A or d.get('SHA256')!=SHA or d.get('APK')!=str(root/U): continue
+            m=r.parent/'INPUT_SHA256SUMS.txt'
+            if not regular(m) or digest(m)!=PIN: continue
+            src=next((p for p in (r.parent/U,root/U) if regular(p) and digest(p)==SHA),None)
+            if src is None: continue
+            for f in r.parent.glob('SignOnly_*/signed.apk'):
+                if regular(f): hits.append((src,f))
+    need(hits,'NO_SIGNED_SCRATCH_FOUND'); need(len({digest(f) for _,f in hits})==1,'AMBIGUOUS_SIGNED_SCRATCH')
+    src,f=hits[0]; print('SIGNED_SCRATCH='+str(f),flush=True)
+    need(payload(src)==payload(f),'SIGNED_PAYLOAD_CHANGED')
+    need("package: name='"+A+"'" in output('aapt2','dump','badging',f).decode(),'PACKAGE_MISMATCH')
+    report=output('apksigner','verify','--min-sdk-version','29','--max-sdk-version','29','--verbose','--print-certs',f).decode()
+    print(report,flush=True); verify_report(report,cert)
+    output('zipalign','-c','4',f); h=digest(f)
+    need(digest(src)==SHA,'ORIGINAL_CHANGED'); need(root.is_dir(),'TEST_SHELF_MISSING')
+    if os.path.lexists(dest): need(regular(dest) and digest(dest)==h,'SIGNED_DESTINATION_COLLISION')
+    else:
+        with f.open('rb') as a,dest.open('xb') as b:
+            shutil.copyfileobj(a,b); b.flush(); os.fsync(b.fileno())
+    need(digest(dest)==h,'DELIVERY_HASH_MISMATCH')
+    verify_report(output('apksigner','verify','--min-sdk-version','29','--max-sdk-version','29','--verbose','--print-certs',dest).decode(),cert)
+    print('GPOS_MLU03B_SIGNED_APK_PASS\nPACKAGE='+A+'\nSHA256='+h+'\nAPK='+str(dest)+'\nTEST_CERT_SHA256='+cert+'\nINSTALL=HOLD\nRELEASE=HOLD',flush=True)
+if __name__=='__main__':
+    try: main()
+    except S.CalledProcessError as e:
+        print(e.output.decode(errors='replace') if e.output else '',flush=True); print('GPOS_MLU03B_SIGN_HOLD=TOOL_FAILED',flush=True); sys.exit(1)
+    except Exception as e: print('GPOS_MLU03B_SIGN_HOLD='+str(e),flush=True); sys.exit(1)
+PY
