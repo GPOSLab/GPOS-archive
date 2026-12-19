@@ -1,0 +1,141 @@
+{
+  "schema": "win95-registry-patch-v1",
+  "version": "0.1",
+  "purpose": "Add Morning and Day active routines and add runtime handoff wiring to existing Night Shift without creating circular Registry dependencies.",
+  "apply_when": "When Shift Scheduler / Operations Clock is integrated. Do not invalidate sealed WIN95 CD v0.16 merely to install scheduler-less routine metadata.",
+  "add_entries": [
+    {
+      "id": "OPS-005",
+      "name": "Morning Shift / OPEN",
+      "status": "ACTIVE_ROUTINE",
+      "implementation": "routine",
+      "owner": "Chef + WIN95",
+      "risk": "LOW",
+      "auto_update_allowed": false,
+      "dependencies": [
+        "CORE-004",
+        "CORE-005"
+      ],
+      "notes": "Light opening shift. Runtime continuity consumes Night handoff; Registry dependency deliberately does not point to Night to avoid operational cycles.",
+      "runtime_handoff": {
+        "previous_shift": "OPS-001",
+        "handoff_schema": "WIN95_SHIFT_HANDOFF_SCHEMA_v0.1.json",
+        "required_jobs": [
+          "M1_NIGHT_HANDOFF_VERIFY",
+          "M2_OPENING_HEALTH",
+          "M3_CHANGE_DELTA",
+          "M4_PRIORITY_TRIAGE",
+          "M5_DAY_BRIEF"
+        ]
+      },
+      "capabilities": {
+        "allowed_actions": [
+          "read_metadata",
+          "read_reports",
+          "run_registry_health",
+          "produce_report",
+          "produce_handoff",
+          "route_relevant_specialists"
+        ],
+        "forbidden_actions": [
+          "production_mutation",
+          "ledger_modify",
+          "payout_execute",
+          "ban_execute",
+          "policy_accept",
+          "destructive_cleanup",
+          "silent_rule_replace",
+          "release_approve"
+        ]
+      }
+    },
+    {
+      "id": "OPS-006",
+      "name": "Day Shift / WORKING",
+      "status": "ACTIVE_ROUTINE",
+      "implementation": "routine",
+      "owner": "Chef + WIN95",
+      "risk": "MEDIUM",
+      "auto_update_allowed": false,
+      "dependencies": [
+        "CORE-004",
+        "CORE-005",
+        "PLAN-001"
+      ],
+      "notes": "Targeted active-work shift. Runtime continuity consumes Morning handoff. Uses I5 only at meaningful integration; I13/CC13 only for milestone/high-risk/freeze.",
+      "runtime_handoff": {
+        "previous_shift": "OPS-005",
+        "handoff_schema": "WIN95_SHIFT_HANDOFF_SCHEMA_v0.1.json",
+        "required_jobs": [
+          "D1_MORNING_HANDOFF_VERIFY",
+          "D2_ACTIVE_WORK_WATCH",
+          "D3_RISK_SELECTED_SPECIALISTS",
+          "D4_TARGETED_REGRESSION",
+          "D5_CHEF_CORRELATION",
+          "D6_NIGHT_ATTACK_LIST"
+        ]
+      },
+      "capabilities": {
+        "allowed_actions": [
+          "read_metadata",
+          "read_reports",
+          "inspect_changed_scope",
+          "run_targeted_checks",
+          "produce_report",
+          "produce_handoff",
+          "route_relevant_specialists",
+          "request_i5_when_applicable"
+        ],
+        "forbidden_actions": [
+          "automatic_allc",
+          "automatic_cc13",
+          "automatic_i13",
+          "production_mutation",
+          "ledger_modify",
+          "payout_execute",
+          "ban_execute",
+          "policy_accept",
+          "destructive_cleanup",
+          "silent_rule_replace",
+          "release_approve"
+        ]
+      }
+    }
+  ],
+  "update_entries": [
+    {
+      "id": "OPS-001",
+      "set": {
+        "notes": "Unattended deep-hunt shift. Runtime continuity FIRST consumes Day handoff, then runs risk-selected NS/NS+NG/deep checks, and produces Morning handoff. Scheduler registration still pending.",
+        "runtime_handoff": {
+          "previous_shift": "OPS-006",
+          "handoff_schema": "WIN95_SHIFT_HANDOFF_SCHEMA_v0.1.json",
+          "required_jobs": [
+            "N1_DAY_HANDOFF_VERIFY",
+            "NS",
+            "NS+NG",
+            "DEEP_HUNT",
+            "MORNING_HANDOFF"
+          ]
+        }
+      }
+    }
+  ],
+  "michelin_future_adapter_update": {
+    "allowed_registry_yellows_add": {
+      "OPS-005": "Morning Shift is intentionally an ACTIVE_ROUTINE until the Shift Scheduler is executable.",
+      "OPS-006": "Day Shift is intentionally an ACTIVE_ROUTINE until the Shift Scheduler is executable."
+    },
+    "required_active_routines_add": {
+      "OPS-005": "ACTIVE_ROUTINE",
+      "OPS-006": "ACTIVE_ROUTINE"
+    }
+  },
+  "anti_overengineering": {
+    "permanent_evening_shift": false,
+    "evening_manual_status_only": true,
+    "no_registry_dependency_cycle": true,
+    "no_automatic_allc_per_shift": true,
+    "no_automatic_cc13_per_shift": true
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "artifact": "Android UI Forge v1.1",
+  "sha256": "7fbf3e277e97213666b537b915f8e7cdea97d8045d2953eb3f82dc8d27ce61c5",
+  "bytes": 14801,
+  "checks": {
+    "viewport_fit_cover": true,
+    "touch_target_48": true,
+    "safe_area_top": true,
+    "safe_area_bottom": true,
+    "routes_all": true,
+    "no_delete_action": true,
+    "bottom_nav": true,
+    "read_only_notice": true,
+    "android_file_size_lt_100k": true
+  },
+  "result": "PASS"
+}

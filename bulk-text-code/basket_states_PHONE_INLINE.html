@@ -1,0 +1,109 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Basket states — inline</title>
+<style>
+body{margin:0;padding:16px;background:#f5f0e5;font-family:Arial,sans-serif}
+h2{font-size:18px}
+.card{background:white;border-radius:16px;margin:14px 0;padding:8px}
+.label{text-align:center;font-weight:bold;font-size:13px;padding:6px}
+svg{display:block;width:100%;height:auto}
+</style></head><body>
+<h2>Basket states — inline SVG</h2>
+<div class="card"><div class="label">HALF-EMPTY</div>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620">
+<defs>
+  <pattern id="mesh" width="38" height="38" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <path d="M0 0V38 M19 0V38" stroke="#191919" stroke-width="7"/>
+  </pattern>
+  <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%">
+    <feGaussianBlur stdDeviation="10"/>
+  </filter>
+  <clipPath id="bodyclip"><path d="M210 220 L690 220 L625 535 Q450 565 275 535 Z"/></clipPath>
+</defs>
+
+<!-- transparent-background reusable basket component -->
+<ellipse cx="450" cy="548" rx="205" ry="25" fill="#000" opacity=".18" filter="url(#shadow)"/>
+
+<!-- dark inside -->
+<ellipse cx="450" cy="222" rx="250" ry="58" fill="#262626"/>
+
+<!-- PAPER LAYER: change display to none for empty; use .half or .full -->
+<g id="paper-full" style="display:none" fill="#faf9f3" stroke="#202020" stroke-width="9" stroke-linejoin="round">
+ <path d="M260 213 Q270 160 320 171 L351 135 Q389 137 397 188 L420 147 Q444 102 484 137 L510 173 Q529 130 564 145 L602 184 Q641 167 662 212 Z"/>
+ <path d="M318 208 L346 169 L374 201 L394 153 L421 205"/>
+ <path d="M456 195 L480 151 L510 191 L538 160 L563 207"/>
+</g>
+
+<g id="paper-half" fill="#faf9f3" stroke="#202020" stroke-width="9" stroke-linejoin="round">
+ <path d="M300 214 Q309 180 344 184 L369 163 Q397 169 401 204 L431 182 Q459 169 475 204 L508 184 Q538 182 552 214 Z"/>
+ <path d="M345 207 L369 178 L392 205 M437 205 L459 183 L476 205"/>
+</g>
+
+<!-- body base -->
+<path d="M210 220 L690 220 L625 535 Q450 565 275 535 Z" fill="#f6f2e8" stroke="#151515" stroke-width="13"/>
+
+<!-- diamond wire mesh -->
+<g clip-path="url(#bodyclip)">
+ <path d="M130 180 L735 590 M90 225 L690 630 M175 160 L760 550 M245 160 L785 500 M315 160 L800 450 M385 160 L810 400 M455 160 L815 350
+          M770 180 L165 590 M810 225 L210 630 M725 160 L140 550 M655 160 L115 500 M585 160 L100 450 M515 160 L90 400 M445 160 L85 350"
+       fill="none" stroke="#171717" stroke-width="10" stroke-linecap="round"/>
+</g>
+
+<!-- heavy upper rim, drawn last -->
+<ellipse cx="450" cy="220" rx="252" ry="61" fill="none" stroke="#111" stroke-width="18"/>
+<ellipse cx="450" cy="220" rx="235" ry="43" fill="none" stroke="#333" stroke-width="7"/>
+
+<!-- bottom rim -->
+<path d="M275 535 Q450 570 625 535" fill="none" stroke="#111" stroke-width="15" stroke-linecap="round"/>
+</svg>
+</div>
+<div class="card"><div class="label">EMPTY</div>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620">
+<defs>
+  <pattern id="mesh" width="38" height="38" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <path d="M0 0V38 M19 0V38" stroke="#191919" stroke-width="7"/>
+  </pattern>
+  <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%">
+    <feGaussianBlur stdDeviation="10"/>
+  </filter>
+  <clipPath id="bodyclip"><path d="M210 220 L690 220 L625 535 Q450 565 275 535 Z"/></clipPath>
+</defs>
+
+<!-- transparent-background reusable basket component -->
+<ellipse cx="450" cy="548" rx="205" ry="25" fill="#000" opacity=".18" filter="url(#shadow)"/>
+
+<!-- dark inside -->
+<ellipse cx="450" cy="222" rx="250" ry="58" fill="#262626"/>
+
+<!-- PAPER LAYER: change display to none for empty; use .half or .full -->
+<g id="paper-full" style="display:none" fill="#faf9f3" stroke="#202020" stroke-width="9" stroke-linejoin="round">
+ <path d="M260 213 Q270 160 320 171 L351 135 Q389 137 397 188 L420 147 Q444 102 484 137 L510 173 Q529 130 564 145 L602 184 Q641 167 662 212 Z"/>
+ <path d="M318 208 L346 169 L374 201 L394 153 L421 205"/>
+ <path d="M456 195 L480 151 L510 191 L538 160 L563 207"/>
+</g>
+
+<g id="paper-half" style="display:none" fill="#faf9f3" stroke="#202020" stroke-width="9" stroke-linejoin="round">
+ <path d="M300 214 Q309 180 344 184 L369 163 Q397 169 401 204 L431 182 Q459 169 475 204 L508 184 Q538 182 552 214 Z"/>
+ <path d="M345 207 L369 178 L392 205 M437 205 L459 183 L476 205"/>
+</g>
+
+<!-- body base -->
+<path d="M210 220 L690 220 L625 535 Q450 565 275 535 Z" fill="#f6f2e8" stroke="#151515" stroke-width="13"/>
+
+<!-- diamond wire mesh -->
+<g clip-path="url(#bodyclip)">
+ <path d="M130 180 L735 590 M90 225 L690 630 M175 160 L760 550 M245 160 L785 500 M315 160 L800 450 M385 160 L810 400 M455 160 L815 350
+          M770 180 L165 590 M810 225 L210 630 M725 160 L140 550 M655 160 L115 500 M585 160 L100 450 M515 160 L90 400 M445 160 L85 350"
+       fill="none" stroke="#171717" stroke-width="10" stroke-linecap="round"/>
+</g>
+
+<!-- heavy upper rim, drawn last -->
+<ellipse cx="450" cy="220" rx="252" ry="61" fill="none" stroke="#111" stroke-width="18"/>
+<ellipse cx="450" cy="220" rx="235" ry="43" fill="none" stroke="#333" stroke-width="7"/>
+
+<!-- bottom rim -->
+<path d="M275 535 Q450 570 625 535" fill="none" stroke="#111" stroke-width="15" stroke-linecap="round"/>
+</svg>
+</div>
+</body></html>

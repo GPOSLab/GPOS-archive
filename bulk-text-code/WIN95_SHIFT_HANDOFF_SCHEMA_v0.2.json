@@ -1,0 +1,87 @@
+{
+  "schema": "win95-shift-handoff-v2",
+  "version": "0.2",
+  "required_fields": [
+    "handoff_id",
+    "shift",
+    "previous_shift",
+    "previous_handoff_id",
+    "period_start",
+    "period_end",
+    "evidence_current",
+    "continuity_state",
+    "completed_jobs",
+    "unresolved_items",
+    "new_findings",
+    "resolved_items",
+    "changed_scope",
+    "checks_not_rerun",
+    "integration_counter",
+    "next_shift_priorities",
+    "evidence_refs"
+  ],
+  "shift_chain": {
+    "morning": "night",
+    "day": "morning",
+    "night": "day"
+  },
+  "continuity_states": [
+    "GREEN",
+    "HOLD",
+    "RED"
+  ],
+  "completed_job_required_fields": [
+    "job_id",
+    "result",
+    "evidence_refs"
+  ],
+  "unresolved_item_required_fields": [
+    "finding_id",
+    "severity",
+    "root_cause_key",
+    "summary",
+    "evidence_refs",
+    "carry_forward"
+  ],
+  "resolved_item_required_fields": [
+    "finding_id",
+    "resolution_summary",
+    "resolution_evidence_refs",
+    "regression_evidence_refs"
+  ],
+  "integration_counter": {
+    "required_fields": [
+      "project_id",
+      "value",
+      "last_increment_event_id",
+      "next_i5",
+      "next_i13"
+    ],
+    "monotonic": true,
+    "i5_rule": "every 5th meaningful integration",
+    "i13_rule": "every 13th meaningful integration"
+  },
+  "required_continuity_checks": [
+    "previous_handoff_exists",
+    "previous_shift_matches",
+    "prior_evidence_current",
+    "completed_jobs_have_evidence",
+    "unresolved_blockers_carried_forward",
+    "resolved_blockers_have_resolution_evidence",
+    "contradictions_preserved",
+    "changed_scope_declared",
+    "integration_counter_continuous",
+    "deferred_work_explained",
+    "checks_not_rerun_recorded",
+    "next_priorities_present",
+    "current_handoff_emitted"
+  ],
+  "severity_order": [
+    "RED",
+    "ORANGE",
+    "YELLOW",
+    "BLUE",
+    "GREEN"
+  ],
+  "rule": "A missing/invalid previous handoff prevents continuity GREEN but does not prevent safe read-only inspection."
+}

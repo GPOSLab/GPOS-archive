@@ -1,0 +1,61 @@
+{
+  "schema": "win95-shift-wiring-v1",
+  "version": "0.1",
+  "status": "WIRED_SCHEDULER_NOT_ACTIVE",
+  "owner": [
+    "Chef",
+    "WIN95"
+  ],
+  "shifts": {
+    "morning": {
+      "previous_shift": "night",
+      "jobs": [
+        "M1_NIGHT_HANDOFF_VERIFY",
+        "M2_OPENING_HEALTH",
+        "M3_CHANGE_DELTA",
+        "M4_PRIORITY_TRIAGE",
+        "M5_DAY_BRIEF"
+      ],
+      "depth": "LIGHT",
+      "default_priority_limit": 5,
+      "forbidden_default_gates": [
+        "C2",
+        "I13",
+        "CC13",
+        "ALLC"
+      ]
+    },
+    "day": {
+      "previous_shift": "morning",
+      "jobs": [
+        "D1_MORNING_HANDOFF_VERIFY",
+        "D2_ACTIVE_WORK_WATCH",
+        "D3_RISK_SELECTED_SPECIALISTS",
+        "D4_TARGETED_REGRESSION",
+        "D5_CHEF_CORRELATION",
+        "D6_NIGHT_ATTACK_LIST"
+      ],
+      "depth": "TARGETED",
+      "i5": "WHEN_MEANINGFUL_INTEGRATION",
+      "i13_cc13": "MILESTONE_HIGH_RISK_FREEZE_ONLY",
+      "allc": "EXCEPTION_ONLY"
+    },
+    "night": {
+      "previous_shift": "day",
+      "jobs": [
+        "N1_DAY_HANDOFF_VERIFY",
+        "NS",
+        "NS+NG",
+        "DEEP_HUNT",
+        "MORNING_HANDOFF"
+      ],
+      "depth": "DEEP",
+      "broad_checks": "RISK_SELECTED"
+    }
+  },
+  "evening": {
+    "permanent_shift": false,
+    "manual_command": "EVENING STATUS",
+    "purpose": "Human-facing Day-to-Night summary only; no new audit layer."
+  }
+}

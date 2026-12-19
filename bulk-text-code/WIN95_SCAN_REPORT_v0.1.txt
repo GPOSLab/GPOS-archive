@@ -1,0 +1,57 @@
+BEERLICITY WIN95 UPDATER SCANNER v0.1
+==========================================
+Registry version: 0.1
+Overall: YELLOW
+Entries: 21 | GREEN 11 | YELLOW 10 | HOLD 0 | RED 0
+
+[YELLOW] WIN95-001 WIN95 Updater — PLANNED
+  - YELLOW UNRESOLVED_DEPENDENCY: Dependency not represented as a registry entry: WIN95 Program Registry
+  - GREEN PLANNED_IGNORED: Design-only entry; excluded from installed-update scanning.
+[GREEN] WIN95-002 Cellar Inventory — ACTIVE_VERIFIED
+  metadata OK
+[GREEN] WIN95-003 Busboy Housekeeping — ACTIVE_VERIFIED
+  metadata OK
+[GREEN] WIN95-004 Kitchen Prep — ACTIVE_VERIFIED
+  metadata OK
+[YELLOW] WIN95-005 Farnsworth Self-Test — ACTIVE_VERIFIED
+  - YELLOW UNRESOLVED_DEPENDENCY: Dependency not represented as a registry entry: WIN95 runtime
+[GREEN] AUDIT-001 Dirty Thirteen / C1 — ACTIVE_VERIFIED
+  metadata OK
+[GREEN] AUDIT-002 13x13 / C2 — ACTIVE_VERIFIED
+  metadata OK
+[GREEN] AUDIT-003 Angry Jury / C3 — ACTIVE_VERIFIED
+  metadata OK
+[GREEN] AUDIT-004 Fresh Eyes / FR — ACTIVE_VERIFIED
+  metadata OK
+[YELLOW] AUDIT-005 C4 Frontend Dynamic/Flow — ACTIVE_ROUTINE
+  - YELLOW ROUTINE_NOT_SCRIPT_PROVEN: Working routine/preset exists, but standalone executable implementation is not yet registered.
+[YELLOW] AUDIT-006 C5 Deep Basement Cleaning — ACTIVE_ROUTINE
+  - YELLOW ROUTINE_NOT_SCRIPT_PROVEN: Working routine/preset exists, but standalone executable implementation is not yet registered.
+[YELLOW] OPS-001 Night Shift / NS — ACTIVE_ROUTINE
+  - YELLOW UNRESOLVED_DEPENDENCY: Dependency not represented as a registry entry: risk-selected checks
+  - YELLOW ROUTINE_NOT_SCRIPT_PROVEN: Working routine/preset exists, but standalone executable implementation is not yet registered.
+[YELLOW] OPS-002 NS+NG — ACTIVE_ROUTINE
+  - YELLOW ROUTINE_NOT_SCRIPT_PROVEN: Working routine/preset exists, but standalone executable implementation is not yet registered.
+[YELLOW] OPS-003 Migration Audit — TRIAL
+  - YELLOW TRIAL_NEEDS_EVIDENCE: Trial routine needs executable/path/hash or other implementation evidence before promotion.
+[YELLOW] OPS-004 ALLC — ACTIVE_ROUTINE
+  - YELLOW UNRESOLVED_DEPENDENCY: Dependency not represented as a registry entry: C1
+  - YELLOW UNRESOLVED_DEPENDENCY: Dependency not represented as a registry entry: C2
+  - YELLOW UNRESOLVED_DEPENDENCY: Dependency not represented as a registry entry: C3
+  - YELLOW UNRESOLVED_DEPENDENCY: Dependency not represented as a registry entry: C4
+  - YELLOW UNRESOLVED_DEPENDENCY: Dependency not represented as a registry entry: C5
+  - YELLOW ROUTINE_NOT_SCRIPT_PROVEN: Working routine/preset exists, but standalone executable implementation is not yet registered.
+[YELLOW] PLAN-001 Chef Dispatch & Correlation Engine — PLANNED
+  - YELLOW UNRESOLVED_DEPENDENCY: Dependency not represented as a registry entry: WIN95 Program Registry
+  - GREEN PLANNED_IGNORED: Design-only entry; excluded from installed-update scanning.
+[GREEN] PLAN-002 Tom Front Door Test Lab — PLANNED
+  - GREEN PLANNED_IGNORED: Design-only entry; excluded from installed-update scanning.
+[GREEN] PLAN-003 Koshey Treasury Proof Lab — PLANNED
+  - GREEN PLANNED_IGNORED: Design-only entry; excluded from installed-update scanning.
+[GREEN] PLAN-004 Scammer Devil's Workbench — PLANNED
+  - GREEN PLANNED_IGNORED: Design-only entry; excluded from installed-update scanning.
+[GREEN] PLAN-005 Jerry + Kirill Patron Lab — PLANNED
+  - GREEN PLANNED_IGNORED: Design-only entry; excluded from installed-update scanning.
+[YELLOW] PLAN-006 Michelin Star Gate — PLANNED
+  - YELLOW UNRESOLVED_DEPENDENCY: Dependency not represented as a registry entry: current evidence pack
+  - GREEN PLANNED_IGNORED: Design-only entry; excluded from installed-update scanning.

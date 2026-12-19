@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350">
+<rect width="1080" height="1350" fill="#F5F2EA"/>
+<rect x="54" y="54" width="972" height="1242" rx="36" fill="#FFFFFF" stroke="#DED9CE" stroke-width="3"/>
+
+<!-- Header -->
+<text x="92" y="118" font-family="Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="3" fill="#F25F4B">BLUE DRAGON / AD FORGE TEST</text>
+<text x="92" y="214" font-family="Arial, sans-serif" font-size="82" font-weight="900" fill="#17223A">TOY SALE</text>
+<text x="94" y="264" font-family="Arial, sans-serif" font-size="30" fill="#6F7787">Games • Blocks • Vehicles • Puzzles</text>
+
+<!-- Offer panel -->
+<rect x="92" y="310" width="896" height="136" rx="24" fill="#17223A"/>
+<text x="126" y="365" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#F7C948">CLEAR THE SHELVES. KEEP THE FUN.</text>
+<text x="126" y="410" font-family="Arial, sans-serif" font-size="25" fill="#DDE4F0">Selected toys on sale. Add your real offer, date and location.</text>
+
+<!-- Main visual zone -->
+<rect x="92" y="486" width="896" height="446" rx="28" fill="#FFF8E8" stroke="#E5DFD2" stroke-width="2"/>
+
+<!-- Train -->
+<g transform="translate(132,570)">
+  <rect x="0" y="82" width="250" height="92" rx="20" fill="#4C8DFF"/>
+  <rect x="155" y="26" width="86" height="72" rx="14" fill="#F25F4B"/>
+  <rect x="176" y="40" width="44" height="34" rx="5" fill="#CDE0FF"/>
+  <rect x="22" y="48" width="80" height="62" rx="12" fill="#F7C948"/>
+  <rect x="46" y="6" width="20" height="46" rx="6" fill="#17223A"/>
+  <circle cx="58" cy="181" r="31" fill="#17223A"/>
+  <circle cx="192" cy="181" r="31" fill="#17223A"/>
+  <circle cx="58" cy="181" r="13" fill="#D7DEE9"/>
+  <circle cx="192" cy="181" r="13" fill="#D7DEE9"/>
+</g>
+
+<!-- Blocks, balanced support cluster -->
+<g transform="translate(462,555)">
+  <rect x="0" y="105" width="112" height="112" rx="18" fill="#F7C948"/>
+  <text x="34" y="183" font-family="Arial, sans-serif" font-size="58" font-weight="900" fill="#17223A">A</text>
+  <rect x="120" y="48" width="112" height="112" rx="18" fill="#67C7B3"/>
+  <text x="154" y="126" font-family="Arial, sans-serif" font-size="58" font-weight="900" fill="#17223A">B</text>
+  <rect x="240" y="105" width="112" height="112" rx="18" fill="#F25F4B"/>
+  <text x="274" y="183" font-family="Arial, sans-serif" font-size="58" font-weight="900" fill="#FFFFFF">C</text>
+</g>
+
+<!-- Ball -->
+<circle cx="820" cy="775" r="84" fill="#4C8DFF"/>
+<path d="M 756 736 C 800 718 847 728 876 770" fill="none" stroke="#FFFFFF" stroke-width="14"/>
+<path d="M 778 838 C 807 796 846 774 894 772" fill="none" stroke="#FFFFFF" stroke-width="14"/>
+
+<!-- Labels row -->
+<g font-family="Arial, sans-serif">
+  <rect x="92" y="970" width="276" height="114" rx="22" fill="#EEF3FF"/>
+  <text x="120" y="1014" font-size="18" font-weight="700" fill="#4C8DFF">WHAT'S INCLUDED</text>
+  <text x="120" y="1054" font-size="25" font-weight="700" fill="#17223A">Popular toy categories</text>
+
+  <rect x="386" y="970" width="276" height="114" rx="22" fill="#FFF4D4"/>
+  <text x="414" y="1014" font-size="18" font-weight="700" fill="#B78300">YOUR OFFER</text>
+  <text x="414" y="1054" font-size="25" font-weight="700" fill="#17223A">Add real savings here</text>
+
+  <rect x="680" y="970" width="308" height="114" rx="22" fill="#EAF8F4"/>
+  <text x="708" y="1014" font-size="18" font-weight="700" fill="#2B8C76">EVENT DETAILS</text>
+  <text x="708" y="1054" font-size="25" font-weight="700" fill="#17223A">Add date + location</text>
+</g>
+
+<!-- CTA -->
+<rect x="92" y="1126" width="896" height="116" rx="24" fill="#17223A"/>
+<text x="126" y="1198" font-family="Arial, sans-serif" font-size="40" font-weight="900" fill="#FFFFFF">SHOP THE TOY SALE</text>
+<rect x="778" y="1154" width="170" height="60" rx="16" fill="#F7C948"/>
+<text x="817" y="1193" font-family="Arial, sans-serif" font-size="24" font-weight="900" fill="#17223A">GO →</text>
+</svg>

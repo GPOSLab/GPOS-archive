@@ -1,0 +1,159 @@
+{
+  "status": "PASS",
+  "tests": [
+    {
+      "test": "load_portrait",
+      "pass": true,
+      "detail": [
+        "GPOS Ad Forge \u2014 Sacrificial Lamb",
+        1080,
+        1350
+      ]
+    },
+    {
+      "test": "demo_layers",
+      "pass": true,
+      "detail": 7
+    },
+    {
+      "test": "add_text",
+      "pass": true,
+      "detail": [
+        7,
+        8
+      ]
+    },
+    {
+      "test": "inspector_text",
+      "pass": true,
+      "detail": "TEST HEADLINE"
+    },
+    {
+      "test": "aspect_square",
+      "pass": true,
+      "detail": [
+        1080,
+        1080
+      ]
+    },
+    {
+      "test": "demo_restores_portrait",
+      "pass": true,
+      "detail": [
+        1080,
+        1350
+      ]
+    },
+    {
+      "test": "import_image",
+      "pass": true,
+      "detail": 8
+    },
+    {
+      "test": "import_logo",
+      "pass": true,
+      "detail": "logo"
+    },
+    {
+      "test": "import_background",
+      "pass": true,
+      "detail": "data:image/png;base64,iVBORw0K"
+    },
+    {
+      "test": "drag_move",
+      "pass": true,
+      "detail": {
+        "before": [
+          100,
+          745
+        ],
+        "after": [
+          153.33333333333331,
+          776.1111111111111
+        ]
+      }
+    },
+    {
+      "test": "drag_resize",
+      "pass": true,
+      "detail": {
+        "before": [
+          470,
+          126
+        ],
+        "after": [
+          532.2222222222222,
+          166
+        ]
+      }
+    },
+    {
+      "test": "duplicate",
+      "pass": true,
+      "detail": [
+        7,
+        8
+      ]
+    },
+    {
+      "test": "send_back",
+      "pass": true,
+      "detail": [
+        8,
+        8
+      ]
+    },
+    {
+      "test": "save_project_format",
+      "pass": true,
+      "detail": [
+        "GPOS_AD_FORGE_PROJECT",
+        "0.1-sacrificial"
+      ]
+    },
+    {
+      "test": "load_project_roundtrip",
+      "pass": true,
+      "detail": [
+        8,
+        8,
+        "Project loaded and hydrated."
+      ]
+    },
+    {
+      "test": "png_export",
+      "pass": true,
+      "detail": [
+        [
+          1080,
+          1350
+        ],
+        "RGBA",
+        1000949
+      ]
+    },
+    {
+      "test": "jpg_export",
+      "pass": true,
+      "detail": [
+        [
+          1080,
+          1350
+        ],
+        "RGB",
+        126032
+      ]
+    },
+    {
+      "test": "preview_mode",
+      "pass": true,
+      "detail": true
+    },
+    {
+      "test": "no_browser_errors",
+      "pass": true,
+      "detail": []
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350">
+<defs>
+  <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+    <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#000" flood-opacity=".18"/>
+  </filter>
+  <pattern id="stripe" width="26" height="26" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="13" height="26" fill="#F7C948"/>
+    <rect x="13" width="13" height="26" fill="#17223A"/>
+  </pattern>
+</defs>
+
+<!-- Background -->
+<rect width="1080" height="1350" fill="#F1EADF"/>
+<path d="M0,0 L1080,0 L1080,188 L0,298 Z" fill="#17223A"/>
+<path d="M0,1180 L1080,1050 L1080,1350 L0,1350 Z" fill="#F25F4B"/>
+<rect x="0" y="292" width="1080" height="18" fill="url(#stripe)"/>
+
+<!-- Brand / kicker -->
+<text x="76" y="90" font-family="Arial Black,Arial,sans-serif" font-size="26" letter-spacing="5" fill="#F7C948">BLUE DRAGON TEST PRESS</text>
+<text x="76" y="137" font-family="Arial, sans-serif" font-size="18" letter-spacing="3" fill="#D4DBE8">NO TEMPLATE GRID / TOY SELL-OUT</text>
+
+<!-- Main headline, intentionally irregular -->
+<g filter="url(#shadow)">
+  <text x="74" y="412" font-family="Arial Black,Arial,sans-serif" font-size="125" fill="#17223A" transform="rotate(-4 74 412)">TOY</text>
+  <text x="360" y="423" font-family="Arial Black,Arial,sans-serif" font-size="122" fill="#F25F4B" transform="rotate(2 360 423)">SELL-</text>
+  <text x="665" y="420" font-family="Arial Black,Arial,sans-serif" font-size="122" fill="#17223A" transform="rotate(-2 665 420)">OUT</text>
+</g>
+
+<!-- rough underline / motion stroke -->
+<path d="M88,452 C280,430 540,474 942,438" fill="none" stroke="#4C8DFF" stroke-width="18" stroke-linecap="round"/>
+
+<!-- Left toy stack: train -->
+<g transform="translate(72,560) rotate(-6 180 130)">
+  <rect x="0" y="92" width="250" height="90" rx="18" fill="#4C8DFF" stroke="#17223A" stroke-width="7"/>
+  <rect x="145" y="30" width="90" height="78" rx="14" fill="#F25F4B" stroke="#17223A" stroke-width="7"/>
+  <rect x="168" y="49" width="44" height="32" rx="5" fill="#F1EADF"/>
+  <rect x="24" y="58" width="82" height="54" rx="10" fill="#F7C948" stroke="#17223A" stroke-width="7"/>
+  <rect x="48" y="10" width="20" height="52" rx="6" fill="#17223A"/>
+  <circle cx="62" cy="191" r="31" fill="#17223A"/>
+  <circle cx="196" cy="191" r="31" fill="#17223A"/>
+  <circle cx="62" cy="191" r="12" fill="#F1EADF"/>
+  <circle cx="196" cy="191" r="12" fill="#F1EADF"/>
+</g>
+
+<!-- center blocks in perspective-like stack -->
+<g transform="translate(370,560)">
+  <g transform="rotate(-7 70 70)">
+    <rect x="0" y="0" width="138" height="138" rx="18" fill="#F7C948" stroke="#17223A" stroke-width="8"/>
+    <text x="41" y="94" font-family="Arial Black,Arial,sans-serif" font-size="70" fill="#17223A">A</text>
+  </g>
+  <g transform="translate(116,82) rotate(8 70 70)">
+    <rect x="0" y="0" width="138" height="138" rx="18" fill="#67C7B3" stroke="#17223A" stroke-width="8"/>
+    <text x="39" y="94" font-family="Arial Black,Arial,sans-serif" font-size="70" fill="#17223A">B</text>
+  </g>
+  <g transform="translate(230,-18) rotate(4 70 70)">
+    <rect x="0" y="0" width="138" height="138" rx="18" fill="#F25F4B" stroke="#17223A" stroke-width="8"/>
+    <text x="39" y="94" font-family="Arial Black,Arial,sans-serif" font-size="70" fill="#FFFFFF">C</text>
+  </g>
+</g>
+
+<!-- Right stacking rings -->
+<g transform="translate(770,520) rotate(7 120 180)">
+  <rect x="103" y="36" width="18" height="260" rx="9" fill="#17223A"/>
+  <ellipse cx="112" cy="280" rx="88" ry="22" fill="#17223A"/>
+  <rect x="36" y="225" width="152" height="38" rx="18" fill="#4C8DFF" stroke="#17223A" stroke-width="7"/>
+  <rect x="48" y="175" width="128" height="38" rx="18" fill="#67C7B3" stroke="#17223A" stroke-width="7"/>
+  <rect x="58" y="128" width="108" height="38" rx="18" fill="#F7C948" stroke="#17223A" stroke-width="7"/>
+  <rect x="70" y="84" width="84" height="38" rx="18" fill="#F25F4B" stroke="#17223A" stroke-width="7"/>
+  <circle cx="112" cy="52" r="27" fill="#F7C948" stroke="#17223A" stroke-width="7"/>
+</g>
+
+<!-- torn info label -->
+<path d="M72,850 L610,826 L624,970 L92,996 Z" fill="#17223A" filter="url(#shadow)"/>
+<text x="112" y="892" font-family="Arial Black,Arial,sans-serif" font-size="28" letter-spacing="2" fill="#F7C948">GAMES / BUILDS / RIDES / PUZZLES</text>
+<text x="112" y="942" font-family="Arial, sans-serif" font-size="30" fill="#FFFFFF">A toy clear-out that actually looks like one.</text>
+
+<!-- offer sticker -->
+<g transform="translate(690,842) rotate(-6 150 100)">
+  <path d="M20,0 L280,12 L300,170 L8,188 Z" fill="#F7C948" stroke="#17223A" stroke-width="8"/>
+  <text x="46" y="63" font-family="Arial Black,Arial,sans-serif" font-size="30" fill="#17223A">YOUR REAL</text>
+  <text x="44" y="111" font-family="Arial Black,Arial,sans-serif" font-size="48" fill="#F25F4B">OFFER</text>
+  <text x="49" y="151" font-family="Arial, sans-serif" font-size="20" fill="#17223A">goes here</text>
+</g>
+
+<!-- bottom statement -->
+<text x="78" y="1110" font-family="Arial Black,Arial,sans-serif" font-size="58" fill="#17223A">NO POLITE LITTLE BOXES.</text>
+<text x="80" y="1162" font-family="Arial, sans-serif" font-size="27" fill="#5F6672">One loud idea. Controlled proportions. Real details only.</text>
+
+<!-- CTA ripped sticker -->
+<g transform="translate(610,1190) rotate(-3 190 60)">
+  <path d="M0,20 L370,0 L388,94 L12,112 Z" fill="#17223A"/>
+  <text x="42" y="72" font-family="Arial Black,Arial,sans-serif" font-size="36" fill="#FFFFFF">SHOP THE SELL-OUT →</text>
+</g>
+
+<!-- tiny footer -->
+<text x="78" y="1292" font-family="Arial, sans-serif" font-size="18" letter-spacing="2" fill="#17223A">BLUE DRAGON / DETERMINISTIC VECTOR / PROPORTION GATE ON</text>
+</svg>

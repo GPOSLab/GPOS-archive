@@ -1,0 +1,684 @@
+{
+  "verdict": "RED / HOLD PUBLICATION",
+  "fresh_eye_random_draw": [
+    "Maya",
+    "Chef",
+    "Kirill"
+  ],
+  "specialist_counts": {
+    "Scammer": {
+      "checks": 13,
+      "pass": 11,
+      "leaks": 2
+    },
+    "Professor Farnsworth": {
+      "checks": 13,
+      "pass": 8,
+      "leaks": 5
+    },
+    "Jenny": {
+      "checks": 13,
+      "pass": 8,
+      "leaks": 5
+    },
+    "Tom": {
+      "checks": 13,
+      "pass": 9,
+      "leaks": 4
+    },
+    "Maya": {
+      "checks": 5,
+      "pass": 4,
+      "leaks": 1
+    },
+    "Chef": {
+      "checks": 5,
+      "pass": 2,
+      "leaks": 3
+    },
+    "Kirill": {
+      "checks": 5,
+      "pass": 3,
+      "leaks": 2
+    }
+  },
+  "root_causes": [
+    {
+      "severity": "RED",
+      "id": "R1",
+      "title": "Candidate behavioral proof gap",
+      "reviewers": [
+        "Professor Farnsworth",
+        "Jenny",
+        "Kirill"
+      ],
+      "evidence": "A syntactically valid candidate that immediately raises RuntimeError passed Staging=PASS, Rollback=PASS, Apply=APPLIED; installed execution returned 1.",
+      "recommendation": "Require candidate-specific behavioral compatibility proof in disposable staging before Proposal can reach Governed Apply. The verified harness may execute the candidate only inside constrained disposable staging."
+    },
+    {
+      "severity": "RED",
+      "id": "R2",
+      "title": "Approval/reviewer identity is not authenticated",
+      "reviewers": [
+        "Scammer",
+        "Tom",
+        "Kirill"
+      ],
+      "evidence": "The red-team generated a plain JSON approval naming 'Ilya / Publican' and listing required reviewers; Governed Apply accepted it.",
+      "recommendation": "Add an authenticated approval issuer/trust root (signed approval, OS-protected broker, or authenticated plugin/service) and per-reviewer attestation evidence. Until then Governed Apply should remain test-only."
+    },
+    {
+      "severity": "RED",
+      "id": "R3",
+      "title": "No cross-process Apply lock",
+      "reviewers": [
+        "Professor Farnsworth",
+        "Tom"
+      ],
+      "evidence": "No OS/file locking primitive is present. Journal checks protect prior/incomplete transactions but do not mutually exclude two processes starting concurrently.",
+      "recommendation": "Add a managed-root exclusive lock held from preflight through final journal/rollback."
+    },
+    {
+      "severity": "ORANGE",
+      "id": "R4",
+      "title": "Evidence/package chain is not fully self-inventorying",
+      "reviewers": [
+        "Jenny",
+        "Chef",
+        "Professor Farnsworth"
+      ],
+      "evidence": "Updater parent has no exact child-hash manifest; CD v0.7 MANIFEST has no per-file checksums.",
+      "recommendation": "Create a signed/hashed Updater BOM and CD SHA256 manifest; bind parent v1.0 evidence to exact child artifact hashes."
+    },
+    {
+      "severity": "ORANGE",
+      "id": "R5",
+      "title": "ACTIVE_VERIFIED freshness is not enforced",
+      "reviewers": [
+        "Professor Farnsworth"
+      ],
+      "evidence": "Changing Governed Apply last_verified_at to 2020-01-01 still produced Scanner state GREEN.",
+      "recommendation": "Add evidence age/freshness policy by risk, with CRITICAL/HIGH components expiring to YELLOW/HOLD rather than staying GREEN indefinitely."
+    },
+    {
+      "severity": "ORANGE",
+      "id": "R6",
+      "title": "Filesystem trust/durability is incomplete",
+      "reviewers": [
+        "Tom",
+        "Professor Farnsworth"
+      ],
+      "evidence": "No ACL/ownership trust validation and no directory fsync after atomic replacements were found.",
+      "recommendation": "For the real Windows host, verify ACL/owner on managed root/control files and use platform-appropriate durable replace/flush semantics."
+    },
+    {
+      "severity": "YELLOW",
+      "id": "R7",
+      "title": "Release/status semantics can confuse humans",
+      "reviewers": [
+        "Jenny",
+        "Chef",
+        "Kirill"
+      ],
+      "evidence": "Full Registry reports YELLOW from unrelated unfinished routines while Updater is labelled ACTIVE_VERIFIED; APPLIED currently does not prove candidate behavior.",
+      "recommendation": "Add an Updater-only release dashboard and redefine/clarify APPLIED/BEHAVIOR_VERIFIED states."
+    },
+    {
+      "severity": "YELLOW",
+      "id": "R8",
+      "title": "Minor lifecycle/reporting gaps",
+      "reviewers": [
+        "Tom",
+        "Maya",
+        "Jenny"
+      ],
+      "evidence": "No explicit approval revocation; reports may expose absolute internal paths; post-apply display name can be arbitrary if approved.",
+      "recommendation": "Add revoke list/token, report redaction mode, and semantic name/version binding."
+    }
+  ],
+  "checks": [
+    {
+      "reviewer": "Scammer",
+      "check": "SC01",
+      "title": "Malformed/absent approval is rejected",
+      "result": "PASS",
+      "severity": "GREEN",
+      "evidence": "Fail-closed validation exists."
+    },
+    {
+      "reviewer": "Scammer",
+      "check": "SC02",
+      "title": "Wrong final-authority string is rejected",
+      "result": "PASS",
+      "severity": "GREEN",
+      "evidence": ""
+    },
+    {
+      "reviewer": "Scammer",
+      "check": "SC03",
+      "title": "Expired approval is rejected",
+      "result": "PASS",
+      "severity": "GREEN",
+      "evidence": ""
+    },
+    {
+      "reviewer": "Scammer",
+      "check": "SC04",
+      "title": "Tampered Staging evidence is rejected",
+      "result": "PASS",
+      "severity": "GREEN",
+      "evidence": ""
+    },
+    {
+      "reviewer": "Scammer",
+      "check": "SC05",
+      "title": "Tampered Rollback evidence is rejected",
+      "result": "PASS",
+      "severity": "GREEN",
+      "evidence": ""
+    },
+    {
+      "reviewer": "Scammer",
+      "check": "SC06",
+      "title": "Candidate substitution/hash mismatch is rejected",
+      "result": "PASS",
+      "severity": "GREEN",
+      "evidence": ""
+    },
+    {
+      "reviewer": "Scammer",
+      "check": "SC07",
+      "title": "Current-target drift is rejected",
+      "result": "PASS",
+      "severity": "GREEN",
+      "evidence": ""
+    },
+    {
+      "reviewer": "Scammer",
+      "check": "SC08",
+      "title": "Symlinked target path is rejected",
+      "result": "PASS",
+      "severity": "GREEN",
+      "evidence": ""
+    },
+    {
+      "reviewer": "Scammer",
+      "check": "SC09",
+      "title": "Transaction replay/collision is rejected",
+      "result": "PASS",
+      "severity": "GREEN",
+      "evidence": ""
+    },
+    {
+      "reviewer": "Scammer",
+      "check": "SC10",
+      "title": "Production secrets are explicitly forbidden",
+      "result": "PASS",
+      "severity": "GREEN",
+      "evidence": ""
+    },
+    {
+      "reviewer": "Scammer",
+      "check": "SC11",
+      "title": "Missing required reviewer names are rejected",
+      "result": "PASS",
+      "severity": "GREEN",
+      "evidence": ""
+    },
+    {
+      "reviewer": "Scammer",
+      "check": "SC12",
+      "title": "Publican approval is cryptographically authenticated",
+      "result": "LEAK",
+      "severity": "RED",
+      "evidence": "Current gate accepts a structured JSON record; no signature/trusted identity verification found."
+    },
+    {
+      "reviewer": "Scammer",
+      "check": "SC13",
+      "title": "Individual reviewer attestations are authenticated",
+      "result": "LEAK",
+      "severity": "RED",
+      "evidence": "reviewers_satisfied is a list of names; no per-reviewer signed evidence found."
+    },
+    {
+      "reviewer": "Professor Farnsworth",
+      "check": "PR01",
+      "title": "All latest Updater scripts compile",
+      "result": "PASS",
+      "severity": "GREEN",
+      "evidence": ""
+    },
+    {
+      "reviewer": "Professor Farnsworth",
+      "check": "PR02",
+      "title": "Latest Registry has no RED/HOLD",
+      "result": "PASS",
+      "severity": "GREEN",
+      "evidence": "Scanner: RED=0, HOLD=0."
+    },
+    {
+      "reviewer": "Professor Farnsworth",
+      "check": "PR03",
+      "title": "All executable Updater child artifact hashes match Registry",
+      "result": "PASS",
+      "severity": "GREEN",
+      "evidence": ""
+    },
+    {
+      "reviewer": "Professor Farnsworth",
+      "check": "PR04",
+      "title": "Staging evidence is self-hashed",
+      "result": "PASS",
+      "severity": "GREEN",
+      "evidence": ""
+    },
+    {
+      "reviewer": "Professor Farnsworth",
+      "check": "PR05",
+      "title": "Rollback evidence is self-hashed",
+      "result": "PASS",
+      "severity": "GREEN",
+      "evidence": ""
+    },
+    {
+      "reviewer": "Professor Farnsworth",
+      "check": "PR06",
+      "title": "Governed transaction journal is self-sealed",
+      "result": "PASS",
+      "severity": "GREEN",
+      "evidence": ""
+    },
+    {
+      "reviewer": "Professor Farnsworth",
+      "check": "PR07",
+      "title": "Interrupted transaction blocks a new Apply",
+      "result": "PASS",
+      "severity": "GREEN",
+      "evidence": ""
+    },
+    {
+      "reviewer": "Professor Farnsworth",
+      "check": "PR08",
+      "title": "Post-write failure has rollback path",
+      "result": "PASS",
+      "severity": "GREEN",
+      "evidence": ""
+    },
+    {
+      "reviewer": "Professor Farnsworth",
+      "check": "PR09",
+      "title": "Atomic replacement is power-loss durable at directory level",
+      "result": "LEAK",
+      "severity": "ORANGE",
+      "evidence": "File data is fsync'd, but no directory fsync durability step was found."
+    },
+    {
+      "reviewer": "Professor Farnsworth",
+      "check": "PR10",
+      "title": "A behaviorally broken candidate cannot reach APPLIED",
+      "result": "LEAK",
+      "severity": "RED",
+      "evidence": "Disposable reproduction: Apply=APPLIED; installed candidate exit=1."
+    },
+    {
+      "reviewer": "Professor Farnsworth",
+      "check": "PR11",
+      "title": "Parent Updater v1.0 is immutably bound to exact child hashes",
+      "result": "LEAK",
+      "severity": "ORANGE",
+      "evidence": "Parent record lists sources but no component-set/hash manifest."
+    },
+    {
+      "reviewer": "Professor Farnsworth",
+      "check": "PR12",
+      "title": "ACTIVE_VERIFIED evidence freshness is enforced by Scanner",
+      "result": "LEAK",
+      "severity": "ORANGE",
+      "evidence": "Evidence dated 2020-01-01 still scanned as GREEN."
+    },
+    {
+      "reviewer": "Professor Farnsworth",
+      "check": "PR13",
+      "title": "Apply has an OS/process-wide lock against concurrent writers",
+      "result": "LEAK",
+      "severity": "RED",
+      "evidence": "No file/OS locking primitive found; journals detect prior transactions but not two simultaneous starters."
+    },
+    {
+      "reviewer": "Jenny",
+      "check": "JE01",
+      "title": "All Registry dependencies resolve",
+      "result": "PASS",
+      "severity": "GREEN",
+      "evidence": ""
+    },
+    {
+      "reviewer": "Jenny",
+      "check": "JE02",
+      "title": "Dependency graph is cycle-free",
+      "result": "PASS",
+      "severity": "GREEN",
+      "evidence": ""
+    },
+    {
+      "reviewer": "Jenny",
+      "check": "JE03",
+      "title": "Parent Updater depends on every verified pipeline child",
+      "result": "PASS",
+      "severity": "GREEN",
+      "evidence": ""
+    },
+    {
+      "reviewer": "Jenny",
+      "check": "JE04",
+      "title": "Generic Apply scope is limited to one existing script/file",
+      "result": "PASS",
+      "severity": "GREEN",
+      "evidence": ""
+    },
+    {
+      "reviewer": "Jenny",
+      "check": "JE05",
+      "title": "Stateful/database/service recovery is explicitly specialized",
+      "result": "PASS",
+      "severity": "GREEN",
+      "evidence": ""
+    },
+    {
+      "reviewer": "Jenny",
+      "check": "JE06",
+      "title": "Staging requires candidate-specific behavioral execution before PASS",
+      "result": "LEAK",
+      "severity": "RED",
+      "evidence": "Staging can PASS with candidate syntax + known-good harness; broken-candidate reproduction confirms the gap."
+    },
+    {
+      "reviewer": "Jenny",
+      "check": "JE07",
+      "title": "Rollback proves the exact known-good state after simulated change",
+      "result": "PASS",
+      "severity": "GREEN",
+      "evidence": ""
+    },
+    {
+      "reviewer": "Jenny",
+      "check": "JE08",
+      "title": "Staging\u2192Rollback\u2192Apply evidence bindings are cryptographic",
+      "result": "PASS",
+      "severity": "GREEN",
+      "evidence": ""
+    },
+    {
+      "reviewer": "Jenny",
+      "check": "JE09",
+      "title": "Updater health is reported separately from unrelated Registry YELLOW routines",
+      "result": "LEAK",
+      "severity": "YELLOW",
+      "evidence": "Registry overall is YELLOW because C4/C5/NS/etc. are unfinished even though Updater children are GREEN."
+    },
+    {
+      "reviewer": "Jenny",
+      "check": "JE10",
+      "title": "Parent v1.0 has an immutable exact component-set manifest",
+      "result": "LEAK",
+      "severity": "ORANGE",
+      "evidence": "Parent source list is human-readable, not a hashed bill of materials."
+    },
+    {
+      "reviewer": "Jenny",
+      "check": "JE11",
+      "title": "WIN95 CD v0.7 has per-file checksum manifest",
+      "result": "LEAK",
+      "severity": "ORANGE",
+      "evidence": "CD MANIFEST records versions/results but no per-file SHA256 inventory."
+    },
+    {
+      "reviewer": "Jenny",
+      "check": "JE12",
+      "title": "Registry update after Apply is independently scanned",
+      "result": "PASS",
+      "severity": "GREEN",
+      "evidence": ""
+    },
+    {
+      "reviewer": "Jenny",
+      "check": "JE13",
+      "title": "Post-apply component display name is semantically constrained to the Proposal",
+      "result": "LEAK",
+      "severity": "YELLOW",
+      "evidence": "Apply only requires a nonblank registry_component_name_after; approval can bind a misleading arbitrary name."
+    },
+    {
+      "reviewer": "Tom",
+      "check": "TO01",
+      "title": "Managed root requires explicit guard",
+      "result": "PASS",
+      "severity": "GREEN",
+      "evidence": ""
+    },
+    {
+      "reviewer": "Tom",
+      "check": "TO02",
+      "title": "Managed-root symlink alias is rejected",
+      "result": "PASS",
+      "severity": "GREEN",
+      "evidence": ""
+    },
+    {
+      "reviewer": "Tom",
+      "check": "TO03",
+      "title": "Target symlink path is rejected",
+      "result": "PASS",
+      "severity": "GREEN",
+      "evidence": ""
+    },
+    {
+      "reviewer": "Tom",
+      "check": "TO04",
+      "title": "Backup/transaction control-dir symlinks are rejected",
+      "result": "PASS",
+      "severity": "GREEN",
+      "evidence": ""
+    },
+    {
+      "reviewer": "Tom",
+      "check": "TO05",
+      "title": "Blank project identity is rejected",
+      "result": "PASS",
+      "severity": "GREEN",
+      "evidence": ""
+    },
+    {
+      "reviewer": "Tom",
+      "check": "TO06",
+      "title": "Unique approval_id is required",
+      "result": "PASS",
+      "severity": "GREEN",
+      "evidence": ""
+    },
+    {
+      "reviewer": "Tom",
+      "check": "TO07",
+      "title": "Approval is time-bounded",
+      "result": "PASS",
+      "severity": "GREEN",
+      "evidence": ""
+    },
+    {
+      "reviewer": "Tom",
+      "check": "TO08",
+      "title": "Approval identity is authenticated beyond a literal name",
+      "result": "LEAK",
+      "severity": "RED",
+      "evidence": "approved_by == 'Ilya / Publican' is a string comparison, not authentication."
+    },
+    {
+      "reviewer": "Tom",
+      "check": "TO09",
+      "title": "Managed-root/Registry/target ACL or ownership is validated",
+      "result": "LEAK",
+      "severity": "ORANGE",
+      "evidence": "No ownership/ACL trust check found before writes."
+    },
+    {
+      "reviewer": "Tom",
+      "check": "TO10",
+      "title": "Production secret use is blocked",
+      "result": "PASS",
+      "severity": "GREEN",
+      "evidence": ""
+    },
+    {
+      "reviewer": "Tom",
+      "check": "TO11",
+      "title": "Path traversal is constrained to managed root",
+      "result": "PASS",
+      "severity": "GREEN",
+      "evidence": ""
+    },
+    {
+      "reviewer": "Tom",
+      "check": "TO12",
+      "title": "Concurrent Apply processes are mutually excluded",
+      "result": "LEAK",
+      "severity": "RED",
+      "evidence": "No cross-process lock; two distinct approvals could start before either journal is visible."
+    },
+    {
+      "reviewer": "Tom",
+      "check": "TO13",
+      "title": "Approval can be revoked before expiry",
+      "result": "LEAK",
+      "severity": "YELLOW",
+      "evidence": "No revocation field/list/check found; bounded expiry exists, but no explicit emergency revoke mechanism."
+    },
+    {
+      "reviewer": "Maya",
+      "check": "MA01",
+      "title": "Failure paths provide WHY/NEXT recovery guidance",
+      "result": "PASS",
+      "severity": "GREEN",
+      "evidence": ""
+    },
+    {
+      "reviewer": "Maya",
+      "check": "MA02",
+      "title": "Reports avoid exposing internal absolute filesystem paths",
+      "result": "LEAK",
+      "severity": "YELLOW",
+      "evidence": "Journal/report fields include absolute managed-root/artifact paths; okay internally, but should be redacted before wider sharing."
+    },
+    {
+      "reviewer": "Maya",
+      "check": "MA03",
+      "title": "Failure transactions retain evidence rather than disappear",
+      "result": "PASS",
+      "severity": "GREEN",
+      "evidence": ""
+    },
+    {
+      "reviewer": "Maya",
+      "check": "MA04",
+      "title": "Captured subprocess output is bounded",
+      "result": "PASS",
+      "severity": "GREEN",
+      "evidence": ""
+    },
+    {
+      "reviewer": "Maya",
+      "check": "MA05",
+      "title": "HOLD/ROLLED_BACK/APPLIED meanings are distinct",
+      "result": "PASS",
+      "severity": "GREEN",
+      "evidence": ""
+    },
+    {
+      "reviewer": "Chef",
+      "check": "CH01",
+      "title": "Every Updater child is registered ACTIVE_VERIFIED",
+      "result": "PASS",
+      "severity": "GREEN",
+      "evidence": ""
+    },
+    {
+      "reviewer": "Chef",
+      "check": "CH02",
+      "title": "Team can see an Updater-only release health result",
+      "result": "LEAK",
+      "severity": "YELLOW",
+      "evidence": "Global Registry YELLOW can obscure that the Updater component set itself is green."
+    },
+    {
+      "reviewer": "Chef",
+      "check": "CH03",
+      "title": "CD package is self-inventorying with per-file hashes",
+      "result": "LEAK",
+      "severity": "ORANGE",
+      "evidence": ""
+    },
+    {
+      "reviewer": "Chef",
+      "check": "CH04",
+      "title": "Parent Updater exact child set is hash-bound",
+      "result": "LEAK",
+      "severity": "ORANGE",
+      "evidence": ""
+    },
+    {
+      "reviewer": "Chef",
+      "check": "CH05",
+      "title": "Generic Apply scope is deliberately narrow",
+      "result": "PASS",
+      "severity": "GREEN",
+      "evidence": ""
+    },
+    {
+      "reviewer": "Kirill",
+      "check": "KI01",
+      "title": "APPLIED vs ROLLED_BACK vs HOLD are understandable",
+      "result": "PASS",
+      "severity": "GREEN",
+      "evidence": ""
+    },
+    {
+      "reviewer": "Kirill",
+      "check": "KI02",
+      "title": "ACTIVE_VERIFIED cannot be mistaken for permission to auto-update",
+      "result": "PASS",
+      "severity": "GREEN",
+      "evidence": ""
+    },
+    {
+      "reviewer": "Kirill",
+      "check": "KI03",
+      "title": "A person cannot impersonate the Publican by typing the right JSON values",
+      "result": "LEAK",
+      "severity": "RED",
+      "evidence": "Disposable test-created approval JSON was accepted and allowed Apply."
+    },
+    {
+      "reviewer": "Kirill",
+      "check": "KI04",
+      "title": "APPLIED means the new program's behavior was proven working",
+      "result": "LEAK",
+      "severity": "RED",
+      "evidence": "A broken candidate reached APPLIED; this status currently means transaction/static checks succeeded, not candidate behavior."
+    },
+    {
+      "reviewer": "Kirill",
+      "check": "KI05",
+      "title": "Fresh candidate is not executed directly in real managed root",
+      "result": "PASS",
+      "severity": "GREEN",
+      "evidence": ""
+    }
+  ],
+  "dynamic_reproduction": {
+    "staging": "PASS",
+    "rollback": "PASS",
+    "apply": "APPLIED",
+    "installed_candidate_exit_code": 1,
+    "plain_json_approval_accepted": true
+  }
+}

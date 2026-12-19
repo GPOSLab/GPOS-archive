@@ -1,0 +1,589 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ad Forge — Describe. Choose. Refine.</title>
+<style>
+:root{--bg:#0f1114;--panel:#171a1f;--panel2:#20242a;--line:#30363f;--ink:#f2f3f5;--muted:#99a1aa;--accent:#d4a354;--accent2:#85a77d;--danger:#d56e69;font-family:Inter,Segoe UI,Arial,sans-serif}
+*{box-sizing:border-box}html,body{height:100%;margin:0;background:var(--bg);color:var(--ink)}
+button,input,select,textarea{font:inherit}button{border:1px solid var(--line);background:#242932;color:var(--ink);border-radius:7px;padding:7px 10px;cursor:pointer}button:hover{border-color:#56606d;background:#2a3039}.primary{background:var(--accent);color:#17130b;border-color:#e0b467;font-weight:750}.primary:hover{background:#e0b467}.ghost{background:transparent}.danger{color:#ffd7d4;border-color:#64433f}.danger:hover{background:#4a2d2a}
+.top{height:56px;display:flex;align-items:center;gap:10px;padding:0 12px;border-bottom:1px solid var(--line);background:#12151a;position:relative;z-index:4}.brand{display:flex;align-items:center;gap:10px;min-width:240px}.mark{width:28px;height:28px;border:1px solid #594a32;background:linear-gradient(145deg,#211d17,#121317);border-radius:8px;display:grid;place-items:center;color:var(--accent);font-weight:900}.brand b{font-size:14px;letter-spacing:.04em}.brand small{display:block;color:var(--muted);font-size:10px;margin-top:2px}.top .spacer{flex:1}.compact{padding:6px 8px;font-size:12px}.sizeSelect{display:flex;gap:6px;align-items:center;color:var(--muted);font-size:11px}.sizeSelect select{background:#1c2026;color:var(--ink);border:1px solid var(--line);border-radius:7px;padding:6px 8px}
+.workspace{height:calc(100% - 56px);display:grid;grid-template-columns:190px minmax(320px,1fr) 260px;gap:1px;background:var(--line)}.left,.right{background:var(--panel);overflow:auto}.left{padding:10px}.right{padding:10px}.center{background:#0c0e11;display:flex;align-items:center;justify-content:center;overflow:auto;padding:24px;position:relative}.section{margin-bottom:14px}.section h3{font-size:10px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);margin:4px 0 8px}.toolgrid{display:grid;grid-template-columns:1fr 1fr;gap:7px}.toolgrid button{min-height:42px;font-weight:700;font-size:12px}.toolgrid button span{display:block;color:var(--muted);font-size:9px;font-weight:500;margin-top:2px}
+.canvasShell{position:relative;max-width:min(74vh,72vw);max-height:78vh;display:flex;align-items:center;justify-content:center}.canvasFrame{position:relative;box-shadow:0 20px 70px #000a,0 0 0 1px #444;background:#222;line-height:0}.canvasFrame canvas{display:block;width:100%;height:100%;touch-action:none}.badge{position:absolute;left:10px;bottom:-28px;color:#717a84;font-size:10px;line-height:1.2}.previewTag{position:absolute;top:10px;left:10px;background:#0009;border:1px solid #ffffff26;color:#ddd;padding:4px 7px;border-radius:999px;font-size:10px;pointer-events:none}
+.layers{border:1px solid var(--line);border-radius:8px;overflow:hidden;background:#13161a}.layer{padding:8px 9px;border-bottom:1px solid #292e35;font-size:11px;display:flex;align-items:center;gap:7px;cursor:pointer}.layer:last-child{border-bottom:0}.layer:hover{background:#20252b}.layer.sel{background:#2a302d;outline:1px solid #566d50;outline-offset:-1px}.layer.multi{background:#202b33;outline:1px solid #4b7385;outline-offset:-1px}.groupBadge{font-size:8px;color:#9ddcff;border:1px solid #456b79;border-radius:999px;padding:1px 4px;flex:0 0 auto}.layer .kind{font-size:9px;color:var(--muted);margin-left:auto}.layer .dot{width:7px;height:7px;border-radius:50%;background:var(--accent2)}.layerCtl{border:0;background:transparent;padding:1px 3px;border-radius:4px;font-size:10px;line-height:1;color:#9da6b0}.layerCtl:hover{background:#30363f}.layerName{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.layer .kind{flex:0 0 auto}
+label{display:block;font-size:10px;color:var(--muted);margin:8px 0 4px}.field,.right input,.right select,.right textarea{width:100%;background:#111419;color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:7px}.right textarea{min-height:64px;resize:vertical}.twocol{display:grid;grid-template-columns:1fr 1fr;gap:7px}.rowBtns{display:flex;gap:6px}.rowBtns button{flex:1;font-size:11px}.status{margin-top:8px;font-size:10px;color:#8f98a3;line-height:1.35}.status.good{color:#9fca96}.status.warn{color:#e0b467}.hidden{display:none!important}
+input[type=color]{padding:2px;height:34px}.rangeRow{display:grid;grid-template-columns:1fr 48px;gap:7px;align-items:center}.rangeRow input[type=range]{padding:0}.rangeRow input[type=number]{text-align:center}
+body.preview .left,body.preview .right{display:none}body.preview .workspace{grid-template-columns:1fr}body.preview .editor-only{display:none!important}body.preview .center{padding:34px}.exitPreview{display:none;position:fixed;top:10px;right:10px;z-index:10}body.preview .exitPreview{display:block}
+@media(max-width:900px){.workspace{grid-template-columns:160px minmax(280px,1fr)}.right{display:none}.brand{min-width:180px}.top{gap:6px;overflow-x:auto;scrollbar-width:none;max-width:100vw}.top::-webkit-scrollbar{display:none}.top>*{flex-shrink:0}.top .compact{padding:6px}.canvasShell{max-width:74vw}}
+@media(max-width:650px){.top{position:sticky;top:0}.workspace{height:auto;min-height:calc(100vh - 56px);display:flex;flex-direction:column;background:#0c0e11}.center{order:1;min-height:500px;overflow:hidden;padding:18px 12px}.left{display:block;order:2;overflow:visible;border-top:1px solid var(--line);padding:12px}.right{display:block;order:3;overflow:visible;border-top:1px solid var(--line);padding:12px}.canvasShell{max-width:92vw;max-height:none}.brand small{display:none}.brand{min-width:130px}.sizeSelect{display:none}.toolgrid{grid-template-columns:repeat(4,minmax(0,1fr))}.toolgrid button{padding:7px 4px;min-height:50px}.section{margin-bottom:16px}}
+
+.briefScreen,.directionScreen{display:none;min-height:100vh;background:#0d1014;color:var(--ink);overflow:auto}.briefWrap,.directionWrap{width:min(1040px,100%);margin:auto;padding:28px 18px 42px}.briefHero{display:flex;align-items:center;gap:12px;margin-bottom:28px}.briefHero .mark{width:42px;height:42px;font-size:16px}.briefHero b{font-size:18px;letter-spacing:.04em}.briefHero small{display:block;color:var(--muted);margin-top:3px}.briefCard{background:#15191f;border:1px solid #2c333d;border-radius:18px;padding:22px;box-shadow:0 18px 60px #0007}.briefCard h1{font-size:clamp(30px,6vw,58px);line-height:.95;letter-spacing:-.045em;margin:0 0 12px;max-width:760px}.briefLead{max-width:700px;color:#aab2bc;line-height:1.55;margin:0 0 24px}.briefGrid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.briefField label{font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:#8e98a3}.briefField input,.briefField textarea,.briefField select{width:100%;background:#0d1014;color:#f4f5f7;border:1px solid #303842;border-radius:10px;padding:11px 12px;margin-top:5px}.briefField textarea{min-height:96px;resize:vertical}.briefField.wide{grid-column:1/-1}.modeRow{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:8px 0 18px}.modePick{position:relative}.modePick input{position:absolute;opacity:0}.modePick span{display:block;border:1px solid #303842;border-radius:11px;padding:11px;background:#11151a;color:#b8c0c8;min-height:62px}.modePick input:checked+span{border-color:#d4a354;background:#241f17;color:#fff}.modePick b{display:block;color:#fff;font-size:12px;margin-bottom:3px}.assetRow{display:grid;grid-template-columns:1fr 1fr;gap:8px}.assetBtn{display:flex;align-items:center;justify-content:space-between;gap:8px;border:1px dashed #44505e;border-radius:10px;padding:10px;background:#10141a}.assetBtn small{color:#89939e;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.briefActions{display:flex;gap:9px;align-items:center;margin-top:18px;flex-wrap:wrap}.briefActions .primary{font-size:14px;padding:11px 16px}.briefNote{color:#7f8994;font-size:11px;line-height:1.45;margin-top:12px}.briefStatus{font-size:12px;margin-top:12px;color:#e0b467}.directionTitle{font-size:clamp(30px,5vw,52px);line-height:1;margin:0 0 8px}.directionLead{color:#9fa8b2;margin:0 0 20px}.directionGrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.directionCard{background:#15191f;border:1px solid #303842;border-radius:16px;padding:10px;overflow:hidden}.directionCard img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:10px;background:#222;display:block}.directionCard h3{font-size:14px;margin:10px 2px 4px}.directionCard p{font-size:11px;color:#9da6b0;margin:0 2px 10px;min-height:32px;line-height:1.35}.directionCard button{width:100%}.directionTop{display:flex;align-items:center;gap:10px;margin-bottom:22px}.directionTop .spacer{flex:1}.briefChip{display:inline-flex;align-items:center;border:1px solid #333b46;border-radius:999px;padding:5px 8px;color:#9ba5b0;font-size:10px}.briefSummary{font-size:11px;color:#939da8;border-left:2px solid #d4a354;padding-left:10px;margin:12px 0 20px;line-height:1.5}.noInvent{color:#a7c49e}.briefAssetPreview{width:40px;height:40px;border-radius:8px;object-fit:cover;border:1px solid #39424d;display:none}
+body.brief-mode .briefScreen{display:block}body.brief-mode .top,body.brief-mode .workspace,body.brief-mode .exitPreview{display:none!important}
+body.direction-mode .directionScreen{display:block}body.direction-mode .top,body.direction-mode .workspace,body.direction-mode .exitPreview{display:none!important}
+@media(max-width:760px){.briefWrap,.directionWrap{padding:16px 12px 30px}.briefCard{padding:16px;border-radius:14px}.briefGrid{grid-template-columns:1fr}.briefField.wide{grid-column:auto}.modeRow{grid-template-columns:1fr}.assetRow{grid-template-columns:1fr}.directionGrid{grid-template-columns:1fr}.directionCard{display:grid;grid-template-columns:118px 1fr;gap:10px;align-items:center}.directionCard img{aspect-ratio:4/5}.directionCard h3{margin-top:0}.directionCard button{grid-column:2}.directionCard p{min-height:0}.briefActions{align-items:stretch}.briefActions button{flex:1}}
+
+
+/* V0.6 — UI Forge Layout Discipline */
+.layoutPanel{border:1px solid #30363f;border-radius:9px;padding:9px;background:#111419}.layoutHead{display:flex;align-items:center;gap:8px}.layoutGrade{font-size:12px;font-weight:900;letter-spacing:.08em;padding:4px 7px;border-radius:999px;background:#252b33}.layoutGrade.green{color:#b8f0aa;border:1px solid #52724c;background:#182219}.layoutGrade.yellow{color:#f1d48d;border:1px solid #735d31;background:#2a2418}.layoutGrade.red{color:#ffb0aa;border:1px solid #75413d;background:#2e1b19}.layoutScore{font-size:10px;color:#9da6b0}.layoutIssues{font-size:10px;line-height:1.4;color:#aeb6bf;margin-top:7px;max-height:104px;overflow:auto}.layoutIssues div{padding:3px 0;border-top:1px solid #252a31}.layoutIssues div:first-child{border-top:0}.layoutBtns{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:7px}.layoutBtns button{font-size:10px}.auditBadge{display:inline-flex;align-items:center;gap:5px;margin-top:7px;font-size:10px;font-weight:800;letter-spacing:.05em}.auditBadge.green{color:#78c66c}.auditBadge.yellow{color:#ddb657}.auditBadge.red{color:#e67870}.directionCard.layoutRed{border-color:#78413c}.directionCard.layoutYellow{border-color:#6c5932}
+</style>
+</head>
+<body>
+<button class="exitPreview" id="exitPreview">Exit preview</button>
+
+<section class="briefScreen" id="briefScreen">
+  <div class="briefWrap">
+    <div class="briefHero"><div class="mark">AF</div><div><b>AD FORGE</b><small>Describe it. Choose a direction. Refine only if you want.</small></div></div>
+    <div class="briefCard">
+      <h1>Describe the ad you want.</h1>
+      <p class="briefLead">You do not need design language. Tell Ad Forge what you are promoting, what it should say, and what you imagine. Images are optional.</p>
+      <div class="modeRow" aria-label="Artwork source">
+        <label class="modePick"><input type="radio" name="bfMode" value="describe" checked><span><b>Describe it for me</b>Start with words. Ad Forge constructs the first visual drafts.</span></label>
+        <label class="modePick"><input type="radio" name="bfMode" value="upload"><span><b>Use my images</b>Bring your own photo/artwork and build around it.</span></label>
+        <label class="modePick"><input type="radio" name="bfMode" value="mix"><span><b>Mix both</b>Use your assets plus an Ad Forge visual treatment.</span></label>
+      </div>
+      <div class="briefGrid">
+        <div class="briefField"><label>What are you advertising? *</label><input id="bfSubject" placeholder="e.g. Paint Night"></div>
+        <div class="briefField"><label>Who is it for?</label><input id="bfAudience" placeholder="e.g. adults looking for a creative night out"></div>
+        <div class="briefField wide"><label>What should the ad say?</label><textarea id="bfMessage" placeholder="Main message or offer. Keep it in normal language."></textarea></div>
+        <div class="briefField wide"><label>Describe the picture you imagine</label><textarea id="bfVisual" placeholder="e.g. woman painting at an easel, wine glasses on the table, colourful paint, modern evening atmosphere"></textarea></div>
+        <div class="briefField"><label>How should it feel?</label><input id="bfFeel" placeholder="e.g. social, modern, energetic, grown-up"></div>
+        <div class="briefField"><label>Anything you do NOT want?</label><input id="bfAvoid" placeholder="e.g. retro 70s, generic blobs, childish"></div>
+        <div class="briefField"><label>Call to action</label><input id="bfCTA" placeholder="e.g. Book your spot"></div>
+        <div class="briefField"><label>Contact / link / handle</label><input id="bfContact" placeholder="Optional"></div>
+        <div class="briefField"><label>Format</label><select id="bfFormat"><option value="1080x1350">Instagram portrait 4:5</option><option value="1080x1080">Square 1:1</option><option value="1080x1920">Story 9:16</option><option value="1200x628">Landscape 1.91:1</option></select></div>
+        <div class="briefField"><label>Must include</label><input id="bfMust" placeholder="Only facts you actually supplied"></div>
+        <div class="briefField wide"><label>Optional assets</label><div class="assetRow">
+          <button type="button" class="assetBtn" id="bfImageBtn"><span>Photo / artwork</span><small id="bfImageName">Optional</small><img id="bfImagePreview" class="briefAssetPreview"></button>
+          <button type="button" class="assetBtn" id="bfLogoBtn"><span>Logo</span><small id="bfLogoName">Optional</small><img id="bfLogoPreview" class="briefAssetPreview"></button>
+        </div></div>
+      </div>
+      <div class="briefActions"><button class="primary" id="bfCreate">Create 3 directions</button><button class="ghost" id="bfWorkshop">Open editor without brief</button></div>
+      <div class="briefNote"><span class="noInvent">Jerry rule:</span> if you do not supply a date, price, address, contact, or other fact, Ad Forge does not invent one.</div>
+      <div class="briefStatus" id="bfStatus"></div>
+    </div>
+  </div>
+</section>
+<section class="directionScreen" id="directionScreen">
+  <div class="directionWrap">
+    <div class="directionTop"><div class="mark">AF</div><b>AD FORGE</b><span class="briefChip">3 directions</span><div class="spacer"></div><button id="dirEditBrief">Edit brief</button><button id="dirReroll" class="primary">Surprise me again</button></div>
+    <h2 class="directionTitle">Three ways to take it.</h2>
+    <p class="directionLead">Same customer facts. Different composition systems. Pick one to enter the editor.</p>
+    <div id="briefSummary" class="briefSummary"></div>
+    <div class="directionGrid" id="directionGrid"></div>
+  </div>
+</section>
+
+<header class="top">
+  <div class="brand"><div class="mark">AF</div><div><b>AD FORGE</b><small>V0.6 Layout Discipline</small></div></div>
+  <div class="sizeSelect editor-only">Canvas <select id="aspect"><option value="1080x1080">Square 1:1</option><option value="1080x1350" selected>Portrait 4:5</option><option value="1080x1920">Story 9:16</option><option value="1200x628">Landscape 1.91:1</option></select></div>
+  <div class="spacer"></div>
+  <button class="compact ghost editor-only" id="briefBtn">Brief</button>
+  <button class="compact ghost editor-only" id="undoBtn" title="Undo (Ctrl/Cmd+Z)">Undo</button>
+  <button class="compact ghost editor-only" id="redoBtn" title="Redo (Ctrl/Cmd+Y)">Redo</button>
+  <button class="compact ghost editor-only" id="snapBtn" title="Toggle smart snapping">Snap ON</button>
+  <button class="compact ghost editor-only" id="previewBtn">Preview</button>
+  <button class="compact editor-only" id="saveBtn">Save project</button>
+  <button class="compact editor-only" id="loadBtn">Load</button>
+  <button class="compact primary" id="pngBtn">Export PNG</button>
+  <button class="compact editor-only" id="jpgBtn">JPG</button>
+</header>
+<div class="workspace">
+  <aside class="left">
+    <div class="section"><h3>Add</h3><div class="toolgrid">
+      <button id="addText">TEXT<span>headline / copy</span></button>
+      <button id="addImage">IMAGE<span>photo / artwork</span></button>
+      <button id="addLogo">LOGO<span>brand mark</span></button>
+      <button id="addBg">BACKGROUND<span>replace / photo</span></button>
+    </div></div>
+    <div class="section"><h3>Layers</h3><div class="layers" id="layers"></div></div>
+    <div class="section"><h3>Composition</h3>
+      <div class="rowBtns"><button id="frontBtn">Bring front</button><button id="backBtn">Send back</button></div>
+      <div class="rowBtns" style="margin-top:6px"><button id="groupBtn">Group</button><button id="ungroupBtn">Ungroup</button></div>
+      <div class="rowBtns" style="margin-top:6px"><button id="selectAllBtn">Select all</button><button id="clearSelBtn">Clear</button></div>
+      <div class="status" style="margin-top:8px">Align selected</div>
+      <div class="toolgrid" style="grid-template-columns:repeat(3,1fr);margin-top:6px"><button id="alignLeft">L</button><button id="alignCenter">C</button><button id="alignRight">R</button><button id="alignTop">T</button><button id="alignMiddle">M</button><button id="alignBottom">B</button></div>
+      <div class="rowBtns" style="margin-top:6px"><button id="distH">Distribute H</button><button id="distV">Distribute V</button></div>
+    </div>
+    <div class="section"><h3>Layout Discipline</h3>
+      <div class="layoutPanel">
+        <div class="layoutHead"><span id="layoutGrade" class="layoutGrade">NOT AUDITED</span><span id="layoutScore" class="layoutScore">UI Forge geometry + proportion gate</span></div>
+        <div class="layoutBtns"><button id="auditLayoutBtn">Audit layout</button><button id="neatenLayoutBtn">Auto-neaten</button></div>
+        <div id="layoutIssues" class="layoutIssues"><div>Checks safe margins, containment, text fit, collisions, alignment, spacing rhythm and visual proportions.</div></div>
+      </div>
+    </div>
+    <div class="section"><h3>Brand Kit Lite</h3>
+      <label>Brand name</label><input class="field" id="bkName" placeholder="Brand name">
+      <div class="twocol"><div><label>Primary</label><input id="bkPrimary" type="color"></div><div><label>Secondary</label><input id="bkSecondary" type="color"></div></div>
+      <label>Accent</label><input id="bkAccent" type="color">
+      <div class="twocol"><div><label>Heading font</label><select id="bkHeading"><option>Georgia</option><option>Arial</option><option>Trebuchet MS</option><option>Verdana</option><option>Courier New</option></select></div><div><label>Body font</label><select id="bkBody"><option>Trebuchet MS</option><option>Arial</option><option>Georgia</option><option>Verdana</option><option>Courier New</option></select></div></div>
+      <label>CTA default</label><input class="field" id="bkCTA" placeholder="CTA text">
+      <label>Footer default</label><input class="field" id="bkFooter" placeholder="Footer text">
+      <button id="bkLogoBtn" style="width:100%;margin-top:7px">Set brand logo</button>
+      <button id="bkApply" class="primary" style="width:100%;margin-top:7px">Apply Brand Kit</button>
+      <div id="bkStatus" class="status">Applies only to declared brand roles.</div>
+    </div>
+    <div class="section"><h3>Specimen</h3><div style="display:grid;gap:6px"><button id="demoBtn" style="width:100%">Load Ironleaf demo</button><button id="paintBtn" style="width:100%">Load Paint Nights demo</button></div><div id="leftStatus" class="status good">Loaded: Ironleaf Coffee — After Hours</div></div>
+  </aside>
+  <main class="center">
+    <div class="canvasShell" id="canvasShell"><div class="canvasFrame" id="canvasFrame"><canvas id="adCanvas" width="1080" height="1350"></canvas><div class="previewTag editor-only">canvas is the star</div><div class="badge editor-only">Drag • resize • smart snap guides • crop/position images in inspector</div></div></div>
+  </main>
+  <aside class="right">
+    <div class="section"><h3>Properties</h3><div id="emptyInspector" class="status">Select a layer to edit it.</div><div id="inspector" class="hidden">
+      <label>Layer name</label><input id="pName"><div id="layerState" class="status" style="margin-top:4px"></div>
+      <div id="textProps">
+        <label>Text</label><textarea id="pText"></textarea>
+        <div class="twocol"><div><label>Font</label><select id="pFont"><option>Georgia</option><option>Arial</option><option>Trebuchet MS</option><option>Verdana</option><option>Courier New</option></select></div><div><label>Weight</label><select id="pWeight"><option value="400">Regular</option><option value="600">Semibold</option><option value="700">Bold</option><option value="800">Extra bold</option><option value="900">Black</option></select></div></div>
+        <div class="twocol"><div><label>Size</label><input id="pSize" type="number" min="8" max="400"></div><div><label>Align</label><select id="pAlign"><option>left</option><option>center</option><option>right</option></select></div></div>
+        <div class="twocol"><div><label>Letter spacing</label><input id="pTracking" type="number" min="-12" max="60" step="1"></div><div><label>Line height</label><input id="pLineHeight" type="number" min="0.7" max="2" step="0.05"></div></div>
+        <label>Color</label><input id="pColor" type="color">
+        <div class="twocol"><div><label>Outline</label><input id="pStrokeWidth" type="number" min="0" max="16" step="1"></div><div><label>Outline color</label><input id="pStrokeColor" type="color"></div></div>
+        <label>Shadow</label><select id="pShadow"><option value="none">None</option><option value="soft">Soft</option><option value="strong">Strong</option></select>
+        <div class="twocol"><div><label>Text box</label><select id="pBoxMode"><option value="off">Off</option><option value="on">On</option></select></div><div><label>Box color</label><input id="pBoxColor" type="color"></div></div>
+        <div class="twocol"><div><label>Box padding</label><input id="pBoxPadding" type="number" min="0" max="80" step="1"></div><div><label>Box radius</label><input id="pBoxRadius" type="number" min="0" max="80" step="1"></div></div>
+      </div>
+      <div class="twocol"><div><label>X</label><input id="pX" type="number"></div><div><label>Y</label><input id="pY" type="number"></div></div>
+      <div class="twocol"><div><label>Width</label><input id="pW" type="number" min="10"></div><div><label>Height</label><input id="pH" type="number" min="10"></div></div>
+      <label>Opacity</label><div class="rangeRow"><input id="pOpacity" type="range" min="0" max="1" step="0.01"><input id="pOpacityN" type="number" min="0" max="1" step="0.01"></div>
+      <div id="imageProps"><label>Image fit</label><select id="pFit"><option value="cover">Cover</option><option value="contain">Contain</option><option value="stretch">Stretch</option></select>
+        <label>Image position X</label><div class="rangeRow"><input id="pCropX" type="range" min="0" max="1" step="0.01"><input id="pCropXN" type="number" min="0" max="1" step="0.01"></div>
+        <label>Image position Y</label><div class="rangeRow"><input id="pCropY" type="range" min="0" max="1" step="0.01"><input id="pCropYN" type="number" min="0" max="1" step="0.01"></div>
+        <label>Image zoom</label><div class="rangeRow"><input id="pZoom" type="range" min="1" max="3" step="0.01"><input id="pZoomN" type="number" min="1" max="3" step="0.01"></div>
+      </div>
+      <div class="rowBtns" style="margin-top:9px"><button id="dupBtn">Duplicate</button><button class="danger" id="deleteBtn">Delete</button></div>
+    </div></div>
+    <div class="section"><h3>Background treatment</h3><label>Overlay darkness</label><div class="rangeRow"><input id="bgDim" type="range" min="0" max="0.85" step="0.01" value="0.18"><input id="bgDimN" type="number" min="0" max="0.85" step="0.01" value="0.18"></div><label>Base color</label><input id="bgColor" type="color" value="#11100f"></div>
+    <div class="section"><h3>Proof state</h3><div id="proof" class="status good">V0.5 customer brief loaded. Description-first intake feeds the existing V0.4 editor.</div></div>
+  </aside>
+</div>
+<input class="hidden" id="imagePicker" type="file" accept="image/png,image/jpeg,image/webp,image/svg+xml">
+<input class="hidden" id="logoPicker" type="file" accept="image/png,image/jpeg,image/webp,image/svg+xml">
+<input class="hidden" id="bgPicker" type="file" accept="image/png,image/jpeg,image/webp">
+<input class="hidden" id="projectPicker" type="file" accept=".json,application/json">
+<input class="hidden" id="brandLogoPicker" type="file" accept="image/png,image/jpeg,image/webp,image/svg+xml">
+<input class="hidden" id="briefImagePicker" type="file" accept="image/png,image/jpeg,image/webp,image/svg+xml">
+<input class="hidden" id="briefLogoPicker" type="file" accept="image/png,image/jpeg,image/webp,image/svg+xml">
+<script>
+"use strict";
+const $=id=>document.getElementById(id);
+
+let briefAssets={image:null,logo:null},briefCandidates=[],lastBrief=null;
+const directionStyles=[
+ {key:"studio-flash",name:"Studio Flash",desc:"Dark studio energy, strong type, artwork framed like a live scene.",bg:"#0a0b10",primary:"#f7f8fb",secondary:"#43d7ff",accent:"#ff4f9a",layout:0},
+ {key:"white-space",name:"White Space",desc:"Clean contemporary editorial layout with a sharp colour accent.",bg:"#f5f4ef",primary:"#111318",secondary:"#255cff",accent:"#ff3d67",layout:1},
+ {key:"electric-grid",name:"Electric Grid",desc:"High-energy event system with hard rails, cropped artwork and bright CTA.",bg:"#0b0d10",primary:"#ffffff",secondary:"#b9ff32",accent:"#6f5cff",layout:2},
+ {key:"magazine-crop",name:"Magazine Crop",desc:"Oversized headline and photo crop with a current social-editorial feel.",bg:"#dedcd6",primary:"#111111",secondary:"#f24f9b",accent:"#1647ff",layout:3},
+ {key:"ink-tape",name:"Ink + Tape",desc:"Artist-workshop energy using hard tape bars, ink type and a framed visual.",bg:"#f7f5ed",primary:"#101010",secondary:"#ffcc21",accent:"#e83d5b",layout:4},
+ {key:"night-grid",name:"Night Grid",desc:"Structured nightlife layout with luminous accents and strong negative space.",bg:"#090c12",primary:"#f3f6ff",secondary:"#58e7b2",accent:"#9273ff",layout:5}
+];
+function bodyMode(mode){document.body.classList.remove("brief-mode","direction-mode","preview");if(mode)document.body.classList.add(mode);}
+function currentMode(){return document.querySelector('input[name="bfMode"]:checked')?.value||"describe"}
+function collectBrief(){return {subject:$("bfSubject").value.trim(),audience:$("bfAudience").value.trim(),message:$("bfMessage").value.trim(),visual:$("bfVisual").value.trim(),feel:$("bfFeel").value.trim(),avoid:$("bfAvoid").value.trim(),cta:$("bfCTA").value.trim(),contact:$("bfContact").value.trim(),mustInclude:$("bfMust").value.trim(),format:$("bfFormat").value,mode:currentMode(),assets:{image:briefAssets.image,logo:briefAssets.logo}}}
+function fillBrief(b){if(!b)return;$("bfSubject").value=b.subject||"";$("bfAudience").value=b.audience||"";$("bfMessage").value=b.message||"";$("bfVisual").value=b.visual||"";$("bfFeel").value=b.feel||"";$("bfAvoid").value=b.avoid||"";$("bfCTA").value=b.cta||"";$("bfContact").value=b.contact||"";$("bfMust").value=b.mustInclude||"";$("bfFormat").value=b.format||"1080x1350";const radio=document.querySelector(`input[name="bfMode"][value="${b.mode||"describe"}"]`);if(radio)radio.checked=true;briefAssets={image:b.assets?.image||null,logo:b.assets?.logo||null};syncBriefAssetUI()}
+function openBrief(){fillBrief(project?.brief||lastBrief);$("bfStatus").textContent="";bodyMode("brief-mode")}
+function syncBriefAssetUI(){for(const type of ["Image","Logo"]){const key=type.toLowerCase(),src=briefAssets[key],n=$("bf"+type+"Name"),im=$("bf"+type+"Preview");n.textContent=src?"Loaded":"Optional";im.src=src||"";im.style.display=src?"block":"none"}}
+function validateBrief(b){if(!b.subject)return "Tell me what you are advertising first.";if(b.mode==="upload"&&!b.assets.image)return "‘Use my images’ needs at least one photo/artwork upload.";return ""}
+function escSvg(t){return String(t||"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&apos;"}[c]))}
+function briefArtwork(b,st){if(b.mode==="upload"&&b.assets.image)return b.assets.image;const q=(b.subject+" "+b.visual+" "+b.message).toLowerCase();if(/paint|canvas|easel|artist|art night|brush/.test(q))return paintBriefArt(b,st);if(/toy|plush|doll|game|puzzle|building set|blocks|kids gift|children'?s? gift/.test(q))return toyBriefArt(b,st);return genericBriefArt(b,st)}
+function paintBriefArt(b,st){const light=st.bg.toLowerCase().startsWith("#f")||st.bg.toLowerCase().startsWith("#d");const wall=light?"#eceae4":"#141823",floor=light?"#c9c4ba":"#07090e";return svgData(`<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1100" viewBox="0 0 900 1100"><rect width="900" height="1100" fill="${wall}"/><rect y="760" width="900" height="340" fill="${floor}"/><rect x="130" y="150" width="470" height="610" rx="18" fill="${light?'#ffffff':'#f5f1e8'}" stroke="${st.secondary}" stroke-width="14"/><path d="M250 620 C325 480 415 350 535 250" fill="none" stroke="${st.accent}" stroke-width="52" stroke-linecap="square"/><path d="M205 420 L490 585" stroke="${st.secondary}" stroke-width="42" stroke-linecap="square"/><path d="M168 710 L118 1010 M560 710 L660 1010 M364 730 L365 1030" stroke="${light?'#292929':'#d8dce8'}" stroke-width="24"/><rect x="620" y="675" width="190" height="26" rx="6" fill="${st.secondary}"/><path d="M660 696 L635 1000 M775 696 L808 1000" stroke="${light?'#2c2c2c':'#d9dce7'}" stroke-width="22"/><path d="M670 575 C670 520 735 520 735 575 C735 635 702 660 702 660 C702 660 670 635 670 575Z" fill="none" stroke="${st.accent}" stroke-width="12"/><path d="M702 660 V718 M670 718 H735" stroke="${st.accent}" stroke-width="12"/><path d="M792 585 C792 545 837 545 837 585 C837 625 815 646 815 646 C815 646 792 625 792 585Z" fill="none" stroke="${st.secondary}" stroke-width="10"/><path d="M815 646 V704 M790 704 H840" stroke="${st.secondary}" stroke-width="10"/><rect x="646" y="735" width="26" height="150" rx="12" fill="${st.accent}" transform="rotate(-16 659 810)"/><rect x="714" y="730" width="22" height="160" rx="10" fill="${st.secondary}" transform="rotate(13 725 810)"/><text x="48" y="1042" font-family="Arial" font-size="28" font-weight="800" fill="${light?'#555':'#cfd4df'}" letter-spacing="5">${escSvg((b.feel||'MAKE SOMETHING').toUpperCase().slice(0,28))}</text></svg>`)}
+function toyBriefArt(b,st){
+ const light=st.bg.toLowerCase().startsWith("#f")||st.bg.toLowerCase().startsWith("#d"),bg=light?"#f1f5fb":"#101722",shelf=light?"#ffffff":"#1a2432",ink=light?"#172033":"#eef4ff";
+ return svgData(`<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1100" viewBox="0 0 900 1100">
+ <rect width="900" height="1100" fill="${bg}"/>
+ <rect x="74" y="72" width="752" height="956" rx="38" fill="${shelf}" stroke="${st.secondary}" stroke-width="10"/>
+ <text x="112" y="145" font-family="Arial" font-size="30" font-weight="900" fill="${ink}" letter-spacing="5">TOY SHELF</text>
+ <text x="112" y="186" font-family="Arial" font-size="18" font-weight="700" fill="${light?'#596273':'#aeb9cb'}" letter-spacing="2">${escSvg((b.feel||'BRIGHT • FUN • CLEAR').toUpperCase().slice(0,34))}</text>
+ <path d="M110 408 H790 M110 706 H790 M110 942 H790" stroke="${light?'#d8deea':'#34465c'}" stroke-width="12" stroke-linecap="round"/>
+ <g transform="translate(132 246)">
+   <rect x="0" y="58" width="236" height="82" rx="30" fill="${st.accent}"/>
+   <path d="M48 58 L94 8 H170 L214 58 Z" fill="${st.secondary}"/>
+   <rect x="106" y="20" width="54" height="30" rx="5" fill="${light?'#eaf6ff':'#d7f0ff'}"/>
+   <circle cx="58" cy="143" r="29" fill="#202633"/><circle cx="181" cy="143" r="29" fill="#202633"/>
+   <circle cx="58" cy="143" r="12" fill="#c6ceda"/><circle cx="181" cy="143" r="12" fill="#c6ceda"/>
+ </g>
+ <g transform="translate(500 230)">
+   <rect x="0" y="0" width="112" height="112" rx="18" fill="${st.secondary}"/>
+   <rect x="126" y="50" width="112" height="112" rx="18" fill="${st.accent}"/>
+   <rect x="70" y="126" width="112" height="112" rx="18" fill="${light?'#ffd45f':'#f4c84c'}"/>
+   <text x="35" y="78" font-family="Arial" font-size="48" font-weight="900" fill="${ink}">A</text>
+   <text x="161" y="128" font-family="Arial" font-size="48" font-weight="900" fill="${ink}">B</text>
+   <text x="104" y="204" font-family="Arial" font-size="48" font-weight="900" fill="${ink}">C</text>
+ </g>
+ <g transform="translate(126 493)">
+   <circle cx="112" cy="95" r="88" fill="${light?'#fff6dc':'#f8e9b8'}" stroke="${st.secondary}" stroke-width="8"/>
+   <path d="M35 68 Q112 15 189 70" fill="none" stroke="${st.accent}" stroke-width="34"/>
+   <path d="M68 18 Q112 95 64 166" fill="none" stroke="${st.secondary}" stroke-width="30"/>
+ </g>
+ <g transform="translate(458 470)">
+   <rect x="105" y="8" width="20" height="190" rx="10" fill="${light?'#586274':'#c3d0df'}"/>
+   <ellipse cx="115" cy="170" rx="126" ry="38" fill="${st.accent}"/>
+   <ellipse cx="115" cy="120" rx="104" ry="34" fill="${st.secondary}"/>
+   <ellipse cx="115" cy="76" rx="78" ry="28" fill="${light?'#ffd45f':'#f4c84c'}"/>
+   <ellipse cx="115" cy="42" rx="50" ry="22" fill="${light?'#75d6ba':'#66c8ad'}"/>
+ </g>
+ <g transform="translate(118 758)">
+   <rect x="0" y="0" width="286" height="144" rx="24" fill="${light?'#e8eef9':'#26364a'}" stroke="${st.secondary}" stroke-width="8"/>
+   <path d="M42 88 L96 38 L144 86 L198 30 L244 88" fill="none" stroke="${st.accent}" stroke-width="18" stroke-linejoin="round"/>
+   <circle cx="52" cy="42" r="18" fill="${st.secondary}"/>
+ </g>
+ <g transform="translate(500 780)">
+   <rect x="0" y="28" width="158" height="78" rx="18" fill="${st.secondary}"/>
+   <rect x="160" y="50" width="92" height="56" rx="14" fill="${st.accent}"/>
+   <rect x="38" y="0" width="70" height="48" rx="10" fill="${light?'#ffd45f':'#f4c84c'}"/>
+   <circle cx="42" cy="112" r="24" fill="#202633"/><circle cx="126" cy="112" r="24" fill="#202633"/><circle cx="204" cy="112" r="24" fill="#202633"/>
+ </g>
+ <text x="112" y="1002" font-family="Arial" font-size="22" font-weight="800" fill="${light?'#667085':'#aab7c8'}" letter-spacing="3">PROPORTION-SAFE TOY SET</text>
+ </svg>`);
+}
+function genericBriefArt(b,st){const light=st.bg.toLowerCase().startsWith("#f")||st.bg.toLowerCase().startsWith("#d");return svgData(`<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1100" viewBox="0 0 900 1100"><rect width="900" height="1100" fill="${light?'#f0efe9':'#10141b'}"/><rect x="68" y="72" width="764" height="956" fill="none" stroke="${st.secondary}" stroke-width="10"/><rect x="130" y="180" width="470" height="520" fill="${st.accent}"/><rect x="435" y="410" width="330" height="420" fill="${st.secondary}"/><path d="M116 890 H780" stroke="${light?'#111':'#fff'}" stroke-width="28"/><path d="M116 940 H620" stroke="${light?'#111':'#fff'}" stroke-width="10"/><text x="118" y="140" font-family="Arial" font-size="28" font-weight="800" fill="${light?'#111':'#fff'}" letter-spacing="6">${escSvg((b.subject||'YOUR IDEA').toUpperCase().slice(0,28))}</text></svg>`)}
+function makeText(opts){return el("text",Object.assign({font:"Arial",weight:800,color:"#ffffff",align:"left",tracking:0,lineHeight:1},opts))}
+function projectFromBrief(b,st){nextId=1;const [cw,ch]=b.format.split("x").map(Number),sx=cw/1080,sy=ch/1350,sc=Math.min(sx,sy);const art=b.mode!=="describe"&&b.assets.image?b.assets.image:briefArtwork(b,st);const light=/^#(?:f|e|d)/i.test(st.bg);const ink=st.primary,muted=light?"#4e535c":"#c4cad4";const title=(b.subject||"YOUR AD").toUpperCase();const msg=b.message||"";const cta=b.cta||"";const footer=[b.mustInclude,b.contact].filter(Boolean).join("  •  ");const E=[];const T=(o)=>E.push(makeText(Object.fromEntries(Object.entries(o).map(([k,v])=>[k,["x","y","w","h","size"].includes(k)&&typeof v==="number"?v*(k==="x"||k==="w"?sx:k==="size"?sc:sy):v]))));const I=(o)=>E.push(el("image",Object.assign({src:art,fit:"cover",role:"artwork",proportionClass:"hero-art"},Object.fromEntries(Object.entries(o).map(([k,v])=>[k,["x","y","w","h"].includes(k)&&typeof v==="number"?v*(k==="x"||k==="w"?sx:sy):v])))));
+ if(st.layout===0){T({name:"Kicker",role:"accent",x:64,y:72,w:500,h:48,text:(b.feel||"YOUR NIGHT, YOUR WAY").toUpperCase(),size:21,color:st.accent,tracking:4});T({name:"Headline",role:"headline",x:64,y:160,w:520,h:260,text:title,size:86,color:ink,lineHeight:.88});if(msg)T({name:"Body",role:"body",x:64,y:470,w:470,h:154,text:msg,size:29,color:muted,lineHeight:1.25});I({name:"Brief artwork",x:600,y:90,w:420,h:760});if(cta)T({name:"CTA",role:"cta",x:64,y:980,w:470,h:86,text:cta.toUpperCase(),size:24,color:st.bg,boxFill:st.secondary,boxRadius:43,align:"center"});if(footer)T({name:"Footer",role:"footer",x:64,y:1210,w:900,h:54,text:footer,size:18,color:muted,tracking:2});}
+ else if(st.layout===1){I({name:"Brief artwork",x:64,y:70,w:430,h:1100});T({name:"Kicker",role:"accent",x:560,y:92,w:430,h:42,text:(b.feel||"DESIGNED FROM YOUR BRIEF").toUpperCase(),size:18,color:st.accent,tracking:3});T({name:"Headline",role:"headline",x:560,y:190,w:450,h:330,text:title,size:78,color:ink,lineHeight:.9});if(msg)T({name:"Body",role:"body",x:560,y:590,w:420,h:190,text:msg,size:28,color:muted,lineHeight:1.3});if(cta)T({name:"CTA",role:"cta",x:560,y:920,w:400,h:82,text:cta.toUpperCase(),size:22,color:"#fff",boxFill:st.secondary,boxRadius:10,align:"center"});if(footer)T({name:"Footer",role:"footer",x:560,y:1130,w:430,h:80,text:footer,size:17,color:muted,lineHeight:1.3});}
+ else if(st.layout===2){T({name:"Kicker",role:"accent",x:64,y:60,w:930,h:44,text:(b.feel||"NEW DIRECTION").toUpperCase(),size:20,color:st.secondary,tracking:6});I({name:"Brief artwork",x:64,y:145,w:952,h:535});T({name:"Headline",role:"headline",x:64,y:730,w:920,h:220,text:title,size:92,color:ink,lineHeight:.86});if(msg)T({name:"Body",role:"body",x:64,y:980,w:640,h:120,text:msg,size:27,color:muted,lineHeight:1.24});if(cta)T({name:"CTA",role:"cta",x:720,y:1008,w:296,h:76,text:cta.toUpperCase(),size:18,color:st.bg,boxFill:st.secondary,boxRadius:0,align:"center"});if(footer)T({name:"Footer",role:"footer",x:64,y:1228,w:930,h:54,text:footer,size:17,color:muted,tracking:2});}
+ else if(st.layout===3){I({name:"Brief artwork",x:470,y:0,w:610,h:1350});T({name:"Kicker",role:"accent",x:58,y:74,w:350,h:50,text:(b.feel||"YOUR IDEA").toUpperCase(),size:18,color:st.secondary,tracking:4});T({name:"Headline",role:"headline",x:58,y:180,w:600,h:430,text:title,size:100,color:ink,lineHeight:.82});if(msg)T({name:"Body",role:"body",x:58,y:690,w:360,h:210,text:msg,size:28,color:ink,lineHeight:1.3});if(cta)T({name:"CTA",role:"cta",x:58,y:1010,w:355,h:86,text:cta.toUpperCase(),size:21,color:"#fff",boxFill:st.accent,boxRadius:43,align:"center"});if(footer)T({name:"Footer",role:"footer",x:58,y:1195,w:360,h:92,text:footer,size:17,color:ink,lineHeight:1.3});}
+ else if(st.layout===4){T({name:"Kicker",role:"accent",x:70,y:70,w:420,h:50,text:"FROM YOUR DESCRIPTION",size:18,color:ink,tracking:3,boxFill:st.secondary,boxRadius:0,align:"center"});T({name:"Headline",role:"headline",x:70,y:180,w:850,h:260,text:title,size:96,color:ink,lineHeight:.9});I({name:"Brief artwork",x:110,y:505,w:860,h:455,rotation:-2});if(msg)T({name:"Body",role:"body",x:70,y:1015,w:560,h:110,text:msg,size:28,color:ink,lineHeight:1.2});if(cta)T({name:"CTA",role:"cta",x:670,y:1025,w:300,h:76,text:cta.toUpperCase(),size:18,color:"#fff",boxFill:st.accent,boxRadius:6,align:"center"});if(footer)T({name:"Footer",role:"footer",x:70,y:1218,w:900,h:54,text:footer,size:17,color:ink,tracking:2});}
+ else {I({name:"Brief artwork",x:500,y:95,w:516,h:1040});T({name:"Kicker",role:"accent",x:64,y:82,w:380,h:44,text:(b.feel||"MAKE THE NIGHT").toUpperCase(),size:19,color:st.secondary,tracking:4});T({name:"Headline",role:"headline",x:64,y:200,w:600,h:330,text:title,size:88,color:ink,lineHeight:.86});if(msg)T({name:"Body",role:"body",x:64,y:620,w:370,h:190,text:msg,size:28,color:muted,lineHeight:1.28});if(cta)T({name:"CTA",role:"cta",x:64,y:930,w:370,h:86,text:cta.toUpperCase(),size:21,color:st.bg,boxFill:st.secondary,boxRadius:43,align:"center"});if(footer)T({name:"Footer",role:"footer",x:64,y:1160,w:370,h:110,text:footer,size:17,color:muted,lineHeight:1.3});}
+ if(b.assets.logo){E.push(el("logo",{name:"Customer logo",role:"logo",x:900*sx,y:1190*sy,w:110*sx,h:110*sy,src:b.assets.logo,fit:"contain"}))}
+ return {name:`${b.subject} — ${st.name}`,brief:JSON.parse(JSON.stringify(b)),direction:{key:st.key,name:st.name},brand:{name:b.subject,primary:st.bg,secondary:st.secondary,accent:st.accent,headingFont:"Arial",bodyFont:"Arial",ctaText:b.cta,footerText:footer,logoSrc:b.assets.logo||null},background:{color:st.bg,image:null,dim:0},elements:E};}
+async function preloadProject(p){const srcs=[];if(p.background?.image)srcs.push(p.background.image);for(const e of p.elements||[])if(e.src)srcs.push(e.src);await Promise.all([...new Set(srcs)].map(src=>new Promise(res=>{const im=imageFor(src);if(im&&im.complete&&im.naturalWidth)return res();const done=()=>res();im?.addEventListener("load",done,{once:true});im?.addEventListener("error",done,{once:true});setTimeout(done,1200)})))}
+function layoutTextMetrics(e){
+ const font=`${e.weight||400} ${e.size||40}px ${e.font||"Arial"}`;ctx.font=font;const pad=e.boxFill?Math.max(0,Number(e.boxPadding??18)):0,usable=Math.max(1,e.w-pad*2),tracking=Number(e.tracking||0),lines=wrapLines(e.text||"",usable,font,tracking),lh=(e.size||40)*Math.max(.7,Number(e.lineHeight||1.05));return {lines,required:lines.length*lh+pad*2};
+}
+function overlap1D(a0,a1,b0,b1){return Math.max(0,Math.min(a1,b1)-Math.max(a0,b0))}
+function overlapRatioX(a,b){return overlap1D(a.x,a.x+a.w,b.x,b.x+b.w)/Math.max(1,Math.min(a.w,b.w))}
+function rectOverlap(a,b){return overlap1D(a.x,a.x+a.w,b.x,b.x+b.w)>1&&overlap1D(a.y,a.y+a.h,b.y,b.y+b.h)>1}
+function elementAreaRatio(e,w,h){return Math.max(0,e.w)*Math.max(0,e.h)/Math.max(1,w*h)}
+function scaleBoxAboutCenter(e,f){const cx=e.x+e.w/2,cy=e.y+e.h/2;e.w*=f;e.h*=f;e.x=cx-e.w/2;e.y=cy-e.h/2}
+function proportionIssues(p,w,h,add){
+ const vis=(p.elements||[]).filter(e=>e.visible!==false),texts=vis.filter(e=>e.type==="text"),images=vis.filter(e=>e.type==="image"),logos=vis.filter(e=>e.type==="logo");
+ const headline=texts.find(e=>e.role==="headline"),body=texts.find(e=>e.role==="body"),cta=texts.find(e=>e.role==="cta");
+ for(const e of images){
+   const ar=elementAreaRatio(e,w,h),hero=e.role==="artwork"||e.proportionClass==="hero-art";
+   if(!hero&&ar>.44)add("hard","OBJECT_DOMINANCE",`${e.name} occupies ${Math.round(ar*100)}% of the canvas without being the declared hero.`,[e.id]);
+   else if(!hero&&ar>.32)add("warn","OBJECT_SCALE",`${e.name} is visually oversized for a supporting object (${Math.round(ar*100)}% of canvas).`,[e.id]);
+   if(hero&&ar>.68)add("warn","HERO_OVERLOAD",`${e.name} uses ${Math.round(ar*100)}% of the canvas; check that the ad still reads before the artwork.`,[e.id]);
+ }
+ for(const e of logos){const ar=elementAreaRatio(e,w,h);if(ar>.08)add("hard","LOGO_DOMINANCE",`${e.name} is too dominant for a logo (${Math.round(ar*100)}% of canvas).`,[e.id]);else if(ar>.045)add("warn","LOGO_SCALE",`${e.name} is unusually large for a logo.`,[e.id]);}
+ if(headline&&body){
+   const ratio=(headline.size||1)/Math.max(1,body.size||1);
+   if(ratio<1.35)add("warn","TYPE_HIERARCHY",`Headline/body scale ratio is only ${ratio.toFixed(2)}×.`,[headline.id,body.id]);
+   if(ratio>4.4)add("warn","HEADLINE_OVERPOWER",`Headline is ${ratio.toFixed(1)}× the body size; hierarchy may be overpowering.`,[headline.id,body.id]);
+ }
+ if(cta){
+   const ar=elementAreaRatio(cta,w,h);
+   if(ar>.12)add("hard","CTA_DOMINANCE",`CTA occupies ${Math.round(ar*100)}% of the canvas.`,[cta.id]);
+   else if(ar>.075)add("warn","CTA_SCALE",`CTA is taking unusually high visual weight.`,[cta.id]);
+   if(headline&&(cta.size||0)>(headline.size||1)*.62)add("warn","CTA_TYPE_SCALE",`CTA type is too close to headline scale.`,[cta.id,headline.id]);
+ }
+ const nonText=vis.filter(e=>e.type!=="text"&&e.type!=="logo");
+ if(nonText.length>1){
+   const areas=nonText.map(e=>({e,a:Math.max(1,e.w*e.h)})).sort((a,b)=>b.a-a.a);
+   if(areas[1]&&areas[0].a/areas[1].a>4.8&&areas[0].e.role!=="artwork")add("warn","OBJECT_RATIO",`${areas[0].e.name} is ${Math.round(areas[0].a/areas[1].a*10)/10}× the next visual object.`,[areas[0].e.id,areas[1].e.id]);
+ }
+}
+function normalizeProportions(p,w,h){
+ const vis=(p.elements||[]).filter(e=>e.visible!==false),safe=Math.max(42,Math.round(Math.min(w,h)*.047));
+ for(const e of vis){
+   if(e.type==="image"&&e.role!=="artwork"&&e.proportionClass!=="hero-art"){
+     const ar=elementAreaRatio(e,w,h);if(ar>.32){const f=Math.sqrt(.30/ar);scaleBoxAboutCenter(e,f);}
+   }else if(e.type==="logo"){
+     const ar=elementAreaRatio(e,w,h);if(ar>.045){const f=Math.sqrt(.035/ar);scaleBoxAboutCenter(e,f);}
+   }else if(e.type==="text"&&e.role==="cta"){
+     const ar=elementAreaRatio(e,w,h);if(ar>.075){const f=Math.sqrt(.065/ar);scaleBoxAboutCenter(e,f);e.size=Math.max(12,(e.size||20)*f);}
+   }
+   if(e.type!=="image"&&!e.allowBleed){e.x=clamp(e.x,safe,Math.max(safe,w-safe-e.w));e.y=clamp(e.y,safe,Math.max(safe,h-safe-e.h));}
+ }
+ const headline=vis.find(e=>e.type==="text"&&e.role==="headline"),body=vis.find(e=>e.type==="text"&&e.role==="body");
+ if(headline&&body&&(headline.size||1)<(body.size||1)*1.35)headline.size=(body.size||1)*1.55;
+ return p;
+}
+function layoutAudit(p,w=canvas.width,h=canvas.height){
+ const safe=Math.max(42,Math.round(Math.min(w,h)*.047)),vis=(p.elements||[]).filter(e=>e.visible!==false),texts=vis.filter(e=>e.type==="text"),issues=[];
+ const add=(level,code,msg,ids=[])=>issues.push({level,code,msg,ids});
+ for(const e of vis){if(e.x<-.5||e.y<-.5||e.x+e.w>w+.5||e.y+e.h>h+.5)add("hard","OUT_OF_BOUNDS",`${e.name} leaves the canvas.`,[e.id]);}
+ for(const e of texts){
+   const m=layoutTextMetrics(e);if(m.required>e.h+3)add("hard","TEXT_OVERFLOW",`${e.name} needs ${Math.ceil(m.required)}px height; box has ${Math.round(e.h)}px.`,[e.id]);
+   if(!e.allowBleed&&(e.x<safe-1||e.x+e.w>w-safe+1))add("warn","TEXT_SAFE_MARGIN",`${e.name} is inside the ${safe}px safe-margin zone.`,[e.id]);
+ }
+ const logos=vis.filter(e=>e.type==="logo");for(const e of logos)if(e.x<safe*.55||e.y<safe*.55||e.x+e.w>w-safe*.55||e.y+e.h>h-safe*.55)add("warn","LOGO_MARGIN",`${e.name} sits very close to an edge.`,[e.id]);
+ for(let i=0;i<texts.length;i++)for(let j=i+1;j<texts.length;j++){
+   const a=texts[i],b=texts[j],xr=overlapRatioX(a,b);if(rectOverlap(a,b)&&xr>.28)add("hard","TEXT_COLLISION",`${a.name} overlaps ${b.name}.`,[a.id,b.id]);
+   const dy=Math.abs(a.y-b.y),dx=Math.abs(a.x-b.x);if(dy>Math.max(a.h,b.h)*.65&&dx>2&&dx<=20)add("warn","NEAR_LEFT_ALIGN",`${a.name} and ${b.name} almost align left (${Math.round(dx)}px drift).`,[a.id,b.id]);
+   const ar=a.x+a.w,br=b.x+b.w,dr=Math.abs(ar-br);if(dy>Math.max(a.h,b.h)*.65&&dr>2&&dr<=20)add("warn","NEAR_RIGHT_ALIGN",`${a.name} and ${b.name} almost align right (${Math.round(dr)}px drift).`,[a.id,b.id]);
+ }
+ const sorted=[...texts].sort((a,b)=>a.y-b.y);for(let i=0;i<sorted.length-1;i++){
+   const a=sorted[i],b=sorted[i+1],xr=overlapRatioX(a,b);if(xr>.45){const gap=b.y-(a.y+a.h);if(gap>=0&&gap<Math.max(14,Math.round(h*.012)))add("warn","TIGHT_GAP",`${a.name} → ${b.name} gap is only ${Math.round(gap)}px.`,[a.id,b.id]);}
+ }
+ const cta=texts.find(e=>e.role==="cta"),main=texts.filter(e=>["headline","body","accent","brand"].includes(e.role));if(cta&&main.length){let near=null,dist=1e9;for(const e of main){const d=Math.abs(cta.x-e.x);if(d<dist){dist=d;near=e}}if(near&&dist>3&&dist<=30)add("warn","CTA_NEAR_ALIGN",`CTA nearly shares ${near.name}'s left rail (${Math.round(dist)}px drift).`,[cta.id,near.id]);}
+ proportionIssues(p,w,h,add);
+ if(vis.length){let total=0,cx=0,cy=0;for(const e of vis){let wt=Math.sqrt(Math.max(1,e.w*e.h));if(e.type==="image")wt*=.7;if(e.role==="headline")wt*=1.25;total+=wt;cx+=(e.x+e.w/2)*wt;cy+=(e.y+e.h/2)*wt}cx/=total;cy/=total;const off=Math.abs(cx-w/2)/(w/2);if(off>.31)add("info","OPTICAL_WEIGHT",`Visual weight is strongly ${cx<w/2?'left':'right'}-biased (${Math.round(off*100)}%).`,[]);}
+ const hard=issues.filter(x=>x.level==="hard").length,warn=issues.filter(x=>x.level==="warn").length,info=issues.filter(x=>x.level==="info").length,score=Math.max(0,100-hard*24-warn*6-info*1),grade=hard?"RED":warn>2?"YELLOW":"GREEN";
+ return {safe,hard,warn,info,score,grade,issues};
+}
+function clusterValues(items,get,tol=24){const sorted=[...items].sort((a,b)=>get(a)-get(b)),groups=[];for(const e of sorted){const v=get(e),g=groups.at(-1);if(!g||Math.abs(v-g.avg)>tol)groups.push({items:[e],avg:v});else{g.items.push(e);g.avg=g.items.reduce((n,x)=>n+get(x),0)/g.items.length}}return groups}
+function autoNeatenProject(p,w=canvas.width,h=canvas.height){
+ normalizeProportions(p,w,h);
+ const safe=Math.max(42,Math.round(Math.min(w,h)*.047)),grid=Math.max(2,Math.round(Math.min(w,h)/270)),vis=(p.elements||[]).filter(e=>e.visible!==false),texts=vis.filter(e=>e.type==="text");
+ for(const e of vis){e.x=Math.round(e.x/grid)*grid;e.y=Math.round(e.y/grid)*grid;e.w=Math.max(10,Math.round(e.w/grid)*grid);e.h=Math.max(10,Math.round(e.h/grid)*grid);if(e.x<0)e.x=0;if(e.y<0)e.y=0;if(e.x+e.w>w)e.w=Math.max(10,w-e.x);if(e.y+e.h>h)e.h=Math.max(10,h-e.y);if(e.type!=="image"&&!e.allowBleed){e.x=clamp(e.x,safe,Math.max(safe,w-safe-e.w));e.y=clamp(e.y,safe,Math.max(safe,h-safe-e.h));}}
+ const leftGroups=clusterValues(texts,e=>e.x,28);for(const g of leftGroups)if(g.items.length>=2){let anchor=Math.round(g.avg/grid)*grid;if(Math.abs(anchor-safe)<=34)anchor=Math.round(safe/grid)*grid;for(const e of g.items)e.x=anchor;}
+ const rightGroups=clusterValues(texts,e=>e.x+e.w,28);for(const g of rightGroups)if(g.items.length>=2){const anchor=Math.round(g.avg/grid)*grid;for(const e of g.items){if(Math.abs((e.x+e.w)-anchor)<=28)e.w=Math.max(10,anchor-e.x)}}
+ for(const e of texts){let m=layoutTextMetrics(e),guard=0;while(m.required>e.h+2&&e.size>10&&guard++<24){const canGrow=Math.min(h-safe-e.y,Math.ceil(m.required));if(canGrow>=m.required){e.h=Math.ceil(m.required/grid)*grid;break}e.size=Math.max(10,e.size-2);m=layoutTextMetrics(e)}if(e.y+e.h>h-safe)e.y=Math.max(safe,h-safe-e.h)}
+ const ordered=[...texts].sort((a,b)=>a.y-b.y);for(let i=1;i<ordered.length;i++){const a=ordered[i-1],b=ordered[i];if(overlapRatioX(a,b)>.48&&rectOverlap(a,b)){const target=a.y+a.h+Math.max(16,Math.round(h*.014)),shift=target-b.y;if(shift>0&&b.y+b.h+shift<=h-safe)b.y+=shift}}
+ const cta=texts.find(e=>e.role==="cta"),rails=texts.filter(e=>["headline","body","accent","brand"].includes(e.role));if(cta&&rails.length){let near=null,dist=1e9;for(const e of rails){const d=Math.abs(cta.x-e.x);if(d<dist){dist=d;near=e}}if(near&&dist<=32)cta.x=near.x;}
+ p.layoutDiscipline={version:"UI_FORGE_LAYOUT_PROPORTION_2",lastAutoNeaten:new Date().toISOString()};return layoutAudit(p,w,h);
+}
+function auditBadgeHtml(r){const cls=r.grade.toLowerCase();return `<span class="auditBadge ${cls}">${r.grade} · ${r.score}/100 · ${r.hard} hard · ${r.warn} warn</span>`}
+function refreshLayoutPanel(report=layoutAudit(project,canvas.width,canvas.height)){$("layoutGrade").textContent=report.grade;$(`layoutGrade`).className=`layoutGrade ${report.grade.toLowerCase()}`;$("layoutScore").textContent=`${report.score}/100 · safe margin ${report.safe}px`;const box=$("layoutIssues");box.innerHTML=report.issues.length?report.issues.slice(0,9).map(x=>`<div>${x.level==="hard"?"🔴":x.level==="warn"?"🟡":"•"} ${escapeHtml(x.msg)}</div>`).join(""):`<div>🟢 Geometry + proportion gate clean. Intentional asymmetry is allowed.</div>`;return report}
+
+async function projectPreviewData(p,w,h){const saved={project,selected,ids:[...selectedIds],cw:canvas.width,ch:canvas.height,nextId,nextGroupId};project=p;canvas.width=w;canvas.height=h;setSelection([]);await preloadProject(p);render();const data=canvas.toDataURL("image/png");project=saved.project;canvas.width=saved.cw;canvas.height=saved.ch;nextId=saved.nextId;nextGroupId=saved.nextGroupId;setSelection(saved.ids,saved.selected);render();return data}
+function pickStyles(n=3){const a=[...directionStyles];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a.slice(0,n)}
+async function generateDirections(){const b=collectBrief(),err=validateBrief(b);if(err){$("bfStatus").textContent=err;return}lastBrief=b;$("bfStatus").textContent="Building three different directions…";const [w,h]=b.format.split("x").map(Number);briefCandidates=pickStyles(3).map(st=>{const p=projectFromBrief(b,st);let audit=layoutAudit(p,w,h);if(audit.hard||audit.warn>2)audit=autoNeatenProject(p,w,h);return {style:st,project:p,preview:null,audit}});bodyMode("direction-mode");$("briefSummary").textContent=`${b.subject}${b.message?" — "+b.message:""}${b.avoid?" · Avoid: "+b.avoid:""}`;const grid=$("directionGrid");grid.innerHTML="";for(let i=0;i<briefCandidates.length;i++){const c=briefCandidates[i];c.preview=await projectPreviewData(c.project,w,h);const card=document.createElement("article");card.className="directionCard "+(c.audit.grade==="RED"?"layoutRed":c.audit.grade==="YELLOW"?"layoutYellow":"");card.innerHTML=`<img alt="${escapeHtml(c.style.name)} preview"><div><h3>${escapeHtml(c.style.name)}</h3><p>${escapeHtml(c.style.desc)}</p>${auditBadgeHtml(c.audit)}</div><button class="primary">Use this direction</button>`;card.querySelector("img").src=c.preview;const useBtn=card.querySelector("button");useBtn.disabled=c.audit.grade==="RED";useBtn.title=c.audit.grade==="RED"?"Layout hard-fail":"";useBtn.onclick=()=>chooseDirection(i);grid.appendChild(card)}}
+async function chooseDirection(i){const c=briefCandidates[i];if(!c)return;project=JSON.parse(JSON.stringify(c.project));const [w,h]=(project.brief?.format||"1080x1350").split("x").map(Number);canvas.width=w;canvas.height=h;$("aspect").value=project.brief?.format||"1080x1350";nextId=1+Math.max(0,...project.elements.map(e=>e.id||0));nextGroupId=1;setSelection([]);resetHistory();await hydrateProjectImages();bodyMode(null);fitFrame();syncBrandUI();syncUI();render();$("leftStatus").textContent=`Brief → ${c.style.name}`;const ar=refreshLayoutPanel(c.audit||layoutAudit(project,canvas.width,canvas.height));$("proof").textContent=`V0.6.2 brief handoff complete. Customer facts preserved. Layout gate: ${ar.grade} ${ar.score}/100.`;$("proof").className=ar.grade==="RED"?"status warn":"status good"}
+
+const canvas=$("adCanvas"),ctx=canvas.getContext("2d"),frame=$("canvasFrame"),shell=$("canvasShell");
+let project={name:"Ironleaf Coffee — After Hours",brand:{name:"IRONLEAF COFFEE CO.",primary:"#263126",secondary:"#efe9d4",accent:"#d1ad69",headingFont:"Georgia",bodyFont:"Trebuchet MS",ctaText:"FRI — SUN  •  5 PM — 10 PM",footerText:"17 WHARF LANE  ·  IRONLEAF.EXAMPLE",logoSrc:builtInLogo()},background:{color:"#11100f",image:null,dim:.18},elements:[]};
+let selected=null,selectedIds=new Set(),gesture=null,nextId=1,nextGroupId=1,imageCache=new Map(),activeGuides=[],snapEnabled=true;
+let undoStack=[],redoStack=[],editStartSnapshot=null;
+const presets={"1080x1080":[1080,1080],"1080x1350":[1080,1350],"1080x1920":[1080,1920],"1200x628":[1200,628]};
+function svgData(svg){return "data:image/svg+xml;charset=utf-8,"+encodeURIComponent(svg)}
+function builtInBg(){return svgData(`<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350"><defs><linearGradient id="g" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#151812"/><stop offset=".55" stop-color="#263126"/><stop offset="1" stop-color="#070807"/></linearGradient><radialGradient id="r"><stop stop-color="#d6b06a" stop-opacity=".44"/><stop offset="1" stop-color="#d6b06a" stop-opacity="0"/></radialGradient></defs><rect width="1080" height="1350" fill="url(#g)"/><circle cx="850" cy="250" r="390" fill="url(#r)"/><path d="M0 1010 C260 900 570 960 1080 790 V1350 H0Z" fill="#0e0f0d"/><ellipse cx="740" cy="870" rx="245" ry="88" fill="#000" opacity=".38"/><path d="M604 590 h295 l-38 365 H642Z" rx="30" fill="#d5d0bd"/><path d="M630 620 h245 l-27 304 H660Z" fill="#a9a287"/><path d="M895 670 q150 40 80 175 q-38 64-112 52" fill="none" stroke="#d5d0bd" stroke-width="34"/><path d="M675 540 C620 450 730 430 675 335 M760 535 C700 425 825 410 770 315" fill="none" stroke="#ddd8c2" stroke-width="18" stroke-linecap="round" opacity=".72"/><g fill="#8ba27d" opacity=".85"><ellipse cx="175" cy="1080" rx="36" ry="18" transform="rotate(-23 175 1080)"/><ellipse cx="255" cy="1120" rx="34" ry="16" transform="rotate(18 255 1120)"/><ellipse cx="940" cy="1060" rx="33" ry="15" transform="rotate(-8 940 1060)"/></g><g stroke="#d6b06a" opacity=".35"><path d="M80 190h310"/><path d="M80 214h190"/><path d="M860 1160h140"/></g></svg>`)}
+function builtInLogo(){return svgData(`<svg xmlns="http://www.w3.org/2000/svg" width="180" height="180" viewBox="0 0 180 180"><circle cx="90" cy="90" r="83" fill="#efe9d4"/><path d="M54 112 C53 58 102 38 132 45 C128 91 99 126 54 112Z" fill="#708d69"/><path d="M60 109 C84 87 100 70 124 50" fill="none" stroke="#263126" stroke-width="6" stroke-linecap="round"/><circle cx="90" cy="90" r="82" fill="none" stroke="#d1ad69" stroke-width="5"/></svg>`)}
+function builtInPaintBg(){return svgData(`<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b0b0f"/><stop offset=".56" stop-color="#11111a"/><stop offset="1" stop-color="#08080b"/></linearGradient>
+ <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ff4f9a"/><stop offset=".52" stop-color="#7c5cff"/><stop offset="1" stop-color="#45d6ff"/></linearGradient>
+ <linearGradient id="card" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#f4f5fb"/></linearGradient>
+ <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="56"/></filter>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%"><feDropShadow dx="0" dy="30" stdDeviation="28" flood-color="#000" flood-opacity=".42"/></filter>
+</defs>
+<rect width="1080" height="1350" fill="url(#bg)"/>
+<!-- modern atmospheric glow -->
+<circle cx="875" cy="205" r="250" fill="#ff4f9a" opacity=".18" filter="url(#blur)"/>
+<circle cx="735" cy="620" r="320" fill="#675cff" opacity=".18" filter="url(#blur)"/>
+<circle cx="980" cy="1030" r="210" fill="#45d6ff" opacity=".13" filter="url(#blur)"/>
+<!-- crisp accent rails -->
+<rect x="62" y="122" width="112" height="8" rx="4" fill="#ff4f9a"/>
+<rect x="930" y="76" width="86" height="10" rx="5" fill="#45d6ff"/>
+<!-- contemporary art card -->
+<g transform="translate(548 205) rotate(2 225 345)" filter="url(#shadow)">
+ <rect x="0" y="0" width="452" height="690" rx="36" fill="url(#card)"/>
+ <rect x="24" y="24" width="404" height="642" rx="22" fill="#f7f7fb"/>
+ <path d="M32 465 C110 315 198 172 398 112 C356 282 267 422 84 582 Z" fill="#101014"/>
+ <circle cx="300" cy="190" r="112" fill="#ff4f9a"/>
+ <path d="M74 178 C158 214 238 284 354 438" fill="none" stroke="#6c5ce7" stroke-width="62" stroke-linecap="round"/>
+ <path d="M92 514 C187 443 286 441 388 505" fill="none" stroke="#45d6ff" stroke-width="44" stroke-linecap="round"/>
+ <path d="M52 92 C130 70 186 78 248 116" fill="none" stroke="#d8ff57" stroke-width="30" stroke-linecap="round"/>
+ <circle cx="118" cy="390" r="34" fill="#ffbd2e"/>
+ <circle cx="368" cy="570" r="18" fill="#101014"/>
+</g>
+<!-- tiny floating paint chips -->
+<g opacity=".96">
+ <rect x="862" y="962" width="126" height="126" rx="34" fill="#ff4f9a" transform="rotate(10 925 1025)"/>
+ <rect x="742" y="1035" width="104" height="104" rx="28" fill="#6c5ce7" transform="rotate(-12 794 1087)"/>
+ <circle cx="968" cy="1138" r="47" fill="#45d6ff"/>
+</g>
+<path d="M538 1210 H1018" stroke="#ffffff" stroke-opacity=".16" stroke-width="2"/>
+</svg>`) }
+function builtInPaintMark(){return svgData(`<svg xmlns="http://www.w3.org/2000/svg" width="180" height="180" viewBox="0 0 180 180"><rect x="14" y="14" width="152" height="152" rx="44" fill="#ffffff"/><path d="M42 114 C64 62 105 42 143 45 C126 82 100 108 63 128" fill="none" stroke="#ff4f9a" stroke-width="18" stroke-linecap="round"/><path d="M52 128 C83 97 105 76 139 51" fill="none" stroke="#6c5ce7" stroke-width="10" stroke-linecap="round"/><circle cx="128" cy="54" r="12" fill="#45d6ff"/></svg>`) }
+function el(type,opt={}){return Object.assign({id:nextId++,type,name:type.toUpperCase(),role:null,x:100,y:100,w:300,h:160,opacity:1,rotation:0,fit:"cover",cropX:.5,cropY:.5,zoom:1,visible:true,locked:false,groupId:null,tracking:0,lineHeight:1.05,strokeWidth:0,strokeColor:"#000000",shadow:"none",boxPadding:18,boxRadius:12},opt)}
+function loadDemo(){nextId=1;$("aspect").value="1080x1350";canvas.width=1080;canvas.height=1350;project={name:"Ironleaf Coffee — After Hours",brand:{name:"IRONLEAF COFFEE CO.",primary:"#263126",secondary:"#efe9d4",accent:"#d1ad69",headingFont:"Georgia",bodyFont:"Trebuchet MS",ctaText:"FRI — SUN  •  5 PM — 10 PM",footerText:"17 WHARF LANE  ·  IRONLEAF.EXAMPLE",logoSrc:builtInLogo()},background:{color:"#11100f",image:builtInBg(),dim:.18},elements:[
+ el("logo",{name:"Ironleaf mark",role:"logo",x:95,y:92,w:128,h:128,src:builtInLogo(),fit:"contain"}),
+ el("text",{name:"Brand",role:"brand",x:245,y:108,w:520,h:62,text:"IRONLEAF COFFEE CO.",font:"Arial",weight:800,size:42,color:"#efe9d4",align:"left"}),
+ el("text",{name:"Kicker",role:"accent",x:96,y:355,w:520,h:60,text:"NIGHT MENU · SMALL BATCH",font:"Arial",weight:700,size:26,color:"#9fbd94",align:"left"}),
+ el("text",{name:"Headline",role:"headline",x:92,y:420,w:650,h:255,text:"AFTER\nHOURS",font:"Georgia",weight:700,size:142,color:"#f1ead6",align:"left"}),
+ el("text",{name:"Body",role:"body",x:100,y:745,w:470,h:126,text:"Deep espresso, slow pours,\nand the lights kept low.",font:"Trebuchet MS",weight:400,size:36,color:"#ddd5bd",align:"left"}),
+ el("text",{name:"CTA",role:"cta",x:96,y:980,w:560,h:86,text:"FRI — SUN  •  5 PM — 10 PM",font:"Arial",weight:800,size:32,color:"#141713",align:"center",boxFill:"#d1ad69"}),
+ el("text",{name:"Footer",role:"footer",x:98,y:1165,w:720,h:55,text:"17 WHARF LANE  ·  IRONLEAF.EXAMPLE",font:"Arial",weight:700,size:24,color:"#b8bea9",align:"left"})]};
+ selected=project.elements[4]?.id||null;selectedIds=new Set(selected?[selected]:[]);nextGroupId=1;resetHistory();$("leftStatus").textContent="Loaded: Ironleaf Coffee — After Hours";hydrateProjectImages().then(()=>{fitFrame();syncBrandUI();render();syncUI();});}
+function loadPaintDemo(){nextId=1;$('aspect').value='1080x1350';canvas.width=1080;canvas.height=1350;project={name:'Paint Nights — Modern Direction Test',brand:{name:'PAINT NIGHTS',primary:'#0b0b0f',secondary:'#6c5ce7',accent:'#ff4f9a',headingFont:'Arial',bodyFont:'Arial',ctaText:'JOIN THE NEXT PAINT NIGHT',footerText:'PAINT NIGHTS',logoSrc:builtInPaintMark()},background:{color:'#0b0b0f',image:builtInPaintBg(),dim:0},elements:[
+ el('text',{name:'Eyebrow',role:'accent',x:64,y:70,w:280,h:42,text:'PAINT NIGHT',font:'Arial',weight:900,size:21,color:'#ff4f9a',align:'left',tracking:6,lineHeight:1}),
+ el('logo',{name:'Paint mark',role:'logo',x:438,y:64,w:70,h:70,src:builtInPaintMark(),fit:'contain'}),
+ el('text',{name:'Headline',role:'headline',x:64,y:176,w:458,h:356,text:'MAKE\nSOMETHING\nWORTH\nKEEPING.',font:'Arial',weight:900,size:69,color:'#ffffff',align:'left',tracking:-2,lineHeight:.88,shadow:'none'}),
+ el('text',{name:'Body',role:'body',x:64,y:610,w:410,h:132,text:'A blank canvas.\nGood company.\nSomething you made.',font:'Arial',weight:500,size:27,color:'#c9cad5',align:'left',tracking:0,lineHeight:1.28}),
+ el('text',{name:'Tagline',role:'brand',x:64,y:812,w:410,h:54,text:'CREATE  •  LAUGH  •  UNWIND',font:'Arial',weight:800,size:19,color:'#ffffff',align:'left',tracking:1.8,lineHeight:1}),
+ el('text',{name:'CTA',role:'cta',x:64,y:1086,w:424,h:82,text:'JOIN THE NEXT PAINT NIGHT',font:'Arial',weight:900,size:21,color:'#0b0b0f',align:'center',tracking:.6,lineHeight:1,boxFill:'#ffffff',boxPadding:16,boxRadius:41}),
+ el('text',{name:'Footer',role:'footer',x:64,y:1240,w:360,h:36,text:'PAINT NIGHTS',font:'Arial',weight:800,size:17,color:'#7f8293',align:'left',tracking:4,lineHeight:1})]};
+ selected=project.elements[2]?.id||null;selectedIds=new Set(selected?[selected]:[]);nextGroupId=1;resetHistory();$('leftStatus').textContent='Loaded: Paint Nights — Modern Direction Test';hydrateProjectImages().then(()=>{fitFrame();syncBrandUI();render();syncUI();});}
+function defaultBrand(){return {name:"",primary:"#202844",secondary:"#d95778",accent:"#f3c86d",headingFont:"Georgia",bodyFont:"Trebuchet MS",ctaText:"",footerText:"",logoSrc:null}}
+function ensureBrand(){project.brand=Object.assign(defaultBrand(),project.brand||{});return project.brand}
+function syncBrandUI(){const b=ensureBrand();$("bkName").value=b.name||"";$("bkPrimary").value=b.primary||"#202844";$("bkSecondary").value=b.secondary||"#d95778";$("bkAccent").value=b.accent||"#f3c86d";$("bkHeading").value=b.headingFont||"Georgia";$("bkBody").value=b.bodyFont||"Trebuchet MS";$("bkCTA").value=b.ctaText||"";$("bkFooter").value=b.footerText||"";$("bkStatus").textContent=b.logoSrc?"Brand kit ready • logo loaded":"Brand kit ready • no logo loaded"}
+function readBrandUI(){const b=ensureBrand();b.name=$("bkName").value.trim();b.primary=$("bkPrimary").value;b.secondary=$("bkSecondary").value;b.accent=$("bkAccent").value;b.headingFont=$("bkHeading").value;b.bodyFont=$("bkBody").value;b.ctaText=$("bkCTA").value;b.footerText=$("bkFooter").value;return b}
+function applyBrandKit(){pushUndo();const b=readBrandUI();for(const e of project.elements){if(e.role==="headline"){e.font=b.headingFont;e.color="#fff8f1"}else if(e.role==="body"){e.font=b.bodyFont}else if(e.role==="accent"){e.color=b.accent}else if(e.role==="secondary"){e.color=b.secondary}else if(e.role==="brand"){e.color="#ffffff"}else if(e.role==="cta"){if(b.ctaText)e.text=b.ctaText;e.boxFill=b.accent;e.color=b.primary}else if(e.role==="footer"){if(b.footerText)e.text=b.footerText;e.color="#c7cfe5"}else if(e.role==="logo"&&b.logoSrc){e.src=b.logoSrc;e.fit="contain";imageFor(e.src)}}$("bkStatus").textContent="Applied brand defaults to declared roles.";syncUI();render()}
+function imageFor(src){if(!src)return null;if(imageCache.has(src))return imageCache.get(src);const im=new Image();im.decoding="async";im.src=src;im.onload=()=>render();imageCache.set(src,im);return im}
+async function hydrateProjectImages(){for(const e of project.elements) if(e.src) imageFor(e.src);if(project.background.image) imageFor(project.background.image)}
+function drawCover(im,x,y,w,h,fit="cover",cropX=.5,cropY=.5,zoom=1){
+ if(!im||!im.complete||!im.naturalWidth)return;const iw=im.naturalWidth,ih=im.naturalHeight;
+ cropX=clamp(Number(cropX??.5),0,1);cropY=clamp(Number(cropY??.5),0,1);zoom=clamp(Number(zoom||1),1,3);
+ ctx.save();ctx.beginPath();ctx.rect(x,y,w,h);ctx.clip();
+ if(fit==="stretch"){ctx.drawImage(im,x,y,w,h);ctx.restore();return}
+ let scale=(fit==="contain"?Math.min(w/iw,h/ih):Math.max(w/iw,h/ih))*zoom,dw=iw*scale,dh=ih*scale;
+ let dx=fit==="contain"?x+(w-dw)*cropX:x-(dw-w)*cropX;
+ let dy=fit==="contain"?y+(h-dh)*cropY:y-(dh-h)*cropY;
+ ctx.drawImage(im,dx,dy,dw,dh);ctx.restore();
+}
+function measureSpacedText(text,tracking=0){const chars=[...String(text||"")];if(!chars.length)return 0;let w=0;for(const ch of chars)w+=ctx.measureText(ch).width;return w+Math.max(0,chars.length-1)*tracking}
+function wrapLines(text,maxW,font,tracking=0){ctx.font=font;const out=[];for(const para of String(text||"").split("\n")){const words=para.split(/\s+/);let line="";for(const word of words){const t=line?line+" "+word:word;if(measureSpacedText(t,tracking)>maxW&&line){out.push(line);line=word}else line=t}out.push(line)}return out}
+function drawTypographyLine(text,x,y,e){const tracking=Number(e.tracking||0),width=measureSpacedText(text,tracking);let sx=x;if((e.align||"left")==="center")sx=x-width/2;else if(e.align==="right")sx=x-width;const strokeW=Math.max(0,Number(e.strokeWidth||0));ctx.textAlign="left";for(const ch of [...String(text||"")]){if(strokeW>0){ctx.lineJoin="round";ctx.lineWidth=strokeW;ctx.strokeStyle=e.strokeColor||"#000000";ctx.strokeText(ch,sx,y)}ctx.fillStyle=e.color||"#fff";ctx.fillText(ch,sx,y);sx+=ctx.measureText(ch).width+tracking}}
+function render(){ctx.clearRect(0,0,canvas.width,canvas.height);ctx.fillStyle=project.background.color||"#111";ctx.fillRect(0,0,canvas.width,canvas.height);if(project.background.image)drawCover(imageFor(project.background.image),0,0,canvas.width,canvas.height,"cover",project.background.cropX??.5,project.background.cropY??.5,project.background.zoom??1);if(project.background.dim){ctx.fillStyle=`rgba(0,0,0,${project.background.dim})`;ctx.fillRect(0,0,canvas.width,canvas.height)}
+ for(const e of project.elements){if(e.visible===false)continue;ctx.save();ctx.globalAlpha=e.opacity??1;ctx.translate(e.x+e.w/2,e.y+e.h/2);if(e.rotation)ctx.rotate(e.rotation*Math.PI/180);ctx.translate(-e.w/2,-e.h/2);if((e.type==="image"||e.type==="logo")&&e.src)drawCover(imageFor(e.src),0,0,e.w,e.h,e.fit,e.cropX,e.cropY,e.zoom);if(e.type==="text"){const pad=e.boxFill?Math.max(0,Number(e.boxPadding??18)):0;if(e.boxFill){ctx.fillStyle=e.boxFill;roundRect(ctx,0,0,e.w,e.h,Math.max(0,Number(e.boxRadius??12)));ctx.fill()}const font=`${e.weight||400} ${e.size||40}px ${e.font||"Arial"}`;ctx.font=font;ctx.textBaseline="top";const tracking=Number(e.tracking||0),usable=Math.max(1,e.w-pad*2),lines=wrapLines(e.text,usable,font,tracking);const lh=(e.size||40)*Math.max(.7,Number(e.lineHeight||1.05));let tx=pad;if(e.align==="center")tx=e.w/2;else if(e.align==="right")tx=e.w-pad;let ty=Math.max(pad,(e.h-lines.length*lh)/2);if(e.shadow==="soft"){ctx.shadowColor="rgba(0,0,0,.35)";ctx.shadowBlur=Math.max(3,(e.size||40)*.12);ctx.shadowOffsetX=0;ctx.shadowOffsetY=Math.max(2,(e.size||40)*.04)}else if(e.shadow==="strong"){ctx.shadowColor="rgba(0,0,0,.58)";ctx.shadowBlur=Math.max(5,(e.size||40)*.18);ctx.shadowOffsetX=Math.max(2,(e.size||40)*.035);ctx.shadowOffsetY=Math.max(3,(e.size||40)*.06)}for(const line of lines){drawTypographyLine(line,tx,ty,e);ty+=lh}}
+ ctx.restore();}
+ if(activeGuides.length&&!document.body.classList.contains("preview")){ctx.save();ctx.strokeStyle="#77d4ff";ctx.lineWidth=Math.max(1.5,canvas.width/900);ctx.setLineDash([9,7]);for(const g of activeGuides){ctx.beginPath();if(g.axis==="x"){ctx.moveTo(g.at,0);ctx.lineTo(g.at,canvas.height)}else{ctx.moveTo(0,g.at);ctx.lineTo(canvas.width,g.at)}ctx.stroke()}ctx.restore()}
+ const sels=getSelectedElements().filter(e=>e.visible!==false);if(sels.length&&!document.body.classList.contains("preview")){ctx.save();const lw=Math.max(2,canvas.width/540);for(const e of sels){ctx.strokeStyle=e.id===selected?"#d8b264":"#67c8ef";ctx.lineWidth=lw;ctx.setLineDash([12,7]);ctx.strokeRect(e.x,e.y,e.w,e.h)}const b=selectionBounds(sels);if(sels.length>1){ctx.strokeStyle="#d8b264";ctx.lineWidth=lw*1.25;ctx.setLineDash([5,5]);ctx.strokeRect(b.x,b.y,b.w,b.h)}ctx.setLineDash([]);const hs=18*canvas.width/1080;ctx.fillStyle="#d8b264";ctx.fillRect(b.x+b.w-hs/2,b.y+b.h-hs/2,hs,hs);ctx.restore()}}
+function roundRect(c,x,y,w,h,r){const rr=Math.min(r,w/2,h/2);c.beginPath();c.moveTo(x+rr,y);c.arcTo(x+w,y,x+w,y+h,rr);c.arcTo(x+w,y+h,x,y+h,rr);c.arcTo(x,y+h,x,y,rr);c.arcTo(x,y,x+w,y,rr);c.closePath()}
+function getSelected(){return project.elements.find(e=>e.id===selected)||null}
+function getSelectedElements(){const ids=selectedIds.size?selectedIds:(selected!=null?new Set([selected]):new Set());return project.elements.filter(e=>ids.has(e.id))}
+function setSelection(ids,primary=null){selectedIds=new Set(ids);selected=primary??([...selectedIds][0]??null);if(selected!=null&&!selectedIds.has(selected))selectedIds.add(selected)}
+function selectOnly(id){if(id==null){setSelection([]);return}const e=project.elements.find(x=>x.id===id);if(!e){setSelection([]);return}if(e.groupId){const ids=project.elements.filter(x=>x.groupId===e.groupId).map(x=>x.id);setSelection(ids,id)}else setSelection([id],id)}
+function toggleSelection(id){if(selectedIds.has(id)){selectedIds.delete(id);if(selected===id)selected=[...selectedIds][0]??null}else{selectedIds.add(id);selected=id}}
+function selectionBounds(elems=getSelectedElements()){if(!elems.length)return{x:0,y:0,w:0,h:0};const x=Math.min(...elems.map(e=>e.x)),y=Math.min(...elems.map(e=>e.y)),r=Math.max(...elems.map(e=>e.x+e.w)),b=Math.max(...elems.map(e=>e.y+e.h));return{x,y,w:r-x,h:b-y}}
+function canvasPoint(ev){const r=canvas.getBoundingClientRect();return{x:(ev.clientX-r.left)*canvas.width/r.width,y:(ev.clientY-r.top)*canvas.height/r.height}}
+function hitTest(p){for(let i=project.elements.length-1;i>=0;i--){const e=project.elements[i];if(e.visible===false||e.locked)continue;if(p.x>=e.x&&p.x<=e.x+e.w&&p.y>=e.y&&p.y<=e.y+e.h)return e}return null}
+function snapshot(){return JSON.stringify({project,canvas:{width:canvas.width,height:canvas.height},selected,selectedIds:[...selectedIds],nextId,nextGroupId})}
+function restoreSnapshot(raw){const s=JSON.parse(raw);project=s.project;canvas.width=s.canvas.width;canvas.height=s.canvas.height;selected=s.selected;selectedIds=new Set(s.selectedIds|| (selected!=null?[selected]:[]));nextId=s.nextId;nextGroupId=s.nextGroupId||1;activeGuides=[];hydrateProjectImages().then(()=>{fitFrame();syncUI();render()})}
+function pushUndo(raw=snapshot()){if(undoStack.length&&undoStack[undoStack.length-1]===raw)return;undoStack.push(raw);if(undoStack.length>60)undoStack.shift();redoStack=[];syncHistoryButtons()}
+function resetHistory(){undoStack=[];redoStack=[];editStartSnapshot=null;syncHistoryButtons()}
+function undo(){if(!undoStack.length)return;redoStack.push(snapshot());restoreSnapshot(undoStack.pop());syncHistoryButtons()}
+function redo(){if(!redoStack.length)return;undoStack.push(snapshot());restoreSnapshot(redoStack.pop());syncHistoryButtons()}
+function syncHistoryButtons(){$("undoBtn").disabled=!undoStack.length;$("redoBtn").disabled=!redoStack.length}
+function axisCandidates(e,axis){const size=axis==="x"?e.w:e.h,limit=axis==="x"?canvas.width:canvas.height;const out=[{pos:0,guide:0},{pos:limit-size,guide:limit},{pos:limit/2-size/2,guide:limit/2}];for(const o of project.elements){if(o.id===e.id)continue;const a=axis==="x"?o.x:o.y,os=axis==="x"?o.w:o.h;out.push({pos:a,guide:a},{pos:a+os-size,guide:a+os},{pos:a+os/2-size/2,guide:a+os/2})}return out}
+function snapAxis(value,cands,axis){if(!snapEnabled)return {value,guide:null};const threshold=Math.max(8,(axis==="x"?canvas.width:canvas.height)*.008);let best=null;for(const c of cands){const d=Math.abs(value-c.pos);if(d<=threshold&&(!best||d<best.d))best={...c,d}}return best?{value:best.pos,guide:{axis,at:best.guide}}:{value,guide:null}}
+function snapMove(e,x,y){const sx=snapAxis(x,axisCandidates(e,"x"),"x"),sy=snapAxis(y,axisCandidates(e,"y"),"y");activeGuides=[sx.guide,sy.guide].filter(Boolean);return{x:sx.value,y:sy.value}}
+function edgeCandidates(e,axis){const limit=axis==="x"?canvas.width:canvas.height;const out=[0,limit,limit/2];for(const o of project.elements){if(o.id===e.id)continue;const a=axis==="x"?o.x:o.y,os=axis==="x"?o.w:o.h;out.push(a,a+os,a+os/2)}return out}
+function snapResize(e,w,h){activeGuides=[];if(!snapEnabled)return{w,h};const tx=edgeCandidates(e,"x").map(at=>({pos:at-e.x,guide:at})),ty=edgeCandidates(e,"y").map(at=>({pos:at-e.y,guide:at}));const sw=snapAxis(w,tx,"x"),sh=snapAxis(h,ty,"y");activeGuides=[sw.guide,sh.guide].filter(Boolean);return{w:sw.value,h:sh.value}}
+canvas.addEventListener("pointerdown",ev=>{if(document.body.classList.contains("preview"))return;const p=canvasPoint(ev);const sels=getSelectedElements().filter(e=>!e.locked&&e.visible!==false);const b=selectionBounds(sels);if(sels.length){const hs=30*canvas.width/1080;if(Math.abs(p.x-(b.x+b.w))<hs&&Math.abs(p.y-(b.y+b.h))<hs){pushUndo();gesture={mode:"resizeSelection",start:p,bounds:b,items:sels.map(e=>({id:e.id,x:e.x,y:e.y,w:e.w,h:e.h,size:e.size}))};canvas.setPointerCapture(ev.pointerId);return}}
+ const h=hitTest(p);if(ev.shiftKey||ev.ctrlKey||ev.metaKey){if(h)toggleSelection(h.id);else setSelection([])}else{if(h){if(!selectedIds.has(h.id))selectOnly(h.id)}else setSelection([])}
+ const active=getSelectedElements().filter(e=>!e.locked&&e.visible!==false);if(h&&active.length){pushUndo();gesture={mode:"moveSelection",start:p,bounds:selectionBounds(active),items:active.map(e=>({id:e.id,x:e.x,y:e.y,w:e.w,h:e.h}))};canvas.setPointerCapture(ev.pointerId)}syncUI();render()});
+canvas.addEventListener("pointermove",ev=>{if(!gesture)return;const p=canvasPoint(ev),dx=p.x-gesture.start.x,dy=p.y-gesture.start.y;if(gesture.mode==="moveSelection"){const b=gesture.bounds;let ndx=clamp(dx,-b.x,canvas.width-(b.x+b.w)),ndy=clamp(dy,-b.y,canvas.height-(b.y+b.h));if(gesture.items.length===1){const e=project.elements.find(x=>x.id===gesture.items[0].id);const snapped=snapMove(e,gesture.items[0].x+ndx,gesture.items[0].y+ndy);ndx=snapped.x-gesture.items[0].x;ndy=snapped.y-gesture.items[0].y}else activeGuides=[];for(const o of gesture.items){const e=project.elements.find(x=>x.id===o.id);if(e){e.x=o.x+ndx;e.y=o.y+ndy}}}else if(gesture.mode==="resizeSelection"){const b=gesture.bounds;const nw=clamp(b.w+dx,30,canvas.width-b.x),nh=clamp(b.h+dy,30,canvas.height-b.y),sx=nw/Math.max(1,b.w),sy=nh/Math.max(1,b.h);for(const o of gesture.items){const e=project.elements.find(x=>x.id===o.id);if(e){e.x=b.x+(o.x-b.x)*sx;e.y=b.y+(o.y-b.y)*sy;e.w=Math.max(10,o.w*sx);e.h=Math.max(10,o.h*sy);if(e.type==="text")e.size=Math.max(8,(o.size||e.size||40)*Math.min(sx,sy))}}activeGuides=[]}syncInspector(false);render()});
+canvas.addEventListener("pointerup",()=>{gesture=null;activeGuides=[];render()});canvas.addEventListener("pointercancel",()=>{gesture=null;activeGuides=[];render()});
+function clamp(v,a,b){return Math.max(a,Math.min(b,v))}
+function fitFrame(){const ar=canvas.width/canvas.height;let maxW=Math.min(shell.clientWidth||760,820),maxH=Math.min(shell.clientHeight||760,760);let w=maxW,h=w/ar;if(h>maxH){h=maxH;w=h*ar}frame.style.width=Math.max(220,w)+"px";frame.style.height=Math.max(220/ar,h)+"px"}
+window.addEventListener("resize",()=>{fitFrame();render()});
+function layersUI(){const box=$("layers");box.innerHTML="";[...project.elements].reverse().forEach(e=>{const d=document.createElement("div");d.className="layer"+(e.id===selected?" sel":(selectedIds.has(e.id)?" multi":""));d.draggable=true;d.dataset.id=e.id;const dot=document.createElement("span");dot.className="dot";dot.style.opacity=e.visible===false?.25:1;const name=document.createElement("span");name.className="layerName";name.textContent=e.name;const gb=document.createElement("span");gb.className="groupBadge";gb.textContent=e.groupId?String(e.groupId).toUpperCase():"";gb.style.display=e.groupId?"inline-block":"none";const vis=document.createElement("button");vis.className="layerCtl";vis.title=e.visible===false?"Show layer":"Hide layer";vis.textContent=e.visible===false?"○":"●";vis.onclick=ev=>{ev.stopPropagation();pushUndo();e.visible=e.visible===false?true:false;layersUI();render()};const lock=document.createElement("button");lock.className="layerCtl";lock.title=e.locked?"Unlock layer":"Lock layer";lock.textContent=e.locked?"🔒":"·";lock.onclick=ev=>{ev.stopPropagation();pushUndo();e.locked=!e.locked;layersUI();render()};const kind=document.createElement("span");kind.className="kind";kind.textContent=e.type;d.append(dot,name,gb,vis,lock,kind);d.onclick=ev=>{if(ev.shiftKey||ev.ctrlKey||ev.metaKey)toggleSelection(e.id);else selectOnly(e.id);syncUI();render()};d.ondblclick=ev=>{ev.stopPropagation();const next=prompt("Layer name",e.name);if(next&&next.trim()){pushUndo();e.name=next.trim();syncUI();render()}};d.ondragstart=ev=>{ev.dataTransfer.setData("text/plain",String(e.id));ev.dataTransfer.effectAllowed="move"};d.ondragover=ev=>{ev.preventDefault();ev.dataTransfer.dropEffect="move"};d.ondrop=ev=>{ev.preventDefault();const src=Number(ev.dataTransfer.getData("text/plain")),dst=e.id;if(src===dst)return;const a=project.elements.findIndex(x=>x.id===src),b=project.elements.findIndex(x=>x.id===dst);if(a<0||b<0)return;pushUndo();const [m]=project.elements.splice(a,1);const nb=project.elements.findIndex(x=>x.id===dst);project.elements.splice(nb,0,m);syncUI();render()};box.appendChild(d)})}
+function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]))}
+function syncUI(){layersUI();syncInspector(true);$("bgDim").value=project.background.dim;$("bgDimN").value=project.background.dim;$("bgColor").value=project.background.color||"#11100f";if($("layoutGrade"))refreshLayoutPanel()}
+function syncInspector(full=true){const e=getSelected();const count=getSelectedElements().length;$("emptyInspector").classList.toggle("hidden",!!e);$("inspector").classList.toggle("hidden",!e);if(!e)return;$("textProps").classList.toggle("hidden",e.type!=="text");$("imageProps").classList.toggle("hidden",!(e.type==="image"||e.type==="logo"));$("pName").value=e.name;$("layerState").textContent=(count>1?`${count} selected · `:"")+(e.groupId?`${String(e.groupId).toUpperCase()} · `:"")+(e.visible===false?"Hidden · ":"")+(e.locked?"Canvas locked":"Canvas editable");if(e.type==="text"){$("pText").value=e.text||"";$("pFont").value=e.font||"Arial";$("pWeight").value=String(e.weight||400);$("pSize").value=e.size||40;$("pAlign").value=e.align||"left";$("pTracking").value=e.tracking??0;$("pLineHeight").value=e.lineHeight??1.05;$("pColor").value=e.color||"#ffffff";$("pStrokeWidth").value=e.strokeWidth??0;$("pStrokeColor").value=e.strokeColor||"#000000";$("pShadow").value=e.shadow||"none";$("pBoxMode").value=e.boxFill?"on":"off";$("pBoxColor").value=e.boxFill||"#ffffff";$("pBoxPadding").value=e.boxPadding??18;$("pBoxRadius").value=e.boxRadius??12}$("pX").value=Math.round(e.x);$("pY").value=Math.round(e.y);$("pW").value=Math.round(e.w);$("pH").value=Math.round(e.h);$("pOpacity").value=e.opacity??1;$("pOpacityN").value=e.opacity??1;if(e.fit)$("pFit").value=e.fit;if(e.type==="image"||e.type==="logo"){const cx=e.cropX??.5,cy=e.cropY??.5,z=e.zoom??1;$("pCropX").value=cx;$("pCropXN").value=cx;$("pCropY").value=cy;$("pCropYN").value=cy;$("pZoom").value=z;$("pZoomN").value=z}}
+function bind(id,evt,fn){$(id).addEventListener(evt,fn)}
+function applyProp(fn){const e=getSelected();if(!e)return;fn(e);layersUI();render()}
+function selectedForAction(){return getSelectedElements()}
+function groupSelection(){const a=selectedForAction();if(a.length<2)return;pushUndo();const gid=`g${nextGroupId++}`;for(const e of a)e.groupId=gid;syncUI();render()}
+function ungroupSelection(){const a=selectedForAction();if(!a.length)return;pushUndo();const gids=new Set(a.map(e=>e.groupId).filter(Boolean));for(const e of project.elements)if(gids.has(e.groupId))e.groupId=null;syncUI();render()}
+function alignSelection(mode){const a=selectedForAction();if(a.length<2)return;pushUndo();const b=selectionBounds(a);for(const e of a){if(mode==="left")e.x=b.x;else if(mode==="center")e.x=b.x+(b.w-e.w)/2;else if(mode==="right")e.x=b.x+b.w-e.w;else if(mode==="top")e.y=b.y;else if(mode==="middle")e.y=b.y+(b.h-e.h)/2;else if(mode==="bottom")e.y=b.y+b.h-e.h}syncUI();render()}
+function distributeSelection(axis){const a=selectedForAction();if(a.length<3)return;pushUndo();if(axis==="x"){a.sort((p,q)=>p.x-q.x);const first=a[0],last=a[a.length-1],total=a.reduce((n,e)=>n+e.w,0),gap=((last.x+last.w)-first.x-total)/(a.length-1);let x=first.x;for(const e of a){e.x=x;x+=e.w+gap}}else{a.sort((p,q)=>p.y-q.y);const first=a[0],last=a[a.length-1],total=a.reduce((n,e)=>n+e.h,0),gap=((last.y+last.h)-first.y-total)/(a.length-1);let y=first.y;for(const e of a){e.y=y;y+=e.h+gap}}syncUI();render()}
+for(const id of ["pName","pText","pFont","pWeight","pSize","pAlign","pTracking","pLineHeight","pColor","pStrokeWidth","pStrokeColor","pShadow","pBoxMode","pBoxColor","pBoxPadding","pBoxRadius","pX","pY","pW","pH","pOpacity","pOpacityN","pFit","pCropX","pCropXN","pCropY","pCropYN","pZoom","pZoomN"]){bind(id,"input",()=>applyProp(e=>{e.name=$("pName").value;if(e.type==="text"){e.text=$("pText").value;e.font=$("pFont").value;e.weight=Number($("pWeight").value);e.size=Number($("pSize").value)||40;e.align=$("pAlign").value;e.tracking=clamp(Number($("pTracking").value)||0,-12,60);e.lineHeight=clamp(Number($("pLineHeight").value)||1.05,.7,2);e.color=$("pColor").value;e.strokeWidth=clamp(Number($("pStrokeWidth").value)||0,0,16);e.strokeColor=$("pStrokeColor").value;e.shadow=$("pShadow").value;e.boxFill=$("pBoxMode").value==="on"?$("pBoxColor").value:null;e.boxPadding=clamp(Number($("pBoxPadding").value)||0,0,80);e.boxRadius=clamp(Number($("pBoxRadius").value)||0,0,80)}e.x=Number($("pX").value)||0;e.y=Number($("pY").value)||0;e.w=Math.max(10,Number($("pW").value)||10);e.h=Math.max(10,Number($("pH").value)||10);const o=id==="pOpacityN"?Number($("pOpacityN").value):Number($("pOpacity").value);e.opacity=clamp(o,0,1);e.fit=$("pFit").value;if(e.type==="image"||e.type==="logo"){const cx=id==="pCropXN"?Number($("pCropXN").value):Number($("pCropX").value),cy=id==="pCropYN"?Number($("pCropYN").value):Number($("pCropY").value),z=id==="pZoomN"?Number($("pZoomN").value):Number($("pZoom").value);e.cropX=clamp(Number.isFinite(cx)?cx:(e.cropX??.5),0,1);e.cropY=clamp(Number.isFinite(cy)?cy:(e.cropY??.5),0,1);e.zoom=clamp(Number.isFinite(z)?z:(e.zoom??1),1,3);$("pCropX").value=e.cropX;$("pCropXN").value=e.cropX;$("pCropY").value=e.cropY;$("pCropYN").value=e.cropY;$("pZoom").value=e.zoom;$("pZoomN").value=e.zoom}$("pOpacity").value=e.opacity;$("pOpacityN").value=e.opacity}))}
+$("inspector").addEventListener("focusin",()=>{if(editStartSnapshot===null)editStartSnapshot=snapshot()});$("inspector").addEventListener("focusout",()=>{if(editStartSnapshot!==null){if(editStartSnapshot!==snapshot())pushUndo(editStartSnapshot);editStartSnapshot=null}});
+for(const id of ["bgDim","bgDimN","bgColor"]){$(id).addEventListener("focusin",()=>{if(editStartSnapshot===null)editStartSnapshot=snapshot()});$(id).addEventListener("focusout",()=>{if(editStartSnapshot!==null){if(editStartSnapshot!==snapshot())pushUndo(editStartSnapshot);editStartSnapshot=null}})}
+bind("bgDim","input",()=>{project.background.dim=Number($("bgDim").value);$("bgDimN").value=project.background.dim;render()});bind("bgDimN","input",()=>{project.background.dim=clamp(Number($("bgDimN").value)||0,0,.85);$("bgDim").value=project.background.dim;render()});bind("bgColor","input",()=>{project.background.color=$("bgColor").value;render()});
+for(const id of ["bkName","bkPrimary","bkSecondary","bkAccent","bkHeading","bkBody","bkCTA","bkFooter"]){bind(id,"change",()=>{readBrandUI();$("bkStatus").textContent="Brand kit changed • Apply Brand Kit to update canvas."})}
+bind("groupBtn","click",groupSelection);bind("ungroupBtn","click",ungroupSelection);bind("selectAllBtn","click",()=>{setSelection(project.elements.map(e=>e.id),project.elements.at(-1)?.id??null);syncUI();render()});bind("clearSelBtn","click",()=>{setSelection([]);syncUI();render()});
+bind("alignLeft","click",()=>alignSelection("left"));bind("alignCenter","click",()=>alignSelection("center"));bind("alignRight","click",()=>alignSelection("right"));bind("alignTop","click",()=>alignSelection("top"));bind("alignMiddle","click",()=>alignSelection("middle"));bind("alignBottom","click",()=>alignSelection("bottom"));bind("distH","click",()=>distributeSelection("x"));bind("distV","click",()=>distributeSelection("y"));
+bind("auditLayoutBtn","click",()=>refreshLayoutPanel());bind("neatenLayoutBtn","click",()=>{pushUndo();const r=autoNeatenProject(project,canvas.width,canvas.height);syncUI();render();refreshLayoutPanel(r);$("proof").textContent=`Auto-neaten complete · ${r.grade} ${r.score}/100`;$("proof").className=r.grade==="RED"?"status warn":"status good"});
+bind("bkApply","click",applyBrandKit);bind("bkLogoBtn","click",()=>$("brandLogoPicker").click());bind("brandLogoPicker","change",async e=>{const f=e.target.files[0];if(!f)return;const before=snapshot();const src=await fileToData(f);ensureBrand().logoSrc=src;imageFor(src);pushUndo(before);syncBrandUI();$("bkStatus").textContent="Brand logo loaded • Apply Brand Kit to update logo role.";e.target.value=""});
+bind("addText","click",()=>{pushUndo();const e=el("text",{name:"New text",x:canvas.width*.12,y:canvas.height*.16,w:canvas.width*.55,h:120,text:"NEW MESSAGE",font:"Arial",weight:800,size:64,color:"#ffffff",align:"left"});project.elements.push(e);setSelection([e.id],e.id);syncUI();render()});
+function fileToData(file){return new Promise((res,rej)=>{const r=new FileReader();r.onload=()=>res(r.result);r.onerror=rej;r.readAsDataURL(file)})}
+async function addImageFrom(file,type){pushUndo();const src=await fileToData(file);imageFor(src);const e=el(type,{name:type==="logo"?"Imported logo":"Imported image",x:canvas.width*.58,y:canvas.height*.22,w:canvas.width*.3,h:canvas.height*.3,src,fit:type==="logo"?"contain":"cover"});project.elements.push(e);setSelection([e.id],e.id);syncUI();render()}
+bind("addImage","click",()=>$("imagePicker").click());bind("addLogo","click",()=>$("logoPicker").click());bind("addBg","click",()=>$("bgPicker").click());bind("imagePicker","change",e=>{if(e.target.files[0])addImageFrom(e.target.files[0],"image");e.target.value=""});bind("logoPicker","change",e=>{if(e.target.files[0])addImageFrom(e.target.files[0],"logo");e.target.value=""});bind("bgPicker","change",async e=>{if(e.target.files[0]){pushUndo();project.background.image=await fileToData(e.target.files[0]);imageFor(project.background.image);render()}e.target.value=""});
+function reorder(front){const ids=new Set(selectedForAction().map(e=>e.id));if(!ids.size)return;pushUndo();const moving=project.elements.filter(e=>ids.has(e.id)),stay=project.elements.filter(e=>!ids.has(e.id));project.elements=front?[...stay,...moving]:[...moving,...stay];syncUI();render()}bind("frontBtn","click",()=>reorder(true));bind("backBtn","click",()=>reorder(false));
+bind("deleteBtn","click",()=>{const ids=new Set(selectedForAction().map(e=>e.id));if(!ids.size)return;pushUndo();project.elements=project.elements.filter(e=>!ids.has(e.id));setSelection([]);syncUI();render()});bind("dupBtn","click",()=>{const src=selectedForAction();if(!src.length)return;pushUndo();const groupMap=new Map(),copies=[];for(const e of src){const n=JSON.parse(JSON.stringify(e));n.id=nextId++;n.name=e.name+" copy";n.x+=24;n.y+=24;if(e.groupId){if(!groupMap.has(e.groupId))groupMap.set(e.groupId,`g${nextGroupId++}`);n.groupId=groupMap.get(e.groupId)}copies.push(n);project.elements.push(n)}setSelection(copies.map(e=>e.id),copies.at(-1)?.id??null);syncUI();render()});
+bind("aspect","change",()=>{pushUndo();const [nw,nh]=presets[$("aspect").value],ow=canvas.width,oh=canvas.height,sx=nw/ow,sy=nh/oh;for(const e of project.elements){e.x*=sx;e.y*=sy;e.w*=sx;e.h*=sy;if(e.type==="text")e.size*=Math.min(sx,sy)}canvas.width=nw;canvas.height=nh;fitFrame();syncUI();render()});
+function downloadBlob(name,blob){
+  if(window.AndroidBridge&&typeof window.AndroidBridge.saveBase64==="function"){
+    const r=new FileReader();
+    r.onload=()=>{try{window.AndroidBridge.saveBase64(name,blob.type||"application/octet-stream",String(r.result))}catch(e){console.error(e)}};
+    r.readAsDataURL(blob);
+    return;
+  }
+  const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)
+}
+function exportImage(kind){const priorSelected=selected,priorIds=[...selectedIds];setSelection([]);render();canvas.toBlob(blob=>{if(blob)downloadBlob(`ad-forge-${Date.now()}.${kind==="image/png"?"png":"jpg"}`,blob);setSelection(priorIds,priorSelected);syncUI();render()},kind,0.94)}
+bind("pngBtn","click",()=>exportImage("image/png"));bind("jpgBtn","click",()=>exportImage("image/jpeg"));
+bind("saveBtn","click",()=>{const payload=JSON.stringify({format:"GPOS_AD_FORGE_PROJECT",version:"0.6.2-visual-proportion",canvas:{width:canvas.width,height:canvas.height},project},null,2);downloadBlob("ad-forge-project.json",new Blob([payload],{type:"application/json"}))});
+bind("loadBtn","click",()=>$("projectPicker").click());bind("projectPicker","change",async e=>{const f=e.target.files[0];if(!f)return;try{const data=JSON.parse(await f.text());if(data.format!=="GPOS_AD_FORGE_PROJECT")throw new Error("not an Ad Forge project");project=data.project;canvas.width=data.canvas.width;canvas.height=data.canvas.height;nextId=Math.max(1,...project.elements.map(x=>x.id+1));nextGroupId=1+Math.max(0,...project.elements.map(x=>{const m=String(x.groupId||"").match(/g(\d+)/i);return m?Number(m[1]):0}));setSelection([]);resetHistory();await hydrateProjectImages();fitFrame();syncBrandUI();syncUI();render();$("proof").textContent="Project loaded and hydrated."}catch(err){$("proof").textContent="HOLD: "+err.message;$("proof").className="status warn"}e.target.value=""});
+bind("undoBtn","click",undo);bind("redoBtn","click",redo);bind("snapBtn","click",()=>{snapEnabled=!snapEnabled;$("snapBtn").textContent=snapEnabled?"Snap ON":"Snap OFF";$("snapBtn").classList.toggle("primary",snapEnabled);activeGuides=[];render()});document.addEventListener("keydown",ev=>{if((ev.ctrlKey||ev.metaKey)&&ev.key.toLowerCase()==="z"){ev.preventDefault();ev.shiftKey?redo():undo()}else if((ev.ctrlKey||ev.metaKey)&&ev.key.toLowerCase()==="y"){ev.preventDefault();redo()}else if((ev.ctrlKey||ev.metaKey)&&ev.key.toLowerCase()==="a"&&!/INPUT|TEXTAREA|SELECT/.test(document.activeElement?.tagName||"")){ev.preventDefault();setSelection(project.elements.map(e=>e.id),project.elements.at(-1)?.id??null);syncUI();render()}else if((ev.key==="Delete"||ev.key==="Backspace")&&!/INPUT|TEXTAREA/.test(document.activeElement?.tagName||"")){ev.preventDefault();$("deleteBtn").click()}});$("snapBtn").classList.add("primary");syncHistoryButtons();
+
+bind("briefBtn","click",openBrief);bind("bfCreate","click",generateDirections);bind("bfWorkshop","click",()=>{bodyMode(null);fitFrame();syncUI();render()});bind("dirEditBrief","click",()=>{fillBrief(lastBrief);bodyMode("brief-mode")});bind("dirReroll","click",()=>{fillBrief(lastBrief);bodyMode("brief-mode");generateDirections()});
+bind("bfImageBtn","click",()=>$("briefImagePicker").click());bind("bfLogoBtn","click",()=>$("briefLogoPicker").click());bind("briefImagePicker","change",async e=>{const f=e.target.files[0];if(f){briefAssets.image=await fileToData(f);$("bfImageName").textContent=f.name;syncBriefAssetUI()}e.target.value=""});bind("briefLogoPicker","change",async e=>{const f=e.target.files[0];if(f){briefAssets.logo=await fileToData(f);$("bfLogoName").textContent=f.name;syncBriefAssetUI()}e.target.value=""});
+
+bind("previewBtn","click",()=>{const r=refreshLayoutPanel();if(r.hard){$("proof").textContent=`Layout HOLD: ${r.hard} hard issue${r.hard===1?"":"s"}. Fix or Auto-neaten before preview.`;$("proof").className="status warn";return}document.body.classList.add("preview");setSelection([]);fitFrame();render()});bind("exitPreview","click",()=>{document.body.classList.remove("preview");fitFrame();render()});bind("demoBtn","click",loadDemo);bind("paintBtn","click",loadPaintDemo);
+loadDemo();setTimeout(()=>{fitFrame();render();openBrief()},50);
+</script>
+</body>
+</html>
+<script>(()=>{
+  const V07="UI_FORGE_COMPOSITION_WEIGHT_3";
+  const stylePolicy={
+    "studio-flash":{family:"Hero Right / Copy Left",hero:"artwork"},
+    "white-space":{family:"Hero Left / Copy Right",hero:"artwork"},
+    "electric-grid":{family:"Top Visual / Low Headline",hero:"artwork"},
+    "magazine-crop":{family:"Full-Bleed Visual / Text Rail",hero:"artwork"},
+    "ink-tape":{family:"Headline Hero / Mid Visual",hero:"headline"},
+    "night-grid":{family:"Right Hero / Text Column",hero:"artwork"}
+  };
+  for(const st of directionStyles){const q=stylePolicy[st.key];if(q)Object.assign(st,q);}
+
+  function roleOf(e){
+    if(e.visualRole)return e.visualRole;
+    if(e.role==="artwork")return "hero";
+    if(e.role==="headline")return "secondary";
+    if(e.role==="accent"||e.role==="brand")return "accent";
+    return "utility";
+  }
+  function rgb(v){if(!v||typeof v!=="string")return null;const m=v.trim().match(/^#([0-9a-f]{6})$/i);if(!m)return null;const n=parseInt(m[1],16);return[(n>>16)&255,(n>>8)&255,n&255]}
+  function lum(v){const r=rgb(v);if(!r)return .5;const c=r.map(x=>{x/=255;return x<=.03928?x/12.92:Math.pow((x+.055)/1.055,2.4)});return .2126*c[0]+.7152*c[1]+.0722*c[2]}
+  function contrast(fg,bg){const a=lum(fg),b=lum(bg),r=(Math.max(a,b)+.05)/(Math.min(a,b)+.05);return clamp(.72+(Math.min(7,r)-1)/12,.72,1.22)}
+  function weight(e,p,w,h){
+    const ar=elementAreaRatio(e,w,h),base=Math.sqrt(Math.max(.0001,ar)),vr=roleOf(e);let type=1;
+    if(e.type==="text"){const sz=(e.size||28)/Math.max(24,Math.sqrt(w*h)*.055);type=.72+Math.min(.58,sz*.22);if(e.boxFill)type+=.12}
+    else if(e.type==="logo")type=.72;else if(e.type==="image")type=1.02;
+    const rm=vr==="hero"?1.18:vr==="secondary"?.92:vr==="accent"?.68:.50;
+    const fg=e.type==="text"?(e.color||"#ffffff"):(e.boxFill||p?.brand?.secondary||"#888888"),bg=p?.background?.color||"#ffffff";
+    const rot=1+Math.min(.08,Math.abs(Number(e.rotation||0))/180*.16);
+    return base*type*rm*contrast(fg,bg)*rot*clamp(Number(e.opacity??1),0,1);
+  }
+  function snapshot(p,w,h){
+    const vis=(p.elements||[]).filter(e=>e.visible!==false),items=vis.map(e=>({e,role:roleOf(e),weight:weight(e,p,w,h)})).sort((a,b)=>b.weight-a.weight);
+    let heroes=items.filter(x=>x.e.visualRole==="hero");
+    if(!heroes.length){const inferred=items.find(x=>x.e.role==="artwork")||items.find(x=>x.e.role==="headline")||items[0];if(inferred)heroes=[Object.assign({},inferred,{role:"hero",inferred:true})];}
+    let total=0,cx=0,cy=0;for(const x of items){total+=x.weight;cx+=(x.e.x+x.e.w/2)*x.weight;cy+=(x.e.y+x.e.h/2)*x.weight}
+    return{items,heroes,total,cx:total?cx/total:w/2,cy:total?cy/total:h/2};
+  }
+  function addWeightIssues(p,w,h,add){
+    const s=snapshot(p,w,h),allow=!!p.compositionDiscipline?.allowMultipleHeroes,declared=s.items.filter(x=>x.e.visualRole==="hero");
+    if(declared.length>1&&!allow)add("hard","MULTIPLE_HERO_DECLARATION",`${declared.length} elements are declared as heroes. Choose one dominant idea.`,declared.map(x=>x.e.id));
+    const hero=s.heroes[0]||s.items[0];
+    if(hero){const contenders=s.items.filter(x=>x.e.id!==hero.e.id),next=contenders[0];if(next&&hero.weight>.001){const ratio=next.weight/hero.weight;if(ratio>.96)add("hard","MULTIPLE_HERO_COLLISION",`${next.e.name} carries ${Math.round(ratio*100)}% of the hero's visual weight.`,[hero.e.id,next.e.id]);else if(ratio>.78)add("warn","HERO_COMPETITION",`${next.e.name} is competing with the hero at ${Math.round(ratio*100)}% of its visual weight.`,[hero.e.id,next.e.id]);}
+      for(const x of contenders){if(x.e.role==="cta"&&x.weight>hero.weight*.58)add("hard","CTA_WEIGHT_COLLISION",`CTA carries ${Math.round(x.weight/hero.weight*100)}% of hero weight.`,[hero.e.id,x.e.id]);if(x.role==="accent"&&x.weight>hero.weight*.62)add("warn","ACCENT_TOO_LOUD",`${x.e.name} is too loud for an accent.`,[hero.e.id,x.e.id]);}}
+    const target=p.compositionDiscipline?.targetX??.5,off=(s.cx/w)-target;if(Math.abs(off)>.18)add("warn","OPTICAL_WEIGHT_BIAS",`Optical center drifts ${Math.round(Math.abs(off)*100)}% ${off<0?"left":"right"} from this composition family's target.`,[]);
+    return s;
+  }
+  function normalizeWeight(p,w,h){
+    let s=snapshot(p,w,h),declared=s.items.filter(x=>x.e.visualRole==="hero");
+    if(!declared.length){const preferred=s.items.find(x=>x.e.role==="artwork")||s.items.find(x=>x.e.role==="headline")||s.items[0];if(preferred)preferred.e.visualRole="hero";}
+    else if(declared.length>1&&!p.compositionDiscipline?.allowMultipleHeroes){const keep=[...declared].sort((a,b)=>b.weight-a.weight)[0];for(const x of declared)if(x.e.id!==keep.e.id)x.e.visualRole="secondary";}
+    s=snapshot(p,w,h);const hero=s.heroes[0]||s.items[0];
+    if(hero){for(const x of s.items){if(x.e.id===hero.e.id)continue;let cap=x.role==="secondary"?.74:x.role==="accent"?.50:.44;if(x.e.role==="cta")cap=.48;if(x.weight>hero.weight*cap&&x.weight>.001){const f=clamp((hero.weight*cap*.94)/x.weight,.58,.98);scaleBoxAboutCenter(x.e,f);if(x.e.type==="text")x.e.size=Math.max(10,(x.e.size||20)*f);}}}
+    p.compositionDiscipline=Object.assign({},p.compositionDiscipline||{},{version:V07,lastWeightNormalize:new Date().toISOString()});return p;
+  }
+
+  const baseProjectFromBrief=projectFromBrief;
+  projectFromBrief=function(b,st){const p=baseProjectFromBrief(b,st),policy=stylePolicy[st.key]||{family:"Balanced",hero:"artwork"};for(const e of p.elements||[]){if(e.role===policy.hero)e.visualRole="hero";else if(e.role==="headline"||e.role==="artwork")e.visualRole="secondary";else if(e.role==="accent"||e.role==="brand")e.visualRole="accent";else e.visualRole="utility";}
+    const targetX=policy.family.includes("Right")?.53:policy.family.includes("Left")?.47:.5;p.direction=Object.assign({},p.direction||{},{family:policy.family,hero:policy.hero});p.compositionDiscipline={version:V07,family:policy.family,heroRole:policy.hero,targetX,allowMultipleHeroes:false};return p};
+
+  const baseAudit=layoutAudit;
+  layoutAudit=function(p,w=canvas.width,h=canvas.height){const r=baseAudit(p,w,h),issues=[...r.issues];const add=(level,code,msg,ids=[])=>{if(!issues.some(x=>x.code===code&&String(x.ids)===String(ids)))issues.push({level,code,msg,ids})};addWeightIssues(p,w,h,add);const hard=issues.filter(x=>x.level==="hard").length,warn=issues.filter(x=>x.level==="warn").length,info=issues.filter(x=>x.level==="info").length,score=Math.max(0,100-hard*24-warn*6-info),grade=hard?"RED":warn>2?"YELLOW":"GREEN";return Object.assign({},r,{hard,warn,info,score,grade,issues})};
+
+  const baseNeaten=autoNeatenProject;
+  autoNeatenProject=function(p,w=canvas.width,h=canvas.height){normalizeWeight(p,w,h);let r=baseNeaten(p,w,h);if(r.hard||r.issues.some(x=>["HERO_COMPETITION","CTA_WEIGHT_COLLISION","MULTIPLE_HERO_COLLISION","MULTIPLE_HERO_DECLARATION"].includes(x.code))){normalizeWeight(p,w,h);r=baseNeaten(p,w,h)}p.layoutDiscipline={version:V07,lastAutoNeaten:new Date().toISOString()};return layoutAudit(p,w,h)};
+
+  const baseRefresh=refreshLayoutPanel;
+  refreshLayoutPanel=function(report=layoutAudit(project,canvas.width,canvas.height)){const r=baseRefresh(report);if(!report.issues.length)$("layoutIssues").innerHTML="<div>🟢 Geometry + proportion + weight gate clean. One hero is clearly dominant; intentional asymmetry is allowed.</div>";return r};
+
+  const baseChoose=chooseDirection;
+  chooseDirection=async function(i){await baseChoose(i);const ar=refreshLayoutPanel();$("proof").textContent=`V0.7 brief handoff complete. Customer facts preserved. Composition gate: ${ar.grade} ${ar.score}/100.`;$("proof").className=ar.grade==="RED"?"status warn":"status good"};
+
+  const score=$("layoutScore"),issues=$("layoutIssues");if(score)score.textContent="UI Forge geometry + proportion + weight gate";if(issues)issues.innerHTML="<div>Checks geometry, visual proportions, hero/support hierarchy, visual weight and optical balance.</div>";
+  const save=$("saveBtn");if(save)save.addEventListener("click",e=>{e.stopImmediatePropagation();const payload=JSON.stringify({format:"GPOS_AD_FORGE_PROJECT",version:"0.7-composition-weight",canvas:{width:canvas.width,height:canvas.height},project},null,2);downloadBlob("ad-forge-project.json",new Blob([payload],{type:"application/json"}))},true);
+
+  window.__AD_FORGE_V07__={version:V07,roleOf,weight,snapshot,normalizeWeight};
+})();
+</script>

@@ -1,0 +1,919 @@
+{
+  "tool": "UI_FORGE",
+  "module": "M7_ADAPTIVE_RUNTIME_GATE",
+  "version": "M7.1",
+  "generated_utc": "2026-10-04T06:09:45.978Z",
+  "reference": {
+    "file": "GPOS_Anarchy_Play_BRUSH_BlueDragon_512.png",
+    "sha256": "595454bfb88739f68b97c1a8a0be5f7b8a32f1c66465048bc5ae5aba2cb8cd1b",
+    "canonical_frozen": true,
+    "source_modified": false,
+    "canvas_px": {
+      "width": 512,
+      "height": 512
+    }
+  },
+  "summary": {
+    "regions": 4,
+    "enabled_actions": 0
+  },
+  "route_audit": {
+    "enabled_routes": 0,
+    "day_routes": 0,
+    "non_day_routes": 0,
+    "problems": []
+  },
+  "profiles": [
+    {
+      "name": "ICON_512",
+      "status": "GREEN",
+      "transform": {
+        "mode": "contain",
+        "scale_x": 1,
+        "scale_y": 1,
+        "offset_x": 0,
+        "offset_y": 0,
+        "anisotropy_pct": 0
+      },
+      "regions": [
+        {
+          "name": "ANARCHY_RING",
+          "type": "STATIC_ART",
+          "x": 92,
+          "y": 78,
+          "width": 354,
+          "height": 358,
+          "z_order": 1,
+          "action": null,
+          "target": null,
+          "enabled": false,
+          "source": "DECLARED",
+          "live": {
+            "x": 92,
+            "y": 78,
+            "width": 354,
+            "height": 358
+          },
+          "policy": {
+            "render_mode": "FROZEN_ART",
+            "touch_policy": "NONE"
+          },
+          "interaction_rect": {
+            "x": 92,
+            "y": 78,
+            "width": 354,
+            "height": 358
+          },
+          "touch_repair": {
+            "status": "NOT_NEEDED",
+            "rect": {
+              "x": 92,
+              "y": 78,
+              "width": 354,
+              "height": 358
+            },
+            "max_overlap": 0,
+            "conflicts": []
+          }
+        },
+        {
+          "name": "A_MARK",
+          "type": "STATIC_ART",
+          "x": 138,
+          "y": 50,
+          "width": 250,
+          "height": 398,
+          "z_order": 2,
+          "action": null,
+          "target": null,
+          "enabled": false,
+          "source": "DECLARED",
+          "live": {
+            "x": 138,
+            "y": 50,
+            "width": 250,
+            "height": 398
+          },
+          "policy": {
+            "render_mode": "FROZEN_ART",
+            "touch_policy": "NONE"
+          },
+          "interaction_rect": {
+            "x": 138,
+            "y": 50,
+            "width": 250,
+            "height": 398
+          },
+          "touch_repair": {
+            "status": "NOT_NEEDED",
+            "rect": {
+              "x": 138,
+              "y": 50,
+              "width": 250,
+              "height": 398
+            },
+            "max_overlap": 0,
+            "conflicts": []
+          }
+        },
+        {
+          "name": "CROSS_STROKE",
+          "type": "DECORATIVE",
+          "x": 42,
+          "y": 188,
+          "width": 432,
+          "height": 192,
+          "z_order": 3,
+          "action": null,
+          "target": null,
+          "enabled": false,
+          "source": "DECLARED",
+          "live": {
+            "x": 42,
+            "y": 188,
+            "width": 432,
+            "height": 192
+          },
+          "policy": {
+            "render_mode": "FROZEN_ART",
+            "touch_policy": "NONE"
+          },
+          "interaction_rect": {
+            "x": 42,
+            "y": 188,
+            "width": 432,
+            "height": 192
+          },
+          "touch_repair": {
+            "status": "NOT_NEEDED",
+            "rect": {
+              "x": 42,
+              "y": 188,
+              "width": 432,
+              "height": 192
+            },
+            "max_overlap": 0,
+            "conflicts": []
+          }
+        },
+        {
+          "name": "PLAY_TRIANGLE",
+          "type": "STATIC_ART",
+          "x": 218,
+          "y": 202,
+          "width": 126,
+          "height": 122,
+          "z_order": 4,
+          "action": null,
+          "target": null,
+          "enabled": false,
+          "source": "DECLARED",
+          "live": {
+            "x": 218,
+            "y": 202,
+            "width": 126,
+            "height": 122
+          },
+          "policy": {
+            "render_mode": "FROZEN_ART",
+            "touch_policy": "NONE"
+          },
+          "interaction_rect": {
+            "x": 218,
+            "y": 202,
+            "width": 126,
+            "height": 122
+          },
+          "touch_repair": {
+            "status": "NOT_NEEDED",
+            "rect": {
+              "x": 218,
+              "y": 202,
+              "width": 126,
+              "height": 122
+            },
+            "max_overlap": 0,
+            "conflicts": []
+          }
+        }
+      ],
+      "problems": []
+    },
+    {
+      "name": "ICON_192",
+      "status": "GREEN",
+      "transform": {
+        "mode": "contain",
+        "scale_x": 0.375,
+        "scale_y": 0.375,
+        "offset_x": 0,
+        "offset_y": 0,
+        "anisotropy_pct": 0
+      },
+      "regions": [
+        {
+          "name": "ANARCHY_RING",
+          "type": "STATIC_ART",
+          "x": 92,
+          "y": 78,
+          "width": 354,
+          "height": 358,
+          "z_order": 1,
+          "action": null,
+          "target": null,
+          "enabled": false,
+          "source": "DECLARED",
+          "live": {
+            "x": 34.5,
+            "y": 29.25,
+            "width": 132.75,
+            "height": 134.25
+          },
+          "policy": {
+            "render_mode": "FROZEN_ART",
+            "touch_policy": "NONE"
+          },
+          "interaction_rect": {
+            "x": 34.5,
+            "y": 29.25,
+            "width": 132.75,
+            "height": 134.25
+          },
+          "touch_repair": {
+            "status": "NOT_NEEDED",
+            "rect": {
+              "x": 34.5,
+              "y": 29.25,
+              "width": 132.75,
+              "height": 134.25
+            },
+            "max_overlap": 0,
+            "conflicts": []
+          }
+        },
+        {
+          "name": "A_MARK",
+          "type": "STATIC_ART",
+          "x": 138,
+          "y": 50,
+          "width": 250,
+          "height": 398,
+          "z_order": 2,
+          "action": null,
+          "target": null,
+          "enabled": false,
+          "source": "DECLARED",
+          "live": {
+            "x": 51.75,
+            "y": 18.75,
+            "width": 93.75,
+            "height": 149.25
+          },
+          "policy": {
+            "render_mode": "FROZEN_ART",
+            "touch_policy": "NONE"
+          },
+          "interaction_rect": {
+            "x": 51.75,
+            "y": 18.75,
+            "width": 93.75,
+            "height": 149.25
+          },
+          "touch_repair": {
+            "status": "NOT_NEEDED",
+            "rect": {
+              "x": 51.75,
+              "y": 18.75,
+              "width": 93.75,
+              "height": 149.25
+            },
+            "max_overlap": 0,
+            "conflicts": []
+          }
+        },
+        {
+          "name": "CROSS_STROKE",
+          "type": "DECORATIVE",
+          "x": 42,
+          "y": 188,
+          "width": 432,
+          "height": 192,
+          "z_order": 3,
+          "action": null,
+          "target": null,
+          "enabled": false,
+          "source": "DECLARED",
+          "live": {
+            "x": 15.75,
+            "y": 70.5,
+            "width": 162,
+            "height": 72
+          },
+          "policy": {
+            "render_mode": "FROZEN_ART",
+            "touch_policy": "NONE"
+          },
+          "interaction_rect": {
+            "x": 15.75,
+            "y": 70.5,
+            "width": 162,
+            "height": 72
+          },
+          "touch_repair": {
+            "status": "NOT_NEEDED",
+            "rect": {
+              "x": 15.75,
+              "y": 70.5,
+              "width": 162,
+              "height": 72
+            },
+            "max_overlap": 0,
+            "conflicts": []
+          }
+        },
+        {
+          "name": "PLAY_TRIANGLE",
+          "type": "STATIC_ART",
+          "x": 218,
+          "y": 202,
+          "width": 126,
+          "height": 122,
+          "z_order": 4,
+          "action": null,
+          "target": null,
+          "enabled": false,
+          "source": "DECLARED",
+          "live": {
+            "x": 81.75,
+            "y": 75.75,
+            "width": 47.25,
+            "height": 45.75
+          },
+          "policy": {
+            "render_mode": "FROZEN_ART",
+            "touch_policy": "NONE"
+          },
+          "interaction_rect": {
+            "x": 81.75,
+            "y": 75.75,
+            "width": 47.25,
+            "height": 45.75
+          },
+          "touch_repair": {
+            "status": "NOT_NEEDED",
+            "rect": {
+              "x": 81.75,
+              "y": 75.75,
+              "width": 47.25,
+              "height": 45.75
+            },
+            "max_overlap": 0,
+            "conflicts": []
+          }
+        }
+      ],
+      "problems": []
+    },
+    {
+      "name": "ICON_96",
+      "status": "GREEN",
+      "transform": {
+        "mode": "contain",
+        "scale_x": 0.1875,
+        "scale_y": 0.1875,
+        "offset_x": 0,
+        "offset_y": 0,
+        "anisotropy_pct": 0
+      },
+      "regions": [
+        {
+          "name": "ANARCHY_RING",
+          "type": "STATIC_ART",
+          "x": 92,
+          "y": 78,
+          "width": 354,
+          "height": 358,
+          "z_order": 1,
+          "action": null,
+          "target": null,
+          "enabled": false,
+          "source": "DECLARED",
+          "live": {
+            "x": 17.25,
+            "y": 14.625,
+            "width": 66.375,
+            "height": 67.125
+          },
+          "policy": {
+            "render_mode": "FROZEN_ART",
+            "touch_policy": "NONE"
+          },
+          "interaction_rect": {
+            "x": 17.25,
+            "y": 14.625,
+            "width": 66.375,
+            "height": 67.125
+          },
+          "touch_repair": {
+            "status": "NOT_NEEDED",
+            "rect": {
+              "x": 17.25,
+              "y": 14.625,
+              "width": 66.375,
+              "height": 67.125
+            },
+            "max_overlap": 0,
+            "conflicts": []
+          }
+        },
+        {
+          "name": "A_MARK",
+          "type": "STATIC_ART",
+          "x": 138,
+          "y": 50,
+          "width": 250,
+          "height": 398,
+          "z_order": 2,
+          "action": null,
+          "target": null,
+          "enabled": false,
+          "source": "DECLARED",
+          "live": {
+            "x": 25.875,
+            "y": 9.375,
+            "width": 46.875,
+            "height": 74.625
+          },
+          "policy": {
+            "render_mode": "FROZEN_ART",
+            "touch_policy": "NONE"
+          },
+          "interaction_rect": {
+            "x": 25.875,
+            "y": 9.375,
+            "width": 46.875,
+            "height": 74.625
+          },
+          "touch_repair": {
+            "status": "NOT_NEEDED",
+            "rect": {
+              "x": 25.875,
+              "y": 9.375,
+              "width": 46.875,
+              "height": 74.625
+            },
+            "max_overlap": 0,
+            "conflicts": []
+          }
+        },
+        {
+          "name": "CROSS_STROKE",
+          "type": "DECORATIVE",
+          "x": 42,
+          "y": 188,
+          "width": 432,
+          "height": 192,
+          "z_order": 3,
+          "action": null,
+          "target": null,
+          "enabled": false,
+          "source": "DECLARED",
+          "live": {
+            "x": 7.875,
+            "y": 35.25,
+            "width": 81,
+            "height": 36
+          },
+          "policy": {
+            "render_mode": "FROZEN_ART",
+            "touch_policy": "NONE"
+          },
+          "interaction_rect": {
+            "x": 7.875,
+            "y": 35.25,
+            "width": 81,
+            "height": 36
+          },
+          "touch_repair": {
+            "status": "NOT_NEEDED",
+            "rect": {
+              "x": 7.875,
+              "y": 35.25,
+              "width": 81,
+              "height": 36
+            },
+            "max_overlap": 0,
+            "conflicts": []
+          }
+        },
+        {
+          "name": "PLAY_TRIANGLE",
+          "type": "STATIC_ART",
+          "x": 218,
+          "y": 202,
+          "width": 126,
+          "height": 122,
+          "z_order": 4,
+          "action": null,
+          "target": null,
+          "enabled": false,
+          "source": "DECLARED",
+          "live": {
+            "x": 40.875,
+            "y": 37.875,
+            "width": 23.625,
+            "height": 22.875
+          },
+          "policy": {
+            "render_mode": "FROZEN_ART",
+            "touch_policy": "NONE"
+          },
+          "interaction_rect": {
+            "x": 40.875,
+            "y": 37.875,
+            "width": 23.625,
+            "height": 22.875
+          },
+          "touch_repair": {
+            "status": "NOT_NEEDED",
+            "rect": {
+              "x": 40.875,
+              "y": 37.875,
+              "width": 23.625,
+              "height": 22.875
+            },
+            "max_overlap": 0,
+            "conflicts": []
+          }
+        }
+      ],
+      "problems": []
+    },
+    {
+      "name": "ICON_48",
+      "status": "GREEN",
+      "transform": {
+        "mode": "contain",
+        "scale_x": 0.09375,
+        "scale_y": 0.09375,
+        "offset_x": 0,
+        "offset_y": 0,
+        "anisotropy_pct": 0
+      },
+      "regions": [
+        {
+          "name": "ANARCHY_RING",
+          "type": "STATIC_ART",
+          "x": 92,
+          "y": 78,
+          "width": 354,
+          "height": 358,
+          "z_order": 1,
+          "action": null,
+          "target": null,
+          "enabled": false,
+          "source": "DECLARED",
+          "live": {
+            "x": 8.625,
+            "y": 7.313,
+            "width": 33.188,
+            "height": 33.563
+          },
+          "policy": {
+            "render_mode": "FROZEN_ART",
+            "touch_policy": "NONE"
+          },
+          "interaction_rect": {
+            "x": 8.625,
+            "y": 7.313,
+            "width": 33.188,
+            "height": 33.563
+          },
+          "touch_repair": {
+            "status": "NOT_NEEDED",
+            "rect": {
+              "x": 8.625,
+              "y": 7.313,
+              "width": 33.188,
+              "height": 33.563
+            },
+            "max_overlap": 0,
+            "conflicts": []
+          }
+        },
+        {
+          "name": "A_MARK",
+          "type": "STATIC_ART",
+          "x": 138,
+          "y": 50,
+          "width": 250,
+          "height": 398,
+          "z_order": 2,
+          "action": null,
+          "target": null,
+          "enabled": false,
+          "source": "DECLARED",
+          "live": {
+            "x": 12.938,
+            "y": 4.688,
+            "width": 23.438,
+            "height": 37.313
+          },
+          "policy": {
+            "render_mode": "FROZEN_ART",
+            "touch_policy": "NONE"
+          },
+          "interaction_rect": {
+            "x": 12.938,
+            "y": 4.688,
+            "width": 23.438,
+            "height": 37.313
+          },
+          "touch_repair": {
+            "status": "NOT_NEEDED",
+            "rect": {
+              "x": 12.938,
+              "y": 4.688,
+              "width": 23.438,
+              "height": 37.313
+            },
+            "max_overlap": 0,
+            "conflicts": []
+          }
+        },
+        {
+          "name": "CROSS_STROKE",
+          "type": "DECORATIVE",
+          "x": 42,
+          "y": 188,
+          "width": 432,
+          "height": 192,
+          "z_order": 3,
+          "action": null,
+          "target": null,
+          "enabled": false,
+          "source": "DECLARED",
+          "live": {
+            "x": 3.938,
+            "y": 17.625,
+            "width": 40.5,
+            "height": 18
+          },
+          "policy": {
+            "render_mode": "FROZEN_ART",
+            "touch_policy": "NONE"
+          },
+          "interaction_rect": {
+            "x": 3.938,
+            "y": 17.625,
+            "width": 40.5,
+            "height": 18
+          },
+          "touch_repair": {
+            "status": "NOT_NEEDED",
+            "rect": {
+              "x": 3.938,
+              "y": 17.625,
+              "width": 40.5,
+              "height": 18
+            },
+            "max_overlap": 0,
+            "conflicts": []
+          }
+        },
+        {
+          "name": "PLAY_TRIANGLE",
+          "type": "STATIC_ART",
+          "x": 218,
+          "y": 202,
+          "width": 126,
+          "height": 122,
+          "z_order": 4,
+          "action": null,
+          "target": null,
+          "enabled": false,
+          "source": "DECLARED",
+          "live": {
+            "x": 20.438,
+            "y": 18.938,
+            "width": 11.813,
+            "height": 11.438
+          },
+          "policy": {
+            "render_mode": "FROZEN_ART",
+            "touch_policy": "NONE"
+          },
+          "interaction_rect": {
+            "x": 20.438,
+            "y": 18.938,
+            "width": 11.813,
+            "height": 11.438
+          },
+          "touch_repair": {
+            "status": "NOT_NEEDED",
+            "rect": {
+              "x": 20.438,
+              "y": 18.938,
+              "width": 11.813,
+              "height": 11.438
+            },
+            "max_overlap": 0,
+            "conflicts": []
+          }
+        }
+      ],
+      "problems": []
+    },
+    {
+      "name": "ICON_24",
+      "status": "GREEN",
+      "transform": {
+        "mode": "contain",
+        "scale_x": 0.046875,
+        "scale_y": 0.046875,
+        "offset_x": 0,
+        "offset_y": 0,
+        "anisotropy_pct": 0
+      },
+      "regions": [
+        {
+          "name": "ANARCHY_RING",
+          "type": "STATIC_ART",
+          "x": 92,
+          "y": 78,
+          "width": 354,
+          "height": 358,
+          "z_order": 1,
+          "action": null,
+          "target": null,
+          "enabled": false,
+          "source": "DECLARED",
+          "live": {
+            "x": 4.313,
+            "y": 3.656,
+            "width": 16.594,
+            "height": 16.781
+          },
+          "policy": {
+            "render_mode": "FROZEN_ART",
+            "touch_policy": "NONE"
+          },
+          "interaction_rect": {
+            "x": 4.313,
+            "y": 3.656,
+            "width": 16.594,
+            "height": 16.781
+          },
+          "touch_repair": {
+            "status": "NOT_NEEDED",
+            "rect": {
+              "x": 4.313,
+              "y": 3.656,
+              "width": 16.594,
+              "height": 16.781
+            },
+            "max_overlap": 0,
+            "conflicts": []
+          }
+        },
+        {
+          "name": "A_MARK",
+          "type": "STATIC_ART",
+          "x": 138,
+          "y": 50,
+          "width": 250,
+          "height": 398,
+          "z_order": 2,
+          "action": null,
+          "target": null,
+          "enabled": false,
+          "source": "DECLARED",
+          "live": {
+            "x": 6.469,
+            "y": 2.344,
+            "width": 11.719,
+            "height": 18.656
+          },
+          "policy": {
+            "render_mode": "FROZEN_ART",
+            "touch_policy": "NONE"
+          },
+          "interaction_rect": {
+            "x": 6.469,
+            "y": 2.344,
+            "width": 11.719,
+            "height": 18.656
+          },
+          "touch_repair": {
+            "status": "NOT_NEEDED",
+            "rect": {
+              "x": 6.469,
+              "y": 2.344,
+              "width": 11.719,
+              "height": 18.656
+            },
+            "max_overlap": 0,
+            "conflicts": []
+          }
+        },
+        {
+          "name": "CROSS_STROKE",
+          "type": "DECORATIVE",
+          "x": 42,
+          "y": 188,
+          "width": 432,
+          "height": 192,
+          "z_order": 3,
+          "action": null,
+          "target": null,
+          "enabled": false,
+          "source": "DECLARED",
+          "live": {
+            "x": 1.969,
+            "y": 8.813,
+            "width": 20.25,
+            "height": 9
+          },
+          "policy": {
+            "render_mode": "FROZEN_ART",
+            "touch_policy": "NONE"
+          },
+          "interaction_rect": {
+            "x": 1.969,
+            "y": 8.813,
+            "width": 20.25,
+            "height": 9
+          },
+          "touch_repair": {
+            "status": "NOT_NEEDED",
+            "rect": {
+              "x": 1.969,
+              "y": 8.813,
+              "width": 20.25,
+              "height": 9
+            },
+            "max_overlap": 0,
+            "conflicts": []
+          }
+        },
+        {
+          "name": "PLAY_TRIANGLE",
+          "type": "STATIC_ART",
+          "x": 218,
+          "y": 202,
+          "width": 126,
+          "height": 122,
+          "z_order": 4,
+          "action": null,
+          "target": null,
+          "enabled": false,
+          "source": "DECLARED",
+          "live": {
+            "x": 10.219,
+            "y": 9.469,
+            "width": 5.906,
+            "height": 5.719
+          },
+          "policy": {
+            "render_mode": "FROZEN_ART",
+            "touch_policy": "NONE"
+          },
+          "interaction_rect": {
+            "x": 10.219,
+            "y": 9.469,
+            "width": 5.906,
+            "height": 5.719
+          },
+          "touch_repair": {
+            "status": "NOT_NEEDED",
+            "rect": {
+              "x": 10.219,
+              "y": 9.469,
+              "width": 5.906,
+              "height": 5.719
+            },
+            "max_overlap": 0,
+            "conflicts": []
+          }
+        }
+      ],
+      "problems": []
+    }
+  ],
+  "global_problems": [],
+  "result": "GREEN",
+  "capabilities": {
+    "frozen_source_contract": true,
+    "semantic_region_contract": true,
+    "portable_uniform_scale": true,
+    "safe_area_transform": true,
+    "multi_profile_qualification": true,
+    "route_audit": true,
+    "touch_target_gate": true,
+    "dense_grid_policy": true,
+    "safe_transparent_hitbox_repair": true,
+    "overlap_gate": true,
+    "dynamic_render_policy": true,
+    "deterministic_json_report": true
+  }
+}

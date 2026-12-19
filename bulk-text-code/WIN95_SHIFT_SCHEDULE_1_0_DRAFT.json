@@ -1,0 +1,75 @@
+{
+  "schema": "win95-shift-schedule-v1",
+  "version": "1.0-draft",
+  "timezone": "America/Toronto",
+  "dst_aware": true,
+  "schedule": {
+    "morning": {
+      "registry_id": "OPS-005",
+      "name": "Morning / OPEN",
+      "days": [
+        "MO",
+        "TU",
+        "WE",
+        "TH",
+        "FR"
+      ],
+      "local_time": "06:30",
+      "purpose": "Verify Night, establish truth, triage top priorities, hand off to Day."
+    },
+    "day": {
+      "registry_id": "OPS-006",
+      "name": "Day / WORKING",
+      "days": [
+        "MO",
+        "TU",
+        "WE",
+        "TH",
+        "FR"
+      ],
+      "local_time": "13:00",
+      "purpose": "Verify Morning, inspect material active work, run targeted specialists, prepare Night attack list."
+    },
+    "night": {
+      "registry_id": "OPS-001",
+      "name": "Night / DEEP HUNT",
+      "days": [
+        "MO",
+        "TU",
+        "WE",
+        "TH",
+        "FR",
+        "SA",
+        "SU"
+      ],
+      "local_time": "23:30",
+      "purpose": "Verify previous working handoff, perform risk-selected deep hunt, prepare Morning handoff."
+    },
+    "sunday_table": {
+      "registry_id": "OPS-007",
+      "name": "Sunday Table / Crew Meeting",
+      "days": [
+        "SU"
+      ],
+      "local_time": "19:00",
+      "purpose": "Weekly evidence review, full-team round table, emergency map, improvements, future ideas, next-week plan."
+    }
+  },
+  "manual_only": {
+    "evening_status": {
+      "command": "EVENING STATUS",
+      "creates_audit_layer": false
+    },
+    "weekend_day_shift": {
+      "command": "DAY SHIFT",
+      "default": "manual_only_on_weekends"
+    }
+  },
+  "runtime_guards": {
+    "active_build_or_write_lock": "DEFER_SHIFT_NO_PARALLEL_MUTATION",
+    "missing_previous_handoff": "CONTINUITY_HOLD_READ_ONLY_INSPECTION_ALLOWED",
+    "no_material_change": "LIGHT_NO_CHANGE_HANDOFF",
+    "missed_shift": "RECORD_MISSED_RUN_DO_NOT_FABRICATE_EVIDENCE",
+    "clock_role": "SCHEDULING_ONLY_NOT_SECOND_CHEF"
+  }
+}

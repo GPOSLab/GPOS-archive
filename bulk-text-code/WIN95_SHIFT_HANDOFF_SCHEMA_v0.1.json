@@ -1,0 +1,42 @@
+{
+  "schema": "win95-shift-handoff-v1",
+  "version": "0.1",
+  "required_fields": [
+    "handoff_id",
+    "shift",
+    "previous_shift",
+    "previous_handoff_id",
+    "evidence_current",
+    "completed_jobs",
+    "unresolved_items",
+    "new_findings",
+    "next_shift_priorities",
+    "evidence_refs"
+  ],
+  "shift_chain": {
+    "morning": "night",
+    "day": "morning",
+    "night": "day"
+  },
+  "continuity_checks": [
+    "previous_handoff_exists",
+    "previous_shift_matches",
+    "evidence_current",
+    "completed_jobs_have_evidence",
+    "unresolved_blockers_carried_forward",
+    "no_blocker_disappears_without_resolution_evidence",
+    "contradictions_routed_to_chef"
+  ],
+  "severity_order": [
+    "RED",
+    "ORANGE",
+    "YELLOW",
+    "BLUE",
+    "GREEN"
+  ],
+  "continuity_rule": "Missing or invalid previous handoff prevents continuity GREEN but does not prevent safe read-only inspection.",
+  "i5_policy": "Use at meaningful integration boundaries.",
+  "i13_policy": "Use only for milestone, freeze, release, or genuine high-risk evidence.",
+  "allc_policy": "Exceptional only; never automatic per shift.",
+  "evening_policy": "No permanent shift; optional human-facing status/handoff summary only."
+}

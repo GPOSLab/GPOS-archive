@@ -1,0 +1,44 @@
+{
+  "safe": 42,
+  "hard": 0,
+  "warn": 1,
+  "info": 0,
+  "score": 94,
+  "grade": "GREEN",
+  "issues": [
+    {
+      "level": "warn",
+      "code": "OBJECT_SCALE",
+      "msg": "A mark is visually oversized for a supporting object (38% of canvas).",
+      "ids": [
+        2
+      ]
+    }
+  ],
+  "snapshot": {
+    "cx": 266.08837799016794,
+    "cy": 260.50549332844247,
+    "items": [
+      {
+        "name": "Anarchy ring",
+        "role": "hero",
+        "weight": 1.02098
+      },
+      {
+        "name": "A mark",
+        "role": "secondary",
+        "weight": 0.70533
+      },
+      {
+        "name": "Cross stroke",
+        "role": "accent",
+        "weight": 0.47598
+      },
+      {
+        "name": "Play triangle",
+        "role": "accent",
+        "weight": 0.20491
+      }
+    ]
+  }
+}

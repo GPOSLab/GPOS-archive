@@ -1,0 +1,60 @@
+{
+  "artifact": "Sunday Round Table v0.1",
+  "passed": 13,
+  "total": 13,
+  "result": "PASS",
+  "checks": [
+    {
+      "check": "All current staff dynamically included",
+      "passed": true
+    },
+    {
+      "check": "Angry Jury P1-P13 included",
+      "passed": true
+    },
+    {
+      "check": "WIN95 included",
+      "passed": true
+    },
+    {
+      "check": "Michelin conditional, not permanent",
+      "passed": true
+    },
+    {
+      "check": "Emergency evidence required",
+      "passed": true
+    },
+    {
+      "check": "NONE is allowed",
+      "passed": true
+    },
+    {
+      "check": "One priority per participant",
+      "passed": true
+    },
+    {
+      "check": "Future ideas triaged",
+      "passed": true
+    },
+    {
+      "check": "Chef correlation mandatory",
+      "passed": true
+    },
+    {
+      "check": "Professor meta-review mandatory",
+      "passed": true
+    },
+    {
+      "check": "Majority is not proof",
+      "passed": true
+    },
+    {
+      "check": "No automatic deep gate by attendance",
+      "passed": true
+    },
+    {
+      "check": "Only correlated output feeds plan",
+      "passed": true
+    }
+  ]
+}

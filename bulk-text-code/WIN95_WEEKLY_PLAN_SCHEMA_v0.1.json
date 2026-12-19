@@ -1,0 +1,48 @@
+{
+  "schema": "win95-week-plan-v1",
+  "version": "0.1",
+  "required_fields": [
+    "week_plan_id",
+    "project_id",
+    "week_start",
+    "source_weekly_review_id",
+    "primary_priorities",
+    "secondary_priorities",
+    "deferred",
+    "daily_slots",
+    "integration_forecast",
+    "known_blockers",
+    "stable_do_not_retest",
+    "replan_triggers",
+    "evidence_refs"
+  ],
+  "limits": {
+    "primary_priorities": 5,
+    "secondary_priorities": 3
+  },
+  "priority_fields": [
+    "priority_id",
+    "title",
+    "reason",
+    "risk",
+    "domains",
+    "dependencies",
+    "suggested_specialists",
+    "completion_evidence_required"
+  ],
+  "daily_slots": {
+    "monday": "highest blocker / opening work",
+    "tuesday": "next highest-value work",
+    "wednesday": "integration/checkpoint when warranted",
+    "thursday": "build/fix/cleanup based on evidence",
+    "friday": "consolidation/regression/handoff"
+  },
+  "replan_triggers": [
+    "new_RED",
+    "new_HOLD_in_critical_scope",
+    "material_dependency_change",
+    "integration_threshold_reached",
+    "production_or_external_finding"
+  ],
+  "rule": "Plan is adaptive; latest evidence outranks calendar."
+}

@@ -1,0 +1,13 @@
+{
+  "package_manifest_sha256": "8d4dcd694fcdbae47702f16d5e47f270dd02ecddc0db9dadd0aaf01f19e8723c",
+  "package_checksums_sha256": "29faf1fc2e501a376a0fa23a8731b283a481498094a0b494eeb640a682ac93c5",
+  "execution_status": "EXECUTED",
+  "state": "GREEN",
+  "release_ready": true,
+  "findings": [],
+  "advisories": [
+    "Real Windows host ACL/owner validation is environment-specific and should be verified during installation.",
+    "Candidate behavior runs in disposable isolated Python process, but not a full hostile-code OS sandbox; only trusted/proposal-bound candidates should be tested."
+  ],
+  "request_id": "WIN95-1.0-EXACT-GOLD-MASTER"
+}

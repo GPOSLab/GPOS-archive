@@ -1,0 +1,82 @@
+{
+  "prototype": "Photo Organizer UI Forge v1",
+  "viewports": {
+    "compact_390x844": {
+      "routes": {
+        "home": {
+          "overflow": false,
+          "visibleControls": 9,
+          "smallControls": []
+        },
+        "find": {
+          "overflow": false,
+          "visibleControls": 26,
+          "smallControls": []
+        },
+        "review": {
+          "overflow": false,
+          "visibleControls": 6,
+          "smallControls": []
+        },
+        "compare": {
+          "overflow": false,
+          "visibleControls": 11,
+          "smallControls": []
+        },
+        "organize": {
+          "overflow": false,
+          "visibleControls": 8,
+          "smallControls": []
+        }
+      },
+      "responsive": {
+        "horizontal_overflow_home": false,
+        "bottomnav_display": "grid",
+        "sidebar_display": "none"
+      }
+    },
+    "desktop_1440x900": {
+      "routes": {
+        "home": {
+          "overflow": false,
+          "visibleControls": 9,
+          "smallControls": []
+        },
+        "find": {
+          "overflow": false,
+          "visibleControls": 30,
+          "smallControls": []
+        },
+        "review": {
+          "overflow": false,
+          "visibleControls": 6,
+          "smallControls": []
+        },
+        "compare": {
+          "overflow": false,
+          "visibleControls": 7,
+          "smallControls": []
+        },
+        "organize": {
+          "overflow": false,
+          "visibleControls": 8,
+          "smallControls": []
+        }
+      },
+      "responsive": {
+        "horizontal_overflow_home": false,
+        "bottomnav_display": "none",
+        "sidebar_display": "flex"
+      }
+    }
+  },
+  "static": {
+    "viewport_fit_cover": true,
+    "safe_area": true,
+    "read_only_copy": true,
+    "no_destructive_labels": true,
+    "advanced_details_hidden": true,
+    "required_routes": true
+  },
+  "result": "PASS"
+}

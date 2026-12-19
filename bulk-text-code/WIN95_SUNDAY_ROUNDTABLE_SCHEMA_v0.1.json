@@ -1,0 +1,82 @@
+{
+  "schema": "win95-sunday-roundtable-v1",
+  "version": "0.1",
+  "purpose": "Structured full-team Sunday engineering discussion feeding weekly planning.",
+  "roster_resolution": "current authoritative staff/role Registry + Angry Jury P1-P13 + WIN95; Michelin conditionally",
+  "contribution_required_fields": [
+    "participant_id",
+    "role_or_lens",
+    "department_emergency",
+    "most_important_next",
+    "improvement_suggestion",
+    "future_idea",
+    "do_not_do",
+    "evidence_refs"
+  ],
+  "department_emergency": {
+    "allowed": [
+      "RED",
+      "ORANGE",
+      "HOLD",
+      "NONE"
+    ],
+    "evidence_required_for": [
+      "RED",
+      "ORANGE",
+      "HOLD"
+    ]
+  },
+  "most_important_next_required_fields": [
+    "title",
+    "reason",
+    "domain",
+    "dependencies"
+  ],
+  "improvement_suggestion_required_fields": [
+    "proposal",
+    "expected_benefit",
+    "cost_or_complexity"
+  ],
+  "future_idea_required_fields": [
+    "idea",
+    "disposition"
+  ],
+  "future_idea_disposition": [
+    "NOW",
+    "LATER",
+    "PARK"
+  ],
+  "correlation": {
+    "owner": "Chef",
+    "required_outputs": [
+      "department_emergency_map",
+      "agreements",
+      "contradictions",
+      "deduplicated_recommendations",
+      "now_later_park_backlog",
+      "do_not_do"
+    ],
+    "majority_is_not_proof": true,
+    "one_evidence_backed_red_can_override_consensus": true
+  },
+  "meta_review": {
+    "reviewer": "Professor Farnsworth",
+    "checks": [
+      "no_evidence_backed_objection_dropped",
+      "no_unrelated_root_causes_merged",
+      "popularity_not_used_as_proof",
+      "future_ideas_not_mixed_with_emergencies",
+      "weekly_priority_limits_preserved"
+    ]
+  },
+  "prohibitions": [
+    "no_auto_allc",
+    "no_auto_c2",
+    "no_auto_cc13",
+    "no_production_mutation",
+    "no_ledger_modify",
+    "no_payout_execute",
+    "no_policy_accept",
+    "no_release_approve"
+  ]
+}

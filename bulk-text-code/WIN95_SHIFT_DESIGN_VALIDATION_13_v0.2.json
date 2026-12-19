@@ -1,0 +1,98 @@
+{
+  "artifact_set": "WIN95 Shift Operations Pack v0.2",
+  "result": "PASS",
+  "passed": 13,
+  "total": 13,
+  "checks": [
+    {
+      "check": "1. Three daily shifts only",
+      "passed": true,
+      "detail": [
+        "morning",
+        "day",
+        "night"
+      ]
+    },
+    {
+      "check": "2. Sunday is not a daily shift",
+      "passed": true,
+      "detail": "weekly process"
+    },
+    {
+      "check": "3. No permanent Evening shift",
+      "passed": true,
+      "detail": {
+        "permanent_shift": false,
+        "manual_command": "EVENING STATUS",
+        "audit_work": false
+      }
+    },
+    {
+      "check": "4. Previous-shift chain closes",
+      "passed": true,
+      "detail": "night->morning->day->night"
+    },
+    {
+      "check": "5. Morning is lightweight",
+      "passed": true,
+      "detail": [
+        "C2",
+        "I13",
+        "CC13",
+        "ALLC"
+      ]
+    },
+    {
+      "check": "6. Day I5 rule present",
+      "passed": true,
+      "detail": "EVERY_5TH_MEANINGFUL_INTEGRATION_OR_EARLIER_IF_RISK"
+    },
+    {
+      "check": "7. Day I13 rule present",
+      "passed": true,
+      "detail": "EVERY_13TH_MEANINGFUL_INTEGRATION_OR_MILESTONE"
+    },
+    {
+      "check": "8. Sunday does not auto ALLC/CC13",
+      "passed": true,
+      "detail": [
+        "C2",
+        "CC13",
+        "ALLC"
+      ]
+    },
+    {
+      "check": "9. Handoff carries integration counter",
+      "passed": true,
+      "detail": "present"
+    },
+    {
+      "check": "10. Resolved items require regression evidence",
+      "passed": true,
+      "detail": [
+        "finding_id",
+        "resolution_summary",
+        "resolution_evidence_refs",
+        "regression_evidence_refs"
+      ]
+    },
+    {
+      "check": "11. Weekly plan is bounded",
+      "passed": true,
+      "detail": {
+        "primary_priorities": 5,
+        "secondary_priorities": 3
+      }
+    },
+    {
+      "check": "12. Scheduler is single shared program",
+      "passed": true,
+      "detail": "WIN95 Operations Clock / Shift Scheduler"
+    },
+    {
+      "check": "13. Sealed v0.16 not modified prematurely",
+      "passed": true,
+      "detail": "Operations Clock executable is ready. Do not alter sealed WIN95 CD v0.16 merely to install scheduler-less routine metadata."
+    }
+  ]
+}

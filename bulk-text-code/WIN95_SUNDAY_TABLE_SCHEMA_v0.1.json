@@ -1,0 +1,45 @@
+{
+  "schema": "win95-sunday-table-v1",
+  "version": "0.1",
+  "required_fields": [
+    "weekly_review_id",
+    "project_id",
+    "week_start",
+    "week_end",
+    "source_handoff_ids",
+    "evidence_current",
+    "weekly_state",
+    "handoff_completeness",
+    "open_findings",
+    "resolved_findings",
+    "root_cause_recurrence",
+    "contradictions",
+    "stability_summary",
+    "registry_start",
+    "registry_end",
+    "integration_forecast",
+    "next_week_plan_id",
+    "evidence_refs"
+  ],
+  "weekly_states": [
+    "GREEN",
+    "YELLOW",
+    "ORANGE",
+    "RED",
+    "HOLD"
+  ],
+  "root_cause_recurrence_fields": [
+    "root_cause_key",
+    "occurrences",
+    "highest_severity",
+    "first_seen",
+    "last_seen",
+    "affected_domains",
+    "evidence_refs",
+    "next_week_action"
+  ],
+  "closure_rule": "A finding may be weekly-closed only with resolution evidence and relevant regression evidence.",
+  "missing_handoff_rule": "Missing expected handoff produces HOLD for affected weekly completeness claim.",
+  "no_auto_allc": true,
+  "no_auto_cc13": true
+}

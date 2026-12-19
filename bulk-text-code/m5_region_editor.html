@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>UI Forge M5 — Manual Region Editor</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+  :root { font-family: Arial, sans-serif; }
+  body { margin:0; background:#f4f4f4; color:#111; }
+  header { padding:10px 14px; background:#fff; border-bottom:1px solid #bbb; position:sticky; top:0; z-index:5; }
+  main { display:grid; grid-template-columns:minmax(0,1fr) 340px; gap:10px; padding:10px; }
+  #stageWrap { background:#222; min-height:70vh; display:flex; align-items:flex-start; justify-content:center; overflow:auto; padding:12px; }
+  #stage { position:relative; display:inline-block; line-height:0; user-select:none; }
+  #ref { max-width:100%; height:auto; display:block; pointer-events:none; }
+  #overlay { position:absolute; inset:0; cursor:crosshair; }
+  .rect { position:absolute; border:2px solid currentColor; box-sizing:border-box; color:#00d5ff; background:rgba(0,213,255,.08); }
+  .rect.selected { outline:3px solid #fff; outline-offset:1px; }
+  .rect .tag { position:absolute; left:0; top:-20px; line-height:16px; font-size:12px; background:#111; color:#fff; padding:1px 4px; white-space:nowrap; }
+  aside { background:#fff; border:1px solid #bbb; padding:10px; }
+  label { display:block; font-size:12px; margin:8px 0 3px; }
+  input, select, button, textarea { width:100%; box-sizing:border-box; padding:6px; }
+  button { margin-top:6px; cursor:pointer; }
+  .row { display:grid; grid-template-columns:1fr 1fr; gap:6px; }
+  #regions { max-height:260px; overflow:auto; border:1px solid #ccc; margin-top:8px; }
+  .item { padding:6px; border-bottom:1px solid #ddd; cursor:pointer; font-size:12px; }
+  .item.sel { background:#e8f7ff; }
+  .ok { color:#087d2b; font-weight:bold; }
+  .hold { color:#a06000; font-weight:bold; }
+  small { line-height:1.35; display:block; margin-top:6px; }
+  @media (max-width:900px){ main{grid-template-columns:1fr;} }
+</style>
+</head>
+<body>
+<header>
+  <b>UI Forge M5 — Manual Region Editor / Clickable Overlay Mapper</b><br>
+  <small>No OCR. No semantic guessing. No artwork generation. Source image is read-only.</small>
+</header>
+<main>
+  <section id="stageWrap"><div id="stage"><img id="ref" alt=""><div id="overlay"></div></div></section>
+  <aside>
+    <label>Frozen/reference image</label>
+    <input id="imageFile" type="file" accept="image/png,image/jpeg,image/webp">
+    <div id="meta"><small>No image loaded.</small></div>
+
+    <label>Import manual regions JSON (optional)</label>
+    <input id="jsonFile" type="file" accept=".json,application/json">
+
+    <hr>
+    <div class="row">
+      <div><label>Name</label><input id="name" value=""></div>
+      <div><label>Type</label><select id="type"></select></div>
+    </div>
+    <div class="row">
+      <div><label>X</label><input id="x" type="number" step="1"></div>
+      <div><label>Y</label><input id="y" type="number" step="1"></div>
+    </div>
+    <div class="row">
+      <div><label>Width</label><input id="w" type="number" step="1"></div>
+      <div><label>Height</label><input id="h" type="number" step="1"></div>
+    </div>
+    <div class="row">
+      <div><label>Z order</label><input id="z" type="number" step="1" value="0"></div>
+      <div><label>Enabled</label><select id="enabled"><option value="">null</option><option value="true">true</option><option value="false">false</option></select></div>
+    </div>
+    <label>Action (optional)</label><input id="action">
+    <label>Target (optional)</label><input id="target">
+    <button id="apply">Apply fields to selected</button>
+    <button id="delete">Delete selected</button>
+
+    <hr>
+    <button id="export">Export M3-compatible manual_regions.json</button>
+    <button id="exportOverlay">Export M5 overlay_map.json</button>
+    <div id="status"><small class="hold">Load the frozen image, then drag rectangles.</small></div>
+    <div id="regions"></div>
+  </aside>
+</main>
+<script>
+"use strict";
+const TYPES=["STATIC_ART","CLICKABLE","DYNAMIC_CONTENT","DYNAMIC_CONTAINER","OVERLAY","PROTECTED","DECORATIVE","UNKNOWN"];
+const typeSel=document.getElementById("type");
+for(const t of TYPES){ const o=document.createElement("option");o.value=t;o.textContent=t;typeSel.appendChild(o); }
+typeSel.value="UNKNOWN";
+
+const img=document.getElementById("ref"), overlay=document.getElementById("overlay"), stage=document.getElementById("stage");
+const fields={name:el("name"),type:typeSel,x:el("x"),y:el("y"),width:el("w"),height:el("h"),z_order:el("z"),enabled:el("enabled"),action:el("action"),target:el("target")};
+let canvasW=0, canvasH=0, sourceSha256="", regions=[], selected=-1, drag=null;
+
+function el(id){ return document.getElementById(id); }
+function esc(s){ return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c])); }
+function int(v){ return Math.round(Number(v)||0); }
+function scale(){ return {sx: canvasW/(img.clientWidth||1), sy:canvasH/(img.clientHeight||1)}; }
+function sourcePoint(ev){
+  const b=overlay.getBoundingClientRect(), s=scale();
+  return {x:Math.max(0,Math.min(canvasW,Math.round((ev.clientX-b.left)*s.sx))),
+          y:Math.max(0,Math.min(canvasH,Math.round((ev.clientY-b.top)*s.sy)))};
+}
+function validRect(r){
+  return r.width>0 && r.height>0 && r.x>=0 && r.y>=0 && r.x+r.width<=canvasW && r.y+r.height<=canvasH;
+}
+function normalize(r,i){
+  const enabled = r.enabled===true?true:(r.enabled===false?false:null);
+  const type = TYPES.includes(String(r.type||"UNKNOWN").toUpperCase())?String(r.type||"UNKNOWN").toUpperCase():"UNKNOWN";
+  return {
+    name:String(r.name||`REGION_${String(i+1).padStart(3,"0")}`),
+    x:int(r.x), y:int(r.y), width:int(r.width), height:int(r.height),
+    type, z_order:int(r.z_order||0),
+    action:r.action==null||r.action===""?null:String(r.action),
+    target:r.target==null||r.target===""?null:String(r.target),
+    enabled, source:"MANUAL"
+  };
+}
+function render(){
+  overlay.innerHTML="";
+  const iw=img.clientWidth||1, ih=img.clientHeight||1;
+  overlay.style.width=iw+"px"; overlay.style.height=ih+"px";
+  regions.forEach((r,i)=>{
+    const d=document.createElement("div");
+    d.className="rect"+(i===selected?" selected":"");
+    d.style.left=(r.x/canvasW*100)+"%"; d.style.top=(r.y/canvasH*100)+"%";
+    d.style.width=(r.width/canvasW*100)+"%"; d.style.height=(r.height/canvasH*100)+"%";
+    d.dataset.i=i;
+    d.innerHTML=`<span class="tag">${esc(r.name)} · ${esc(r.type)}</span>`;
+    d.addEventListener("mousedown",e=>{e.stopPropagation();select(i);});
+    overlay.appendChild(d);
+  });
+  const list=el("regions"); list.innerHTML="";
+  regions.forEach((r,i)=>{
+    const d=document.createElement("div"); d.className="item"+(i===selected?" sel":"");
+    d.textContent=`${i+1}. ${r.name} — ${r.type} — [${r.x},${r.y},${r.width},${r.height}]`;
+    d.onclick=()=>select(i); list.appendChild(d);
+  });
+}
+function select(i){
+  selected=i;
+  if(i<0||!regions[i]){ render(); return; }
+  const r=regions[i];
+  fields.name.value=r.name; fields.type.value=r.type; fields.x.value=r.x; fields.y.value=r.y;
+  fields.width.value=r.width; fields.height.value=r.height; fields.z_order.value=r.z_order;
+  fields.action.value=r.action??""; fields.target.value=r.target??"";
+  fields.enabled.value=r.enabled===true?"true":(r.enabled===false?"false":"");
+  render();
+}
+function readFields(){
+  return normalize({
+    name:fields.name.value,type:fields.type.value,x:fields.x.value,y:fields.y.value,
+    width:fields.width.value,height:fields.height.value,z_order:fields.z_order.value,
+    action:fields.action.value,target:fields.target.value,
+    enabled:fields.enabled.value===""?null:(fields.enabled.value==="true")
+  },selected<0?regions.length:selected);
+}
+function setStatus(msg,green=false){ el("status").innerHTML=`<small class="${green?"ok":"hold"}">${esc(msg)}</small>`; }
+
+overlay.addEventListener("mousedown",e=>{
+  if(!canvasW||e.button!==0) return;
+  const p=sourcePoint(e); drag={start:p};
+});
+window.addEventListener("mouseup",e=>{
+  if(!drag||!canvasW) return;
+  const p=sourcePoint(e), a=drag.start; drag=null;
+  const r=normalize({name:`REGION_${String(regions.length+1).padStart(3,"0")}`,
+    x:Math.min(a.x,p.x),y:Math.min(a.y,p.y),width:Math.abs(p.x-a.x),height:Math.abs(p.y-a.y),
+    type:"UNKNOWN",z_order:0,action:null,target:null,enabled:null},regions.length);
+  if(!validRect(r)){ setStatus("Ignored zero-size/out-of-bounds rectangle."); return; }
+  regions.push(r); select(regions.length-1); setStatus("Region added. Assign its semantic type manually.",true);
+});
+
+el("apply").onclick=()=>{
+  if(selected<0){setStatus("Select a region first.");return;}
+  const r=readFields(); if(!validRect(r)){setStatus("HOLD: rectangle is invalid or outside canvas.");return;}
+  regions[selected]=r; select(selected); setStatus("Selected region updated.",true);
+};
+el("delete").onclick=()=>{
+  if(selected<0)return; regions.splice(selected,1); selected=-1; render(); setStatus("Region deleted.",true);
+};
+
+el("imageFile").onchange=async e=>{
+  const f=e.target.files[0]; if(!f)return;
+  const bytes=await f.arrayBuffer();
+  const digest=await crypto.subtle.digest("SHA-256",bytes);
+  sourceSha256=[...new Uint8Array(digest)].map(b=>b.toString(16).padStart(2,"0")).join("").toUpperCase();
+  const u=URL.createObjectURL(f);
+  img.onload=()=>{
+    canvasW=img.naturalWidth; canvasH=img.naturalHeight;
+    overlay.style.width=img.clientWidth+"px"; overlay.style.height=img.clientHeight+"px";
+    el("meta").innerHTML=`<small><b>${canvasW}×${canvasH}px</b><br>SHA-256 ${esc(sourceSha256)}</small>`;
+    render(); setStatus("Frozen image loaded read-only. Drag to declare regions.",true);
+  };
+  img.src=u;
+};
+
+el("jsonFile").onchange=async e=>{
+  const f=e.target.files[0]; if(!f)return;
+  try{
+    const data=JSON.parse(await f.text());
+    const arr=Array.isArray(data)?data:(Array.isArray(data.regions)?data.regions:[]);
+    const incoming=arr.map((x,i)=>normalize(x,i));
+    if(canvasW && incoming.some(r=>!validRect(r))) throw new Error("one or more regions outside current canvas");
+    regions=incoming; selected=-1; render(); setStatus(`Imported ${regions.length} manual regions.`,true);
+  }catch(err){ setStatus("HOLD: import failed: "+err.message); }
+};
+
+function download(name,obj){
+  const text=JSON.stringify(obj,null,2)+"\n";
+  const blob=new Blob([text],{type:"application/json"});
+  const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=name;a.click();
+  setTimeout(()=>URL.revokeObjectURL(a.href),1000);
+}
+function validateAll(){
+  if(!canvasW||!canvasH) throw new Error("reference image not loaded");
+  regions.forEach((r,i)=>{if(!validRect(r))throw new Error(`region ${i+1} invalid`);});
+}
+el("export").onclick=()=>{
+  try{validateAll(); download("manual_regions.json",{regions:regions.map((r,i)=>normalize(r,i))}); setStatus("M3-compatible manual_regions.json exported.",true);}
+  catch(err){setStatus("HOLD: "+err.message);}
+};
+el("exportOverlay").onclick=()=>{
+  try{
+    validateAll();
+    const dup=regions.filter(r=>["CLICKABLE","DYNAMIC_CONTENT","DYNAMIC_CONTAINER"].includes(r.type)).map(r=>({
+      region:r.name,status:"CHECK_REQUIRED",
+      reason:"Declared live/dynamic. Check frozen artwork for an equivalent visible control/content before rendering both."
+    }));
+    download("M5_overlay_map.json",{
+      tool:"UI_FORGE",module:"M5_MANUAL_REGION_EDITOR",version:"0.1",deterministic_export:true,
+      reference:{sha256:sourceSha256,canvas_px:{width:canvasW,height:canvasH},source_modified:false},
+      semantic_policy:"ONLY OWNER/MANUAL DECLARATIONS CREATE SEMANTIC REGION TYPES.",
+      regions:regions.map((r,i)=>normalize(r,i)),
+      duplicate_risk_checks:dup
+    });
+    setStatus("M5 overlay map exported.",true);
+  }catch(err){setStatus("HOLD: "+err.message);}
+};
+window.addEventListener("resize",render);
+</script>
+</body>
+</html>

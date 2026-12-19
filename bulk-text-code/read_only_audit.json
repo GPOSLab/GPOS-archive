@@ -1,0 +1,91 @@
+{
+  "authority": "REPORT_ONLY_NO_RELEASE_OR_DISPATCH",
+  "captured_at": "2026-10-09T15:38:05Z",
+  "cross_line": [],
+  "execution_mode": "READ_ONLY_ISOLATED",
+  "lines": {
+    "commercial": {
+      "action_receipt_count": 0,
+      "findings": [
+        {
+          "code": "FROZEN_SNAPSHOT_EXPIRED",
+          "level": "HOLD",
+          "reason": "Snapshot is older than 10 minutes and cannot establish present operational health"
+        },
+        {
+          "code": "CURRENT_REFERENCE_MISSING",
+          "level": "HOLD",
+          "reason": "Project CURRENT has not been independently linked"
+        },
+        {
+          "code": "PACKAGE_LINEAGE_UNRESOLVED",
+          "level": "HOLD",
+          "reason": "Separate package identity not yet proved"
+        },
+        {
+          "code": "OUTPUT_PATH_UNRESOLVED",
+          "level": "HOLD",
+          "reason": "Independent output shelf not yet proved"
+        },
+        {
+          "code": "NO_CURRENT_MISSION_FEED",
+          "level": "HOLD",
+          "reason": "No uniquely identified live Mission Pulse event for this production line"
+        },
+        {
+          "code": "NO_ACTION_EVIDENCE",
+          "level": "HOLD",
+          "reason": "No production action receipts linked to this exact line"
+        }
+      ],
+      "state": "HOLD_UNVERIFIED"
+    },
+    "personal": {
+      "action_receipt_count": 0,
+      "findings": [
+        {
+          "code": "FROZEN_SNAPSHOT_EXPIRED",
+          "level": "HOLD",
+          "reason": "Snapshot is older than 10 minutes and cannot establish present operational health"
+        },
+        {
+          "code": "CURRENT_REFERENCE_MISSING",
+          "level": "HOLD",
+          "reason": "Project CURRENT has not been independently linked"
+        },
+        {
+          "code": "PACKAGE_LINEAGE_UNRESOLVED",
+          "level": "HOLD",
+          "reason": "Separate package identity not yet proved"
+        },
+        {
+          "code": "OUTPUT_PATH_UNRESOLVED",
+          "level": "HOLD",
+          "reason": "Independent output shelf not yet proved"
+        },
+        {
+          "code": "NO_CURRENT_MISSION_FEED",
+          "level": "HOLD",
+          "reason": "No uniquely identified live Mission Pulse event for this production line"
+        },
+        {
+          "code": "NO_ACTION_EVIDENCE",
+          "level": "HOLD",
+          "reason": "No production action receipts linked to this exact line"
+        }
+      ],
+      "state": "HOLD_UNVERIFIED"
+    }
+  },
+  "note": "No externally referenced hashes or claimed receipts have been recomputed from target artifacts; policy checks alone do not prove production correctness.",
+  "overall": "HOLD_UNVERIFIED",
+  "prototype": "RGC_DUAL_LINE_ASSURANCE_v0.1",
+  "safety_claim": "NOT_DEPLOYED; NO_SCHEDULER; NO_LIVE_PRODUCTION_CONTROL",
+  "source_class": "read_only_live_metadata",
+  "telemetry": {
+    "factory_rgc_jobs": "NO_RECORDED_RGC_F1_JOBS",
+    "freshness_now": "FROZEN_SNAPSHOT_NOT_CURRENT",
+    "scheduler_present_at_capture": true,
+    "worker_health_at_capture": "FRESH"
+  }
+}
