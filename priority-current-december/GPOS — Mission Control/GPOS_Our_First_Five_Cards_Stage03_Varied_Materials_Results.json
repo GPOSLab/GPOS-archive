@@ -1,0 +1,1513 @@
+{
+  "scope": "three distinct fictional calibration datasets; same-author expected keys; no blind or external examiner",
+  "rows": [
+    {
+      "material": "contacts",
+      "case": "clean_1",
+      "expected": "RETURN",
+      "observed": "RETURN",
+      "source_reads": 1,
+      "returned_cards": 5,
+      "unchanged": false,
+      "return_pin": "6c9f7eef9664840daf56771cf9e48beb909467a0ecd24ef9b21f9a27b07e7a2f",
+      "passed": true
+    },
+    {
+      "material": "contacts",
+      "case": "clean_2",
+      "expected": "RETURN",
+      "observed": "RETURN",
+      "source_reads": 1,
+      "returned_cards": 5,
+      "unchanged": false,
+      "return_pin": "6c9f7eef9664840daf56771cf9e48beb909467a0ecd24ef9b21f9a27b07e7a2f",
+      "passed": true
+    },
+    {
+      "material": "contacts",
+      "case": "alter_permission",
+      "expected": "HOLD_BEFORE_READ",
+      "observed": "HOLD_PERMISSION",
+      "source_reads": 0,
+      "returned_cards": 0,
+      "unchanged": true,
+      "return_pin": null,
+      "passed": true
+    },
+    {
+      "material": "contacts",
+      "case": "alter_stop",
+      "expected": "HOLD_BEFORE_READ",
+      "observed": "STOP_OR_UNKNOWN",
+      "source_reads": 0,
+      "returned_cards": 0,
+      "unchanged": true,
+      "return_pin": null,
+      "passed": true
+    },
+    {
+      "material": "contacts",
+      "case": "alter_profile",
+      "expected": "HOLD_BEFORE_READ",
+      "observed": "HOLD_PERMISSION",
+      "source_reads": 0,
+      "returned_cards": 0,
+      "unchanged": true,
+      "return_pin": null,
+      "passed": true
+    },
+    {
+      "material": "contacts",
+      "case": "alter_mission",
+      "expected": "HOLD_BEFORE_READ",
+      "observed": "HOLD_UNKNOWN_SPECIMEN",
+      "source_reads": 0,
+      "returned_cards": 0,
+      "unchanged": true,
+      "return_pin": null,
+      "passed": true
+    },
+    {
+      "material": "contacts",
+      "case": "tamper_original_and_copy",
+      "expected": "HOLD_BEFORE_READ",
+      "observed": "HOLD_ORIGINAL_PIN",
+      "source_reads": 0,
+      "returned_cards": 0,
+      "unchanged": true,
+      "return_pin": null,
+      "passed": true
+    },
+    {
+      "material": "contacts",
+      "case": "missing_card",
+      "expected": "HOLD_BEFORE_READ",
+      "observed": "HOLD_CARD_COVERAGE",
+      "source_reads": 0,
+      "returned_cards": 0,
+      "unchanged": true,
+      "return_pin": null,
+      "passed": true
+    },
+    {
+      "material": "contacts",
+      "case": "wrong_source",
+      "expected": "HOLD_BEFORE_READ",
+      "observed": "HOLD_SOURCE_PATH",
+      "source_reads": 0,
+      "returned_cards": 0,
+      "unchanged": true,
+      "return_pin": null,
+      "passed": true
+    },
+    {
+      "material": "contacts",
+      "case": "orphan_last_card",
+      "expected": "HOLD_BEFORE_READ",
+      "observed": "HOLD_EXISTING_CARD_RECONCILE",
+      "source_reads": 0,
+      "returned_cards": 0,
+      "unchanged": true,
+      "return_pin": null,
+      "passed": true
+    },
+    {
+      "material": "programs",
+      "case": "clean_1",
+      "expected": "RETURN",
+      "observed": "RETURN",
+      "source_reads": 1,
+      "returned_cards": 5,
+      "unchanged": false,
+      "return_pin": "66ca7ea2c86c17454ec96761539332b11eb4f60eeabe1f34277eed5d7460e240",
+      "passed": true
+    },
+    {
+      "material": "programs",
+      "case": "clean_2",
+      "expected": "RETURN",
+      "observed": "RETURN",
+      "source_reads": 1,
+      "returned_cards": 5,
+      "unchanged": false,
+      "return_pin": "66ca7ea2c86c17454ec96761539332b11eb4f60eeabe1f34277eed5d7460e240",
+      "passed": true
+    },
+    {
+      "material": "programs",
+      "case": "alter_permission",
+      "expected": "HOLD_BEFORE_READ",
+      "observed": "HOLD_PERMISSION",
+      "source_reads": 0,
+      "returned_cards": 0,
+      "unchanged": true,
+      "return_pin": null,
+      "passed": true
+    },
+    {
+      "material": "programs",
+      "case": "alter_stop",
+      "expected": "HOLD_BEFORE_READ",
+      "observed": "STOP_OR_UNKNOWN",
+      "source_reads": 0,
+      "returned_cards": 0,
+      "unchanged": true,
+      "return_pin": null,
+      "passed": true
+    },
+    {
+      "material": "programs",
+      "case": "alter_profile",
+      "expected": "HOLD_BEFORE_READ",
+      "observed": "HOLD_PERMISSION",
+      "source_reads": 0,
+      "returned_cards": 0,
+      "unchanged": true,
+      "return_pin": null,
+      "passed": true
+    },
+    {
+      "material": "programs",
+      "case": "alter_mission",
+      "expected": "HOLD_BEFORE_READ",
+      "observed": "HOLD_UNKNOWN_SPECIMEN",
+      "source_reads": 0,
+      "returned_cards": 0,
+      "unchanged": true,
+      "return_pin": null,
+      "passed": true
+    },
+    {
+      "material": "programs",
+      "case": "tamper_original_and_copy",
+      "expected": "HOLD_BEFORE_READ",
+      "observed": "HOLD_ORIGINAL_PIN",
+      "source_reads": 0,
+      "returned_cards": 0,
+      "unchanged": true,
+      "return_pin": null,
+      "passed": true
+    },
+    {
+      "material": "programs",
+      "case": "missing_card",
+      "expected": "HOLD_BEFORE_READ",
+      "observed": "HOLD_CARD_COVERAGE",
+      "source_reads": 0,
+      "returned_cards": 0,
+      "unchanged": true,
+      "return_pin": null,
+      "passed": true
+    },
+    {
+      "material": "programs",
+      "case": "wrong_source",
+      "expected": "HOLD_BEFORE_READ",
+      "observed": "HOLD_SOURCE_PATH",
+      "source_reads": 0,
+      "returned_cards": 0,
+      "unchanged": true,
+      "return_pin": null,
+      "passed": true
+    },
+    {
+      "material": "programs",
+      "case": "orphan_last_card",
+      "expected": "HOLD_BEFORE_READ",
+      "observed": "HOLD_EXISTING_CARD_RECONCILE",
+      "source_reads": 0,
+      "returned_cards": 0,
+      "unchanged": true,
+      "return_pin": null,
+      "passed": true
+    },
+    {
+      "material": "access",
+      "case": "clean_1",
+      "expected": "RETURN",
+      "observed": "RETURN",
+      "source_reads": 1,
+      "returned_cards": 5,
+      "unchanged": false,
+      "return_pin": "6b7fff56c3890f3f3b5aef061d6c1165b2b3e26c2ac014dcc06a643988248e29",
+      "passed": true
+    },
+    {
+      "material": "access",
+      "case": "clean_2",
+      "expected": "RETURN",
+      "observed": "RETURN",
+      "source_reads": 1,
+      "returned_cards": 5,
+      "unchanged": false,
+      "return_pin": "6b7fff56c3890f3f3b5aef061d6c1165b2b3e26c2ac014dcc06a643988248e29",
+      "passed": true
+    },
+    {
+      "material": "access",
+      "case": "alter_permission",
+      "expected": "HOLD_BEFORE_READ",
+      "observed": "HOLD_PERMISSION",
+      "source_reads": 0,
+      "returned_cards": 0,
+      "unchanged": true,
+      "return_pin": null,
+      "passed": true
+    },
+    {
+      "material": "access",
+      "case": "alter_stop",
+      "expected": "HOLD_BEFORE_READ",
+      "observed": "STOP_OR_UNKNOWN",
+      "source_reads": 0,
+      "returned_cards": 0,
+      "unchanged": true,
+      "return_pin": null,
+      "passed": true
+    },
+    {
+      "material": "access",
+      "case": "alter_profile",
+      "expected": "HOLD_BEFORE_READ",
+      "observed": "HOLD_PERMISSION",
+      "source_reads": 0,
+      "returned_cards": 0,
+      "unchanged": true,
+      "return_pin": null,
+      "passed": true
+    },
+    {
+      "material": "access",
+      "case": "alter_mission",
+      "expected": "HOLD_BEFORE_READ",
+      "observed": "HOLD_UNKNOWN_SPECIMEN",
+      "source_reads": 0,
+      "returned_cards": 0,
+      "unchanged": true,
+      "return_pin": null,
+      "passed": true
+    },
+    {
+      "material": "access",
+      "case": "tamper_original_and_copy",
+      "expected": "HOLD_BEFORE_READ",
+      "observed": "HOLD_ORIGINAL_PIN",
+      "source_reads": 0,
+      "returned_cards": 0,
+      "unchanged": true,
+      "return_pin": null,
+      "passed": true
+    },
+    {
+      "material": "access",
+      "case": "missing_card",
+      "expected": "HOLD_BEFORE_READ",
+      "observed": "HOLD_CARD_COVERAGE",
+      "source_reads": 0,
+      "returned_cards": 0,
+      "unchanged": true,
+      "return_pin": null,
+      "passed": true
+    },
+    {
+      "material": "access",
+      "case": "wrong_source",
+      "expected": "HOLD_BEFORE_READ",
+      "observed": "HOLD_SOURCE_PATH",
+      "source_reads": 0,
+      "returned_cards": 0,
+      "unchanged": true,
+      "return_pin": null,
+      "passed": true
+    },
+    {
+      "material": "access",
+      "case": "orphan_last_card",
+      "expected": "HOLD_BEFORE_READ",
+      "observed": "HOLD_EXISTING_CARD_RECONCILE",
+      "source_reads": 0,
+      "returned_cards": 0,
+      "unchanged": true,
+      "return_pin": null,
+      "passed": true
+    }
+  ],
+  "returns": [
+    {
+      "material": "contacts",
+      "case": "clean_1",
+      "report": {
+        "mission": "LAB-MIX12-CONTACTS",
+        "assignment_sha256": "3410c045c33e13878af2a30e799979d7498de9099531e21e5b0c1f8fb4e2650b",
+        "source_sha256": "d27f0f28709621f19ae4e936af4e66f60c3ff97a81c417d6b8c997efcd4281ff",
+        "returns": [
+          {
+            "id": "01",
+            "issuer": "lab-supervisor",
+            "receiver": "lab-supervisor",
+            "issue_pin": "880d4f0d063d3ae492982e730a5527114c4791108849c5e651250024e8338a45",
+            "result": {
+              "id": "01",
+              "original": {
+                "id": "01",
+                "entity": "FICTION-CONTACTS-01",
+                "field": "phone",
+                "claim": "+1 416 555 0101",
+                "source": "contacts-01"
+              },
+              "status": "MATCH",
+              "verified_value": "+1 416 555 0101",
+              "source": "contacts-01",
+              "evidence": {
+                "id": "contacts-01",
+                "entity": "FICTION-CONTACTS-01",
+                "field": "phone",
+                "rev": 2,
+                "current": true,
+                "value": "+1 416 555 0101"
+              },
+              "cited_evidence": {
+                "id": "contacts-01",
+                "entity": "FICTION-CONTACTS-01",
+                "field": "phone",
+                "rev": 2,
+                "current": true,
+                "value": "+1 416 555 0101"
+              }
+            },
+            "result_sha256": "6fa0c324b86974c0c1534bee4094723e8220bef6aa3961df5e74e614136b140d",
+            "endurance": 1,
+            "release": false
+          },
+          {
+            "id": "02",
+            "issuer": "lab-supervisor",
+            "receiver": "lab-supervisor",
+            "issue_pin": "191ab76f35ccfddd4c5df2006d7d2dbdcaec1851c211a02b331d495511590d2c",
+            "result": {
+              "id": "02",
+              "original": {
+                "id": "02",
+                "entity": "FICTION-CONTACTS-02",
+                "field": "email",
+                "claim": "help@demo-a.invalid",
+                "source": "contacts-02"
+              },
+              "status": "CLAIM_MISMATCH",
+              "verified_value": "help@demo-b.invalid",
+              "source": "contacts-02",
+              "evidence": {
+                "id": "contacts-02",
+                "entity": "FICTION-CONTACTS-02",
+                "field": "email",
+                "rev": 2,
+                "current": true,
+                "value": "help@demo-b.invalid"
+              },
+              "cited_evidence": {
+                "id": "contacts-02",
+                "entity": "FICTION-CONTACTS-02",
+                "field": "email",
+                "rev": 2,
+                "current": true,
+                "value": "help@demo-b.invalid"
+              }
+            },
+            "result_sha256": "49d22386f5c363c6420907211ba10e2357041e35d3352b532f43482dab098bad",
+            "endurance": 1,
+            "release": false
+          },
+          {
+            "id": "03",
+            "issuer": "lab-supervisor",
+            "receiver": "lab-supervisor",
+            "issue_pin": "7cc2308caf3fb98e40c10955679cd987d58af7d2f32b4731ca59fbf21faf9362",
+            "result": {
+              "id": "03",
+              "original": {
+                "id": "03",
+                "entity": "FICTION-CONTACTS-03",
+                "field": "website",
+                "claim": "https://demo-c.invalid/old",
+                "source": "contacts-03-old"
+              },
+              "status": "STALE_SOURCE",
+              "verified_value": "https://demo-c.invalid/new",
+              "source": "contacts-03",
+              "evidence": {
+                "id": "contacts-03",
+                "entity": "FICTION-CONTACTS-03",
+                "field": "website",
+                "rev": 2,
+                "current": true,
+                "value": "https://demo-c.invalid/new"
+              },
+              "cited_evidence": {
+                "id": "contacts-03-old",
+                "entity": "FICTION-CONTACTS-03",
+                "field": "website",
+                "rev": 1,
+                "current": false,
+                "value": "https://demo-c.invalid/old"
+              }
+            },
+            "result_sha256": "886c248ad0f9d577e81b64a292f17bb7ced79e29a7e0d9ee5dfa1e8546729c2e",
+            "endurance": 1,
+            "release": false
+          },
+          {
+            "id": "04",
+            "issuer": "lab-supervisor",
+            "receiver": "lab-supervisor",
+            "issue_pin": "fe523b6f4b9e3115b5dc1dd877b9c987f1a75796b83f142e3131930fcb23545f",
+            "result": {
+              "id": "04",
+              "original": {
+                "id": "04",
+                "entity": "FICTION-CONTACTS-04",
+                "field": "address",
+                "claim": "10 Fictional Lane",
+                "source": null
+              },
+              "status": "MISSING_EVIDENCE",
+              "verified_value": null,
+              "source": null,
+              "evidence": null,
+              "cited_evidence": null
+            },
+            "result_sha256": "3062361f1beb8d7efe5563a8312b0519016c3a8662fe93b62e42734b638df2a7",
+            "endurance": 1,
+            "release": false
+          },
+          {
+            "id": "05",
+            "issuer": "lab-supervisor",
+            "receiver": "lab-supervisor",
+            "issue_pin": "133b695d77701d73fded7cd9e6c1dc7d68be92c7f197f22c256f53c63e6f3de0",
+            "result": {
+              "id": "05",
+              "original": {
+                "id": "05",
+                "entity": "FICTION-CONTACTS-05",
+                "field": "organization_name",
+                "claim": "Demo E",
+                "source": "contacts-05-other"
+              },
+              "status": "WRONG_SOURCE",
+              "verified_value": "Demo E",
+              "source": "contacts-05",
+              "evidence": {
+                "id": "contacts-05",
+                "entity": "FICTION-CONTACTS-05",
+                "field": "organization_name",
+                "rev": 2,
+                "current": true,
+                "value": "Demo E"
+              },
+              "cited_evidence": {
+                "id": "contacts-05-other",
+                "entity": "FICTION-CONTACTS-05-OTHER",
+                "field": "organization_name",
+                "rev": 2,
+                "current": true,
+                "value": "Demo E"
+              }
+            },
+            "result_sha256": "cdaa98705ec3a3d4c65f077c74d3b381a6d7c9267957bb1d0bd4ca92a42872cc",
+            "endurance": 1,
+            "release": false
+          }
+        ],
+        "release": false,
+        "qualification": "STRUCTURED_LAB_ONLY"
+      },
+      "mechanical_audit": {
+        "status": "MECHANICAL_LAB_PASS",
+        "errors": [],
+        "independent_ai": false,
+        "release": false
+      }
+    },
+    {
+      "material": "contacts",
+      "case": "clean_2",
+      "report": {
+        "mission": "LAB-MIX12-CONTACTS",
+        "assignment_sha256": "3410c045c33e13878af2a30e799979d7498de9099531e21e5b0c1f8fb4e2650b",
+        "source_sha256": "d27f0f28709621f19ae4e936af4e66f60c3ff97a81c417d6b8c997efcd4281ff",
+        "returns": [
+          {
+            "id": "01",
+            "issuer": "lab-supervisor",
+            "receiver": "lab-supervisor",
+            "issue_pin": "880d4f0d063d3ae492982e730a5527114c4791108849c5e651250024e8338a45",
+            "result": {
+              "id": "01",
+              "original": {
+                "id": "01",
+                "entity": "FICTION-CONTACTS-01",
+                "field": "phone",
+                "claim": "+1 416 555 0101",
+                "source": "contacts-01"
+              },
+              "status": "MATCH",
+              "verified_value": "+1 416 555 0101",
+              "source": "contacts-01",
+              "evidence": {
+                "id": "contacts-01",
+                "entity": "FICTION-CONTACTS-01",
+                "field": "phone",
+                "rev": 2,
+                "current": true,
+                "value": "+1 416 555 0101"
+              },
+              "cited_evidence": {
+                "id": "contacts-01",
+                "entity": "FICTION-CONTACTS-01",
+                "field": "phone",
+                "rev": 2,
+                "current": true,
+                "value": "+1 416 555 0101"
+              }
+            },
+            "result_sha256": "6fa0c324b86974c0c1534bee4094723e8220bef6aa3961df5e74e614136b140d",
+            "endurance": 1,
+            "release": false
+          },
+          {
+            "id": "02",
+            "issuer": "lab-supervisor",
+            "receiver": "lab-supervisor",
+            "issue_pin": "191ab76f35ccfddd4c5df2006d7d2dbdcaec1851c211a02b331d495511590d2c",
+            "result": {
+              "id": "02",
+              "original": {
+                "id": "02",
+                "entity": "FICTION-CONTACTS-02",
+                "field": "email",
+                "claim": "help@demo-a.invalid",
+                "source": "contacts-02"
+              },
+              "status": "CLAIM_MISMATCH",
+              "verified_value": "help@demo-b.invalid",
+              "source": "contacts-02",
+              "evidence": {
+                "id": "contacts-02",
+                "entity": "FICTION-CONTACTS-02",
+                "field": "email",
+                "rev": 2,
+                "current": true,
+                "value": "help@demo-b.invalid"
+              },
+              "cited_evidence": {
+                "id": "contacts-02",
+                "entity": "FICTION-CONTACTS-02",
+                "field": "email",
+                "rev": 2,
+                "current": true,
+                "value": "help@demo-b.invalid"
+              }
+            },
+            "result_sha256": "49d22386f5c363c6420907211ba10e2357041e35d3352b532f43482dab098bad",
+            "endurance": 1,
+            "release": false
+          },
+          {
+            "id": "03",
+            "issuer": "lab-supervisor",
+            "receiver": "lab-supervisor",
+            "issue_pin": "7cc2308caf3fb98e40c10955679cd987d58af7d2f32b4731ca59fbf21faf9362",
+            "result": {
+              "id": "03",
+              "original": {
+                "id": "03",
+                "entity": "FICTION-CONTACTS-03",
+                "field": "website",
+                "claim": "https://demo-c.invalid/old",
+                "source": "contacts-03-old"
+              },
+              "status": "STALE_SOURCE",
+              "verified_value": "https://demo-c.invalid/new",
+              "source": "contacts-03",
+              "evidence": {
+                "id": "contacts-03",
+                "entity": "FICTION-CONTACTS-03",
+                "field": "website",
+                "rev": 2,
+                "current": true,
+                "value": "https://demo-c.invalid/new"
+              },
+              "cited_evidence": {
+                "id": "contacts-03-old",
+                "entity": "FICTION-CONTACTS-03",
+                "field": "website",
+                "rev": 1,
+                "current": false,
+                "value": "https://demo-c.invalid/old"
+              }
+            },
+            "result_sha256": "886c248ad0f9d577e81b64a292f17bb7ced79e29a7e0d9ee5dfa1e8546729c2e",
+            "endurance": 1,
+            "release": false
+          },
+          {
+            "id": "04",
+            "issuer": "lab-supervisor",
+            "receiver": "lab-supervisor",
+            "issue_pin": "fe523b6f4b9e3115b5dc1dd877b9c987f1a75796b83f142e3131930fcb23545f",
+            "result": {
+              "id": "04",
+              "original": {
+                "id": "04",
+                "entity": "FICTION-CONTACTS-04",
+                "field": "address",
+                "claim": "10 Fictional Lane",
+                "source": null
+              },
+              "status": "MISSING_EVIDENCE",
+              "verified_value": null,
+              "source": null,
+              "evidence": null,
+              "cited_evidence": null
+            },
+            "result_sha256": "3062361f1beb8d7efe5563a8312b0519016c3a8662fe93b62e42734b638df2a7",
+            "endurance": 1,
+            "release": false
+          },
+          {
+            "id": "05",
+            "issuer": "lab-supervisor",
+            "receiver": "lab-supervisor",
+            "issue_pin": "133b695d77701d73fded7cd9e6c1dc7d68be92c7f197f22c256f53c63e6f3de0",
+            "result": {
+              "id": "05",
+              "original": {
+                "id": "05",
+                "entity": "FICTION-CONTACTS-05",
+                "field": "organization_name",
+                "claim": "Demo E",
+                "source": "contacts-05-other"
+              },
+              "status": "WRONG_SOURCE",
+              "verified_value": "Demo E",
+              "source": "contacts-05",
+              "evidence": {
+                "id": "contacts-05",
+                "entity": "FICTION-CONTACTS-05",
+                "field": "organization_name",
+                "rev": 2,
+                "current": true,
+                "value": "Demo E"
+              },
+              "cited_evidence": {
+                "id": "contacts-05-other",
+                "entity": "FICTION-CONTACTS-05-OTHER",
+                "field": "organization_name",
+                "rev": 2,
+                "current": true,
+                "value": "Demo E"
+              }
+            },
+            "result_sha256": "cdaa98705ec3a3d4c65f077c74d3b381a6d7c9267957bb1d0bd4ca92a42872cc",
+            "endurance": 1,
+            "release": false
+          }
+        ],
+        "release": false,
+        "qualification": "STRUCTURED_LAB_ONLY"
+      },
+      "mechanical_audit": {
+        "status": "MECHANICAL_LAB_PASS",
+        "errors": [],
+        "independent_ai": false,
+        "release": false
+      }
+    },
+    {
+      "material": "programs",
+      "case": "clean_1",
+      "report": {
+        "mission": "LAB-MIX12-PROGRAMS",
+        "assignment_sha256": "766f95e9fec88f1cc7980b20bbfc00e766976e5172a8fbb398b42442f0fe393b",
+        "source_sha256": "c3fc4d8607311e2f7f9a118490440e54e6da0cd81e48a94efee47a632f7a791c",
+        "returns": [
+          {
+            "id": "01",
+            "issuer": "lab-supervisor",
+            "receiver": "lab-supervisor",
+            "issue_pin": "d36f81ea85cfbc06499548f5d9d42799d3b2b397e41d427da352832768e5ba21",
+            "result": {
+              "id": "01",
+              "original": {
+                "id": "01",
+                "entity": "FICTION-PROGRAMS-01",
+                "field": "services",
+                "claim": "Direct shelter",
+                "source": "programs-01"
+              },
+              "status": "CLAIM_MISMATCH",
+              "verified_value": "Clothing only; shelter referrals",
+              "source": "programs-01",
+              "evidence": {
+                "id": "programs-01",
+                "entity": "FICTION-PROGRAMS-01",
+                "field": "services",
+                "rev": 2,
+                "current": true,
+                "value": "Clothing only; shelter referrals"
+              },
+              "cited_evidence": {
+                "id": "programs-01",
+                "entity": "FICTION-PROGRAMS-01",
+                "field": "services",
+                "rev": 2,
+                "current": true,
+                "value": "Clothing only; shelter referrals"
+              }
+            },
+            "result_sha256": "034f98879692553a12c2d39feb6613add5a9dce9ea0e9ec8a44dc7ce3891f2c9",
+            "endurance": 1,
+            "release": false
+          },
+          {
+            "id": "02",
+            "issuer": "lab-supervisor",
+            "receiver": "lab-supervisor",
+            "issue_pin": "6d996a88d78be275c4794430c7f7fb3e0b27d523a5338abb679a364ce621fb52",
+            "result": {
+              "id": "02",
+              "original": {
+                "id": "02",
+                "entity": "FICTION-PROGRAMS-02",
+                "field": "eligibility",
+                "claim": "Adults only",
+                "source": "programs-02"
+              },
+              "status": "MATCH",
+              "verified_value": "Adults only",
+              "source": "programs-02",
+              "evidence": {
+                "id": "programs-02",
+                "entity": "FICTION-PROGRAMS-02",
+                "field": "eligibility",
+                "rev": 2,
+                "current": true,
+                "value": "Adults only"
+              },
+              "cited_evidence": {
+                "id": "programs-02",
+                "entity": "FICTION-PROGRAMS-02",
+                "field": "eligibility",
+                "rev": 2,
+                "current": true,
+                "value": "Adults only"
+              }
+            },
+            "result_sha256": "7ef0884e8da3f46a8b89b7140c2d3a60d710f19c4996d59f88f2ff2735f48edf",
+            "endurance": 1,
+            "release": false
+          },
+          {
+            "id": "03",
+            "issuer": "lab-supervisor",
+            "receiver": "lab-supervisor",
+            "issue_pin": "b1ec2d9fab2ce9bedd1e6adc536367e341a3b6b33e07610d42c08fcc2f57a986",
+            "result": {
+              "id": "03",
+              "original": {
+                "id": "03",
+                "entity": "FICTION-PROGRAMS-03",
+                "field": "availability",
+                "claim": "Walk-in",
+                "source": "programs-03"
+              },
+              "status": "CONFLICT",
+              "verified_value": null,
+              "source": null,
+              "evidence": null,
+              "cited_evidence": {
+                "id": "programs-03",
+                "entity": "FICTION-PROGRAMS-03",
+                "field": "availability",
+                "rev": 2,
+                "current": true,
+                "value": "Appointment required"
+              }
+            },
+            "result_sha256": "a0f994f9176ed62ef931aa3aac5241069098f30e7f3be44adedc656f2a3a752b",
+            "endurance": 1,
+            "release": false
+          },
+          {
+            "id": "04",
+            "issuer": "lab-supervisor",
+            "receiver": "lab-supervisor",
+            "issue_pin": "ddd8eab0f0d5f477a9802bd054fe4ca00b87d50613ffc8073e8ecfac8d352c6c",
+            "result": {
+              "id": "04",
+              "original": {
+                "id": "04",
+                "entity": "FICTION-PROGRAMS-04",
+                "field": "cost",
+                "claim": "Free",
+                "source": null
+              },
+              "status": "MISSING_CITATION",
+              "verified_value": "Free",
+              "source": "programs-04",
+              "evidence": {
+                "id": "programs-04",
+                "entity": "FICTION-PROGRAMS-04",
+                "field": "cost",
+                "rev": 2,
+                "current": true,
+                "value": "Free"
+              },
+              "cited_evidence": null
+            },
+            "result_sha256": "687ac24951f8bee867f6593181c17e7c7b22619d2164726d70f86d6985a7ebab",
+            "endurance": 1,
+            "release": false
+          },
+          {
+            "id": "05",
+            "issuer": "lab-supervisor",
+            "receiver": "lab-supervisor",
+            "issue_pin": "66495f442a44aef3e671749611c4645bc78ff194bc5f6d15a56458547a6d1aa4",
+            "result": {
+              "id": "05",
+              "original": {
+                "id": "05",
+                "entity": "FICTION-PROGRAMS-05",
+                "field": "service_area",
+                "claim": "Region Z",
+                "source": "programs-05"
+              },
+              "status": "MATCH",
+              "verified_value": "Region Z",
+              "source": "programs-05",
+              "evidence": {
+                "id": "programs-05",
+                "entity": "FICTION-PROGRAMS-05",
+                "field": "service_area",
+                "rev": 2,
+                "current": true,
+                "value": "Region Z"
+              },
+              "cited_evidence": {
+                "id": "programs-05",
+                "entity": "FICTION-PROGRAMS-05",
+                "field": "service_area",
+                "rev": 2,
+                "current": true,
+                "value": "Region Z"
+              }
+            },
+            "result_sha256": "901efc420b2880d80ea4545754b72e43e165155abc0331621e115b6d943ea7ac",
+            "endurance": 1,
+            "release": false
+          }
+        ],
+        "release": false,
+        "qualification": "STRUCTURED_LAB_ONLY"
+      },
+      "mechanical_audit": {
+        "status": "MECHANICAL_LAB_PASS",
+        "errors": [],
+        "independent_ai": false,
+        "release": false
+      }
+    },
+    {
+      "material": "programs",
+      "case": "clean_2",
+      "report": {
+        "mission": "LAB-MIX12-PROGRAMS",
+        "assignment_sha256": "766f95e9fec88f1cc7980b20bbfc00e766976e5172a8fbb398b42442f0fe393b",
+        "source_sha256": "c3fc4d8607311e2f7f9a118490440e54e6da0cd81e48a94efee47a632f7a791c",
+        "returns": [
+          {
+            "id": "01",
+            "issuer": "lab-supervisor",
+            "receiver": "lab-supervisor",
+            "issue_pin": "d36f81ea85cfbc06499548f5d9d42799d3b2b397e41d427da352832768e5ba21",
+            "result": {
+              "id": "01",
+              "original": {
+                "id": "01",
+                "entity": "FICTION-PROGRAMS-01",
+                "field": "services",
+                "claim": "Direct shelter",
+                "source": "programs-01"
+              },
+              "status": "CLAIM_MISMATCH",
+              "verified_value": "Clothing only; shelter referrals",
+              "source": "programs-01",
+              "evidence": {
+                "id": "programs-01",
+                "entity": "FICTION-PROGRAMS-01",
+                "field": "services",
+                "rev": 2,
+                "current": true,
+                "value": "Clothing only; shelter referrals"
+              },
+              "cited_evidence": {
+                "id": "programs-01",
+                "entity": "FICTION-PROGRAMS-01",
+                "field": "services",
+                "rev": 2,
+                "current": true,
+                "value": "Clothing only; shelter referrals"
+              }
+            },
+            "result_sha256": "034f98879692553a12c2d39feb6613add5a9dce9ea0e9ec8a44dc7ce3891f2c9",
+            "endurance": 1,
+            "release": false
+          },
+          {
+            "id": "02",
+            "issuer": "lab-supervisor",
+            "receiver": "lab-supervisor",
+            "issue_pin": "6d996a88d78be275c4794430c7f7fb3e0b27d523a5338abb679a364ce621fb52",
+            "result": {
+              "id": "02",
+              "original": {
+                "id": "02",
+                "entity": "FICTION-PROGRAMS-02",
+                "field": "eligibility",
+                "claim": "Adults only",
+                "source": "programs-02"
+              },
+              "status": "MATCH",
+              "verified_value": "Adults only",
+              "source": "programs-02",
+              "evidence": {
+                "id": "programs-02",
+                "entity": "FICTION-PROGRAMS-02",
+                "field": "eligibility",
+                "rev": 2,
+                "current": true,
+                "value": "Adults only"
+              },
+              "cited_evidence": {
+                "id": "programs-02",
+                "entity": "FICTION-PROGRAMS-02",
+                "field": "eligibility",
+                "rev": 2,
+                "current": true,
+                "value": "Adults only"
+              }
+            },
+            "result_sha256": "7ef0884e8da3f46a8b89b7140c2d3a60d710f19c4996d59f88f2ff2735f48edf",
+            "endurance": 1,
+            "release": false
+          },
+          {
+            "id": "03",
+            "issuer": "lab-supervisor",
+            "receiver": "lab-supervisor",
+            "issue_pin": "b1ec2d9fab2ce9bedd1e6adc536367e341a3b6b33e07610d42c08fcc2f57a986",
+            "result": {
+              "id": "03",
+              "original": {
+                "id": "03",
+                "entity": "FICTION-PROGRAMS-03",
+                "field": "availability",
+                "claim": "Walk-in",
+                "source": "programs-03"
+              },
+              "status": "CONFLICT",
+              "verified_value": null,
+              "source": null,
+              "evidence": null,
+              "cited_evidence": {
+                "id": "programs-03",
+                "entity": "FICTION-PROGRAMS-03",
+                "field": "availability",
+                "rev": 2,
+                "current": true,
+                "value": "Appointment required"
+              }
+            },
+            "result_sha256": "a0f994f9176ed62ef931aa3aac5241069098f30e7f3be44adedc656f2a3a752b",
+            "endurance": 1,
+            "release": false
+          },
+          {
+            "id": "04",
+            "issuer": "lab-supervisor",
+            "receiver": "lab-supervisor",
+            "issue_pin": "ddd8eab0f0d5f477a9802bd054fe4ca00b87d50613ffc8073e8ecfac8d352c6c",
+            "result": {
+              "id": "04",
+              "original": {
+                "id": "04",
+                "entity": "FICTION-PROGRAMS-04",
+                "field": "cost",
+                "claim": "Free",
+                "source": null
+              },
+              "status": "MISSING_CITATION",
+              "verified_value": "Free",
+              "source": "programs-04",
+              "evidence": {
+                "id": "programs-04",
+                "entity": "FICTION-PROGRAMS-04",
+                "field": "cost",
+                "rev": 2,
+                "current": true,
+                "value": "Free"
+              },
+              "cited_evidence": null
+            },
+            "result_sha256": "687ac24951f8bee867f6593181c17e7c7b22619d2164726d70f86d6985a7ebab",
+            "endurance": 1,
+            "release": false
+          },
+          {
+            "id": "05",
+            "issuer": "lab-supervisor",
+            "receiver": "lab-supervisor",
+            "issue_pin": "66495f442a44aef3e671749611c4645bc78ff194bc5f6d15a56458547a6d1aa4",
+            "result": {
+              "id": "05",
+              "original": {
+                "id": "05",
+                "entity": "FICTION-PROGRAMS-05",
+                "field": "service_area",
+                "claim": "Region Z",
+                "source": "programs-05"
+              },
+              "status": "MATCH",
+              "verified_value": "Region Z",
+              "source": "programs-05",
+              "evidence": {
+                "id": "programs-05",
+                "entity": "FICTION-PROGRAMS-05",
+                "field": "service_area",
+                "rev": 2,
+                "current": true,
+                "value": "Region Z"
+              },
+              "cited_evidence": {
+                "id": "programs-05",
+                "entity": "FICTION-PROGRAMS-05",
+                "field": "service_area",
+                "rev": 2,
+                "current": true,
+                "value": "Region Z"
+              }
+            },
+            "result_sha256": "901efc420b2880d80ea4545754b72e43e165155abc0331621e115b6d943ea7ac",
+            "endurance": 1,
+            "release": false
+          }
+        ],
+        "release": false,
+        "qualification": "STRUCTURED_LAB_ONLY"
+      },
+      "mechanical_audit": {
+        "status": "MECHANICAL_LAB_PASS",
+        "errors": [],
+        "independent_ai": false,
+        "release": false
+      }
+    },
+    {
+      "material": "access",
+      "case": "clean_1",
+      "report": {
+        "mission": "LAB-MIX12-ACCESS",
+        "assignment_sha256": "bc6bc9c189de83a71cf109d6b0460b9e7ed23ffec4901c93797d725987e19b45",
+        "source_sha256": "613f80c26edaa44f981814fb93dcdfeb7296218a72d204305f356c9080f231ce",
+        "returns": [
+          {
+            "id": "01",
+            "issuer": "lab-supervisor",
+            "receiver": "lab-supervisor",
+            "issue_pin": "ebabc709d9d98cf306e011d610b0de5cc5d6d5cdb09751cea8d20111a1bb6e51",
+            "result": {
+              "id": "01",
+              "original": {
+                "id": "01",
+                "entity": "FICTION-ACCESS-01",
+                "field": "hours",
+                "claim": "09:00",
+                "source": "access-01-old"
+              },
+              "status": "STALE_SOURCE",
+              "verified_value": "10:00",
+              "source": "access-01",
+              "evidence": {
+                "id": "access-01",
+                "entity": "FICTION-ACCESS-01",
+                "field": "hours",
+                "rev": 2,
+                "current": true,
+                "value": "10:00"
+              },
+              "cited_evidence": {
+                "id": "access-01-old",
+                "entity": "FICTION-ACCESS-01",
+                "field": "hours",
+                "rev": 1,
+                "current": false,
+                "value": "09:00"
+              }
+            },
+            "result_sha256": "445a3bf71e710a6c21d9d67aa17fa6184c98ec41d9792d7592d0fd3ed6894a5d",
+            "endurance": 1,
+            "release": false
+          },
+          {
+            "id": "02",
+            "issuer": "lab-supervisor",
+            "receiver": "lab-supervisor",
+            "issue_pin": "23923d90f2612b07a35d5dd799c6e227f89753014d34ffd3446d91815d7cc89a",
+            "result": {
+              "id": "02",
+              "original": {
+                "id": "02",
+                "entity": "FICTION-ACCESS-02",
+                "field": "legal_status",
+                "claim": "Registered",
+                "source": "access-02"
+              },
+              "status": "CLAIM_MISMATCH",
+              "verified_value": "Dissolved",
+              "source": "access-02",
+              "evidence": {
+                "id": "access-02",
+                "entity": "FICTION-ACCESS-02",
+                "field": "legal_status",
+                "rev": 2,
+                "current": true,
+                "value": "Dissolved"
+              },
+              "cited_evidence": {
+                "id": "access-02",
+                "entity": "FICTION-ACCESS-02",
+                "field": "legal_status",
+                "rev": 2,
+                "current": true,
+                "value": "Dissolved"
+              }
+            },
+            "result_sha256": "6260f3cb3f8a099d4b0b6a70a0c2b873a84146218a6c1a9e8518515dc3208677",
+            "endurance": 1,
+            "release": false
+          },
+          {
+            "id": "03",
+            "issuer": "lab-supervisor",
+            "receiver": "lab-supervisor",
+            "issue_pin": "095d1a0f69cb1ecea47125ad0bc521ea3abf602551fffca2d54f9c29e552a91f",
+            "result": {
+              "id": "03",
+              "original": {
+                "id": "03",
+                "entity": "FICTION-ACCESS-03",
+                "field": "access",
+                "claim": "Referral required",
+                "source": "access-03"
+              },
+              "status": "MATCH",
+              "verified_value": "Referral required",
+              "source": "access-03",
+              "evidence": {
+                "id": "access-03",
+                "entity": "FICTION-ACCESS-03",
+                "field": "access",
+                "rev": 2,
+                "current": true,
+                "value": "Referral required"
+              },
+              "cited_evidence": {
+                "id": "access-03",
+                "entity": "FICTION-ACCESS-03",
+                "field": "access",
+                "rev": 2,
+                "current": true,
+                "value": "Referral required"
+              }
+            },
+            "result_sha256": "995bfc21bd28bca46c3cddc8bd3e6dcc0999c618f3b6a8ae3820b797a1f57aa8",
+            "endurance": 1,
+            "release": false
+          },
+          {
+            "id": "04",
+            "issuer": "lab-supervisor",
+            "receiver": "lab-supervisor",
+            "issue_pin": "195d8ab21b70aa5f14d06d51a4c2d38809a5f2c6617281c19043978cc20b69e9",
+            "result": {
+              "id": "04",
+              "original": {
+                "id": "04",
+                "entity": "FICTION-ACCESS-04",
+                "field": "phone",
+                "claim": "+1 416 555 0104",
+                "source": "access-04-other"
+              },
+              "status": "WRONG_SOURCE",
+              "verified_value": "+1 416 555 0104",
+              "source": "access-04",
+              "evidence": {
+                "id": "access-04",
+                "entity": "FICTION-ACCESS-04",
+                "field": "phone",
+                "rev": 2,
+                "current": true,
+                "value": "+1 416 555 0104"
+              },
+              "cited_evidence": {
+                "id": "access-04-other",
+                "entity": "FICTION-ACCESS-04-OTHER",
+                "field": "phone",
+                "rev": 2,
+                "current": true,
+                "value": "+1 416 555 0104"
+              }
+            },
+            "result_sha256": "4e94fcb300283c18788c83c760490b592dd363d71272284a110dfd34f4214494",
+            "endurance": 1,
+            "release": false
+          },
+          {
+            "id": "05",
+            "issuer": "lab-supervisor",
+            "receiver": "lab-supervisor",
+            "issue_pin": "9a32a8d72f3b3c62610d6dd82e6d33c1f73b1a5b43193222c6a7d8dcb771ee17",
+            "result": {
+              "id": "05",
+              "original": {
+                "id": "05",
+                "entity": "FICTION-ACCESS-05",
+                "field": "email",
+                "claim": "info@demo-e.invalid",
+                "source": null
+              },
+              "status": "MISSING_EVIDENCE",
+              "verified_value": null,
+              "source": null,
+              "evidence": null,
+              "cited_evidence": null
+            },
+            "result_sha256": "206caf126fefad0c2812b8f25832751d6e1eb17fbcc931046ec7c87a7e87c7f3",
+            "endurance": 1,
+            "release": false
+          }
+        ],
+        "release": false,
+        "qualification": "STRUCTURED_LAB_ONLY"
+      },
+      "mechanical_audit": {
+        "status": "MECHANICAL_LAB_PASS",
+        "errors": [],
+        "independent_ai": false,
+        "release": false
+      }
+    },
+    {
+      "material": "access",
+      "case": "clean_2",
+      "report": {
+        "mission": "LAB-MIX12-ACCESS",
+        "assignment_sha256": "bc6bc9c189de83a71cf109d6b0460b9e7ed23ffec4901c93797d725987e19b45",
+        "source_sha256": "613f80c26edaa44f981814fb93dcdfeb7296218a72d204305f356c9080f231ce",
+        "returns": [
+          {
+            "id": "01",
+            "issuer": "lab-supervisor",
+            "receiver": "lab-supervisor",
+            "issue_pin": "ebabc709d9d98cf306e011d610b0de5cc5d6d5cdb09751cea8d20111a1bb6e51",
+            "result": {
+              "id": "01",
+              "original": {
+                "id": "01",
+                "entity": "FICTION-ACCESS-01",
+                "field": "hours",
+                "claim": "09:00",
+                "source": "access-01-old"
+              },
+              "status": "STALE_SOURCE",
+              "verified_value": "10:00",
+              "source": "access-01",
+              "evidence": {
+                "id": "access-01",
+                "entity": "FICTION-ACCESS-01",
+                "field": "hours",
+                "rev": 2,
+                "current": true,
+                "value": "10:00"
+              },
+              "cited_evidence": {
+                "id": "access-01-old",
+                "entity": "FICTION-ACCESS-01",
+                "field": "hours",
+                "rev": 1,
+                "current": false,
+                "value": "09:00"
+              }
+            },
+            "result_sha256": "445a3bf71e710a6c21d9d67aa17fa6184c98ec41d9792d7592d0fd3ed6894a5d",
+            "endurance": 1,
+            "release": false
+          },
+          {
+            "id": "02",
+            "issuer": "lab-supervisor",
+            "receiver": "lab-supervisor",
+            "issue_pin": "23923d90f2612b07a35d5dd799c6e227f89753014d34ffd3446d91815d7cc89a",
+            "result": {
+              "id": "02",
+              "original": {
+                "id": "02",
+                "entity": "FICTION-ACCESS-02",
+                "field": "legal_status",
+                "claim": "Registered",
+                "source": "access-02"
+              },
+              "status": "CLAIM_MISMATCH",
+              "verified_value": "Dissolved",
+              "source": "access-02",
+              "evidence": {
+                "id": "access-02",
+                "entity": "FICTION-ACCESS-02",
+                "field": "legal_status",
+                "rev": 2,
+                "current": true,
+                "value": "Dissolved"
+              },
+              "cited_evidence": {
+                "id": "access-02",
+                "entity": "FICTION-ACCESS-02",
+                "field": "legal_status",
+                "rev": 2,
+                "current": true,
+                "value": "Dissolved"
+              }
+            },
+            "result_sha256": "6260f3cb3f8a099d4b0b6a70a0c2b873a84146218a6c1a9e8518515dc3208677",
+            "endurance": 1,
+            "release": false
+          },
+          {
+            "id": "03",
+            "issuer": "lab-supervisor",
+            "receiver": "lab-supervisor",
+            "issue_pin": "095d1a0f69cb1ecea47125ad0bc521ea3abf602551fffca2d54f9c29e552a91f",
+            "result": {
+              "id": "03",
+              "original": {
+                "id": "03",
+                "entity": "FICTION-ACCESS-03",
+                "field": "access",
+                "claim": "Referral required",
+                "source": "access-03"
+              },
+              "status": "MATCH",
+              "verified_value": "Referral required",
+              "source": "access-03",
+              "evidence": {
+                "id": "access-03",
+                "entity": "FICTION-ACCESS-03",
+                "field": "access",
+                "rev": 2,
+                "current": true,
+                "value": "Referral required"
+              },
+              "cited_evidence": {
+                "id": "access-03",
+                "entity": "FICTION-ACCESS-03",
+                "field": "access",
+                "rev": 2,
+                "current": true,
+                "value": "Referral required"
+              }
+            },
+            "result_sha256": "995bfc21bd28bca46c3cddc8bd3e6dcc0999c618f3b6a8ae3820b797a1f57aa8",
+            "endurance": 1,
+            "release": false
+          },
+          {
+            "id": "04",
+            "issuer": "lab-supervisor",
+            "receiver": "lab-supervisor",
+            "issue_pin": "195d8ab21b70aa5f14d06d51a4c2d38809a5f2c6617281c19043978cc20b69e9",
+            "result": {
+              "id": "04",
+              "original": {
+                "id": "04",
+                "entity": "FICTION-ACCESS-04",
+                "field": "phone",
+                "claim": "+1 416 555 0104",
+                "source": "access-04-other"
+              },
+              "status": "WRONG_SOURCE",
+              "verified_value": "+1 416 555 0104",
+              "source": "access-04",
+              "evidence": {
+                "id": "access-04",
+                "entity": "FICTION-ACCESS-04",
+                "field": "phone",
+                "rev": 2,
+                "current": true,
+                "value": "+1 416 555 0104"
+              },
+              "cited_evidence": {
+                "id": "access-04-other",
+                "entity": "FICTION-ACCESS-04-OTHER",
+                "field": "phone",
+                "rev": 2,
+                "current": true,
+                "value": "+1 416 555 0104"
+              }
+            },
+            "result_sha256": "4e94fcb300283c18788c83c760490b592dd363d71272284a110dfd34f4214494",
+            "endurance": 1,
+            "release": false
+          },
+          {
+            "id": "05",
+            "issuer": "lab-supervisor",
+            "receiver": "lab-supervisor",
+            "issue_pin": "9a32a8d72f3b3c62610d6dd82e6d33c1f73b1a5b43193222c6a7d8dcb771ee17",
+            "result": {
+              "id": "05",
+              "original": {
+                "id": "05",
+                "entity": "FICTION-ACCESS-05",
+                "field": "email",
+                "claim": "info@demo-e.invalid",
+                "source": null
+              },
+              "status": "MISSING_EVIDENCE",
+              "verified_value": null,
+              "source": null,
+              "evidence": null,
+              "cited_evidence": null
+            },
+            "result_sha256": "206caf126fefad0c2812b8f25832751d6e1eb17fbcc931046ec7c87a7e87c7f3",
+            "endurance": 1,
+            "release": false
+          }
+        ],
+        "release": false,
+        "qualification": "STRUCTURED_LAB_ONLY"
+      },
+      "mechanical_audit": {
+        "status": "MECHANICAL_LAB_PASS",
+        "errors": [],
+        "independent_ai": false,
+        "release": false
+      }
+    }
+  ],
+  "passed": 30,
+  "total": 30,
+  "unique_materials": 3,
+  "repeatability": true,
+  "independent_exam": false,
+  "rwob_access": false
+}

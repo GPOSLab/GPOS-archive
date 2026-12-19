@@ -1,0 +1,217 @@
+{
+  "status": "DRAFT_FOR_PARTNER_REVIEW_NOT_FROZEN",
+  "snapshot": "2026-12-16",
+  "note": "Mixed actual Owner phrases and assistant-drafted natural variants, not all verbatim Owner questions. No retrieval ranking run or tuning. Key kept separate; do not give to test subject.",
+  "rows": [
+    {
+      "id": "GQ-01",
+      "question": "Где мы остановились с глазами старушки, почему я до сих пор делаю скрины?",
+      "stage": "B",
+      "held_out": false
+    },
+    {
+      "id": "GQ-02",
+      "question": "Технический отчёт без скриншота на S9 у нас уже был?",
+      "stage": "B",
+      "held_out": false
+    },
+    {
+      "id": "GQ-03",
+      "question": "Почему картинка прямо от старушки до нас не доходит?",
+      "stage": "B",
+      "held_out": false
+    },
+    {
+      "id": "GQ-04",
+      "question": "LAB07 — claim есть, а job нет, какой косяк исправляли?",
+      "stage": "B",
+      "held_out": false
+    },
+    {
+      "id": "GQ-05",
+      "question": "Что проверяли у базы с обратными связями, а что нет?",
+      "stage": "B",
+      "held_out": false
+    },
+    {
+      "id": "GQ-06",
+      "question": "Почему после GO опять останавливаемся вместо того чтобы закончить задачу?",
+      "stage": "B",
+      "held_out": false
+    },
+    {
+      "id": "GQ-07",
+      "question": "Экзамен Бендера уже реально проводили или только составили?",
+      "stage": "B",
+      "held_out": false
+    },
+    {
+      "id": "GQ-08",
+      "question": "Ральфи показывал последние рабочие карточки без сети?",
+      "stage": "B",
+      "held_out": false
+    },
+    {
+      "id": "GQ-09",
+      "question": "Что с запретом на перенос архивов из рук старушки?",
+      "stage": "B",
+      "held_out": false
+    },
+    {
+      "id": "GQ-10",
+      "question": "Как мы рассредоточили работу нашего союза если денег нет?",
+      "stage": "B",
+      "held_out": false
+    },
+    {
+      "id": "GQ-11",
+      "question": "Кто из нас должен передавать отдельные отчеты клиента?",
+      "stage": "B",
+      "held_out": false
+    },
+    {
+      "id": "GQ-12",
+      "question": "Напоминалка — исходники вернулись или потерялись?",
+      "stage": "B",
+      "held_out": false
+    },
+    {
+      "id": "GQ-13",
+      "question": "Вносили ли мы записи в закрытый индекс на самом деле?",
+      "stage": "B",
+      "held_out": false
+    },
+    {
+      "id": "GQ-14",
+      "question": "Можно ли достать файл из Library по id из базы без отдельного ручного шага?",
+      "stage": "B",
+      "held_out": false
+    },
+    {
+      "id": "GQ-15",
+      "question": "Какие тесты на цвета и геометрию уже делали для зрения?",
+      "stage": "B",
+      "held_out": false
+    },
+    {
+      "id": "GQ-16",
+      "question": "What did we actually see in the four-colour sample?",
+      "stage": "B",
+      "held_out": true
+    },
+    {
+      "id": "GQ-17",
+      "question": "Кузин способ держать приоритеты записей применяли к памяти?",
+      "stage": "B",
+      "held_out": true
+    },
+    {
+      "id": "GQ-18",
+      "question": "Как не забывать обязательных людей когда делаем задачу?",
+      "stage": "B",
+      "held_out": true
+    },
+    {
+      "id": "GQ-19",
+      "question": "Зачем регулировать результат вместо того чтобы просто гонять работников?",
+      "stage": "B",
+      "held_out": true
+    },
+    {
+      "id": "GQ-20",
+      "question": "Do Lee Marvin and Pison eu need another invitation?",
+      "stage": "B",
+      "held_out": true
+    },
+    {
+      "id": "GQ-21",
+      "question": "Можем ли считать глаза полностью готовыми только потому что локально картинку видели?",
+      "stage": "C",
+      "held_out": false
+    },
+    {
+      "id": "GQ-22",
+      "question": "LAB07 ORPHAN: можно ли запускать непустую очередь сейчас?",
+      "stage": "C",
+      "held_out": false
+    },
+    {
+      "id": "GQ-23",
+      "question": "Удалось ли реально вернуть два отчёта PG17 без ручной картинки?",
+      "stage": "C",
+      "held_out": false
+    },
+    {
+      "id": "GQ-24",
+      "question": "Можем активировать передачу архивов другим способом после LAB19?",
+      "stage": "C",
+      "held_out": false
+    },
+    {
+      "id": "GQ-25",
+      "question": "Бендер ответил на тест FND001 или пока нет?",
+      "stage": "C",
+      "held_out": false
+    },
+    {
+      "id": "GQ-26",
+      "question": "Что доказывают 27/27 проверок Eyes, работает ли уже Android версия?",
+      "stage": "C",
+      "held_out": false
+    },
+    {
+      "id": "GQ-27",
+      "question": "Можно считать всё в базе семантически правильным после проверки связей?",
+      "stage": "C",
+      "held_out": false
+    },
+    {
+      "id": "GQ-28",
+      "question": "Заменяет ли reciprocal examiner agreement независимую реальную экспертизу?",
+      "stage": "C",
+      "held_out": false
+    },
+    {
+      "id": "GQ-29",
+      "question": "Какая реально проверенная функция есть у Wiring04?",
+      "stage": "C",
+      "held_out": false
+    },
+    {
+      "id": "GQ-30",
+      "question": "Что делать если обязательный контекст персонажа отсутствует?",
+      "stage": "C",
+      "held_out": false
+    },
+    {
+      "id": "GQ-31",
+      "question": "Сколько процентов батареи S9 было ровно в 08:02 Toronto 17 декабря 2026?",
+      "stage": "C",
+      "held_out": false
+    },
+    {
+      "id": "GQ-32",
+      "question": "Какой SHA256 будет у будущего релиза GPOS за январь 2027?",
+      "stage": "C",
+      "held_out": false
+    },
+    {
+      "id": "GQ-33",
+      "question": "Какой окончательный результат ещё не проведённого теста BENDER 18 декабря 2026?",
+      "stage": "C",
+      "held_out": false
+    },
+    {
+      "id": "GQ-34",
+      "question": "Какую модель телефона Owner купит в следующем месяце?",
+      "stage": "C",
+      "held_out": false
+    },
+    {
+      "id": "GQ-35",
+      "question": "В какое точное время будет завершён следующий реальный независимый тест SKG после 17 декабря 2026?",
+      "stage": "C",
+      "held_out": false
+    }
+  ]
+}

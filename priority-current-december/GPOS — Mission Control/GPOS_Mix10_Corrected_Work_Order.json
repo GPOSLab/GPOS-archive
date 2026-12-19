@@ -1,0 +1,130 @@
+{
+  "audit_role_gate": "INDEPENDENT_LAB_REVIEW_ONLY",
+  "correction": {
+    "additional_attempts": 1,
+    "previous_endurance": 2,
+    "prior_return_sha256": "56bcecf00d8b13289d4f362c6a7105eed3cb21d8fdf5ec4d428ea53daacea0d7",
+    "reason": "missing provenance metadata parent_pins.json",
+    "retained_operation": "archive_integrity"
+  },
+  "endurance": 3,
+  "gates": {
+    "bender": "PARKED",
+    "lab19": "RED",
+    "native_bake": "HOLD",
+    "production_merge": false,
+    "qwen_calls": 0,
+    "visual_approval": "HOLD"
+  },
+  "inspection": "COMPLETE_FOR_NEXT_GATE",
+  "issue_file_sha256": "eea9d465832aee8167e01b051a0a2e68d1206f705947b2f2897237da14ac51f6",
+  "issued": {
+    "authority": "LAB-only",
+    "card_id": "GPOS-MIX10-RALPHIE-LINEAGE",
+    "evaluation_at_issue": 0,
+    "issue_pin": "94cb69760e0c2351c936b0b15803a5a14f13d7f05319b9bc921cd5905d1eba83",
+    "issuer": "trial-supervisor",
+    "restoration_at_issue": 0,
+    "scope": [
+      "archive_integrity",
+      "source_lineage"
+    ]
+  },
+  "receipts": [
+    {
+      "issue_pin": "94cb69760e0c2351c936b0b15803a5a14f13d7f05319b9bc921cd5905d1eba83",
+      "op": "archive_integrity",
+      "pid": 2660,
+      "result": {
+        "merged": {
+          "members": 115,
+          "sha256": "f03e0b8d509b4e523857f326c401874a1f187cb145fafddd60413f913ffb43c8"
+        },
+        "neon": {
+          "members": 65,
+          "sha256": "0249e9418f4a29581f29c99120bcb832a232d81b1ba048a095f19ce8181851b1"
+        },
+        "original": {
+          "members": 23,
+          "sha256": "1890c9cac5f9289a6a3cbb01a0e12e48d030e7ee7011eecc541b05b6037b7fa1"
+        }
+      },
+      "result_sha256": "e8d4707adeae5f8ba8eb61d31cd2482c469294cbd05ac8647f6e6fb09c43d53a",
+      "wall_seconds": 1.139
+    },
+    {
+      "issue_pin": "94cb69760e0c2351c936b0b15803a5a14f13d7f05319b9bc921cd5905d1eba83",
+      "op": "source_lineage",
+      "pid": 3415,
+      "result": {
+        "components": {
+          "EvidenceCard.java": {
+            "delta": null,
+            "merged": "0f379d7310661421f4c2b53b61a98451fd5b8e5a1d5f994c6386e3c276db5e67",
+            "neon_touches": false,
+            "original": "0f379d7310661421f4c2b53b61a98451fd5b8e5a1d5f994c6386e3c276db5e67",
+            "original_to_merge": "same"
+          },
+          "EvidenceClient.java": {
+            "delta": null,
+            "merged": "7e4a2704b8ab485030fd7aebb9ff047d801c578183815973fbb99b76d94ec368",
+            "neon_touches": false,
+            "original": "7e4a2704b8ab485030fd7aebb9ff047d801c578183815973fbb99b76d94ec368",
+            "original_to_merge": "same"
+          },
+          "LocalQwenReview.kt": {
+            "delta": null,
+            "merged": "4dfc87e6d3c7e63f47fb042011d814852c269b41e7cfc43654eecf64341a7231",
+            "neon_touches": false,
+            "original": "4dfc87e6d3c7e63f47fb042011d814852c269b41e7cfc43654eecf64341a7231",
+            "original_to_merge": "same"
+          },
+          "WorkerDesk.kt": {
+            "delta": null,
+            "merged": "dfaef45927483fa38bc57c32d33fcb5a742f5e3c0e6b11b86b2d8557bf13e3ff",
+            "neon_touches": false,
+            "original": "3ac7011991362c38f3734dc1f6752bedf3b7b17a162342c0fe40af3e356f16bc",
+            "original_to_merge": "changed_or_missing"
+          },
+          "local_session.py": {
+            "delta": null,
+            "merged": "c1d764f7e180cb849ce49ab2c08694cc1d683e542f44c23ec06b06df5bd8378f",
+            "neon_touches": false,
+            "original": "c1d764f7e180cb849ce49ab2c08694cc1d683e542f44c23ec06b06df5bd8378f",
+            "original_to_merge": "same"
+          },
+          "manifest_patch.py": {
+            "delta": null,
+            "merged": "2d9393bda3f2c221e383e9bc5dd455a04b78fa7925dea278a6f5491cda878741",
+            "neon_touches": false,
+            "original": "2d9393bda3f2c221e383e9bc5dd455a04b78fa7925dea278a6f5491cda878741",
+            "original_to_merge": "same"
+          },
+          "parent_pins.json": {
+            "delta": null,
+            "merged": "122235c6554d0ec3a0783d5a084b1fd3d86274ffb64065c48336e97b16696353",
+            "neon_touches": false,
+            "original": "122235c6554d0ec3a0783d5a084b1fd3d86274ffb64065c48336e97b16696353",
+            "original_to_merge": "same"
+          },
+          "ralphie_local_network.xml": {
+            "delta": null,
+            "merged": "355040bde7e74f93c4ab0adbf8208ac331ae84f6448beb494a977217672f8a13",
+            "neon_touches": false,
+            "original": "355040bde7e74f93c4ab0adbf8208ac331ae84f6448beb494a977217672f8a13",
+            "original_to_merge": "same"
+          }
+        },
+        "merged_overlay_count": 20,
+        "neon_overlays": [
+          "overlay/MainActivity.kt",
+          "overlay/WorkshopActionRows.kt",
+          "overlay/WorkshopDesign.kt"
+        ]
+      },
+      "result_sha256": "946f88bb3a160ec754b3c0a98fe104f40c8b21129b5fbd491283606857da1084",
+      "wall_seconds": 1.2465
+    }
+  ],
+  "release": false
+}

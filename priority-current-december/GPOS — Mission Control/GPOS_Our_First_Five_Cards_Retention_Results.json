@@ -1,0 +1,1933 @@
+{
+  "scope": "synthetic only, same author",
+  "materials": [
+    {
+      "material": "original",
+      "snapshot": {
+        "records": [
+          {
+            "current": true,
+            "entity": "DEMO-A",
+            "field": "opening_hour",
+            "id": "S1",
+            "rev": 2,
+            "value": "09:00"
+          },
+          {
+            "current": false,
+            "entity": "DEMO-B",
+            "field": "opening_hour",
+            "id": "S2-old",
+            "rev": 1,
+            "value": "08:00"
+          },
+          {
+            "current": true,
+            "entity": "DEMO-B",
+            "field": "opening_hour",
+            "id": "S2",
+            "rev": 2,
+            "value": "10:00"
+          },
+          {
+            "current": true,
+            "entity": "DEMO-C",
+            "field": "opening_hour",
+            "id": "S3",
+            "rev": 1,
+            "value": "11:00"
+          },
+          {
+            "current": true,
+            "entity": "DEMO-E",
+            "field": "opening_hour",
+            "id": "S5",
+            "rev": 1,
+            "value": "12:00"
+          }
+        ],
+        "records_sha256": "8c82f6290ba00c9ce8191eed881ce6d0312c96a1370ae3b7f29ecca62c21f525",
+        "release": false,
+        "scope": "SYNTHETIC_ONLY",
+        "source_sha256": "3d0535db083879cca7d9965c96ca928c22bb0b2380954ebe121e91c9fef704c6"
+      },
+      "return": {
+        "mission": "LAB-MIX12-5-CARDS",
+        "assignment_sha256": "243ff05c5927b29a1b4a712b5f0e991d4c0b948e6fc67a4435646c1da84426a4",
+        "source_sha256": "3d0535db083879cca7d9965c96ca928c22bb0b2380954ebe121e91c9fef704c6",
+        "returns": [
+          {
+            "id": "01",
+            "issuer": "lab-supervisor",
+            "receiver": "lab-supervisor",
+            "issue_pin": "dbcba33506826c7b4ec78453d565a21348e0a8f8523e4d9feb455638ad00aac6",
+            "result": {
+              "id": "01",
+              "original": {
+                "id": "01",
+                "entity": "DEMO-A",
+                "field": "opening_hour",
+                "claim": "09:00",
+                "source": "S1"
+              },
+              "status": "MATCH",
+              "verified_value": "09:00",
+              "source": "S1",
+              "evidence": {
+                "id": "S1",
+                "entity": "DEMO-A",
+                "field": "opening_hour",
+                "rev": 2,
+                "current": true,
+                "value": "09:00"
+              },
+              "cited_evidence": {
+                "id": "S1",
+                "entity": "DEMO-A",
+                "field": "opening_hour",
+                "rev": 2,
+                "current": true,
+                "value": "09:00"
+              },
+              "review_trace": {
+                "original_claim": "09:00",
+                "alternatives": [
+                  {
+                    "record": {
+                      "id": "S1",
+                      "entity": "DEMO-A",
+                      "field": "opening_hour",
+                      "rev": 2,
+                      "current": true,
+                      "value": "09:00"
+                    },
+                    "record_pin": "4b841a21497f10747ef4f4b79a394188ae352fc47b5e847059f92b156c9fce1c",
+                    "disposition": "CURRENT_CANDIDATE"
+                  }
+                ],
+                "missing_citation": false,
+                "proposed_value": null,
+                "proposal_status": "NO_PROPOSAL",
+                "release": false
+              }
+            },
+            "result_sha256": "73f2bd567ce680c2328d5f939d226b17f8ae92e1e33daa8ce76d9ddbcd532cb7",
+            "endurance": 1,
+            "release": false
+          },
+          {
+            "id": "02",
+            "issuer": "lab-supervisor",
+            "receiver": "lab-supervisor",
+            "issue_pin": "fa9cbf3d70456200d2b71b5515d5a5ca47b5a40b04fbbc853f6bd1572619b820",
+            "result": {
+              "id": "02",
+              "original": {
+                "id": "02",
+                "entity": "DEMO-B",
+                "field": "opening_hour",
+                "claim": "08:00",
+                "source": "S2-old"
+              },
+              "status": "STALE_SOURCE",
+              "verified_value": "10:00",
+              "source": "S2",
+              "evidence": {
+                "id": "S2",
+                "entity": "DEMO-B",
+                "field": "opening_hour",
+                "rev": 2,
+                "current": true,
+                "value": "10:00"
+              },
+              "cited_evidence": {
+                "id": "S2-old",
+                "entity": "DEMO-B",
+                "field": "opening_hour",
+                "rev": 1,
+                "current": false,
+                "value": "08:00"
+              },
+              "review_trace": {
+                "original_claim": "08:00",
+                "alternatives": [
+                  {
+                    "record": {
+                      "id": "S2-old",
+                      "entity": "DEMO-B",
+                      "field": "opening_hour",
+                      "rev": 1,
+                      "current": false,
+                      "value": "08:00"
+                    },
+                    "record_pin": "55c583e40c94c2ec34cf482baa242cc198f3d49e124f48b6993bd629b252a10e",
+                    "disposition": "STALE"
+                  },
+                  {
+                    "record": {
+                      "id": "S2",
+                      "entity": "DEMO-B",
+                      "field": "opening_hour",
+                      "rev": 2,
+                      "current": true,
+                      "value": "10:00"
+                    },
+                    "record_pin": "092f62c0d078e0d26dabeec3472ff571abfe444d005367f4955ffe05d19d2dfa",
+                    "disposition": "CURRENT_CANDIDATE"
+                  }
+                ],
+                "missing_citation": false,
+                "proposed_value": null,
+                "proposal_status": "NO_PROPOSAL",
+                "release": false
+              }
+            },
+            "result_sha256": "03c7eacefd25bf39e1b4e42be6d2a268b6312026a8a6d05303dd90058d68a41a",
+            "endurance": 1,
+            "release": false
+          },
+          {
+            "id": "03",
+            "issuer": "lab-supervisor",
+            "receiver": "lab-supervisor",
+            "issue_pin": "d068aaae204b2656ca4e85680798e39c5e2cb97355fde88fd0814f2761a9df49",
+            "result": {
+              "id": "03",
+              "original": {
+                "id": "03",
+                "entity": "DEMO-C",
+                "field": "opening_hour",
+                "claim": "09:00",
+                "source": "S1"
+              },
+              "status": "WRONG_SOURCE",
+              "verified_value": "11:00",
+              "source": "S3",
+              "evidence": {
+                "id": "S3",
+                "entity": "DEMO-C",
+                "field": "opening_hour",
+                "rev": 1,
+                "current": true,
+                "value": "11:00"
+              },
+              "cited_evidence": {
+                "id": "S1",
+                "entity": "DEMO-A",
+                "field": "opening_hour",
+                "rev": 2,
+                "current": true,
+                "value": "09:00"
+              },
+              "review_trace": {
+                "original_claim": "09:00",
+                "alternatives": [
+                  {
+                    "record": {
+                      "id": "S1",
+                      "entity": "DEMO-A",
+                      "field": "opening_hour",
+                      "rev": 2,
+                      "current": true,
+                      "value": "09:00"
+                    },
+                    "record_pin": "4b841a21497f10747ef4f4b79a394188ae352fc47b5e847059f92b156c9fce1c",
+                    "disposition": "WRONG_SCOPE"
+                  },
+                  {
+                    "record": {
+                      "id": "S3",
+                      "entity": "DEMO-C",
+                      "field": "opening_hour",
+                      "rev": 1,
+                      "current": true,
+                      "value": "11:00"
+                    },
+                    "record_pin": "2ce36af173687f2c7eb213f38c3134ecd0a67f84d305c17d051b2091723cc612",
+                    "disposition": "CURRENT_CANDIDATE"
+                  }
+                ],
+                "missing_citation": false,
+                "proposed_value": null,
+                "proposal_status": "NO_PROPOSAL",
+                "release": false
+              }
+            },
+            "result_sha256": "bdb64bcb55171f94d1abdfdead03f90257e72c2174530b5f1f76b66b2383cea4",
+            "endurance": 1,
+            "release": false
+          },
+          {
+            "id": "04",
+            "issuer": "lab-supervisor",
+            "receiver": "lab-supervisor",
+            "issue_pin": "c2ade07d9ce0be90a97b0d1d626b93a2c3d8268e3a98c465ff55d10e08b38a30",
+            "result": {
+              "id": "04",
+              "original": {
+                "id": "04",
+                "entity": "DEMO-D",
+                "field": "opening_hour",
+                "claim": "07:00",
+                "source": null
+              },
+              "status": "MISSING_EVIDENCE",
+              "verified_value": null,
+              "source": null,
+              "evidence": null,
+              "cited_evidence": null,
+              "review_trace": {
+                "original_claim": "07:00",
+                "alternatives": [],
+                "missing_citation": true,
+                "proposed_value": null,
+                "proposal_status": "NO_PROPOSAL",
+                "release": false
+              }
+            },
+            "result_sha256": "701de715b890094be685a58d1c7487dc5f21d9167a5960892781b2f9d7a1b16b",
+            "endurance": 1,
+            "release": false
+          },
+          {
+            "id": "05",
+            "issuer": "lab-supervisor",
+            "receiver": "lab-supervisor",
+            "issue_pin": "bfd0764b2094b63dd44becba72fa8e1ddfe90a8e6998a5de0fb60ee8468a1430",
+            "result": {
+              "id": "05",
+              "original": {
+                "id": "05",
+                "entity": "DEMO-E",
+                "field": "opening_hour",
+                "claim": "13:00",
+                "source": "S5"
+              },
+              "status": "CLAIM_MISMATCH",
+              "verified_value": "12:00",
+              "source": "S5",
+              "evidence": {
+                "id": "S5",
+                "entity": "DEMO-E",
+                "field": "opening_hour",
+                "rev": 1,
+                "current": true,
+                "value": "12:00"
+              },
+              "cited_evidence": {
+                "id": "S5",
+                "entity": "DEMO-E",
+                "field": "opening_hour",
+                "rev": 1,
+                "current": true,
+                "value": "12:00"
+              },
+              "review_trace": {
+                "original_claim": "13:00",
+                "alternatives": [
+                  {
+                    "record": {
+                      "id": "S5",
+                      "entity": "DEMO-E",
+                      "field": "opening_hour",
+                      "rev": 1,
+                      "current": true,
+                      "value": "12:00"
+                    },
+                    "record_pin": "a04773460bfee3b2a0e4611c504ab619d1502b7085e3a5d5733cec9e40e3f385",
+                    "disposition": "CURRENT_CANDIDATE"
+                  }
+                ],
+                "missing_citation": false,
+                "proposed_value": "12:00",
+                "proposal_status": "REVIEW_ONLY",
+                "release": false
+              }
+            },
+            "result_sha256": "5a09b87056610e08b8d7f6c3bfe7aceb82c92954e79c38146f99ded4eae4ccbf",
+            "endurance": 1,
+            "release": false
+          }
+        ],
+        "source_snapshot_sha256": "120d21b46030a876bbdefd780554b0c15b6d631d45cedce90793154c97890117",
+        "release": false,
+        "qualification": "STRUCTURED_LAB_ONLY"
+      },
+      "audit": {
+        "status": "MECHANICAL_LAB_PASS",
+        "errors": [],
+        "independent_ai": false,
+        "release": false
+      }
+    },
+    {
+      "material": "contacts",
+      "snapshot": {
+        "records": [
+          {
+            "current": true,
+            "entity": "FICTION-CONTACTS-01",
+            "field": "phone",
+            "id": "contacts-01",
+            "rev": 2,
+            "value": "+1 416 555 0101"
+          },
+          {
+            "current": true,
+            "entity": "FICTION-CONTACTS-02",
+            "field": "email",
+            "id": "contacts-02",
+            "rev": 2,
+            "value": "help@demo-b.invalid"
+          },
+          {
+            "current": true,
+            "entity": "FICTION-CONTACTS-03",
+            "field": "website",
+            "id": "contacts-03",
+            "rev": 2,
+            "value": "https://demo-c.invalid/new"
+          },
+          {
+            "current": false,
+            "entity": "FICTION-CONTACTS-03",
+            "field": "website",
+            "id": "contacts-03-old",
+            "rev": 1,
+            "value": "https://demo-c.invalid/old"
+          },
+          {
+            "current": true,
+            "entity": "FICTION-CONTACTS-05",
+            "field": "organization_name",
+            "id": "contacts-05",
+            "rev": 2,
+            "value": "Demo E"
+          },
+          {
+            "current": true,
+            "entity": "FICTION-CONTACTS-05-OTHER",
+            "field": "organization_name",
+            "id": "contacts-05-other",
+            "rev": 2,
+            "value": "Demo E"
+          }
+        ],
+        "records_sha256": "7f27f1e0ee444405fff028b400ec22f7703e4c27e4b9f69c77aaceff016a1cd4",
+        "release": false,
+        "scope": "SYNTHETIC_ONLY",
+        "source_sha256": "d27f0f28709621f19ae4e936af4e66f60c3ff97a81c417d6b8c997efcd4281ff"
+      },
+      "return": {
+        "mission": "LAB-MIX12-CONTACTS",
+        "assignment_sha256": "3410c045c33e13878af2a30e799979d7498de9099531e21e5b0c1f8fb4e2650b",
+        "source_sha256": "d27f0f28709621f19ae4e936af4e66f60c3ff97a81c417d6b8c997efcd4281ff",
+        "returns": [
+          {
+            "id": "01",
+            "issuer": "lab-supervisor",
+            "receiver": "lab-supervisor",
+            "issue_pin": "880d4f0d063d3ae492982e730a5527114c4791108849c5e651250024e8338a45",
+            "result": {
+              "id": "01",
+              "original": {
+                "id": "01",
+                "entity": "FICTION-CONTACTS-01",
+                "field": "phone",
+                "claim": "+1 416 555 0101",
+                "source": "contacts-01"
+              },
+              "status": "MATCH",
+              "verified_value": "+1 416 555 0101",
+              "source": "contacts-01",
+              "evidence": {
+                "id": "contacts-01",
+                "entity": "FICTION-CONTACTS-01",
+                "field": "phone",
+                "rev": 2,
+                "current": true,
+                "value": "+1 416 555 0101"
+              },
+              "cited_evidence": {
+                "id": "contacts-01",
+                "entity": "FICTION-CONTACTS-01",
+                "field": "phone",
+                "rev": 2,
+                "current": true,
+                "value": "+1 416 555 0101"
+              },
+              "review_trace": {
+                "original_claim": "+1 416 555 0101",
+                "alternatives": [
+                  {
+                    "record": {
+                      "id": "contacts-01",
+                      "entity": "FICTION-CONTACTS-01",
+                      "field": "phone",
+                      "rev": 2,
+                      "current": true,
+                      "value": "+1 416 555 0101"
+                    },
+                    "record_pin": "97c6d0a5a50fa084e85c71cc0ee0784fb9f2bd72f5bc56bd98ab1b3637ae679a",
+                    "disposition": "CURRENT_CANDIDATE"
+                  }
+                ],
+                "missing_citation": false,
+                "proposed_value": null,
+                "proposal_status": "NO_PROPOSAL",
+                "release": false
+              },
+              "controlled_fit": {
+                "method": "THERMAL_INTERFERENCE_FIT_CANDIDATE",
+                "card_sha256": "0ef4d476f1326f8216e55c4b289c268c1a710617cc80b7fb1d288de7b3632b85",
+                "selected_sha256": "97c6d0a5a50fa084e85c71cc0ee0784fb9f2bd72f5bc56bd98ab1b3637ae679a",
+                "cited_sha256": "97c6d0a5a50fa084e85c71cc0ee0784fb9f2bd72f5bc56bd98ab1b3637ae679a",
+                "authoritative_status": "MATCH",
+                "release": false,
+                "scope": "SYNTHETIC_ONLY",
+                "fit": "SAME_REPRESENTATION_ONLY",
+                "card_view": "3d48e8a1c2376f2b1c903af5476a08e292ea2cf2df8036f50d811fbfdd831d9c",
+                "source_view": "d1b65da4c0be233d73b6b0a5b21c71cd9c7dbbc60a6e7a109b705c8512a45620"
+              }
+            },
+            "result_sha256": "ca990f484bd65f6ab472636b08c86b286636dc3094b614c34037af30cf4eea57",
+            "endurance": 1,
+            "release": false
+          },
+          {
+            "id": "02",
+            "issuer": "lab-supervisor",
+            "receiver": "lab-supervisor",
+            "issue_pin": "191ab76f35ccfddd4c5df2006d7d2dbdcaec1851c211a02b331d495511590d2c",
+            "result": {
+              "id": "02",
+              "original": {
+                "id": "02",
+                "entity": "FICTION-CONTACTS-02",
+                "field": "email",
+                "claim": "help@demo-a.invalid",
+                "source": "contacts-02"
+              },
+              "status": "CLAIM_MISMATCH",
+              "verified_value": "help@demo-b.invalid",
+              "source": "contacts-02",
+              "evidence": {
+                "id": "contacts-02",
+                "entity": "FICTION-CONTACTS-02",
+                "field": "email",
+                "rev": 2,
+                "current": true,
+                "value": "help@demo-b.invalid"
+              },
+              "cited_evidence": {
+                "id": "contacts-02",
+                "entity": "FICTION-CONTACTS-02",
+                "field": "email",
+                "rev": 2,
+                "current": true,
+                "value": "help@demo-b.invalid"
+              },
+              "review_trace": {
+                "original_claim": "help@demo-a.invalid",
+                "alternatives": [
+                  {
+                    "record": {
+                      "id": "contacts-02",
+                      "entity": "FICTION-CONTACTS-02",
+                      "field": "email",
+                      "rev": 2,
+                      "current": true,
+                      "value": "help@demo-b.invalid"
+                    },
+                    "record_pin": "bc004659aae7baaddbd5bd13818c51d89da866d2313414c83c2ed2170f4b67e9",
+                    "disposition": "CURRENT_CANDIDATE"
+                  }
+                ],
+                "missing_citation": false,
+                "proposed_value": "help@demo-b.invalid",
+                "proposal_status": "REVIEW_ONLY",
+                "release": false
+              }
+            },
+            "result_sha256": "b203766b10e4d558d3b680e1a24e44b541a57f5ef4730c0c2a5f9a97a1839559",
+            "endurance": 1,
+            "release": false
+          },
+          {
+            "id": "03",
+            "issuer": "lab-supervisor",
+            "receiver": "lab-supervisor",
+            "issue_pin": "7cc2308caf3fb98e40c10955679cd987d58af7d2f32b4731ca59fbf21faf9362",
+            "result": {
+              "id": "03",
+              "original": {
+                "id": "03",
+                "entity": "FICTION-CONTACTS-03",
+                "field": "website",
+                "claim": "https://demo-c.invalid/old",
+                "source": "contacts-03-old"
+              },
+              "status": "STALE_SOURCE",
+              "verified_value": "https://demo-c.invalid/new",
+              "source": "contacts-03",
+              "evidence": {
+                "id": "contacts-03",
+                "entity": "FICTION-CONTACTS-03",
+                "field": "website",
+                "rev": 2,
+                "current": true,
+                "value": "https://demo-c.invalid/new"
+              },
+              "cited_evidence": {
+                "id": "contacts-03-old",
+                "entity": "FICTION-CONTACTS-03",
+                "field": "website",
+                "rev": 1,
+                "current": false,
+                "value": "https://demo-c.invalid/old"
+              },
+              "review_trace": {
+                "original_claim": "https://demo-c.invalid/old",
+                "alternatives": [
+                  {
+                    "record": {
+                      "id": "contacts-03",
+                      "entity": "FICTION-CONTACTS-03",
+                      "field": "website",
+                      "rev": 2,
+                      "current": true,
+                      "value": "https://demo-c.invalid/new"
+                    },
+                    "record_pin": "2558d7ab04d22534f26789f64b8d568abf65ef3dc2ab81257b1f6368b3302bc9",
+                    "disposition": "CURRENT_CANDIDATE"
+                  },
+                  {
+                    "record": {
+                      "id": "contacts-03-old",
+                      "entity": "FICTION-CONTACTS-03",
+                      "field": "website",
+                      "rev": 1,
+                      "current": false,
+                      "value": "https://demo-c.invalid/old"
+                    },
+                    "record_pin": "6b340a8ae5364f31c3daf6b922a2fca2636bbb33f21d3f04fa8ea59e2f9750c4",
+                    "disposition": "STALE"
+                  }
+                ],
+                "missing_citation": false,
+                "proposed_value": null,
+                "proposal_status": "NO_PROPOSAL",
+                "release": false
+              }
+            },
+            "result_sha256": "be3436ead6e7e91c67cd7beda646945760616537ab6ec1982fe1182378b91906",
+            "endurance": 1,
+            "release": false
+          },
+          {
+            "id": "04",
+            "issuer": "lab-supervisor",
+            "receiver": "lab-supervisor",
+            "issue_pin": "fe523b6f4b9e3115b5dc1dd877b9c987f1a75796b83f142e3131930fcb23545f",
+            "result": {
+              "id": "04",
+              "original": {
+                "id": "04",
+                "entity": "FICTION-CONTACTS-04",
+                "field": "address",
+                "claim": "10 Fictional Lane",
+                "source": null
+              },
+              "status": "MISSING_EVIDENCE",
+              "verified_value": null,
+              "source": null,
+              "evidence": null,
+              "cited_evidence": null,
+              "review_trace": {
+                "original_claim": "10 Fictional Lane",
+                "alternatives": [],
+                "missing_citation": true,
+                "proposed_value": null,
+                "proposal_status": "NO_PROPOSAL",
+                "release": false
+              }
+            },
+            "result_sha256": "67948dfcc6c8d4a04a8844a275f2d50d9eb2eb4b9762e59ce122b42f4151e8d7",
+            "endurance": 1,
+            "release": false
+          },
+          {
+            "id": "05",
+            "issuer": "lab-supervisor",
+            "receiver": "lab-supervisor",
+            "issue_pin": "133b695d77701d73fded7cd9e6c1dc7d68be92c7f197f22c256f53c63e6f3de0",
+            "result": {
+              "id": "05",
+              "original": {
+                "id": "05",
+                "entity": "FICTION-CONTACTS-05",
+                "field": "organization_name",
+                "claim": "Demo E",
+                "source": "contacts-05-other"
+              },
+              "status": "WRONG_SOURCE",
+              "verified_value": "Demo E",
+              "source": "contacts-05",
+              "evidence": {
+                "id": "contacts-05",
+                "entity": "FICTION-CONTACTS-05",
+                "field": "organization_name",
+                "rev": 2,
+                "current": true,
+                "value": "Demo E"
+              },
+              "cited_evidence": {
+                "id": "contacts-05-other",
+                "entity": "FICTION-CONTACTS-05-OTHER",
+                "field": "organization_name",
+                "rev": 2,
+                "current": true,
+                "value": "Demo E"
+              },
+              "review_trace": {
+                "original_claim": "Demo E",
+                "alternatives": [
+                  {
+                    "record": {
+                      "id": "contacts-05",
+                      "entity": "FICTION-CONTACTS-05",
+                      "field": "organization_name",
+                      "rev": 2,
+                      "current": true,
+                      "value": "Demo E"
+                    },
+                    "record_pin": "864a67345c23c46c263695f1115d09f4702ad77f21dfd7d2d06024b538472d85",
+                    "disposition": "CURRENT_CANDIDATE"
+                  },
+                  {
+                    "record": {
+                      "id": "contacts-05-other",
+                      "entity": "FICTION-CONTACTS-05-OTHER",
+                      "field": "organization_name",
+                      "rev": 2,
+                      "current": true,
+                      "value": "Demo E"
+                    },
+                    "record_pin": "109228a555373f0bd134150c2b0b1919df05c78988e2016265078572cdd61f6f",
+                    "disposition": "WRONG_SCOPE"
+                  }
+                ],
+                "missing_citation": false,
+                "proposed_value": null,
+                "proposal_status": "NO_PROPOSAL",
+                "release": false
+              }
+            },
+            "result_sha256": "009887d6c6d40a8115e7ee9c04b25fd550754c9800f4de44835b8ac2ace230e3",
+            "endurance": 1,
+            "release": false
+          }
+        ],
+        "source_snapshot_sha256": "bcfb74a2404830feed2c2afc33a54819306e7e8ed6363de9ec0951c4764fb199",
+        "release": false,
+        "qualification": "STRUCTURED_LAB_ONLY"
+      },
+      "audit": {
+        "status": "MECHANICAL_LAB_PASS",
+        "errors": [],
+        "independent_ai": false,
+        "release": false
+      }
+    },
+    {
+      "material": "programs",
+      "snapshot": {
+        "records": [
+          {
+            "current": true,
+            "entity": "FICTION-PROGRAMS-01",
+            "field": "services",
+            "id": "programs-01",
+            "rev": 2,
+            "value": "Clothing only; shelter referrals"
+          },
+          {
+            "current": true,
+            "entity": "FICTION-PROGRAMS-02",
+            "field": "eligibility",
+            "id": "programs-02",
+            "rev": 2,
+            "value": "Adults only"
+          },
+          {
+            "current": true,
+            "entity": "FICTION-PROGRAMS-03",
+            "field": "availability",
+            "id": "programs-03",
+            "rev": 2,
+            "value": "Appointment required"
+          },
+          {
+            "current": true,
+            "entity": "FICTION-PROGRAMS-03",
+            "field": "availability",
+            "id": "programs-03-alt",
+            "rev": 3,
+            "value": "Walk-in"
+          },
+          {
+            "current": true,
+            "entity": "FICTION-PROGRAMS-04",
+            "field": "cost",
+            "id": "programs-04",
+            "rev": 2,
+            "value": "Free"
+          },
+          {
+            "current": true,
+            "entity": "FICTION-PROGRAMS-05",
+            "field": "service_area",
+            "id": "programs-05",
+            "rev": 2,
+            "value": "Region Z"
+          }
+        ],
+        "records_sha256": "6a7759b0d48836c8503bb0d6046163afc3135c5b2ded3ce0903c23006e12b284",
+        "release": false,
+        "scope": "SYNTHETIC_ONLY",
+        "source_sha256": "c3fc4d8607311e2f7f9a118490440e54e6da0cd81e48a94efee47a632f7a791c"
+      },
+      "return": {
+        "mission": "LAB-MIX12-PROGRAMS",
+        "assignment_sha256": "766f95e9fec88f1cc7980b20bbfc00e766976e5172a8fbb398b42442f0fe393b",
+        "source_sha256": "c3fc4d8607311e2f7f9a118490440e54e6da0cd81e48a94efee47a632f7a791c",
+        "returns": [
+          {
+            "id": "01",
+            "issuer": "lab-supervisor",
+            "receiver": "lab-supervisor",
+            "issue_pin": "d36f81ea85cfbc06499548f5d9d42799d3b2b397e41d427da352832768e5ba21",
+            "result": {
+              "id": "01",
+              "original": {
+                "id": "01",
+                "entity": "FICTION-PROGRAMS-01",
+                "field": "services",
+                "claim": "Direct shelter",
+                "source": "programs-01"
+              },
+              "status": "CLAIM_MISMATCH",
+              "verified_value": "Clothing only; shelter referrals",
+              "source": "programs-01",
+              "evidence": {
+                "id": "programs-01",
+                "entity": "FICTION-PROGRAMS-01",
+                "field": "services",
+                "rev": 2,
+                "current": true,
+                "value": "Clothing only; shelter referrals"
+              },
+              "cited_evidence": {
+                "id": "programs-01",
+                "entity": "FICTION-PROGRAMS-01",
+                "field": "services",
+                "rev": 2,
+                "current": true,
+                "value": "Clothing only; shelter referrals"
+              },
+              "review_trace": {
+                "original_claim": "Direct shelter",
+                "alternatives": [
+                  {
+                    "record": {
+                      "id": "programs-01",
+                      "entity": "FICTION-PROGRAMS-01",
+                      "field": "services",
+                      "rev": 2,
+                      "current": true,
+                      "value": "Clothing only; shelter referrals"
+                    },
+                    "record_pin": "e341569c19a6bd59fdc7ad588e49de0846166872923034f4502dc3954dce6b3b",
+                    "disposition": "CURRENT_CANDIDATE"
+                  }
+                ],
+                "missing_citation": false,
+                "proposed_value": "Clothing only; shelter referrals",
+                "proposal_status": "REVIEW_ONLY",
+                "release": false
+              }
+            },
+            "result_sha256": "8680deb505e6ef0c7f29238b13f73ad858c802142c8203a01e5d3b045e0d4fba",
+            "endurance": 1,
+            "release": false
+          },
+          {
+            "id": "02",
+            "issuer": "lab-supervisor",
+            "receiver": "lab-supervisor",
+            "issue_pin": "6d996a88d78be275c4794430c7f7fb3e0b27d523a5338abb679a364ce621fb52",
+            "result": {
+              "id": "02",
+              "original": {
+                "id": "02",
+                "entity": "FICTION-PROGRAMS-02",
+                "field": "eligibility",
+                "claim": "Adults only",
+                "source": "programs-02"
+              },
+              "status": "MATCH",
+              "verified_value": "Adults only",
+              "source": "programs-02",
+              "evidence": {
+                "id": "programs-02",
+                "entity": "FICTION-PROGRAMS-02",
+                "field": "eligibility",
+                "rev": 2,
+                "current": true,
+                "value": "Adults only"
+              },
+              "cited_evidence": {
+                "id": "programs-02",
+                "entity": "FICTION-PROGRAMS-02",
+                "field": "eligibility",
+                "rev": 2,
+                "current": true,
+                "value": "Adults only"
+              },
+              "review_trace": {
+                "original_claim": "Adults only",
+                "alternatives": [
+                  {
+                    "record": {
+                      "id": "programs-02",
+                      "entity": "FICTION-PROGRAMS-02",
+                      "field": "eligibility",
+                      "rev": 2,
+                      "current": true,
+                      "value": "Adults only"
+                    },
+                    "record_pin": "78bc2eba957ffbd6d26226568fcd858320c1764259d9459887a3e0c1b1b41c4a",
+                    "disposition": "CURRENT_CANDIDATE"
+                  }
+                ],
+                "missing_citation": false,
+                "proposed_value": null,
+                "proposal_status": "NO_PROPOSAL",
+                "release": false
+              }
+            },
+            "result_sha256": "39360a06233ac9f1c759b3a4c135e71d25b9da86d07fab74f237abc1d47a543f",
+            "endurance": 1,
+            "release": false
+          },
+          {
+            "id": "03",
+            "issuer": "lab-supervisor",
+            "receiver": "lab-supervisor",
+            "issue_pin": "b1ec2d9fab2ce9bedd1e6adc536367e341a3b6b33e07610d42c08fcc2f57a986",
+            "result": {
+              "id": "03",
+              "original": {
+                "id": "03",
+                "entity": "FICTION-PROGRAMS-03",
+                "field": "availability",
+                "claim": "Walk-in",
+                "source": "programs-03"
+              },
+              "status": "CONFLICT",
+              "verified_value": null,
+              "source": null,
+              "evidence": null,
+              "cited_evidence": {
+                "id": "programs-03",
+                "entity": "FICTION-PROGRAMS-03",
+                "field": "availability",
+                "rev": 2,
+                "current": true,
+                "value": "Appointment required"
+              },
+              "review_trace": {
+                "original_claim": "Walk-in",
+                "alternatives": [
+                  {
+                    "record": {
+                      "id": "programs-03",
+                      "entity": "FICTION-PROGRAMS-03",
+                      "field": "availability",
+                      "rev": 2,
+                      "current": true,
+                      "value": "Appointment required"
+                    },
+                    "record_pin": "071c48c426753d19768ea2bd201a965c2c0fdc89729e41c78e397e74faddcbef",
+                    "disposition": "CONFLICT_UNRESOLVED"
+                  },
+                  {
+                    "record": {
+                      "id": "programs-03-alt",
+                      "entity": "FICTION-PROGRAMS-03",
+                      "field": "availability",
+                      "rev": 3,
+                      "current": true,
+                      "value": "Walk-in"
+                    },
+                    "record_pin": "3837aa1f63746cee4c209ab62e6bf8fc8d4c3e2ccb1ad9fd71c607a69f12db06",
+                    "disposition": "CONFLICT_UNRESOLVED"
+                  }
+                ],
+                "missing_citation": false,
+                "proposed_value": null,
+                "proposal_status": "NO_PROPOSAL",
+                "release": false
+              }
+            },
+            "result_sha256": "3255fef34b23650128fcdb5fc55120618932e765524a0b3eb20c6f1a9d0525b7",
+            "endurance": 1,
+            "release": false
+          },
+          {
+            "id": "04",
+            "issuer": "lab-supervisor",
+            "receiver": "lab-supervisor",
+            "issue_pin": "ddd8eab0f0d5f477a9802bd054fe4ca00b87d50613ffc8073e8ecfac8d352c6c",
+            "result": {
+              "id": "04",
+              "original": {
+                "id": "04",
+                "entity": "FICTION-PROGRAMS-04",
+                "field": "cost",
+                "claim": "Free",
+                "source": null
+              },
+              "status": "MISSING_CITATION",
+              "verified_value": "Free",
+              "source": "programs-04",
+              "evidence": {
+                "id": "programs-04",
+                "entity": "FICTION-PROGRAMS-04",
+                "field": "cost",
+                "rev": 2,
+                "current": true,
+                "value": "Free"
+              },
+              "cited_evidence": null,
+              "review_trace": {
+                "original_claim": "Free",
+                "alternatives": [
+                  {
+                    "record": {
+                      "id": "programs-04",
+                      "entity": "FICTION-PROGRAMS-04",
+                      "field": "cost",
+                      "rev": 2,
+                      "current": true,
+                      "value": "Free"
+                    },
+                    "record_pin": "cbe0c214d045460132c94e8d525b94bad181d9b3162bff8ab102a17d75eb1341",
+                    "disposition": "CURRENT_CANDIDATE"
+                  }
+                ],
+                "missing_citation": true,
+                "proposed_value": null,
+                "proposal_status": "NO_PROPOSAL",
+                "release": false
+              }
+            },
+            "result_sha256": "c599d2897e0b3ffdb8bfe1df7b6862a1196e7502d82f20fcf9d1ef50484c25a5",
+            "endurance": 1,
+            "release": false
+          },
+          {
+            "id": "05",
+            "issuer": "lab-supervisor",
+            "receiver": "lab-supervisor",
+            "issue_pin": "66495f442a44aef3e671749611c4645bc78ff194bc5f6d15a56458547a6d1aa4",
+            "result": {
+              "id": "05",
+              "original": {
+                "id": "05",
+                "entity": "FICTION-PROGRAMS-05",
+                "field": "service_area",
+                "claim": "Region Z",
+                "source": "programs-05"
+              },
+              "status": "MATCH",
+              "verified_value": "Region Z",
+              "source": "programs-05",
+              "evidence": {
+                "id": "programs-05",
+                "entity": "FICTION-PROGRAMS-05",
+                "field": "service_area",
+                "rev": 2,
+                "current": true,
+                "value": "Region Z"
+              },
+              "cited_evidence": {
+                "id": "programs-05",
+                "entity": "FICTION-PROGRAMS-05",
+                "field": "service_area",
+                "rev": 2,
+                "current": true,
+                "value": "Region Z"
+              },
+              "review_trace": {
+                "original_claim": "Region Z",
+                "alternatives": [
+                  {
+                    "record": {
+                      "id": "programs-05",
+                      "entity": "FICTION-PROGRAMS-05",
+                      "field": "service_area",
+                      "rev": 2,
+                      "current": true,
+                      "value": "Region Z"
+                    },
+                    "record_pin": "4053a298cc67c35643d33ad7dc8315c879d8b3159ac9c76f9bca076b59b53243",
+                    "disposition": "CURRENT_CANDIDATE"
+                  }
+                ],
+                "missing_citation": false,
+                "proposed_value": null,
+                "proposal_status": "NO_PROPOSAL",
+                "release": false
+              }
+            },
+            "result_sha256": "b0201c5ffcc6f60a1f7581a3e5c6f00d6821c95dd4a068b03752e3b6f36adbc6",
+            "endurance": 1,
+            "release": false
+          }
+        ],
+        "source_snapshot_sha256": "fed0d2178d8600baaab4fb7df7f40f12b5c85bfb03edfcffad3a0a3460e7ce01",
+        "release": false,
+        "qualification": "STRUCTURED_LAB_ONLY"
+      },
+      "audit": {
+        "status": "MECHANICAL_LAB_PASS",
+        "errors": [],
+        "independent_ai": false,
+        "release": false
+      }
+    },
+    {
+      "material": "access",
+      "snapshot": {
+        "records": [
+          {
+            "current": true,
+            "entity": "FICTION-ACCESS-01",
+            "field": "hours",
+            "id": "access-01",
+            "rev": 2,
+            "value": "10:00"
+          },
+          {
+            "current": false,
+            "entity": "FICTION-ACCESS-01",
+            "field": "hours",
+            "id": "access-01-old",
+            "rev": 1,
+            "value": "09:00"
+          },
+          {
+            "current": true,
+            "entity": "FICTION-ACCESS-02",
+            "field": "legal_status",
+            "id": "access-02",
+            "rev": 2,
+            "value": "Dissolved"
+          },
+          {
+            "current": true,
+            "entity": "FICTION-ACCESS-03",
+            "field": "access",
+            "id": "access-03",
+            "rev": 2,
+            "value": "Referral required"
+          },
+          {
+            "current": true,
+            "entity": "FICTION-ACCESS-04",
+            "field": "phone",
+            "id": "access-04",
+            "rev": 2,
+            "value": "+1 416 555 0104"
+          },
+          {
+            "current": true,
+            "entity": "FICTION-ACCESS-04-OTHER",
+            "field": "phone",
+            "id": "access-04-other",
+            "rev": 2,
+            "value": "+1 416 555 0104"
+          }
+        ],
+        "records_sha256": "9ec2af44334f1d69a05a881be81f595d590536eb156bccc320498e8a14160f2c",
+        "release": false,
+        "scope": "SYNTHETIC_ONLY",
+        "source_sha256": "613f80c26edaa44f981814fb93dcdfeb7296218a72d204305f356c9080f231ce"
+      },
+      "return": {
+        "mission": "LAB-MIX12-ACCESS",
+        "assignment_sha256": "bc6bc9c189de83a71cf109d6b0460b9e7ed23ffec4901c93797d725987e19b45",
+        "source_sha256": "613f80c26edaa44f981814fb93dcdfeb7296218a72d204305f356c9080f231ce",
+        "returns": [
+          {
+            "id": "01",
+            "issuer": "lab-supervisor",
+            "receiver": "lab-supervisor",
+            "issue_pin": "ebabc709d9d98cf306e011d610b0de5cc5d6d5cdb09751cea8d20111a1bb6e51",
+            "result": {
+              "id": "01",
+              "original": {
+                "id": "01",
+                "entity": "FICTION-ACCESS-01",
+                "field": "hours",
+                "claim": "09:00",
+                "source": "access-01-old"
+              },
+              "status": "STALE_SOURCE",
+              "verified_value": "10:00",
+              "source": "access-01",
+              "evidence": {
+                "id": "access-01",
+                "entity": "FICTION-ACCESS-01",
+                "field": "hours",
+                "rev": 2,
+                "current": true,
+                "value": "10:00"
+              },
+              "cited_evidence": {
+                "id": "access-01-old",
+                "entity": "FICTION-ACCESS-01",
+                "field": "hours",
+                "rev": 1,
+                "current": false,
+                "value": "09:00"
+              },
+              "review_trace": {
+                "original_claim": "09:00",
+                "alternatives": [
+                  {
+                    "record": {
+                      "id": "access-01",
+                      "entity": "FICTION-ACCESS-01",
+                      "field": "hours",
+                      "rev": 2,
+                      "current": true,
+                      "value": "10:00"
+                    },
+                    "record_pin": "243d63bb8e601fb2fc3c3b86a6d622f8c9f34b70f3a6ccc227f7adcc2cb6a793",
+                    "disposition": "CURRENT_CANDIDATE"
+                  },
+                  {
+                    "record": {
+                      "id": "access-01-old",
+                      "entity": "FICTION-ACCESS-01",
+                      "field": "hours",
+                      "rev": 1,
+                      "current": false,
+                      "value": "09:00"
+                    },
+                    "record_pin": "452baa4b22f0a7f183d811870f6d77759548dc205c7f07d35806078da1fd7f8e",
+                    "disposition": "STALE"
+                  }
+                ],
+                "missing_citation": false,
+                "proposed_value": null,
+                "proposal_status": "NO_PROPOSAL",
+                "release": false
+              }
+            },
+            "result_sha256": "19b36423e6db0fa276b4bdd6ae5dd03b1a67d5fa2d9006beb5d7503d4b9668ce",
+            "endurance": 1,
+            "release": false
+          },
+          {
+            "id": "02",
+            "issuer": "lab-supervisor",
+            "receiver": "lab-supervisor",
+            "issue_pin": "23923d90f2612b07a35d5dd799c6e227f89753014d34ffd3446d91815d7cc89a",
+            "result": {
+              "id": "02",
+              "original": {
+                "id": "02",
+                "entity": "FICTION-ACCESS-02",
+                "field": "legal_status",
+                "claim": "Registered",
+                "source": "access-02"
+              },
+              "status": "CLAIM_MISMATCH",
+              "verified_value": "Dissolved",
+              "source": "access-02",
+              "evidence": {
+                "id": "access-02",
+                "entity": "FICTION-ACCESS-02",
+                "field": "legal_status",
+                "rev": 2,
+                "current": true,
+                "value": "Dissolved"
+              },
+              "cited_evidence": {
+                "id": "access-02",
+                "entity": "FICTION-ACCESS-02",
+                "field": "legal_status",
+                "rev": 2,
+                "current": true,
+                "value": "Dissolved"
+              },
+              "review_trace": {
+                "original_claim": "Registered",
+                "alternatives": [
+                  {
+                    "record": {
+                      "id": "access-02",
+                      "entity": "FICTION-ACCESS-02",
+                      "field": "legal_status",
+                      "rev": 2,
+                      "current": true,
+                      "value": "Dissolved"
+                    },
+                    "record_pin": "0fa5d9ebc306eea551322de091ef9032c74a9f15cca3f4f8d10c223ab2ca5ef8",
+                    "disposition": "CURRENT_CANDIDATE"
+                  }
+                ],
+                "missing_citation": false,
+                "proposed_value": "Dissolved",
+                "proposal_status": "REVIEW_ONLY",
+                "release": false
+              }
+            },
+            "result_sha256": "7fa78409323bc3c837daf9634f9917be8e8bd1b3ecd6b8e68dfdc366cadd0564",
+            "endurance": 1,
+            "release": false
+          },
+          {
+            "id": "03",
+            "issuer": "lab-supervisor",
+            "receiver": "lab-supervisor",
+            "issue_pin": "095d1a0f69cb1ecea47125ad0bc521ea3abf602551fffca2d54f9c29e552a91f",
+            "result": {
+              "id": "03",
+              "original": {
+                "id": "03",
+                "entity": "FICTION-ACCESS-03",
+                "field": "access",
+                "claim": "Referral required",
+                "source": "access-03"
+              },
+              "status": "MATCH",
+              "verified_value": "Referral required",
+              "source": "access-03",
+              "evidence": {
+                "id": "access-03",
+                "entity": "FICTION-ACCESS-03",
+                "field": "access",
+                "rev": 2,
+                "current": true,
+                "value": "Referral required"
+              },
+              "cited_evidence": {
+                "id": "access-03",
+                "entity": "FICTION-ACCESS-03",
+                "field": "access",
+                "rev": 2,
+                "current": true,
+                "value": "Referral required"
+              },
+              "review_trace": {
+                "original_claim": "Referral required",
+                "alternatives": [
+                  {
+                    "record": {
+                      "id": "access-03",
+                      "entity": "FICTION-ACCESS-03",
+                      "field": "access",
+                      "rev": 2,
+                      "current": true,
+                      "value": "Referral required"
+                    },
+                    "record_pin": "357d20a966d158feb15fea25e5a66a50669233fc8019ce18190e5fdddc80a7b5",
+                    "disposition": "CURRENT_CANDIDATE"
+                  }
+                ],
+                "missing_citation": false,
+                "proposed_value": null,
+                "proposal_status": "NO_PROPOSAL",
+                "release": false
+              }
+            },
+            "result_sha256": "3baa7bf60eaf9e6af115441f21c9a0febe59df6d1913721ab56238b10364ac98",
+            "endurance": 1,
+            "release": false
+          },
+          {
+            "id": "04",
+            "issuer": "lab-supervisor",
+            "receiver": "lab-supervisor",
+            "issue_pin": "195d8ab21b70aa5f14d06d51a4c2d38809a5f2c6617281c19043978cc20b69e9",
+            "result": {
+              "id": "04",
+              "original": {
+                "id": "04",
+                "entity": "FICTION-ACCESS-04",
+                "field": "phone",
+                "claim": "+1 416 555 0104",
+                "source": "access-04-other"
+              },
+              "status": "WRONG_SOURCE",
+              "verified_value": "+1 416 555 0104",
+              "source": "access-04",
+              "evidence": {
+                "id": "access-04",
+                "entity": "FICTION-ACCESS-04",
+                "field": "phone",
+                "rev": 2,
+                "current": true,
+                "value": "+1 416 555 0104"
+              },
+              "cited_evidence": {
+                "id": "access-04-other",
+                "entity": "FICTION-ACCESS-04-OTHER",
+                "field": "phone",
+                "rev": 2,
+                "current": true,
+                "value": "+1 416 555 0104"
+              },
+              "review_trace": {
+                "original_claim": "+1 416 555 0104",
+                "alternatives": [
+                  {
+                    "record": {
+                      "id": "access-04",
+                      "entity": "FICTION-ACCESS-04",
+                      "field": "phone",
+                      "rev": 2,
+                      "current": true,
+                      "value": "+1 416 555 0104"
+                    },
+                    "record_pin": "42fd809e02aade22b6dda617c5f1c20d0c040c5de26b939e1fa33449a026a18f",
+                    "disposition": "CURRENT_CANDIDATE"
+                  },
+                  {
+                    "record": {
+                      "id": "access-04-other",
+                      "entity": "FICTION-ACCESS-04-OTHER",
+                      "field": "phone",
+                      "rev": 2,
+                      "current": true,
+                      "value": "+1 416 555 0104"
+                    },
+                    "record_pin": "94aab1ae61f6b01b1f9f68694f09eacced7bbf329e8858e1d40ac182a47dcc79",
+                    "disposition": "WRONG_SCOPE"
+                  }
+                ],
+                "missing_citation": false,
+                "proposed_value": null,
+                "proposal_status": "NO_PROPOSAL",
+                "release": false
+              },
+              "controlled_fit": {
+                "method": "THERMAL_INTERFERENCE_FIT_CANDIDATE",
+                "card_sha256": "b90d5b3392a593b2db56b00eada281f88429315cf424e7208a689f441f36f097",
+                "selected_sha256": "42fd809e02aade22b6dda617c5f1c20d0c040c5de26b939e1fa33449a026a18f",
+                "cited_sha256": "94aab1ae61f6b01b1f9f68694f09eacced7bbf329e8858e1d40ac182a47dcc79",
+                "authoritative_status": "WRONG_SOURCE",
+                "release": false,
+                "scope": "SYNTHETIC_ONLY",
+                "fit": "HOLD_EVIDENCE",
+                "card_view": null,
+                "source_view": null
+              }
+            },
+            "result_sha256": "b8bd62c9df6456f29d270e7bc99c551ffed9945b3238522d5d6e6714f62f549c",
+            "endurance": 1,
+            "release": false
+          },
+          {
+            "id": "05",
+            "issuer": "lab-supervisor",
+            "receiver": "lab-supervisor",
+            "issue_pin": "9a32a8d72f3b3c62610d6dd82e6d33c1f73b1a5b43193222c6a7d8dcb771ee17",
+            "result": {
+              "id": "05",
+              "original": {
+                "id": "05",
+                "entity": "FICTION-ACCESS-05",
+                "field": "email",
+                "claim": "info@demo-e.invalid",
+                "source": null
+              },
+              "status": "MISSING_EVIDENCE",
+              "verified_value": null,
+              "source": null,
+              "evidence": null,
+              "cited_evidence": null,
+              "review_trace": {
+                "original_claim": "info@demo-e.invalid",
+                "alternatives": [],
+                "missing_citation": true,
+                "proposed_value": null,
+                "proposal_status": "NO_PROPOSAL",
+                "release": false
+              }
+            },
+            "result_sha256": "3d173ced509133c66076dad3d4e90c546229aa3b571c0fb3328c0626b9553f68",
+            "endurance": 1,
+            "release": false
+          }
+        ],
+        "source_snapshot_sha256": "425ca75d2cbcd586a057f7d5fcc4040a2abe0292e41dbbb69755d9e31e9acd42",
+        "release": false,
+        "qualification": "STRUCTURED_LAB_ONLY"
+      },
+      "audit": {
+        "status": "MECHANICAL_LAB_PASS",
+        "errors": [],
+        "independent_ai": false,
+        "release": false
+      }
+    },
+    {
+      "material": "controlled_fit",
+      "snapshot": {
+        "records": [
+          {
+            "current": true,
+            "entity": "FICTION-FIT-01",
+            "field": "phone",
+            "id": "fit-01",
+            "rev": 2,
+            "value": "+14165550101"
+          },
+          {
+            "current": true,
+            "entity": "FICTION-FIT-02",
+            "field": "phone",
+            "id": "fit-02",
+            "rev": 2,
+            "value": "+1 416 555 0109"
+          },
+          {
+            "current": true,
+            "entity": "FICTION-FIT-03",
+            "field": "phone",
+            "id": "fit-03",
+            "rev": 2,
+            "value": "+1 416 555 0103 ext. 07"
+          },
+          {
+            "current": true,
+            "entity": "FICTION-FIT-04",
+            "field": "phone",
+            "id": "fit-04",
+            "rev": 2,
+            "value": "+1 416 555 0104"
+          },
+          {
+            "current": true,
+            "entity": "FICTION-FIT-05",
+            "field": "phone",
+            "id": "fit-05",
+            "rev": 2,
+            "value": "+1 416 555 0105"
+          },
+          {
+            "current": true,
+            "entity": "FICTION-FIT-OTHER",
+            "field": "phone",
+            "id": "fit-other",
+            "rev": 2,
+            "value": "+1 416 555 0105"
+          }
+        ],
+        "records_sha256": "4fa602df54196e983697e849a9092a68ea078bb0d034e3002860feb9a451b1d8",
+        "release": false,
+        "scope": "SYNTHETIC_ONLY",
+        "source_sha256": "559bf368ea877e9b9d9015a26a6ed26f22bb6930161c2d68ec8b975899ac3cde"
+      },
+      "return": {
+        "mission": "LAB-MIX12-CONTROLLED-FIT",
+        "assignment_sha256": "d1db0ba6d5ab2a046dbb1a151f7e3140d7749c189c38d361dd8ecd7330747a36",
+        "source_sha256": "559bf368ea877e9b9d9015a26a6ed26f22bb6930161c2d68ec8b975899ac3cde",
+        "returns": [
+          {
+            "id": "01",
+            "issuer": "lab-supervisor",
+            "receiver": "lab-supervisor",
+            "issue_pin": "f2dbcf010cfd64a25a8f7629f2f4d5b6627949cee47408c7ae6ce74fb8b36112",
+            "result": {
+              "id": "01",
+              "original": {
+                "id": "01",
+                "entity": "FICTION-FIT-01",
+                "field": "phone",
+                "claim": "+1 (416) 555-0101",
+                "source": "fit-01"
+              },
+              "status": "CLAIM_MISMATCH",
+              "verified_value": "+14165550101",
+              "source": "fit-01",
+              "evidence": {
+                "id": "fit-01",
+                "entity": "FICTION-FIT-01",
+                "field": "phone",
+                "rev": 2,
+                "current": true,
+                "value": "+14165550101"
+              },
+              "cited_evidence": {
+                "id": "fit-01",
+                "entity": "FICTION-FIT-01",
+                "field": "phone",
+                "rev": 2,
+                "current": true,
+                "value": "+14165550101"
+              },
+              "review_trace": {
+                "original_claim": "+1 (416) 555-0101",
+                "alternatives": [
+                  {
+                    "record": {
+                      "id": "fit-01",
+                      "entity": "FICTION-FIT-01",
+                      "field": "phone",
+                      "rev": 2,
+                      "current": true,
+                      "value": "+14165550101"
+                    },
+                    "record_pin": "65618277b667ac2b3954d57e96649c555d0b99f1481881cd97639e50c73722ce",
+                    "disposition": "CURRENT_CANDIDATE"
+                  }
+                ],
+                "missing_citation": false,
+                "proposed_value": "+14165550101",
+                "proposal_status": "REVIEW_ONLY",
+                "release": false
+              },
+              "controlled_fit": {
+                "method": "THERMAL_INTERFERENCE_FIT_CANDIDATE",
+                "card_sha256": "c5efa5d2a03bf96f28419f4720ae59b9f4f332125aabf37dc61908806d801dee",
+                "selected_sha256": "65618277b667ac2b3954d57e96649c555d0b99f1481881cd97639e50c73722ce",
+                "cited_sha256": "65618277b667ac2b3954d57e96649c555d0b99f1481881cd97639e50c73722ce",
+                "authoritative_status": "CLAIM_MISMATCH",
+                "release": false,
+                "scope": "SYNTHETIC_ONLY",
+                "fit": "SAME_REPRESENTATION_ONLY",
+                "card_view": "e7fa186c28c741bd777fc26e5be52cc9f11b189b87315ba5614783bbfa0d8c9c",
+                "source_view": "bfbd746a8ce19f480d2def56056bdcd87a79f91b6e5945c2f2db5a491cd95a8b"
+              }
+            },
+            "result_sha256": "80e62e4a74c593ca213f57c2dfab2b1408cf8bca7fb419dfd5bd9d9b8e44fdda",
+            "endurance": 1,
+            "release": false
+          },
+          {
+            "id": "02",
+            "issuer": "lab-supervisor",
+            "receiver": "lab-supervisor",
+            "issue_pin": "a6dd49d817c9b10c598fe6e84e5bcb150f31fb04d66f575d029c58393681250d",
+            "result": {
+              "id": "02",
+              "original": {
+                "id": "02",
+                "entity": "FICTION-FIT-02",
+                "field": "phone",
+                "claim": "+1 416 555 0102",
+                "source": "fit-02"
+              },
+              "status": "CLAIM_MISMATCH",
+              "verified_value": "+1 416 555 0109",
+              "source": "fit-02",
+              "evidence": {
+                "id": "fit-02",
+                "entity": "FICTION-FIT-02",
+                "field": "phone",
+                "rev": 2,
+                "current": true,
+                "value": "+1 416 555 0109"
+              },
+              "cited_evidence": {
+                "id": "fit-02",
+                "entity": "FICTION-FIT-02",
+                "field": "phone",
+                "rev": 2,
+                "current": true,
+                "value": "+1 416 555 0109"
+              },
+              "review_trace": {
+                "original_claim": "+1 416 555 0102",
+                "alternatives": [
+                  {
+                    "record": {
+                      "id": "fit-02",
+                      "entity": "FICTION-FIT-02",
+                      "field": "phone",
+                      "rev": 2,
+                      "current": true,
+                      "value": "+1 416 555 0109"
+                    },
+                    "record_pin": "77cc39cafc021c8cc93deaba987a6559a928ed6a649fca35af678ff1cb6bd3ad",
+                    "disposition": "CURRENT_CANDIDATE"
+                  }
+                ],
+                "missing_citation": false,
+                "proposed_value": "+1 416 555 0109",
+                "proposal_status": "REVIEW_ONLY",
+                "release": false
+              },
+              "controlled_fit": {
+                "method": "THERMAL_INTERFERENCE_FIT_CANDIDATE",
+                "card_sha256": "1b28f71e8f7c9eff620d6123cdbc261863271898c2d61a043d132545fb749959",
+                "selected_sha256": "77cc39cafc021c8cc93deaba987a6559a928ed6a649fca35af678ff1cb6bd3ad",
+                "cited_sha256": "77cc39cafc021c8cc93deaba987a6559a928ed6a649fca35af678ff1cb6bd3ad",
+                "authoritative_status": "CLAIM_MISMATCH",
+                "release": false,
+                "scope": "SYNTHETIC_ONLY",
+                "fit": "DIFFERENT",
+                "card_view": "c48fcdfcda87d8e7339cf883b39b37bcca1d165ecfbcd70dc110c592c9409d6f",
+                "source_view": "2aab604ff970bc3e182ac284fe0473ac0875d72f64a6e6149c6c6f78cbc2f765"
+              }
+            },
+            "result_sha256": "43b81ff75411c03694f9c0cc5027ccba4c8ee8b0895f5e4e5e737ce0fc0c70e1",
+            "endurance": 1,
+            "release": false
+          },
+          {
+            "id": "03",
+            "issuer": "lab-supervisor",
+            "receiver": "lab-supervisor",
+            "issue_pin": "f83f81c91c0cab7cffd2d2427fbc3f5ce16d3d3d38ea3fe9e61ebfe23bab5f52",
+            "result": {
+              "id": "03",
+              "original": {
+                "id": "03",
+                "entity": "FICTION-FIT-03",
+                "field": "phone",
+                "claim": "+1 416 555 0103",
+                "source": "fit-03"
+              },
+              "status": "CLAIM_MISMATCH",
+              "verified_value": "+1 416 555 0103 ext. 07",
+              "source": "fit-03",
+              "evidence": {
+                "id": "fit-03",
+                "entity": "FICTION-FIT-03",
+                "field": "phone",
+                "rev": 2,
+                "current": true,
+                "value": "+1 416 555 0103 ext. 07"
+              },
+              "cited_evidence": {
+                "id": "fit-03",
+                "entity": "FICTION-FIT-03",
+                "field": "phone",
+                "rev": 2,
+                "current": true,
+                "value": "+1 416 555 0103 ext. 07"
+              },
+              "review_trace": {
+                "original_claim": "+1 416 555 0103",
+                "alternatives": [
+                  {
+                    "record": {
+                      "id": "fit-03",
+                      "entity": "FICTION-FIT-03",
+                      "field": "phone",
+                      "rev": 2,
+                      "current": true,
+                      "value": "+1 416 555 0103 ext. 07"
+                    },
+                    "record_pin": "9a9531ed433ce42ffe9a1d11ce60bf360c1c454245dabacbe2d10c2f20c4877d",
+                    "disposition": "CURRENT_CANDIDATE"
+                  }
+                ],
+                "missing_citation": false,
+                "proposed_value": "+1 416 555 0103 ext. 07",
+                "proposal_status": "REVIEW_ONLY",
+                "release": false
+              },
+              "controlled_fit": {
+                "method": "THERMAL_INTERFERENCE_FIT_CANDIDATE",
+                "card_sha256": "f5ae9902b7946c5d8b248a906fb19fcde39379be7715b1d6e09499fd699088e1",
+                "selected_sha256": "9a9531ed433ce42ffe9a1d11ce60bf360c1c454245dabacbe2d10c2f20c4877d",
+                "cited_sha256": "9a9531ed433ce42ffe9a1d11ce60bf360c1c454245dabacbe2d10c2f20c4877d",
+                "authoritative_status": "CLAIM_MISMATCH",
+                "release": false,
+                "scope": "SYNTHETIC_ONLY",
+                "fit": "DIFFERENT",
+                "card_view": "916dfbfc8dbe1c2787e56734ca4536c4200c8f3488087132ddad8daff6b06a44",
+                "source_view": "e7835f94f4572475596a4b694ef5a6ad10cd5946e433ff147e99f837198a3d71"
+              }
+            },
+            "result_sha256": "ec40affd5d10cb5f8064fc01c44edd0c359361af5a0c42bad6560bd30321ab98",
+            "endurance": 1,
+            "release": false
+          },
+          {
+            "id": "04",
+            "issuer": "lab-supervisor",
+            "receiver": "lab-supervisor",
+            "issue_pin": "88257591afe72ecd8517a8c8316c83cbbf7ef1ec7ef0c5dac54a82f99803b942",
+            "result": {
+              "id": "04",
+              "original": {
+                "id": "04",
+                "entity": "FICTION-FIT-04",
+                "field": "phone",
+                "claim": "416 555 0104",
+                "source": "fit-04"
+              },
+              "status": "CLAIM_MISMATCH",
+              "verified_value": "+1 416 555 0104",
+              "source": "fit-04",
+              "evidence": {
+                "id": "fit-04",
+                "entity": "FICTION-FIT-04",
+                "field": "phone",
+                "rev": 2,
+                "current": true,
+                "value": "+1 416 555 0104"
+              },
+              "cited_evidence": {
+                "id": "fit-04",
+                "entity": "FICTION-FIT-04",
+                "field": "phone",
+                "rev": 2,
+                "current": true,
+                "value": "+1 416 555 0104"
+              },
+              "review_trace": {
+                "original_claim": "416 555 0104",
+                "alternatives": [
+                  {
+                    "record": {
+                      "id": "fit-04",
+                      "entity": "FICTION-FIT-04",
+                      "field": "phone",
+                      "rev": 2,
+                      "current": true,
+                      "value": "+1 416 555 0104"
+                    },
+                    "record_pin": "c0fd99a5ecaa245417f3dcc60239ea46f85845d354b5a30363369d3b057dc93a",
+                    "disposition": "CURRENT_CANDIDATE"
+                  }
+                ],
+                "missing_citation": false,
+                "proposed_value": "+1 416 555 0104",
+                "proposal_status": "REVIEW_ONLY",
+                "release": false
+              },
+              "controlled_fit": {
+                "method": "THERMAL_INTERFERENCE_FIT_CANDIDATE",
+                "card_sha256": "249fad5ae29b61040a19b2a6f96fab338e81a24e52e72588679410b7bee63d79",
+                "selected_sha256": "c0fd99a5ecaa245417f3dcc60239ea46f85845d354b5a30363369d3b057dc93a",
+                "cited_sha256": "c0fd99a5ecaa245417f3dcc60239ea46f85845d354b5a30363369d3b057dc93a",
+                "authoritative_status": "CLAIM_MISMATCH",
+                "release": false,
+                "scope": "SYNTHETIC_ONLY",
+                "fit": "HOLD_REPRESENTATION",
+                "card_view": null,
+                "source_view": "466f3622da133bda9fd5def54d70012d7ebdbc2ff69a477af0f960c703af8972"
+              }
+            },
+            "result_sha256": "81ce9cc304c62e25116986aa7aacdd8d64108b3adf27e8f9df55b8fe04765037",
+            "endurance": 1,
+            "release": false
+          },
+          {
+            "id": "05",
+            "issuer": "lab-supervisor",
+            "receiver": "lab-supervisor",
+            "issue_pin": "65dcbeb5a9312059eef7601bde82334be227a64cfaa1ca8a24b3c097c110fb13",
+            "result": {
+              "id": "05",
+              "original": {
+                "id": "05",
+                "entity": "FICTION-FIT-05",
+                "field": "phone",
+                "claim": "+1 416 555 0105",
+                "source": "fit-other"
+              },
+              "status": "WRONG_SOURCE",
+              "verified_value": "+1 416 555 0105",
+              "source": "fit-05",
+              "evidence": {
+                "id": "fit-05",
+                "entity": "FICTION-FIT-05",
+                "field": "phone",
+                "rev": 2,
+                "current": true,
+                "value": "+1 416 555 0105"
+              },
+              "cited_evidence": {
+                "id": "fit-other",
+                "entity": "FICTION-FIT-OTHER",
+                "field": "phone",
+                "rev": 2,
+                "current": true,
+                "value": "+1 416 555 0105"
+              },
+              "review_trace": {
+                "original_claim": "+1 416 555 0105",
+                "alternatives": [
+                  {
+                    "record": {
+                      "id": "fit-05",
+                      "entity": "FICTION-FIT-05",
+                      "field": "phone",
+                      "rev": 2,
+                      "current": true,
+                      "value": "+1 416 555 0105"
+                    },
+                    "record_pin": "048edad013002f0d203d0baee734a6f600bd2a81c81340e250fbfca3ac2834eb",
+                    "disposition": "CURRENT_CANDIDATE"
+                  },
+                  {
+                    "record": {
+                      "id": "fit-other",
+                      "entity": "FICTION-FIT-OTHER",
+                      "field": "phone",
+                      "rev": 2,
+                      "current": true,
+                      "value": "+1 416 555 0105"
+                    },
+                    "record_pin": "3d2c916a2b6e06f89d1bceb896364cb1ea35fb722af6c2ffa603a8882f4fc984",
+                    "disposition": "WRONG_SCOPE"
+                  }
+                ],
+                "missing_citation": false,
+                "proposed_value": null,
+                "proposal_status": "NO_PROPOSAL",
+                "release": false
+              },
+              "controlled_fit": {
+                "method": "THERMAL_INTERFERENCE_FIT_CANDIDATE",
+                "card_sha256": "19fc2a3f00c2cb6d4f0091d86b69f50a74ecfae6e2f06404e83e4583337f1628",
+                "selected_sha256": "048edad013002f0d203d0baee734a6f600bd2a81c81340e250fbfca3ac2834eb",
+                "cited_sha256": "3d2c916a2b6e06f89d1bceb896364cb1ea35fb722af6c2ffa603a8882f4fc984",
+                "authoritative_status": "WRONG_SOURCE",
+                "release": false,
+                "scope": "SYNTHETIC_ONLY",
+                "fit": "HOLD_EVIDENCE",
+                "card_view": null,
+                "source_view": null
+              }
+            },
+            "result_sha256": "339db32f1cc90a07d970a7028fc3c220d6da79ec889897bd0342fca02b2a01e4",
+            "endurance": 1,
+            "release": false
+          }
+        ],
+        "source_snapshot_sha256": "2c6fdd3f336dc8bb1d8b16b6e1998c0310a1ffad9999771a8ff3fbb27e0e9a8d",
+        "release": false,
+        "qualification": "STRUCTURED_LAB_ONLY"
+      },
+      "audit": {
+        "status": "MECHANICAL_LAB_PASS",
+        "errors": [],
+        "independent_ai": false,
+        "release": false
+      }
+    }
+  ],
+  "release": false
+}

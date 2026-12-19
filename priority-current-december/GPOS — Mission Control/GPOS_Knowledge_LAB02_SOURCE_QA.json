@@ -1,0 +1,26 @@
+{
+  "scope": "source checks only, native NOT RUN",
+  "launcher_sha256": "7c6d406e4dd62ee473a7738e90e16625c4d09b1bce053281e4bbb51989e86e5f",
+  "payload_sha256": "4bd8150291c869bb74f2b92ecaa3ac41fe106f05a3c2245d31b5a9d27b1a6f20",
+  "parent_sql_sha256": "08c2508760e382a66bbbada7ae0f93401eb484d57b92c1ebac52cf563b2b7072",
+  "parent_sqlite_sha256": "78f86a0df1252a40be63b5c1c6dc65b26c8d744a88b44a9ba4f6e41b118e4a7e",
+  "donor_launcher_sha256": "cb40e2b898adbf6faeca2f8a1ac95ae88b1b0b784266e2b5a6707f669406068c",
+  "source_pins": {
+    "GPOS_Job003_H2_LAB06_FIELD_PASS_CURRENT_2026-12-01.md": "d6ceed25c194596f66a1288127412e6006d73efbdd1c672ee7cfdb0f9ac3eeb4",
+    "GPOS_Job003_H2_LAB08_FIELD_PASS_CURRENT_2026-12-01.md": "304e1eca129f6f98ac857a4c0dc25f2c1d9fbba28ec7517258fe0f77507b6ccf",
+    "GPOS_LilBaker_Upgrade06F_FIX05_Integrated_Field_PASS_CURRENT_2026-11-30.md": "1b1d675e2e4edb9b049aaf2128aeb2b10a016568e49391207bedf336c1021eb3",
+    "GPOS_LilBaker_Upgrade06F_Custody_Route_Decision_CURRENT_2026-11-30.md": "19e1f195b2cdfb26d8b6176b3cbc9fc657f37cca44c96d1e5cfad915de9c21a8",
+    "GPOS_WK_Engine_Cauldron_Surface01_CURRENT_2026-12-01.md": "6315eb31492a6ca2e1a353f572eb3b222ab28422bc536b8142899dec614bf530",
+    "GPOS_DataSteward_FIX19_PostrigiSQL_FIELD_PASS_CURRENT_2026-11-30.md": "fb256ee82cae877f2ed810cd682490bb85bd99481eaa71ce63207192eeebe505"
+  },
+  "checks": [
+    "donor and parent pins",
+    "six original source pins and corresponding source rows",
+    "Python compile",
+    "bash -n",
+    "actual source-check mode",
+    "parent unchanged"
+  ],
+  "native_cases_planned": 8,
+  "native_cases_executed": 0
+}

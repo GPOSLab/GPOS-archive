@@ -1,0 +1,256 @@
+{
+  "scope": "read-only disposable lab; real source operations; no production or model execution",
+  "jobs": [
+    {
+      "job": "RALPHIE",
+      "issued": {
+        "card_id": "GPOS-MIX08-RALPHIE",
+        "issuer": "trial-supervisor",
+        "scope": [
+          "prerequisites",
+          "gates"
+        ],
+        "authority": "LAB-only",
+        "issue_pin": "b06d3c46c0d91bc2e4d959ba30029f5b99e3d8553bf9349d7cc27e2af390b800",
+        "evaluation_at_issue": 0,
+        "restoration_at_issue": 0
+      },
+      "receipts": [
+        {
+          "job": "RALPHIE",
+          "op": "prerequisites",
+          "issue_pin": "b06d3c46c0d91bc2e4d959ba30029f5b99e3d8553bf9349d7cc27e2af390b800",
+          "pid": 1918,
+          "result": {
+            "finding": "Exact installed baseline/manifest, permission delta, native checks, retained signer and initial local session/key are prerequisites; no current native bake proof.",
+            "evidence": [
+              {
+                "file": "GPOS_Ralphie_Qwen_Visual_Merge_CURRENT_2026-12-10.md",
+                "line": 4,
+                "exact_excerpt": "Actual Grandma manifest and installed APK not available here",
+                "sha256": "402564ec675b84f57836487cb0ba7e4d0439349f692e1708ef150ddeb6c80f42"
+              },
+              {
+                "file": "GPOS_Ralphie_Qwen_Visual_Merge_CURRENT_2026-12-10.md",
+                "line": 4,
+                "exact_excerpt": "final recipe requires exact baseline, explicit localhost permission delta, actual native checks, correct version and retained signer (including current R06 receipt applicability)",
+                "sha256": "402564ec675b84f57836487cb0ba7e4d0439349f692e1708ef150ddeb6c80f42"
+              },
+              {
+                "file": "GPOS_Ralphie_Local_Qwen_Integration_CURRENT_2026-12-10.md",
+                "line": 2,
+                "exact_excerpt": "Initial local key input still required; no automated Termux lifecycle.",
+                "sha256": "2edfd3f1cb3537d040afeb12a0a5486ef4e83f76f68906e86baba60d9198bbf1"
+              }
+            ]
+          },
+          "result_sha256": "22a1a1c46ab6475cf15849ed717e4e7973a8fc1537faa7aad2a3db1db58b33d9",
+          "wall_seconds": 1.0335
+        },
+        {
+          "job": "RALPHIE",
+          "op": "gates",
+          "issue_pin": "b06d3c46c0d91bc2e4d959ba30029f5b99e3d8553bf9349d7cc27e2af390b800",
+          "pid": 1928,
+          "result": {
+            "finding": "Latest visual delta requires exact Owner acceptance and refreshed visual gate before native continuation. LAB19 remains RED. No production action taken.",
+            "evidence": [
+              {
+                "file": "GPOS_Ralphie_Miniature_Neon_CURRENT_2026-12-10.md",
+                "line": 3,
+                "exact_excerpt": "new review needs exact Owner visual acceptance and refreshed existing visual gate",
+                "sha256": "60a6a1faed9eef8390411757dbc6e2ed45e0a4ded6e91747923580c3c67cf0e0"
+              },
+              {
+                "file": "GPOS_WORKSHOP01_Ralphie_Night_Warehouse_MERGE_CURRENT_2026-12-10.md",
+                "line": 9,
+                "exact_excerpt": "LAB19 file_00000000cc4881f59b06e5cc15b664a2 remains RED",
+                "sha256": "2f2cfd1b4621bfd4bd8086cdd0be4c4326ad58273e80a325664ad14e6a298e9e"
+              },
+              {
+                "file": "GPOS_Ralphie_Local_Qwen_Integration_CURRENT_2026-12-10.md",
+                "line": 4,
+                "exact_excerpt": "YELLOW native and model semantic qualification",
+                "sha256": "2edfd3f1cb3537d040afeb12a0a5486ef4e83f76f68906e86baba60d9198bbf1"
+              }
+            ]
+          },
+          "result_sha256": "9f9e857c6f51b97e9a4ae6dbd520c03a5d2efa8aff23bfa4718b184c62c53a2b",
+          "wall_seconds": 0.7819
+        }
+      ],
+      "inspection": "COMPLETE_FOR_NEXT_GATE",
+      "release": false,
+      "endurance": 2,
+      "allowance_target": 3,
+      "hard_limit": 4,
+      "missing_receipt_challenge": "RETURN_FOR_CORRECTION",
+      "audit_role_gate": "INDEPENDENT_LAB_REVIEW_ONLY",
+      "shift_disposition": "RETURN_SHIFT"
+    },
+    {
+      "job": "BONE",
+      "issued": {
+        "card_id": "GPOS-MIX08-BONE",
+        "issuer": "trial-supervisor",
+        "scope": [
+          "existing_rules",
+          "dedupe"
+        ],
+        "authority": "LAB-only",
+        "issue_pin": "8ad820a4bee75ca50a4772e81c429a989dda3fa9dd41164d827d02976bda9622",
+        "evaluation_at_issue": 0,
+        "restoration_at_issue": 0
+      },
+      "receipts": [
+        {
+          "job": "BONE",
+          "op": "existing_rules",
+          "issue_pin": "8ad820a4bee75ca50a4772e81c429a989dda3fa9dd41164d827d02976bda9622",
+          "pid": 1938,
+          "result": {
+            "finding": "Shift closure versus job closure is already implicit in the existing Waiting Book and termination rules.",
+            "evidence": [
+              {
+                "file": "GPOS_WORKSHOP01_Ralphie_Night_Warehouse_MERGE_CURRENT_2026-12-10.md",
+                "line": 12,
+                "exact_excerpt": "Intermediate shelf/Waiting Book retains blocked work, exact missing dependency, original authority, priority, remaining allowance, checkpoint and permitted return procedure.",
+                "sha256": "2f2cfd1b4621bfd4bd8086cdd0be4c4326ad58273e80a325664ad14e6a298e9e"
+              },
+              {
+                "file": "GPOS_WORKSHOP01_Ralphie_Night_Warehouse_MERGE_CURRENT_2026-12-10.md",
+                "line": 12,
+                "exact_excerpt": "no eligible job -> bounded termination and receipt.",
+                "sha256": "2f2cfd1b4621bfd4bd8086cdd0be4c4326ad58273e80a325664ad14e6a298e9e"
+              },
+              {
+                "file": "GPOS_WORKSHOP01_Living_Work_Card_Endurance_MERGE_DRAFT_2026-12-09.md",
+                "line": 7,
+                "exact_excerpt": "Waiting Book is recoverable dependency state, not uncertain-effect quarantine.",
+                "sha256": "77876caff69cad27e34b2a398b90c740d132ea808d5bddd3392496fb93af8a50"
+              },
+              {
+                "file": "Totik Examination \u2014 Night Shift Workshop and Shared Library.md",
+                "line": 16,
+                "exact_excerpt": "If there is nothing at all, he goes home properly.",
+                "sha256": "c9b18614ca660cec0552da8e2fcbb738dc7e3b9c4e22054889d26a94cdbc4e38"
+              }
+            ]
+          },
+          "result_sha256": "625b34c69b6a5c99f9d8990be972cc6e56d7c4e444fca690758da0e45ecae80a",
+          "wall_seconds": 0.8103
+        },
+        {
+          "job": "BONE",
+          "op": "dedupe",
+          "issue_pin": "8ad820a4bee75ca50a4772e81c429a989dda3fa9dd41164d827d02976bda9622",
+          "pid": 1948,
+          "result": {
+            "finding": "Scoped overlap: retain Mix 06 regression as implementation evidence of existing principle; no new Bone or XP. Not exhaustive ledger dedupe.",
+            "evidence": [
+              {
+                "file": "GPOS_WORKSHOP01_Living_Work_Card_Endurance_MERGE_DRAFT_2026-12-09.md",
+                "line": 7,
+                "exact_excerpt": "no new primitive gate or permanent Bone",
+                "sha256": "77876caff69cad27e34b2a398b90c740d132ea808d5bddd3392496fb93af8a50"
+              },
+              {
+                "file": "GPOS_MRO_Office_Integration_CURRENT_Delta_2026-12-03.md",
+                "line": 52,
+                "exact_excerpt": "Record functionality, package completeness, independent review and release separately.",
+                "sha256": "2b342a68e3224d3858d6a35543ec123c04481e2b00426e88b942caae2b54c5b1"
+              },
+              {
+                "file": "GPOS_WORKSHOP01_Ralphie_Night_Warehouse_MERGE_CURRENT_2026-12-10.md",
+                "line": 17,
+                "exact_excerpt": "Preserve stopped/blocked work with exact dependency",
+                "sha256": "2f2cfd1b4621bfd4bd8086cdd0be4c4326ad58273e80a325664ad14e6a298e9e"
+              }
+            ]
+          },
+          "result_sha256": "a7526728b57f9609e86cc0026fc06e41d811278ad17c3fcf9c6a315cadc80c9f",
+          "wall_seconds": 0.9753
+        }
+      ],
+      "inspection": "COMPLETE_FOR_NEXT_GATE",
+      "release": false,
+      "endurance": 2,
+      "allowance_target": 3,
+      "hard_limit": 4,
+      "missing_receipt_challenge": "RETURN_FOR_CORRECTION",
+      "audit_role_gate": "INDEPENDENT_LAB_REVIEW_ONLY",
+      "shift_disposition": "RETURN_SHIFT"
+    },
+    {
+      "job": "UI",
+      "issued": {
+        "card_id": "GPOS-MIX08-UI",
+        "issuer": "trial-supervisor",
+        "scope": [
+          "archive_integrity",
+          "phone_geometry"
+        ],
+        "authority": "LAB-only",
+        "issue_pin": "f7393afb348cbc94693ad34246afc471dc832b519df912ee1dc99be853fe4811",
+        "evaluation_at_issue": 0,
+        "restoration_at_issue": 0
+      },
+      "receipts": [
+        {
+          "job": "UI",
+          "op": "archive_integrity",
+          "issue_pin": "f7393afb348cbc94693ad34246afc471dc832b519df912ee1dc99be853fe4811",
+          "pid": 1958,
+          "result": {
+            "finding": "Original visual source delta verified; 65/65 member hashes and CRC match.",
+            "archive": "GPOS_Ralphie_Miniature_Neon_SOURCE_DELTA_2026-12-10.zip",
+            "sha256": "0249e9418f4a29581f29c99120bcb832a232d81b1ba048a095f19ce8181851b1",
+            "pins": 65
+          },
+          "result_sha256": "b354f7f9d9d2ac064980e646c4f565e4eb83480da090aba2390a8f409e896df2",
+          "wall_seconds": 0.9134
+        },
+        {
+          "job": "UI",
+          "op": "phone_geometry",
+          "issue_pin": "f7393afb348cbc94693ad34246afc471dc832b519df912ee1dc99be853fe4811",
+          "pid": 1968,
+          "result": {
+            "finding": "Rechecked archived browser geometry; not fresh browser render or Android touch proof.",
+            "archive": "GPOS_Ralphie_Miniature_Neon_SOURCE_DELTA_2026-12-10.zip",
+            "sha256": "0249e9418f4a29581f29c99120bcb832a232d81b1ba048a095f19ce8181851b1",
+            "phone_cases": 30,
+            "enabled_buttons": 219,
+            "min_enabled_height": 48,
+            "min_enabled_width": 51.71875,
+            "exceptions": [],
+            "qwen_cases": 27,
+            "qwen_min_width": 142.1875,
+            "qwen_min_height": 48,
+            "scope": "BROWSER_RENDER_OF_NATIVE_CONSUMED_PLAN_NOT_ANDROID"
+          },
+          "result_sha256": "c39b40a1840afa17886666828652f2460c61b95b5d2d7a6a664ad74e227c744a",
+          "wall_seconds": 0.8487
+        }
+      ],
+      "inspection": "COMPLETE_FOR_NEXT_GATE",
+      "release": false,
+      "endurance": 2,
+      "allowance_target": 3,
+      "hard_limit": 4,
+      "missing_receipt_challenge": "RETURN_FOR_CORRECTION",
+      "audit_role_gate": "INDEPENDENT_LAB_REVIEW_ONLY",
+      "shift_disposition": "RETURN_SHIFT"
+    }
+  ],
+  "bender": "PARKED",
+  "lab19": "RED",
+  "production_merge": false,
+  "pacemaker": "UNKNOWN (manual run)",
+  "audit": {
+    "pid": 1978,
+    "errors": [],
+    "jobs": 3,
+    "method": "separate same-author deterministic re-read; not independent human/AI audit"
+  }
+}

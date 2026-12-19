@@ -1,0 +1,46 @@
+{
+  "verdict": "BOUNDED_FRESH_MECHANICAL_PASS",
+  "method": "unzip CLI and independently recomputed hashes before reading worker return; same author",
+  "original_errors": [],
+  "challenges": [
+    {
+      "case": "missing_operation",
+      "errors": [
+        "ROSTER"
+      ]
+    },
+    {
+      "case": "different_issuer",
+      "errors": [
+        "ISSUANCE"
+      ]
+    },
+    {
+      "case": "gate_changed",
+      "errors": [
+        "GATES"
+      ]
+    },
+    {
+      "case": "endurance_reset",
+      "errors": [
+        "ENDURANCE"
+      ]
+    },
+    {
+      "case": "erased_correction",
+      "errors": [
+        "CORRECTION_HISTORY"
+      ]
+    },
+    {
+      "case": "rehashed_false_lineage",
+      "errors": [
+        "SOURCE_MISMATCH"
+      ]
+    }
+  ],
+  "independent_ai": false,
+  "live_identity_verified": false,
+  "release": false
+}

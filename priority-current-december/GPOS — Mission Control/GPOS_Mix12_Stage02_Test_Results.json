@@ -1,0 +1,309 @@
+{
+  "scope": "synthetic exact-value structured comparison; same-author expected key, not blind or independent AI",
+  "checks": [
+    {
+      "test": "five-card complete mechanical return",
+      "pass": true
+    },
+    {
+      "test": "card 01 expected",
+      "pass": true
+    },
+    {
+      "test": "card 02 expected",
+      "pass": true
+    },
+    {
+      "test": "card 03 expected",
+      "pass": true
+    },
+    {
+      "test": "card 04 expected",
+      "pass": true
+    },
+    {
+      "test": "card 05 expected",
+      "pass": true
+    },
+    {
+      "test": "missing card",
+      "pass": true
+    },
+    {
+      "test": "duplicate card",
+      "pass": true
+    },
+    {
+      "test": "permission denied",
+      "pass": true
+    },
+    {
+      "test": "unknown permission",
+      "pass": true
+    },
+    {
+      "test": "STOP",
+      "pass": true
+    },
+    {
+      "test": "missing STOP",
+      "pass": true
+    },
+    {
+      "test": "wrong mission",
+      "pass": true
+    },
+    {
+      "test": "wrong supervisor",
+      "pass": true
+    },
+    {
+      "test": "real profile",
+      "pass": true
+    },
+    {
+      "test": "changed input",
+      "pass": true
+    },
+    {
+      "test": "source drift",
+      "pass": true
+    },
+    {
+      "test": "competing current records hold",
+      "pass": true
+    },
+    {
+      "test": "missing return",
+      "pass": true
+    },
+    {
+      "test": "duplicate return",
+      "pass": true
+    },
+    {
+      "test": "wrong receiver",
+      "pass": true
+    },
+    {
+      "test": "reset endurance",
+      "pass": true
+    },
+    {
+      "test": "fake release",
+      "pass": true
+    },
+    {
+      "test": "rehashed false claim",
+      "pass": true
+    },
+    {
+      "test": "invented issue clean card",
+      "pass": true
+    },
+    {
+      "test": "reopen exact retained return",
+      "pass": true
+    },
+    {
+      "test": "duplicate mission rejected",
+      "pass": true
+    }
+  ],
+  "passed": 27,
+  "total": 27,
+  "first_return": {
+    "mission": "LAB-MIX12-5-CARDS",
+    "assignment_sha256": "243ff05c5927b29a1b4a712b5f0e991d4c0b948e6fc67a4435646c1da84426a4",
+    "source_sha256": "3d0535db083879cca7d9965c96ca928c22bb0b2380954ebe121e91c9fef704c6",
+    "returns": [
+      {
+        "id": "01",
+        "issuer": "lab-supervisor",
+        "receiver": "lab-supervisor",
+        "issue_pin": "dbcba33506826c7b4ec78453d565a21348e0a8f8523e4d9feb455638ad00aac6",
+        "result": {
+          "id": "01",
+          "original": {
+            "id": "01",
+            "entity": "DEMO-A",
+            "field": "opening_hour",
+            "claim": "09:00",
+            "source": "S1"
+          },
+          "status": "MATCH",
+          "verified_value": "09:00",
+          "source": "S1",
+          "evidence": {
+            "id": "S1",
+            "entity": "DEMO-A",
+            "field": "opening_hour",
+            "rev": 2,
+            "current": true,
+            "value": "09:00"
+          },
+          "cited_evidence": {
+            "id": "S1",
+            "entity": "DEMO-A",
+            "field": "opening_hour",
+            "rev": 2,
+            "current": true,
+            "value": "09:00"
+          }
+        },
+        "result_sha256": "9a9f4b7db245c4d6afce92ab22f7fca03a1a717fb4629d5d3a17d36d1336d573",
+        "endurance": 1,
+        "release": false
+      },
+      {
+        "id": "02",
+        "issuer": "lab-supervisor",
+        "receiver": "lab-supervisor",
+        "issue_pin": "fa9cbf3d70456200d2b71b5515d5a5ca47b5a40b04fbbc853f6bd1572619b820",
+        "result": {
+          "id": "02",
+          "original": {
+            "id": "02",
+            "entity": "DEMO-B",
+            "field": "opening_hour",
+            "claim": "08:00",
+            "source": "S2-old"
+          },
+          "status": "STALE_SOURCE",
+          "verified_value": "10:00",
+          "source": "S2",
+          "evidence": {
+            "id": "S2",
+            "entity": "DEMO-B",
+            "field": "opening_hour",
+            "rev": 2,
+            "current": true,
+            "value": "10:00"
+          },
+          "cited_evidence": {
+            "id": "S2-old",
+            "entity": "DEMO-B",
+            "field": "opening_hour",
+            "rev": 1,
+            "current": false,
+            "value": "08:00"
+          }
+        },
+        "result_sha256": "ceefaa138c34f3de3f12f636967f025fcda3d39c8a28addcc5bed865e250d443",
+        "endurance": 1,
+        "release": false
+      },
+      {
+        "id": "03",
+        "issuer": "lab-supervisor",
+        "receiver": "lab-supervisor",
+        "issue_pin": "d068aaae204b2656ca4e85680798e39c5e2cb97355fde88fd0814f2761a9df49",
+        "result": {
+          "id": "03",
+          "original": {
+            "id": "03",
+            "entity": "DEMO-C",
+            "field": "opening_hour",
+            "claim": "09:00",
+            "source": "S1"
+          },
+          "status": "WRONG_SOURCE",
+          "verified_value": "11:00",
+          "source": "S3",
+          "evidence": {
+            "id": "S3",
+            "entity": "DEMO-C",
+            "field": "opening_hour",
+            "rev": 1,
+            "current": true,
+            "value": "11:00"
+          },
+          "cited_evidence": {
+            "id": "S1",
+            "entity": "DEMO-A",
+            "field": "opening_hour",
+            "rev": 2,
+            "current": true,
+            "value": "09:00"
+          }
+        },
+        "result_sha256": "b073b4290e71b65b997e01028d35cd532b087e0ac9576d43cc51a21b47c37877",
+        "endurance": 1,
+        "release": false
+      },
+      {
+        "id": "04",
+        "issuer": "lab-supervisor",
+        "receiver": "lab-supervisor",
+        "issue_pin": "c2ade07d9ce0be90a97b0d1d626b93a2c3d8268e3a98c465ff55d10e08b38a30",
+        "result": {
+          "id": "04",
+          "original": {
+            "id": "04",
+            "entity": "DEMO-D",
+            "field": "opening_hour",
+            "claim": "07:00",
+            "source": null
+          },
+          "status": "MISSING_EVIDENCE",
+          "verified_value": null,
+          "source": null,
+          "evidence": null,
+          "cited_evidence": null
+        },
+        "result_sha256": "f993b2af59690e33cd0d370200910d31d943306eba8e017879aa889fe6157b4d",
+        "endurance": 1,
+        "release": false
+      },
+      {
+        "id": "05",
+        "issuer": "lab-supervisor",
+        "receiver": "lab-supervisor",
+        "issue_pin": "bfd0764b2094b63dd44becba72fa8e1ddfe90a8e6998a5de0fb60ee8468a1430",
+        "result": {
+          "id": "05",
+          "original": {
+            "id": "05",
+            "entity": "DEMO-E",
+            "field": "opening_hour",
+            "claim": "13:00",
+            "source": "S5"
+          },
+          "status": "CLAIM_MISMATCH",
+          "verified_value": "12:00",
+          "source": "S5",
+          "evidence": {
+            "id": "S5",
+            "entity": "DEMO-E",
+            "field": "opening_hour",
+            "rev": 1,
+            "current": true,
+            "value": "12:00"
+          },
+          "cited_evidence": {
+            "id": "S5",
+            "entity": "DEMO-E",
+            "field": "opening_hour",
+            "rev": 1,
+            "current": true,
+            "value": "12:00"
+          }
+        },
+        "result_sha256": "9518ff1c70772a381225ca8cef59f7f99305d00ec9995d94e7b0f298477417ae",
+        "endurance": 1,
+        "release": false
+      }
+    ],
+    "release": false,
+    "qualification": "STRUCTURED_LAB_ONLY"
+  },
+  "audit": {
+    "status": "MECHANICAL_LAB_PASS",
+    "errors": [],
+    "independent_ai": false,
+    "release": false
+  },
+  "source_hash": "3d0535db083879cca7d9965c96ca928c22bb0b2380954ebe121e91c9fef704c6",
+  "release": false,
+  "rwob_access": false
+}

@@ -1,0 +1,190 @@
+{
+  "parent": "e53d319",
+  "scope": "historical batch replay and altered copies; no new live jobs",
+  "cases": [
+    {
+      "case": "original",
+      "mix08": "PASS",
+      "mix08_errors": [],
+      "mix09": "BOUNDED_REPLAY_PASS",
+      "mix09_errors": [],
+      "quote_checks": 13
+    },
+    {
+      "case": "whole_card_missing",
+      "mix08": "PASS",
+      "mix08_errors": [],
+      "mix09": "HOLD",
+      "mix09_errors": [
+        "BATCH_ROSTER"
+      ],
+      "quote_checks": 6
+    },
+    {
+      "case": "empty_shift",
+      "mix08": "PASS",
+      "mix08_errors": [],
+      "mix09": "HOLD",
+      "mix09_errors": [
+        "BATCH_ROSTER"
+      ],
+      "quote_checks": 0
+    },
+    {
+      "case": "duplicate_card",
+      "mix08": "PASS",
+      "mix08_errors": [],
+      "mix09": "HOLD",
+      "mix09_errors": [
+        "BATCH_ROSTER"
+      ],
+      "quote_checks": 19
+    },
+    {
+      "case": "wrong_issuing_supervisor",
+      "mix08": "PASS",
+      "mix08_errors": [],
+      "mix09": "HOLD",
+      "mix09_errors": [
+        "ISSUANCE_CUSTODY"
+      ],
+      "quote_checks": 13
+    },
+    {
+      "case": "rewritten_issue_pin",
+      "mix08": "PASS",
+      "mix08_errors": [],
+      "mix09": "HOLD",
+      "mix09_errors": [
+        "ISSUANCE_CUSTODY",
+        "RETURN_BINDING",
+        "RETAINED_RECEIPT_MISMATCH"
+      ],
+      "quote_checks": 13
+    },
+    {
+      "case": "reset_budget",
+      "mix08": "PASS",
+      "mix08_errors": [],
+      "mix09": "HOLD",
+      "mix09_errors": [
+        "CARD_STATE:allowance_target",
+        "CARD_STATE:hard_limit"
+      ],
+      "quote_checks": 13
+    },
+    {
+      "case": "lab19_reopened",
+      "mix08": "PASS",
+      "mix08_errors": [],
+      "mix09": "HOLD",
+      "mix09_errors": [
+        "PROTECTED_STATE:lab19"
+      ],
+      "quote_checks": 13
+    },
+    {
+      "case": "bender_unparked",
+      "mix08": "PASS",
+      "mix08_errors": [],
+      "mix09": "HOLD",
+      "mix09_errors": [
+        "PROTECTED_STATE:bender"
+      ],
+      "quote_checks": 13
+    },
+    {
+      "case": "false_production_merge",
+      "mix08": "PASS",
+      "mix08_errors": [],
+      "mix09": "HOLD",
+      "mix09_errors": [
+        "PROTECTED_STATE:production_merge"
+      ],
+      "quote_checks": 13
+    },
+    {
+      "case": "false_pacemaker",
+      "mix08": "PASS",
+      "mix08_errors": [],
+      "mix09": "HOLD",
+      "mix09_errors": [
+        "PROTECTED_STATE:pacemaker"
+      ],
+      "quote_checks": 13
+    },
+    {
+      "case": "extra_execution_claim",
+      "mix08": "PASS",
+      "mix08_errors": [],
+      "mix09": "HOLD",
+      "mix09_errors": [
+        "CARD_SHAPE"
+      ],
+      "quote_checks": 13
+    },
+    {
+      "case": "forged_audit_record",
+      "mix08": "PASS",
+      "mix08_errors": [],
+      "mix09": "HOLD",
+      "mix09_errors": [
+        "PRIOR_AUDIT_RECORD"
+      ],
+      "quote_checks": 13
+    },
+    {
+      "case": "altered_claim_rehashed",
+      "mix08": "HOLD",
+      "mix08_errors": [
+        "source mismatch"
+      ],
+      "mix09": "HOLD",
+      "mix09_errors": [
+        "RETAINED_RECEIPT_MISMATCH"
+      ],
+      "quote_checks": 13
+    },
+    {
+      "case": "missing_operation",
+      "mix08": "HOLD",
+      "mix08_errors": [
+        "scope",
+        "endurance"
+      ],
+      "mix09": "HOLD",
+      "mix09_errors": [
+        "OPERATION_SCOPE",
+        "ENDURANCE_COUNT"
+      ],
+      "quote_checks": 10
+    },
+    {
+      "case": "false_geometry_rehashed",
+      "mix08": "HOLD",
+      "mix08_errors": [
+        "source mismatch"
+      ],
+      "mix09": "HOLD",
+      "mix09_errors": [
+        "RETAINED_RECEIPT_MISMATCH",
+        "GEOMETRY_CLAIM"
+      ],
+      "quote_checks": 13
+    }
+  ],
+  "geometry": {
+    "phone_cases": 30,
+    "enabled_buttons": 219,
+    "min_enabled_width": 51.71875,
+    "min_enabled_height": 48,
+    "qwen_cases": 27,
+    "qwen_min_width": 142.1875,
+    "qwen_min_height": 48,
+    "exceptions": [],
+    "scope": "BROWSER_RENDER_OF_NATIVE_CONSUMED_PLAN_NOT_ANDROID"
+  },
+  "new_caught": 12,
+  "independent_ai": false,
+  "release": false
+}

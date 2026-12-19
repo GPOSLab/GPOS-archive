@@ -1,0 +1,10 @@
+# Music Lab — Owner's intentional early ending
+2026-12-07 | Supplement to GPOS_Music_Lab_Archaeology_Consolidated_Handoff_2026-12-07.md; archaeology remains closed, no production authorized.
+
+## Owner testimony
+Owner played drums in a band that composed its own hardcore-punk-like songs (approximately eight or nine). In most songs the band intentionally ended one measure earlier than the expected phrase ending, as a recurring joke: a feeling that something is missing. Coordinating the ending during rehearsals was very difficult, but Owner found the result amusing. Exact songs, meter, phrase lengths, dates, recordings and listener reactions have not been established. This is first-hand reported rehearsal experience, not independently verified audio or measured listener testing.
+
+## Candidate: intentional phrase truncation / one-bar-early ending
+Deliberately establish a predictable phrase then omit its expected final bar and stop in concert. Illustrative only: an expected eight-bar phrase ends after bar seven; not a claim about the band's actual meter. Distinguish a coordinated musical decision from random premature cutoff, a shortened individual bar, or a playback defect. Potential reuse under Emotional Wave Arrangement / musical expectation and the existing deadpan/anticlimax method for Союзмультгрохот. Candidate only, no tracklist change or mandatory technique. A possible later comparison uses the same original riff with normal closure vs one-bar-early closure, Owner judges whether the missing beat of expectation is amusing rather than broken; do not execute now. For ensemble rehearsal, agree on the final cue and count the shortened phrase; no test run here.
+
+GPOS GREEN on preserving the Owner's experience; DM agrees, YELLOW on transferable effectiveness pending Owner audition; PURPLE on new production. Jerry: preserve one full measure vs one beat distinction. Marusya: append-only delta, original handoff unchanged. Dobby/Gertruda/Bone Smuggler: candidate under existing family, no new Bone or XP. No recordings recovered, no independent listening.

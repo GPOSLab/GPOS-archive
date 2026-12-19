@@ -1,0 +1,551 @@
+{
+  "scope": "synthetic phone formatting, same author, no independent examiner",
+  "expected_fit": {
+    "01": "SAME_REPRESENTATION_ONLY",
+    "02": "DIFFERENT",
+    "03": "DIFFERENT",
+    "04": "HOLD_REPRESENTATION",
+    "05": "HOLD_EVIDENCE"
+  },
+  "runs": [
+    {
+      "return": {
+        "mission": "LAB-MIX12-CONTROLLED-FIT",
+        "assignment_sha256": "d1db0ba6d5ab2a046dbb1a151f7e3140d7749c189c38d361dd8ecd7330747a36",
+        "source_sha256": "559bf368ea877e9b9d9015a26a6ed26f22bb6930161c2d68ec8b975899ac3cde",
+        "returns": [
+          {
+            "id": "01",
+            "issuer": "lab-supervisor",
+            "receiver": "lab-supervisor",
+            "issue_pin": "f2dbcf010cfd64a25a8f7629f2f4d5b6627949cee47408c7ae6ce74fb8b36112",
+            "result": {
+              "id": "01",
+              "original": {
+                "id": "01",
+                "entity": "FICTION-FIT-01",
+                "field": "phone",
+                "claim": "+1 (416) 555-0101",
+                "source": "fit-01"
+              },
+              "status": "CLAIM_MISMATCH",
+              "verified_value": "+14165550101",
+              "source": "fit-01",
+              "evidence": {
+                "id": "fit-01",
+                "entity": "FICTION-FIT-01",
+                "field": "phone",
+                "rev": 2,
+                "current": true,
+                "value": "+14165550101"
+              },
+              "cited_evidence": {
+                "id": "fit-01",
+                "entity": "FICTION-FIT-01",
+                "field": "phone",
+                "rev": 2,
+                "current": true,
+                "value": "+14165550101"
+              },
+              "controlled_fit": {
+                "method": "THERMAL_INTERFERENCE_FIT_CANDIDATE",
+                "card_sha256": "c5efa5d2a03bf96f28419f4720ae59b9f4f332125aabf37dc61908806d801dee",
+                "selected_sha256": "65618277b667ac2b3954d57e96649c555d0b99f1481881cd97639e50c73722ce",
+                "cited_sha256": "65618277b667ac2b3954d57e96649c555d0b99f1481881cd97639e50c73722ce",
+                "authoritative_status": "CLAIM_MISMATCH",
+                "release": false,
+                "scope": "SYNTHETIC_ONLY",
+                "fit": "SAME_REPRESENTATION_ONLY",
+                "card_view": "e7fa186c28c741bd777fc26e5be52cc9f11b189b87315ba5614783bbfa0d8c9c",
+                "source_view": "bfbd746a8ce19f480d2def56056bdcd87a79f91b6e5945c2f2db5a491cd95a8b"
+              }
+            },
+            "result_sha256": "bedad92337464022d563254c1913e62607b1b972c41fdf2c662d923213e02e63",
+            "endurance": 1,
+            "release": false
+          },
+          {
+            "id": "02",
+            "issuer": "lab-supervisor",
+            "receiver": "lab-supervisor",
+            "issue_pin": "a6dd49d817c9b10c598fe6e84e5bcb150f31fb04d66f575d029c58393681250d",
+            "result": {
+              "id": "02",
+              "original": {
+                "id": "02",
+                "entity": "FICTION-FIT-02",
+                "field": "phone",
+                "claim": "+1 416 555 0102",
+                "source": "fit-02"
+              },
+              "status": "CLAIM_MISMATCH",
+              "verified_value": "+1 416 555 0109",
+              "source": "fit-02",
+              "evidence": {
+                "id": "fit-02",
+                "entity": "FICTION-FIT-02",
+                "field": "phone",
+                "rev": 2,
+                "current": true,
+                "value": "+1 416 555 0109"
+              },
+              "cited_evidence": {
+                "id": "fit-02",
+                "entity": "FICTION-FIT-02",
+                "field": "phone",
+                "rev": 2,
+                "current": true,
+                "value": "+1 416 555 0109"
+              },
+              "controlled_fit": {
+                "method": "THERMAL_INTERFERENCE_FIT_CANDIDATE",
+                "card_sha256": "1b28f71e8f7c9eff620d6123cdbc261863271898c2d61a043d132545fb749959",
+                "selected_sha256": "77cc39cafc021c8cc93deaba987a6559a928ed6a649fca35af678ff1cb6bd3ad",
+                "cited_sha256": "77cc39cafc021c8cc93deaba987a6559a928ed6a649fca35af678ff1cb6bd3ad",
+                "authoritative_status": "CLAIM_MISMATCH",
+                "release": false,
+                "scope": "SYNTHETIC_ONLY",
+                "fit": "DIFFERENT",
+                "card_view": "c48fcdfcda87d8e7339cf883b39b37bcca1d165ecfbcd70dc110c592c9409d6f",
+                "source_view": "2aab604ff970bc3e182ac284fe0473ac0875d72f64a6e6149c6c6f78cbc2f765"
+              }
+            },
+            "result_sha256": "8caea420c0a047fa69fafa2818f3a215e9de954b9652fa14633800c7eae8bb01",
+            "endurance": 1,
+            "release": false
+          },
+          {
+            "id": "03",
+            "issuer": "lab-supervisor",
+            "receiver": "lab-supervisor",
+            "issue_pin": "f83f81c91c0cab7cffd2d2427fbc3f5ce16d3d3d38ea3fe9e61ebfe23bab5f52",
+            "result": {
+              "id": "03",
+              "original": {
+                "id": "03",
+                "entity": "FICTION-FIT-03",
+                "field": "phone",
+                "claim": "+1 416 555 0103",
+                "source": "fit-03"
+              },
+              "status": "CLAIM_MISMATCH",
+              "verified_value": "+1 416 555 0103 ext. 07",
+              "source": "fit-03",
+              "evidence": {
+                "id": "fit-03",
+                "entity": "FICTION-FIT-03",
+                "field": "phone",
+                "rev": 2,
+                "current": true,
+                "value": "+1 416 555 0103 ext. 07"
+              },
+              "cited_evidence": {
+                "id": "fit-03",
+                "entity": "FICTION-FIT-03",
+                "field": "phone",
+                "rev": 2,
+                "current": true,
+                "value": "+1 416 555 0103 ext. 07"
+              },
+              "controlled_fit": {
+                "method": "THERMAL_INTERFERENCE_FIT_CANDIDATE",
+                "card_sha256": "f5ae9902b7946c5d8b248a906fb19fcde39379be7715b1d6e09499fd699088e1",
+                "selected_sha256": "9a9531ed433ce42ffe9a1d11ce60bf360c1c454245dabacbe2d10c2f20c4877d",
+                "cited_sha256": "9a9531ed433ce42ffe9a1d11ce60bf360c1c454245dabacbe2d10c2f20c4877d",
+                "authoritative_status": "CLAIM_MISMATCH",
+                "release": false,
+                "scope": "SYNTHETIC_ONLY",
+                "fit": "DIFFERENT",
+                "card_view": "916dfbfc8dbe1c2787e56734ca4536c4200c8f3488087132ddad8daff6b06a44",
+                "source_view": "e7835f94f4572475596a4b694ef5a6ad10cd5946e433ff147e99f837198a3d71"
+              }
+            },
+            "result_sha256": "43d38ef16cc2fa61008d5ae221ca86405928665db8246a3e7794f225aeff71bf",
+            "endurance": 1,
+            "release": false
+          },
+          {
+            "id": "04",
+            "issuer": "lab-supervisor",
+            "receiver": "lab-supervisor",
+            "issue_pin": "88257591afe72ecd8517a8c8316c83cbbf7ef1ec7ef0c5dac54a82f99803b942",
+            "result": {
+              "id": "04",
+              "original": {
+                "id": "04",
+                "entity": "FICTION-FIT-04",
+                "field": "phone",
+                "claim": "416 555 0104",
+                "source": "fit-04"
+              },
+              "status": "CLAIM_MISMATCH",
+              "verified_value": "+1 416 555 0104",
+              "source": "fit-04",
+              "evidence": {
+                "id": "fit-04",
+                "entity": "FICTION-FIT-04",
+                "field": "phone",
+                "rev": 2,
+                "current": true,
+                "value": "+1 416 555 0104"
+              },
+              "cited_evidence": {
+                "id": "fit-04",
+                "entity": "FICTION-FIT-04",
+                "field": "phone",
+                "rev": 2,
+                "current": true,
+                "value": "+1 416 555 0104"
+              },
+              "controlled_fit": {
+                "method": "THERMAL_INTERFERENCE_FIT_CANDIDATE",
+                "card_sha256": "249fad5ae29b61040a19b2a6f96fab338e81a24e52e72588679410b7bee63d79",
+                "selected_sha256": "c0fd99a5ecaa245417f3dcc60239ea46f85845d354b5a30363369d3b057dc93a",
+                "cited_sha256": "c0fd99a5ecaa245417f3dcc60239ea46f85845d354b5a30363369d3b057dc93a",
+                "authoritative_status": "CLAIM_MISMATCH",
+                "release": false,
+                "scope": "SYNTHETIC_ONLY",
+                "fit": "HOLD_REPRESENTATION",
+                "card_view": null,
+                "source_view": "466f3622da133bda9fd5def54d70012d7ebdbc2ff69a477af0f960c703af8972"
+              }
+            },
+            "result_sha256": "03b84854c6f5f2b53a0534dafc7f0339781851b2ffa64cd5279f251f85944b5b",
+            "endurance": 1,
+            "release": false
+          },
+          {
+            "id": "05",
+            "issuer": "lab-supervisor",
+            "receiver": "lab-supervisor",
+            "issue_pin": "65dcbeb5a9312059eef7601bde82334be227a64cfaa1ca8a24b3c097c110fb13",
+            "result": {
+              "id": "05",
+              "original": {
+                "id": "05",
+                "entity": "FICTION-FIT-05",
+                "field": "phone",
+                "claim": "+1 416 555 0105",
+                "source": "fit-other"
+              },
+              "status": "WRONG_SOURCE",
+              "verified_value": "+1 416 555 0105",
+              "source": "fit-05",
+              "evidence": {
+                "id": "fit-05",
+                "entity": "FICTION-FIT-05",
+                "field": "phone",
+                "rev": 2,
+                "current": true,
+                "value": "+1 416 555 0105"
+              },
+              "cited_evidence": {
+                "id": "fit-other",
+                "entity": "FICTION-FIT-OTHER",
+                "field": "phone",
+                "rev": 2,
+                "current": true,
+                "value": "+1 416 555 0105"
+              },
+              "controlled_fit": {
+                "method": "THERMAL_INTERFERENCE_FIT_CANDIDATE",
+                "card_sha256": "19fc2a3f00c2cb6d4f0091d86b69f50a74ecfae6e2f06404e83e4583337f1628",
+                "selected_sha256": "048edad013002f0d203d0baee734a6f600bd2a81c81340e250fbfca3ac2834eb",
+                "cited_sha256": "3d2c916a2b6e06f89d1bceb896364cb1ea35fb722af6c2ffa603a8882f4fc984",
+                "authoritative_status": "WRONG_SOURCE",
+                "release": false,
+                "scope": "SYNTHETIC_ONLY",
+                "fit": "HOLD_EVIDENCE",
+                "card_view": null,
+                "source_view": null
+              }
+            },
+            "result_sha256": "b1acc177f094ba7ee5403858a0a547a6bacbf165a1abaaf085b45f78add9c5c9",
+            "endurance": 1,
+            "release": false
+          }
+        ],
+        "release": false,
+        "qualification": "STRUCTURED_LAB_ONLY"
+      },
+      "audit": {
+        "status": "MECHANICAL_LAB_PASS",
+        "errors": [],
+        "independent_ai": false,
+        "release": false
+      },
+      "sha256": "541efd405f3937100ff632a2745174317baeff44607706f8bd00fc645c6c335b"
+    },
+    {
+      "return": {
+        "mission": "LAB-MIX12-CONTROLLED-FIT",
+        "assignment_sha256": "d1db0ba6d5ab2a046dbb1a151f7e3140d7749c189c38d361dd8ecd7330747a36",
+        "source_sha256": "559bf368ea877e9b9d9015a26a6ed26f22bb6930161c2d68ec8b975899ac3cde",
+        "returns": [
+          {
+            "id": "01",
+            "issuer": "lab-supervisor",
+            "receiver": "lab-supervisor",
+            "issue_pin": "f2dbcf010cfd64a25a8f7629f2f4d5b6627949cee47408c7ae6ce74fb8b36112",
+            "result": {
+              "id": "01",
+              "original": {
+                "id": "01",
+                "entity": "FICTION-FIT-01",
+                "field": "phone",
+                "claim": "+1 (416) 555-0101",
+                "source": "fit-01"
+              },
+              "status": "CLAIM_MISMATCH",
+              "verified_value": "+14165550101",
+              "source": "fit-01",
+              "evidence": {
+                "id": "fit-01",
+                "entity": "FICTION-FIT-01",
+                "field": "phone",
+                "rev": 2,
+                "current": true,
+                "value": "+14165550101"
+              },
+              "cited_evidence": {
+                "id": "fit-01",
+                "entity": "FICTION-FIT-01",
+                "field": "phone",
+                "rev": 2,
+                "current": true,
+                "value": "+14165550101"
+              },
+              "controlled_fit": {
+                "method": "THERMAL_INTERFERENCE_FIT_CANDIDATE",
+                "card_sha256": "c5efa5d2a03bf96f28419f4720ae59b9f4f332125aabf37dc61908806d801dee",
+                "selected_sha256": "65618277b667ac2b3954d57e96649c555d0b99f1481881cd97639e50c73722ce",
+                "cited_sha256": "65618277b667ac2b3954d57e96649c555d0b99f1481881cd97639e50c73722ce",
+                "authoritative_status": "CLAIM_MISMATCH",
+                "release": false,
+                "scope": "SYNTHETIC_ONLY",
+                "fit": "SAME_REPRESENTATION_ONLY",
+                "card_view": "e7fa186c28c741bd777fc26e5be52cc9f11b189b87315ba5614783bbfa0d8c9c",
+                "source_view": "bfbd746a8ce19f480d2def56056bdcd87a79f91b6e5945c2f2db5a491cd95a8b"
+              }
+            },
+            "result_sha256": "bedad92337464022d563254c1913e62607b1b972c41fdf2c662d923213e02e63",
+            "endurance": 1,
+            "release": false
+          },
+          {
+            "id": "02",
+            "issuer": "lab-supervisor",
+            "receiver": "lab-supervisor",
+            "issue_pin": "a6dd49d817c9b10c598fe6e84e5bcb150f31fb04d66f575d029c58393681250d",
+            "result": {
+              "id": "02",
+              "original": {
+                "id": "02",
+                "entity": "FICTION-FIT-02",
+                "field": "phone",
+                "claim": "+1 416 555 0102",
+                "source": "fit-02"
+              },
+              "status": "CLAIM_MISMATCH",
+              "verified_value": "+1 416 555 0109",
+              "source": "fit-02",
+              "evidence": {
+                "id": "fit-02",
+                "entity": "FICTION-FIT-02",
+                "field": "phone",
+                "rev": 2,
+                "current": true,
+                "value": "+1 416 555 0109"
+              },
+              "cited_evidence": {
+                "id": "fit-02",
+                "entity": "FICTION-FIT-02",
+                "field": "phone",
+                "rev": 2,
+                "current": true,
+                "value": "+1 416 555 0109"
+              },
+              "controlled_fit": {
+                "method": "THERMAL_INTERFERENCE_FIT_CANDIDATE",
+                "card_sha256": "1b28f71e8f7c9eff620d6123cdbc261863271898c2d61a043d132545fb749959",
+                "selected_sha256": "77cc39cafc021c8cc93deaba987a6559a928ed6a649fca35af678ff1cb6bd3ad",
+                "cited_sha256": "77cc39cafc021c8cc93deaba987a6559a928ed6a649fca35af678ff1cb6bd3ad",
+                "authoritative_status": "CLAIM_MISMATCH",
+                "release": false,
+                "scope": "SYNTHETIC_ONLY",
+                "fit": "DIFFERENT",
+                "card_view": "c48fcdfcda87d8e7339cf883b39b37bcca1d165ecfbcd70dc110c592c9409d6f",
+                "source_view": "2aab604ff970bc3e182ac284fe0473ac0875d72f64a6e6149c6c6f78cbc2f765"
+              }
+            },
+            "result_sha256": "8caea420c0a047fa69fafa2818f3a215e9de954b9652fa14633800c7eae8bb01",
+            "endurance": 1,
+            "release": false
+          },
+          {
+            "id": "03",
+            "issuer": "lab-supervisor",
+            "receiver": "lab-supervisor",
+            "issue_pin": "f83f81c91c0cab7cffd2d2427fbc3f5ce16d3d3d38ea3fe9e61ebfe23bab5f52",
+            "result": {
+              "id": "03",
+              "original": {
+                "id": "03",
+                "entity": "FICTION-FIT-03",
+                "field": "phone",
+                "claim": "+1 416 555 0103",
+                "source": "fit-03"
+              },
+              "status": "CLAIM_MISMATCH",
+              "verified_value": "+1 416 555 0103 ext. 07",
+              "source": "fit-03",
+              "evidence": {
+                "id": "fit-03",
+                "entity": "FICTION-FIT-03",
+                "field": "phone",
+                "rev": 2,
+                "current": true,
+                "value": "+1 416 555 0103 ext. 07"
+              },
+              "cited_evidence": {
+                "id": "fit-03",
+                "entity": "FICTION-FIT-03",
+                "field": "phone",
+                "rev": 2,
+                "current": true,
+                "value": "+1 416 555 0103 ext. 07"
+              },
+              "controlled_fit": {
+                "method": "THERMAL_INTERFERENCE_FIT_CANDIDATE",
+                "card_sha256": "f5ae9902b7946c5d8b248a906fb19fcde39379be7715b1d6e09499fd699088e1",
+                "selected_sha256": "9a9531ed433ce42ffe9a1d11ce60bf360c1c454245dabacbe2d10c2f20c4877d",
+                "cited_sha256": "9a9531ed433ce42ffe9a1d11ce60bf360c1c454245dabacbe2d10c2f20c4877d",
+                "authoritative_status": "CLAIM_MISMATCH",
+                "release": false,
+                "scope": "SYNTHETIC_ONLY",
+                "fit": "DIFFERENT",
+                "card_view": "916dfbfc8dbe1c2787e56734ca4536c4200c8f3488087132ddad8daff6b06a44",
+                "source_view": "e7835f94f4572475596a4b694ef5a6ad10cd5946e433ff147e99f837198a3d71"
+              }
+            },
+            "result_sha256": "43d38ef16cc2fa61008d5ae221ca86405928665db8246a3e7794f225aeff71bf",
+            "endurance": 1,
+            "release": false
+          },
+          {
+            "id": "04",
+            "issuer": "lab-supervisor",
+            "receiver": "lab-supervisor",
+            "issue_pin": "88257591afe72ecd8517a8c8316c83cbbf7ef1ec7ef0c5dac54a82f99803b942",
+            "result": {
+              "id": "04",
+              "original": {
+                "id": "04",
+                "entity": "FICTION-FIT-04",
+                "field": "phone",
+                "claim": "416 555 0104",
+                "source": "fit-04"
+              },
+              "status": "CLAIM_MISMATCH",
+              "verified_value": "+1 416 555 0104",
+              "source": "fit-04",
+              "evidence": {
+                "id": "fit-04",
+                "entity": "FICTION-FIT-04",
+                "field": "phone",
+                "rev": 2,
+                "current": true,
+                "value": "+1 416 555 0104"
+              },
+              "cited_evidence": {
+                "id": "fit-04",
+                "entity": "FICTION-FIT-04",
+                "field": "phone",
+                "rev": 2,
+                "current": true,
+                "value": "+1 416 555 0104"
+              },
+              "controlled_fit": {
+                "method": "THERMAL_INTERFERENCE_FIT_CANDIDATE",
+                "card_sha256": "249fad5ae29b61040a19b2a6f96fab338e81a24e52e72588679410b7bee63d79",
+                "selected_sha256": "c0fd99a5ecaa245417f3dcc60239ea46f85845d354b5a30363369d3b057dc93a",
+                "cited_sha256": "c0fd99a5ecaa245417f3dcc60239ea46f85845d354b5a30363369d3b057dc93a",
+                "authoritative_status": "CLAIM_MISMATCH",
+                "release": false,
+                "scope": "SYNTHETIC_ONLY",
+                "fit": "HOLD_REPRESENTATION",
+                "card_view": null,
+                "source_view": "466f3622da133bda9fd5def54d70012d7ebdbc2ff69a477af0f960c703af8972"
+              }
+            },
+            "result_sha256": "03b84854c6f5f2b53a0534dafc7f0339781851b2ffa64cd5279f251f85944b5b",
+            "endurance": 1,
+            "release": false
+          },
+          {
+            "id": "05",
+            "issuer": "lab-supervisor",
+            "receiver": "lab-supervisor",
+            "issue_pin": "65dcbeb5a9312059eef7601bde82334be227a64cfaa1ca8a24b3c097c110fb13",
+            "result": {
+              "id": "05",
+              "original": {
+                "id": "05",
+                "entity": "FICTION-FIT-05",
+                "field": "phone",
+                "claim": "+1 416 555 0105",
+                "source": "fit-other"
+              },
+              "status": "WRONG_SOURCE",
+              "verified_value": "+1 416 555 0105",
+              "source": "fit-05",
+              "evidence": {
+                "id": "fit-05",
+                "entity": "FICTION-FIT-05",
+                "field": "phone",
+                "rev": 2,
+                "current": true,
+                "value": "+1 416 555 0105"
+              },
+              "cited_evidence": {
+                "id": "fit-other",
+                "entity": "FICTION-FIT-OTHER",
+                "field": "phone",
+                "rev": 2,
+                "current": true,
+                "value": "+1 416 555 0105"
+              },
+              "controlled_fit": {
+                "method": "THERMAL_INTERFERENCE_FIT_CANDIDATE",
+                "card_sha256": "19fc2a3f00c2cb6d4f0091d86b69f50a74ecfae6e2f06404e83e4583337f1628",
+                "selected_sha256": "048edad013002f0d203d0baee734a6f600bd2a81c81340e250fbfca3ac2834eb",
+                "cited_sha256": "3d2c916a2b6e06f89d1bceb896364cb1ea35fb722af6c2ffa603a8882f4fc984",
+                "authoritative_status": "WRONG_SOURCE",
+                "release": false,
+                "scope": "SYNTHETIC_ONLY",
+                "fit": "HOLD_EVIDENCE",
+                "card_view": null,
+                "source_view": null
+              }
+            },
+            "result_sha256": "b1acc177f094ba7ee5403858a0a547a6bacbf165a1abaaf085b45f78add9c5c9",
+            "endurance": 1,
+            "release": false
+          }
+        ],
+        "release": false,
+        "qualification": "STRUCTURED_LAB_ONLY"
+      },
+      "audit": {
+        "status": "MECHANICAL_LAB_PASS",
+        "errors": [],
+        "independent_ai": false,
+        "release": false
+      },
+      "sha256": "541efd405f3937100ff632a2745174317baeff44607706f8bd00fc645c6c335b"
+    }
+  ],
+  "repeatable": true,
+  "release": false,
+  "rwob_access": false
+}

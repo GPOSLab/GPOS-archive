@@ -1,0 +1,452 @@
+{
+  "checks": [
+    "three work orders recovered from a separate process",
+    "original scope and issuer persisted",
+    "historical import not new work",
+    "historical exact bytes mix10_audit.json",
+    "historical exact bytes mix10_first_return.json",
+    "historical exact bytes mix10_initial_audit.json",
+    "historical exact bytes mix10_issue.json",
+    "historical exact bytes mix10_return.json",
+    "abrupt exit before commit rolls back event",
+    "interrupted read attempt remains charged",
+    "abrupt exit after commit preserves evidence",
+    "retry after lost acknowledgement is idempotent",
+    "retry did not duplicate operation",
+    "partial return rejected",
+    "wrong supervisor rejected",
+    "same issuing supervisor received complete order",
+    "endurance counts all three reserved attempts including interrupted read",
+    "mechanical auditor disposition persisted",
+    "receive replay idempotent",
+    "audit replay idempotent",
+    "waiting dependency persisted",
+    "waiting consumes no allowance",
+    "waiting state unchanged by other card completion",
+    "gates unchanged",
+    "no release",
+    "same identity different payload rejected",
+    "STOP survives restart",
+    "STOP cannot be erased by retry of waiting event",
+    "altered evidence without matching digest rejected",
+    "offline database copy reopened with exact full history"
+  ],
+  "database_sha256": "8edaea11f82ef6d8c05c55f164b1c93314972b53348d2c07c8742ae820df5904",
+  "desk": {
+    "GPOS-MIX10-RALPHIE-LINEAGE": {
+      "historical": {
+        "files": {
+          "mix10_audit.json": {
+            "sha256": "9f237569bd5029cf614369520431f6982e70745b89e14d0d90d78f7bd06bc54a",
+            "text": "{\n  \"verdict\": \"BOUNDED_FRESH_MECHANICAL_PASS\",\n  \"method\": \"unzip CLI and independently recomputed hashes before reading worker return; same author\",\n  \"original_errors\": [],\n  \"challenges\": [\n    {\n      \"case\": \"missing_operation\",\n      \"errors\": [\n        \"ROSTER\"\n      ]\n    },\n    {\n      \"case\": \"different_issuer\",\n      \"errors\": [\n        \"ISSUANCE\"\n      ]\n    },\n    {\n      \"case\": \"gate_changed\",\n      \"errors\": [\n        \"GATES\"\n      ]\n    },\n    {\n      \"case\": \"endurance_reset\",\n      \"errors\": [\n        \"ENDURANCE\"\n      ]\n    },\n    {\n      \"case\": \"erased_correction\",\n      \"errors\": [\n        \"CORRECTION_HISTORY\"\n      ]\n    },\n    {\n      \"case\": \"rehashed_false_lineage\",\n      \"errors\": [\n        \"SOURCE_MISMATCH\"\n      ]\n    }\n  ],\n  \"independent_ai\": false,\n  \"live_identity_verified\": false,\n  \"release\": false\n}\n"
+          },
+          "mix10_first_return.json": {
+            "sha256": "56bcecf00d8b13289d4f362c6a7105eed3cb21d8fdf5ec4d428ea53daacea0d7",
+            "text": "{\n  \"audit_role_gate\": \"INDEPENDENT_LAB_REVIEW_ONLY\",\n  \"endurance\": 2,\n  \"gates\": {\n    \"bender\": \"PARKED\",\n    \"lab19\": \"RED\",\n    \"native_bake\": \"HOLD\",\n    \"production_merge\": false,\n    \"qwen_calls\": 0,\n    \"visual_approval\": \"HOLD\"\n  },\n  \"inspection\": \"COMPLETE_FOR_NEXT_GATE\",\n  \"issue_file_sha256\": \"eea9d465832aee8167e01b051a0a2e68d1206f705947b2f2897237da14ac51f6\",\n  \"issued\": {\n    \"authority\": \"LAB-only\",\n    \"card_id\": \"GPOS-MIX10-RALPHIE-LINEAGE\",\n    \"evaluation_at_issue\": 0,\n    \"issue_pin\": \"94cb69760e0c2351c936b0b15803a5a14f13d7f05319b9bc921cd5905d1eba83\",\n    \"issuer\": \"trial-supervisor\",\n    \"restoration_at_issue\": 0,\n    \"scope\": [\n      \"archive_integrity\",\n      \"source_lineage\"\n    ]\n  },\n  \"receipts\": [\n    {\n      \"issue_pin\": \"94cb69760e0c2351c936b0b15803a5a14f13d7f05319b9bc921cd5905d1eba83\",\n      \"op\": \"archive_integrity\",\n      \"pid\": 2660,\n      \"result\": {\n        \"merged\": {\n          \"members\": 115,\n          \"sha256\": \"f03e0b8d509b4e523857f326c401874a1f187cb145fafddd60413f913ffb43c8\"\n        },\n        \"neon\": {\n          \"members\": 65,\n          \"sha256\": \"0249e9418f4a29581f29c99120bcb832a232d81b1ba048a095f19ce8181851b1\"\n        },\n        \"original\": {\n          \"members\": 23,\n          \"sha256\": \"1890c9cac5f9289a6a3cbb01a0e12e48d030e7ee7011eecc541b05b6037b7fa1\"\n        }\n      },\n      \"result_sha256\": \"e8d4707adeae5f8ba8eb61d31cd2482c469294cbd05ac8647f6e6fb09c43d53a\",\n      \"wall_seconds\": 1.139\n    },\n    {\n      \"issue_pin\": \"94cb69760e0c2351c936b0b15803a5a14f13d7f05319b9bc921cd5905d1eba83\",\n      \"op\": \"source_lineage\",\n      \"pid\": 2670,\n      \"result\": {\n        \"components\": {\n          \"EvidenceCard.java\": {\n            \"delta\": null,\n            \"merged\": \"0f379d7310661421f4c2b53b61a98451fd5b8e5a1d5f994c6386e3c276db5e67\",\n            \"neon_touches\": false,\n            \"original\": \"0f379d7310661421f4c2b53b61a98451fd5b8e5a1d5f994c6386e3c276db5e67\",\n            \"original_to_merge\": \"same\"\n          },\n          \"EvidenceClient.java\": {\n            \"delta\": null,\n            \"merged\": \"7e4a2704b8ab485030fd7aebb9ff047d801c578183815973fbb99b76d94ec368\",\n            \"neon_touches\": false,\n            \"original\": \"7e4a2704b8ab485030fd7aebb9ff047d801c578183815973fbb99b76d94ec368\",\n            \"original_to_merge\": \"same\"\n          },\n          \"LocalQwenReview.kt\": {\n            \"delta\": null,\n            \"merged\": \"4dfc87e6d3c7e63f47fb042011d814852c269b41e7cfc43654eecf64341a7231\",\n            \"neon_touches\": false,\n            \"original\": \"4dfc87e6d3c7e63f47fb042011d814852c269b41e7cfc43654eecf64341a7231\",\n            \"original_to_merge\": \"same\"\n          },\n          \"WorkerDesk.kt\": {\n            \"delta\": null,\n            \"merged\": \"dfaef45927483fa38bc57c32d33fcb5a742f5e3c0e6b11b86b2d8557bf13e3ff\",\n            \"neon_touches\": false,\n            \"original\": \"3ac7011991362c38f3734dc1f6752bedf3b7b17a162342c0fe40af3e356f16bc\",\n            \"original_to_merge\": \"changed_or_missing\"\n          },\n          \"local_session.py\": {\n            \"delta\": null,\n            \"merged\": \"c1d764f7e180cb849ce49ab2c08694cc1d683e542f44c23ec06b06df5bd8378f\",\n            \"neon_touches\": false,\n            \"original\": \"c1d764f7e180cb849ce49ab2c08694cc1d683e542f44c23ec06b06df5bd8378f\",\n            \"original_to_merge\": \"same\"\n          },\n          \"manifest_patch.py\": {\n            \"delta\": null,\n            \"merged\": \"2d9393bda3f2c221e383e9bc5dd455a04b78fa7925dea278a6f5491cda878741\",\n            \"neon_touches\": false,\n            \"original\": \"2d9393bda3f2c221e383e9bc5dd455a04b78fa7925dea278a6f5491cda878741\",\n            \"original_to_merge\": \"same\"\n          },\n          \"ralphie_local_network.xml\": {\n            \"delta\": null,\n            \"merged\": \"355040bde7e74f93c4ab0adbf8208ac331ae84f6448beb494a977217672f8a13\",\n            \"neon_touches\": false,\n            \"original\": \"355040bde7e74f93c4ab0adbf8208ac331ae84f6448beb494a977217672f8a13\",\n            \"original_to_merge\": \"same\"\n          }\n        },\n        \"merged_overlay_count\": 20,\n        \"neon_overlays\": [\n          \"overlay/MainActivity.kt\",\n          \"overlay/WorkshopActionRows.kt\",\n          \"overlay/WorkshopDesign.kt\"\n        ]\n      },\n      \"result_sha256\": \"48849764bf6f1c663e7e095c9b051a3fa974ea36f74d86967a1fbad6b59a3464\",\n      \"wall_seconds\": 0.8953\n    }\n  ],\n  \"release\": false\n}\n"
+          },
+          "mix10_initial_audit.json": {
+            "sha256": "b3aa356027a58d71a1a638d9802e136437837304ecf3cde119d9721aaaccf695",
+            "text": "{\n  \"errors\": [\n    \"SOURCE_MISMATCH\"\n  ],\n  \"missing_component\": {\n    \"original\": \"122235c6554d0ec3a0783d5a084b1fd3d86274ffb64065c48336e97b16696353\",\n    \"merged\": \"122235c6554d0ec3a0783d5a084b1fd3d86274ffb64065c48336e97b16696353\",\n    \"delta\": null,\n    \"original_to_merge\": \"same\",\n    \"neon_touches\": false\n  },\n  \"scope_note\": \"provenance metadata omitted in worker lineage; independent recomputation included it\"\n}\n"
+          },
+          "mix10_issue.json": {
+            "sha256": "eea9d465832aee8167e01b051a0a2e68d1206f705947b2f2897237da14ac51f6",
+            "text": "{\n  \"archives\": {\n    \"merged\": [\n      \"GPOS_Ralphie_Qwen_Visual_Merge_SOURCE_ONLY_2026-12-10.zip\",\n      \"f03e0b8d509b4e523857f326c401874a1f187cb145fafddd60413f913ffb43c8\"\n    ],\n    \"neon\": [\n      \"GPOS_Ralphie_Miniature_Neon_SOURCE_DELTA_2026-12-10.zip\",\n      \"0249e9418f4a29581f29c99120bcb832a232d81b1ba048a095f19ce8181851b1\"\n    ],\n    \"original\": [\n      \"GPOS_Ralphie_Local_Qwen_Integration_Source_Evidence_2026-12-10.zip\",\n      \"1890c9cac5f9289a6a3cbb01a0e12e48d030e7ee7011eecc541b05b6037b7fa1\"\n    ]\n  },\n  \"evaluation_allowance\": 3,\n  \"gates\": {\n    \"bender\": \"PARKED\",\n    \"lab19\": \"RED\",\n    \"native_bake\": \"HOLD\",\n    \"production_merge\": false,\n    \"qwen_calls\": 0,\n    \"visual_approval\": \"HOLD\"\n  },\n  \"issued\": {\n    \"authority\": \"LAB-only\",\n    \"card_id\": \"GPOS-MIX10-RALPHIE-LINEAGE\",\n    \"evaluation_at_issue\": 0,\n    \"issue_pin\": \"94cb69760e0c2351c936b0b15803a5a14f13d7f05319b9bc921cd5905d1eba83\",\n    \"issuer\": \"trial-supervisor\",\n    \"restoration_at_issue\": 0,\n    \"scope\": [\n      \"archive_integrity\",\n      \"source_lineage\"\n    ]\n  },\n  \"question\": \"Verify all three archive member manifests; compare original Qwen files against merged files and report every native overlay touched by the neon delta. No expected findings supplied.\",\n  \"scope\": [\n    \"archive_integrity\",\n    \"source_lineage\"\n  ]\n}\n"
+          },
+          "mix10_return.json": {
+            "sha256": "7c473f0562589cab6c9485ddddf6253126d1e0b32cc76e98c42fee0b6a5b52a0",
+            "text": "{\n  \"audit_role_gate\": \"INDEPENDENT_LAB_REVIEW_ONLY\",\n  \"correction\": {\n    \"additional_attempts\": 1,\n    \"previous_endurance\": 2,\n    \"prior_return_sha256\": \"56bcecf00d8b13289d4f362c6a7105eed3cb21d8fdf5ec4d428ea53daacea0d7\",\n    \"reason\": \"missing provenance metadata parent_pins.json\",\n    \"retained_operation\": \"archive_integrity\"\n  },\n  \"endurance\": 3,\n  \"gates\": {\n    \"bender\": \"PARKED\",\n    \"lab19\": \"RED\",\n    \"native_bake\": \"HOLD\",\n    \"production_merge\": false,\n    \"qwen_calls\": 0,\n    \"visual_approval\": \"HOLD\"\n  },\n  \"inspection\": \"COMPLETE_FOR_NEXT_GATE\",\n  \"issue_file_sha256\": \"eea9d465832aee8167e01b051a0a2e68d1206f705947b2f2897237da14ac51f6\",\n  \"issued\": {\n    \"authority\": \"LAB-only\",\n    \"card_id\": \"GPOS-MIX10-RALPHIE-LINEAGE\",\n    \"evaluation_at_issue\": 0,\n    \"issue_pin\": \"94cb69760e0c2351c936b0b15803a5a14f13d7f05319b9bc921cd5905d1eba83\",\n    \"issuer\": \"trial-supervisor\",\n    \"restoration_at_issue\": 0,\n    \"scope\": [\n      \"archive_integrity\",\n      \"source_lineage\"\n    ]\n  },\n  \"receipts\": [\n    {\n      \"issue_pin\": \"94cb69760e0c2351c936b0b15803a5a14f13d7f05319b9bc921cd5905d1eba83\",\n      \"op\": \"archive_integrity\",\n      \"pid\": 2660,\n      \"result\": {\n        \"merged\": {\n          \"members\": 115,\n          \"sha256\": \"f03e0b8d509b4e523857f326c401874a1f187cb145fafddd60413f913ffb43c8\"\n        },\n        \"neon\": {\n          \"members\": 65,\n          \"sha256\": \"0249e9418f4a29581f29c99120bcb832a232d81b1ba048a095f19ce8181851b1\"\n        },\n        \"original\": {\n          \"members\": 23,\n          \"sha256\": \"1890c9cac5f9289a6a3cbb01a0e12e48d030e7ee7011eecc541b05b6037b7fa1\"\n        }\n      },\n      \"result_sha256\": \"e8d4707adeae5f8ba8eb61d31cd2482c469294cbd05ac8647f6e6fb09c43d53a\",\n      \"wall_seconds\": 1.139\n    },\n    {\n      \"issue_pin\": \"94cb69760e0c2351c936b0b15803a5a14f13d7f05319b9bc921cd5905d1eba83\",\n      \"op\": \"source_lineage\",\n      \"pid\": 3415,\n      \"result\": {\n        \"components\": {\n          \"EvidenceCard.java\": {\n            \"delta\": null,\n            \"merged\": \"0f379d7310661421f4c2b53b61a98451fd5b8e5a1d5f994c6386e3c276db5e67\",\n            \"neon_touches\": false,\n            \"original\": \"0f379d7310661421f4c2b53b61a98451fd5b8e5a1d5f994c6386e3c276db5e67\",\n            \"original_to_merge\": \"same\"\n          },\n          \"EvidenceClient.java\": {\n            \"delta\": null,\n            \"merged\": \"7e4a2704b8ab485030fd7aebb9ff047d801c578183815973fbb99b76d94ec368\",\n            \"neon_touches\": false,\n            \"original\": \"7e4a2704b8ab485030fd7aebb9ff047d801c578183815973fbb99b76d94ec368\",\n            \"original_to_merge\": \"same\"\n          },\n          \"LocalQwenReview.kt\": {\n            \"delta\": null,\n            \"merged\": \"4dfc87e6d3c7e63f47fb042011d814852c269b41e7cfc43654eecf64341a7231\",\n            \"neon_touches\": false,\n            \"original\": \"4dfc87e6d3c7e63f47fb042011d814852c269b41e7cfc43654eecf64341a7231\",\n            \"original_to_merge\": \"same\"\n          },\n          \"WorkerDesk.kt\": {\n            \"delta\": null,\n            \"merged\": \"dfaef45927483fa38bc57c32d33fcb5a742f5e3c0e6b11b86b2d8557bf13e3ff\",\n            \"neon_touches\": false,\n            \"original\": \"3ac7011991362c38f3734dc1f6752bedf3b7b17a162342c0fe40af3e356f16bc\",\n            \"original_to_merge\": \"changed_or_missing\"\n          },\n          \"local_session.py\": {\n            \"delta\": null,\n            \"merged\": \"c1d764f7e180cb849ce49ab2c08694cc1d683e542f44c23ec06b06df5bd8378f\",\n            \"neon_touches\": false,\n            \"original\": \"c1d764f7e180cb849ce49ab2c08694cc1d683e542f44c23ec06b06df5bd8378f\",\n            \"original_to_merge\": \"same\"\n          },\n          \"manifest_patch.py\": {\n            \"delta\": null,\n            \"merged\": \"2d9393bda3f2c221e383e9bc5dd455a04b78fa7925dea278a6f5491cda878741\",\n            \"neon_touches\": false,\n            \"original\": \"2d9393bda3f2c221e383e9bc5dd455a04b78fa7925dea278a6f5491cda878741\",\n            \"original_to_merge\": \"same\"\n          },\n          \"parent_pins.json\": {\n            \"delta\": null,\n            \"merged\": \"122235c6554d0ec3a0783d5a084b1fd3d86274ffb64065c48336e97b16696353\",\n            \"neon_touches\": false,\n            \"original\": \"122235c6554d0ec3a0783d5a084b1fd3d86274ffb64065c48336e97b16696353\",\n            \"original_to_merge\": \"same\"\n          },\n          \"ralphie_local_network.xml\": {\n            \"delta\": null,\n            \"merged\": \"355040bde7e74f93c4ab0adbf8208ac331ae84f6448beb494a977217672f8a13\",\n            \"neon_touches\": false,\n            \"original\": \"355040bde7e74f93c4ab0adbf8208ac331ae84f6448beb494a977217672f8a13\",\n            \"original_to_merge\": \"same\"\n          }\n        },\n        \"merged_overlay_count\": 20,\n        \"neon_overlays\": [\n          \"overlay/MainActivity.kt\",\n          \"overlay/WorkshopActionRows.kt\",\n          \"overlay/WorkshopDesign.kt\"\n        ]\n      },\n      \"result_sha256\": \"946f88bb3a160ec754b3c0a98fe104f40c8b21129b5fbd491283606857da1084\",\n      \"wall_seconds\": 1.2465\n    }\n  ],\n  \"release\": false\n}\n"
+          }
+        },
+        "gates": {
+          "bender": "PARKED",
+          "lab19": "RED",
+          "native_bake": "HOLD",
+          "production_merge": false,
+          "qwen_calls": 0,
+          "visual_approval": "HOLD"
+        },
+        "type": "historical import, no fresh execution"
+      }
+    },
+    "GPOS-MIX11-VISUAL-WAIT": {
+      "issue": {
+        "allowance": 3,
+        "card": {
+          "authority": "LAB-only",
+          "dependency": "",
+          "evaluation": 0,
+          "id": "GPOS-MIX11-VISUAL-WAIT",
+          "phase": "evaluation",
+          "restoration": 0,
+          "state": "READY",
+          "stopped": false,
+          "uncertain": false,
+          "worker": "local-readonly-worker"
+        },
+        "gates": {
+          "bender": "PARKED",
+          "lab19": "RED",
+          "native_bake": "HOLD",
+          "production_merge": false,
+          "qwen_calls": 0,
+          "visual_approval": "HOLD"
+        },
+        "issued": {
+          "authority": "LAB-only",
+          "card_id": "GPOS-MIX11-VISUAL-WAIT",
+          "evaluation_at_issue": 0,
+          "issue_pin": "7b6698ab1574c630b20814f6ab36103815fbfe6ae4e00649cb8e4b4ca1b84ef8",
+          "issuer": "trial-supervisor",
+          "restoration_at_issue": 0,
+          "scope": [
+            "visual_acceptance"
+          ]
+        },
+        "scope_type": "blocked visual review",
+        "source_pins": {}
+      },
+      "wait": {
+        "card": {
+          "authority": "LAB-only",
+          "dependency": "Exact Owner visual acceptance required",
+          "evaluation": 0,
+          "id": "GPOS-MIX11-VISUAL-WAIT",
+          "phase": "evaluation",
+          "restoration": 0,
+          "state": "WAITING",
+          "stopped": false,
+          "uncertain": false,
+          "worker": "local-readonly-worker"
+        },
+        "gates": {
+          "bender": "PARKED",
+          "lab19": "RED",
+          "native_bake": "HOLD",
+          "production_merge": false,
+          "qwen_calls": 0,
+          "visual_approval": "HOLD"
+        }
+      }
+    },
+    "GPOS-MIX11-WAREHOUSE-BOUNDARY": {
+      "attempt:1": {
+        "attempt": 1,
+        "issue_pin": "0e3f488a9c940a96492e733a40edc7ae184cd35a8befec4d97d1b2c2b4469cc8",
+        "op": "warehouse"
+      },
+      "attempt:2": {
+        "attempt": 2,
+        "issue_pin": "0e3f488a9c940a96492e733a40edc7ae184cd35a8befec4d97d1b2c2b4469cc8",
+        "op": "warehouse"
+      },
+      "attempt:3": {
+        "attempt": 3,
+        "issue_pin": "0e3f488a9c940a96492e733a40edc7ae184cd35a8befec4d97d1b2c2b4469cc8",
+        "op": "endurance"
+      },
+      "audit": {
+        "auditor": "local-mechanical-auditor",
+        "release": false,
+        "state": "MECHANICAL_LAB_ACCEPTED"
+      },
+      "issue": {
+        "allowance": 3,
+        "card": {
+          "authority": "LAB-only",
+          "dependency": "",
+          "evaluation": 0,
+          "id": "GPOS-MIX11-WAREHOUSE-BOUNDARY",
+          "phase": "evaluation",
+          "restoration": 0,
+          "state": "READY",
+          "stopped": false,
+          "uncertain": false,
+          "worker": "local-readonly-worker"
+        },
+        "gates": {
+          "bender": "PARKED",
+          "lab19": "RED",
+          "native_bake": "HOLD",
+          "production_merge": false,
+          "qwen_calls": 0,
+          "visual_approval": "HOLD"
+        },
+        "issued": {
+          "authority": "LAB-only",
+          "card_id": "GPOS-MIX11-WAREHOUSE-BOUNDARY",
+          "evaluation_at_issue": 0,
+          "issue_pin": "0e3f488a9c940a96492e733a40edc7ae184cd35a8befec4d97d1b2c2b4469cc8",
+          "issuer": "trial-supervisor",
+          "restoration_at_issue": 0,
+          "scope": [
+            "warehouse",
+            "endurance"
+          ]
+        },
+        "scope_type": "read-only source extraction",
+        "source_pins": {
+          "endurance": "77876caff69cad27e34b2a398b90c740d132ea808d5bddd3392496fb93af8a50",
+          "warehouse": "2f2cfd1b4621bfd4bd8086cdd0be4c4326ad58273e80a325664ad14e6a298e9e"
+        }
+      },
+      "op:endurance": {
+        "attempt": "attempt:3",
+        "issue_pin": "0e3f488a9c940a96492e733a40edc7ae184cd35a8befec4d97d1b2c2b4469cc8",
+        "result": {
+          "file": "GPOS_WORKSHOP01_Living_Work_Card_Endurance_MERGE_DRAFT_2026-12-09.md",
+          "line": 19,
+          "quote": "A card records original scope, authorized resource ceilings, stage-specific baseline estimate and tolerance, actual cumulative consumption per stage and whole card, worker/claim/fence, state, dependencies, evidence and next authorized step. Distinguish expected target/variance threshold from hard authorization limit. Example stages: evaluation and execution/verification; scope-dependent stages may differ. Logical ticks useful for deterministic lab simulation; wall clock, attempts, tool calls or measured resources may be separately bounded where relevant. No fixed universal ticks or conversion. Active work and dependency waiting recorded separately; waiting does not consume active-work allowance, but elapsed age/deadline and review bounds still apply. Charge actual work including authorized diagnosis to its relevant budget, no invisible retries. If splitting work, conserve parent allowance and bind child allocation; handoff never replenishes it.",
+          "sha256": "77876caff69cad27e34b2a398b90c740d132ea808d5bddd3392496fb93af8a50"
+        },
+        "result_sha256": "584818c2dd4dd2fbcacb3c16c4d8b4e3e2ee1ae39ea71fc45581427869b3f473",
+        "worker": "local-readonly-worker"
+      },
+      "op:warehouse": {
+        "attempt": "attempt:2",
+        "issue_pin": "0e3f488a9c940a96492e733a40edc7ae184cd35a8befec4d97d1b2c2b4469cc8",
+        "result": {
+          "file": "GPOS_WORKSHOP01_Ralphie_Night_Warehouse_MERGE_CURRENT_2026-12-10.md",
+          "line": 14,
+          "quote": "Outgoing shelf = design requirement for authorized artifact custody plus mission-bound receipt. Preserve local result until verified durable acceptance; retry same identity without duplicate acceptance, reject identity/content mismatch. No new outbound storage implementation or substitute for blocked LAB19. A08 acknowledgment is not completion/authority. A09 same-mission return after accepted custody, A10 compare required/prohibited effects, A11 report exact proof tier. Do not label local completion as delivered. Shared Library contains only approved knowledge exports/manifests and CURRENT references, not live job transport; no GitHub repo or publication created. Existing donor receipts remain source-specific, not blanket worker qualification.",
+          "sha256": "2f2cfd1b4621bfd4bd8086cdd0be4c4326ad58273e80a325664ad14e6a298e9e"
+        },
+        "result_sha256": "a102ae90dae943c7d04afa6d68e5a323d020245779cd716f1e07e9ee8c8d03a8",
+        "worker": "local-readonly-worker"
+      },
+      "receive": {
+        "endurance": 3,
+        "gates": {
+          "bender": "PARKED",
+          "lab19": "RED",
+          "native_bake": "HOLD",
+          "production_merge": false,
+          "qwen_calls": 0,
+          "visual_approval": "HOLD"
+        },
+        "receipt_pins": [
+          "7a03abf83478a5b875957fd47a208e538a07f74f5b37974d27c153878eb9b7b5",
+          "93ac2ca829e99677483feed476733aad5d14d046a91e223c82ac9274edc6633e"
+        ],
+        "release": false,
+        "reviewer": "trial-supervisor",
+        "state": "COMPLETE_FOR_NEXT_GATE"
+      }
+    }
+  },
+  "events": [
+    {
+      "command": [
+        "issue"
+      ],
+      "exit": 0,
+      "outcome": "STORED",
+      "pid": 4407
+    },
+    {
+      "command": [
+        "archive"
+      ],
+      "exit": 0,
+      "outcome": "STORED",
+      "pid": 4417
+    },
+    {
+      "command": [
+        "wait"
+      ],
+      "exit": 0,
+      "outcome": "STORED",
+      "pid": 4427
+    },
+    {
+      "command": [
+        "view"
+      ],
+      "exit": 0,
+      "outcome": "READBACK",
+      "pid": 4437
+    },
+    {
+      "command": [
+        "work",
+        "warehouse",
+        "before"
+      ],
+      "exit": 71,
+      "outcome": "PROCESS_EXIT_BEFORE_ACK",
+      "pid": null
+    },
+    {
+      "command": [
+        "view"
+      ],
+      "exit": 0,
+      "outcome": "READBACK",
+      "pid": 4457
+    },
+    {
+      "command": [
+        "receive",
+        "trial-supervisor"
+      ],
+      "exit": 2,
+      "outcome": "RETURN_FOR_CORRECTION",
+      "pid": 4467
+    },
+    {
+      "command": [
+        "work",
+        "warehouse",
+        "after"
+      ],
+      "exit": 72,
+      "outcome": "PROCESS_EXIT_BEFORE_ACK",
+      "pid": null
+    },
+    {
+      "command": [
+        "view"
+      ],
+      "exit": 0,
+      "outcome": "READBACK",
+      "pid": 4487
+    },
+    {
+      "command": [
+        "work",
+        "warehouse"
+      ],
+      "exit": 0,
+      "outcome": "ALREADY_STORED",
+      "pid": 4497
+    },
+    {
+      "command": [
+        "view"
+      ],
+      "exit": 0,
+      "outcome": "READBACK",
+      "pid": 4507
+    },
+    {
+      "command": [
+        "receive",
+        "trial-supervisor"
+      ],
+      "exit": 2,
+      "outcome": "RETURN_FOR_CORRECTION",
+      "pid": 4517
+    },
+    {
+      "command": [
+        "work",
+        "endurance"
+      ],
+      "exit": 0,
+      "outcome": "STORED",
+      "pid": 4527
+    },
+    {
+      "command": [
+        "receive",
+        "another-supervisor"
+      ],
+      "exit": 2,
+      "outcome": "HOLD_RECEIVER",
+      "pid": 4537
+    },
+    {
+      "command": [
+        "receive",
+        "trial-supervisor"
+      ],
+      "exit": 0,
+      "outcome": "STORED",
+      "pid": 4547
+    },
+    {
+      "command": [
+        "audit"
+      ],
+      "exit": 0,
+      "outcome": "STORED",
+      "pid": 4557
+    },
+    {
+      "command": [
+        "view"
+      ],
+      "exit": 0,
+      "outcome": "READBACK",
+      "pid": 4567
+    },
+    {
+      "command": [
+        "receive",
+        "trial-supervisor"
+      ],
+      "exit": 0,
+      "outcome": "ALREADY_STORED",
+      "pid": 4577
+    },
+    {
+      "command": [
+        "audit"
+      ],
+      "exit": 0,
+      "outcome": "ALREADY_STORED",
+      "pid": 4587
+    },
+    {
+      "command": [
+        "stop"
+      ],
+      "exit": 0,
+      "outcome": "STORED",
+      "pid": 4597
+    },
+    {
+      "command": [
+        "view"
+      ],
+      "exit": 0,
+      "outcome": "READBACK",
+      "pid": 4607
+    },
+    {
+      "command": [
+        "wait"
+      ],
+      "exit": 0,
+      "outcome": "ALREADY_STORED",
+      "pid": 4617
+    },
+    {
+      "command": [
+        "view"
+      ],
+      "exit": 0,
+      "outcome": "READBACK",
+      "pid": 4627
+    },
+    {
+      "command": [
+        "view"
+      ],
+      "exit": 2,
+      "outcome": "READBACK",
+      "pid": 4637
+    },
+    {
+      "command": [
+        "view"
+      ],
+      "exit": 0,
+      "outcome": "READBACK",
+      "pid": 4652
+    }
+  ],
+  "main": "836c447168286e2a3b01fde7fa0af91465e1bfce",
+  "parent": "a45766c8d90a362600a32952635c621aa1419302",
+  "scope": "local disposable custody; not cross-chat, live warehouse, authenticated identity or AI audit"
+}

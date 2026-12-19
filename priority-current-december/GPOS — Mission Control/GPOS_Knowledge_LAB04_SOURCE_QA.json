@@ -1,0 +1,35 @@
+{
+  "scope": "same-author source/planner and SQLite reference only; PostgreSQL field NOT RUN",
+  "checks": [
+    "exact_parent_launcher_and_payload",
+    "real_source_and_expected_append",
+    "immutable_prior_rows",
+    "latest_is_new",
+    "damaged_source",
+    "release_refusal",
+    "sequence_refusal",
+    "wrong_predecessor",
+    "identity_conflict",
+    "existing_event_refusal",
+    "unknown_field",
+    "source_id_reuse",
+    "second_asset_generic_and_sql_literal_isolation",
+    "actual_sqlite_reference_append_and_readback",
+    "shell_syntax",
+    "guest_shell_syntax",
+    "embedded_source_execution"
+  ],
+  "count": 17,
+  "launcher_sha256": "e57f8e57371cf75147612f2ccd8988e6afb9e0c85c616f73c0490584a19d30bc",
+  "module_sha256": "f37c978a9120d74552486968584c9c3928a75c1f5171d14b2ad2250223d93ebd",
+  "source_sha256": "a11d2425a023fb41c87b7573d7f94315de8898dc4e53a0a27141bf6b8a21303f",
+  "payload_sha256": "d84138c72e061aa48dc01d0a3eb55312e440c3b2a7450756ef0e6fb5e3bfa3c2",
+  "previous_launcher_sha256": "fecea0bc0d77932a8fb00a09e0faf71975928f4df9c61ebd4b8daebc0f4ce2a9",
+  "target_counts": {
+    "asset": 5,
+    "source_record": 8,
+    "upgrade_event": 8,
+    "evidence_relation": 3,
+    "latest_selected_checkpoint": 5
+  }
+}
