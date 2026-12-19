@@ -1,0 +1,172 @@
+{
+  "host": "Linux (not Windows)",
+  "20_audit_file_invocations": [
+    {
+      "case": 1,
+      "file": "01_baseline_clean.csv",
+      "exit": 0,
+      "seconds": 0.0041,
+      "report": true,
+      "stderr": ""
+    },
+    {
+      "case": 2,
+      "file": "02_whitespace_and_unicode.csv",
+      "exit": 0,
+      "seconds": 0.0052,
+      "report": true,
+      "stderr": ""
+    },
+    {
+      "case": 3,
+      "file": "03_numeric_precision_tails.csv",
+      "exit": 0,
+      "seconds": 0.003,
+      "report": true,
+      "stderr": ""
+    },
+    {
+      "case": 4,
+      "file": "04_missing_duplicates_invalid.csv",
+      "exit": 0,
+      "seconds": 0.0034,
+      "report": true,
+      "stderr": ""
+    },
+    {
+      "case": 5,
+      "file": "05_csv_quoting_newline.csv",
+      "exit": 0,
+      "seconds": 0.0032,
+      "report": true,
+      "stderr": ""
+    },
+    {
+      "case": 6,
+      "file": "06_formula_like_text.csv",
+      "exit": 0,
+      "seconds": 0.0059,
+      "report": true,
+      "stderr": ""
+    },
+    {
+      "case": 7,
+      "file": "07_conflicting_headers.csv",
+      "exit": 0,
+      "seconds": 0.006,
+      "report": true,
+      "stderr": ""
+    },
+    {
+      "case": 8,
+      "file": "08_no_rows.csv",
+      "exit": 0,
+      "seconds": 0.0046,
+      "report": true,
+      "stderr": ""
+    },
+    {
+      "case": 9,
+      "file": "09_international_amounts.csv",
+      "exit": 0,
+      "seconds": 0.0059,
+      "report": true,
+      "stderr": ""
+    },
+    {
+      "case": 10,
+      "file": "10_boundary_lengths.csv",
+      "exit": 0,
+      "seconds": 0.0071,
+      "report": true,
+      "stderr": ""
+    },
+    {
+      "case": 11,
+      "file": "11_PracticeClean.xlsx",
+      "exit": 0,
+      "seconds": 0.0074,
+      "report": true,
+      "stderr": ""
+    },
+    {
+      "case": 12,
+      "file": "12_PracticeFormula_HOLD.xlsx",
+      "exit": 0,
+      "seconds": 0.0034,
+      "report": true,
+      "stderr": ""
+    },
+    {
+      "case": 13,
+      "file": "01_baseline_clean.csv",
+      "exit": 0,
+      "seconds": 0.0044,
+      "report": true,
+      "stderr": ""
+    },
+    {
+      "case": 14,
+      "file": "02_whitespace_and_unicode.csv",
+      "exit": 0,
+      "seconds": 0.0057,
+      "report": true,
+      "stderr": ""
+    },
+    {
+      "case": 15,
+      "file": "03_numeric_precision_tails.csv",
+      "exit": 0,
+      "seconds": 0.0032,
+      "report": true,
+      "stderr": ""
+    },
+    {
+      "case": 16,
+      "file": "04_missing_duplicates_invalid.csv",
+      "exit": 0,
+      "seconds": 0.0038,
+      "report": true,
+      "stderr": ""
+    },
+    {
+      "case": 17,
+      "file": "05_csv_quoting_newline.csv",
+      "exit": 0,
+      "seconds": 0.0057,
+      "report": true,
+      "stderr": ""
+    },
+    {
+      "case": 18,
+      "file": "06_formula_like_text.csv",
+      "exit": 0,
+      "seconds": 0.0043,
+      "report": true,
+      "stderr": ""
+    },
+    {
+      "case": 19,
+      "file": "07_conflicting_headers.csv",
+      "exit": 0,
+      "seconds": 0.0054,
+      "report": true,
+      "stderr": ""
+    },
+    {
+      "case": 20,
+      "file": "08_no_rows.csv",
+      "exit": 0,
+      "seconds": 0.0037,
+      "report": true,
+      "stderr": ""
+    }
+  ],
+  "synthetic_25000_row_audit": {
+    "exit": 0,
+    "seconds": 0.1407,
+    "bytes": 1913921,
+    "return_stdout": "DataSteward-RECOVERY01-2026-11-21 | AUDIT | rows=25000 columns=4 issues=25000 | input=604acf78414c55630ca8706e019ca1899793c64d8aaf9544586ba7482e11d035\nJSON report: /tmp/tmp657i8qnn/stress_report.json\n",
+    "stderr": ""
+  }
+}

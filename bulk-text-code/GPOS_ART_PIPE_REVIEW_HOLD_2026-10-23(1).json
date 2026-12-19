@@ -1,0 +1,89 @@
+{
+  "scope": "GPOS original Android Photo Organizer restoration, standalone lab candidate v0.5",
+  "status": "DESIGN_ASSURANCE_HOLD / TEST_SOURCE_ONLY",
+  "review_type": "actual static design-and-boundary audit; NOT independent human/design department execution",
+  "source_sha256": "b04abd74d2b9122b4f7efc4fe4d9b9e7f972cfe06dc3a44a3d806b9eac11089f",
+  "facts": {
+    "historical_v04_filters_represented": true,
+    "single_tap_batch_selection": true,
+    "large_primary_buttons_at_least_48dp": true,
+    "main_actions_positioned_below_grid": true,
+    "bottom_tabs_after_actions": true,
+    "grid_taps_in_upper_quarter_risk": true,
+    "read_only_permissions": true,
+    "photo_modify_calls_absent": true,
+    "isolated_id": true,
+    "informed_sharing": true,
+    "icon_is_draft": true,
+    "scanned_real_mediastore": true
+  },
+  "departments": {
+    "Gertruda / Reanimator": {
+      "state": "SOURCE_RECOVERY_PARTIAL",
+      "evidence": "v0.4 history exists; v0.5 is a NEW isolated implementation, not byte-identical original"
+    },
+    "Research / Product": {
+      "state": "BRIEF_AVAILABLE",
+      "evidence": "Owner wants screenshot grouping and far fewer taps; archived P1 UX contract exists"
+    },
+    "Marge / Art School": {
+      "state": "HOLD_NO_PROVEN_APPROVED_DESIGN",
+      "evidence": "Unilateral palette/tabs were put in native source without approved baseline comparison"
+    },
+    "Blue Dragon / Icon Maker": {
+      "state": "HOLD_UNAPPROVED_ICON",
+      "evidence": "Native vector draft exists; first Owner icon not positively recovered; no signed off asset"
+    },
+    "UI Forge / Kolobok": {
+      "state": "HOLD_TOUCH_DEVICE_PROOF",
+      "evidence": "Main actions below grid but grid clickable at an unverified unsafe vertical position; no real Android9 screen acceptance"
+    },
+    "Jenny / Builder": {
+      "state": "SOURCE_PRESENT_APK_HOLD",
+      "evidence": "Native Java source and build script staged; SDK compile and device test not run"
+    },
+    "Donkey L5 / Farnsworth": {
+      "state": "PARTIAL_QA_ONLY",
+      "evidence": "Source checks and core unit tests; missing Android package proof and physical touch proof"
+    },
+    "Spike / Deployment": {
+      "state": "HOLD",
+      "evidence": "Do not promote test APK or install automatically; no permanent signer"
+    }
+  },
+  "corrective_order": [
+    "retain original historical art and source references",
+    "complete Marge/Blue Dragon/UI Forge design comparison; no model-generated icon",
+    "measure safe zones and thumb touch access in actual S8",
+    "compile only an isolated unsigned/test-signed specimen",
+    "Donkey hardware interaction and permission tests",
+    "Owner accepts icon/design before promotion"
+  ],
+  "detected_product_gaps": [
+    {
+      "severity": "BLOCKER_FOR_BATCH_UX_ACCEPTANCE",
+      "finding": "Batches filter currently shows screenshots, not an explicit day/project-group chooser",
+      "proof": "source changeTab maps Batches to p.screenshot() only",
+      "required": "UI Forge must provide a real group selector and Donkey must test it"
+    },
+    {
+      "severity": "BLOCKER_FOR_REDUCED_TAPS",
+      "finding": "SELECT DAY always selects only the first visible date, not an arbitrary chosen day",
+      "proof": "source uses shown.get(0).day()",
+      "required": "Select a chosen day/group with a reachable chooser"
+    },
+    {
+      "severity": "HOLD_HARDWARE",
+      "finding": "Clickable photo grid can overlap upper damaged touch zone on Galaxy S8",
+      "proof": "grid occupies available flexible region after only 124dp fixed headings; no measured vertical touch exclusion",
+      "required": "Verify with actual phone and adjust reachability"
+    },
+    {
+      "severity": "HOLD_ASSET",
+      "finding": "Icon has not passed Blue Dragon original-asset comparison or Owner design approval",
+      "proof": "provisional vector and unavailable verified original master",
+      "required": "Art Pipe visual comparison plus final asset approval"
+    }
+  ],
+  "next_safe_work": "Revise LAB UI against recovered P1 and these findings, run design checks, repackage test build, then device acceptance; do not label v0.5 approved"
+}

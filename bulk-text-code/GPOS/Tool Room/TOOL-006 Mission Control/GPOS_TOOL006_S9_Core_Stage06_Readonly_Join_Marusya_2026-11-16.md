@@ -1,0 +1,35 @@
+# GPOS — TOOL006 Stage 6 / S9 Grandma Hands Core read-only receipt join
+
+**Date:** 2026-11-16 America/Toronto. **Existing home:** `/GPOS/Tool Room/TOOL-006 Mission Control/`. **Class:** additive SOURCE-ONLY candidate + real read-only connected-Supabase receipt observation. **NOT** a native chat-ingress hook, Grandpa or S9 installation, new controller, cloud deployment, job insertion, background worker, or completed Stage 6.
+
+## MY ENGLISH / Owner purpose
+The Owner asked GPOS to continue the engineering work itself, after Stage 5 proved a real Samsung S9 signed PING/receipt. This task made the *existing TOOL006 Owner-intent guard* consume a bounded representation of that real Core receipt as evidence, keeping all command-execution gates closed. No courier/download or Termux action was requested. Device security and actual job completion can now be reasoned about together in a controlled local adapter; native chat-to-device execution remains missing.
+
+## Preserved CURRENT sources and observed live Core
+- Existing TOOL006 guard `gpos_tool006_owner_intent_guard.py`, original SHA256 `930c7fd2676f7a7b854c72c2e30fe35a105ccf585af8bb7636fa2ec3c44bdd88`, byte-identical to original Library. Still rejects all attempts to treat JSON/GO flags as authenticated ChatGPT origin and returns `HOLD_UNAUTHENTICATED_ORIGIN`.
+- Existing TOOL006 Grandpa-local V2/V3/V4, JOIN05 Ant Farm and original copied front door remain separate and untouched. Recent V4 fieldkit is only Linux bench tested/uninstalled on Grandpa; do not accidentally promote it.
+- Real Samsung S9 Core identity: `core-d881358430718cbea4afcb19`; signed source delivery and real Job003 PING from prior turns accepted.
+- **Live connector read-only SQL rechecked** job `16077610-e0b0-4dc3-b6b3-ad7d8f212ab6`: `PING`, `{}`, `done`, created `2026-11-16 05:09:10.838375+00`, claimed `05:15:17.134+00`, completed `05:15:17.686+00`, result `S9_HANDS_PING_OK`, no error. This observation derives from the real connected Supabase `execute_sql` response; the locally saved JSON is a *snapshot copied from that response*, not a signed database export.
+- S9 receiver `s9_job003_core_client_v01.py` is installed on S9 *staged* and was invoked exactly once by Owner; no persistent receiver/worker running, no automatic polling proven. No job dispatched from this Stage 6 test.
+
+## Additive engineering results
+1. Created `gpos_tool006_s9_core_receipt_join_v01.py`, SHA256 `d761aaf7f7c78b83d5271bb61a7bcb145ba5fb9c2bf3f04493d28e9977070b3d`. Imports and SHA-pins the exact **existing** `gpos_tool006_owner_intent_guard.py`; does not rewrite any original guard. Parses a bounded strict Core job snapshot, rejects wrong job/device/action/payload/status/result/timing and forged fields, and combines it with the original `ROUTE_PREVIEW_READONLY` mission `universe` admission result. It cannot enqueue, poll, execute a script, or contact Supabase. An input snapshot is untrusted and cannot confer chat-origin identity.
+2. `test_gpos_tool006_s9_core_receipt_join_v01.py`, SHA256 `bebbb9ed1ebfe7c47f91243b507001383b6cdfb3cd5b603bfc42394f172cf8ee`, **26/26 local tests PASS**, including valid read-only join, wrong device/action, rejected shell, nonempty payload, premature claimed/queued states, forged result, bad job/clock, duplicate JSON fields, forged Owner GO, stale proposal, wrong mission, mutated source pin, and no credential disclosure.
+3. Original guard's historical CLI test encoded a **fixed 2026-11-11 timestamp** and therefore failed its CLI subcase when rerun on 2026-11-16. Replaced only the timestamp expression in a disposable test copy (no product/source change). Original guard test suite then **22/22 PASS**. This is a test-fixture freshness repair, not a newly deployed guard.
+4. `GPOS_TOOL006_STAGE06_S9_CORE_READONLY_JOIN_2026-11-16.json`, SHA256 `792c386aeb137b7c9f790bd294f2bca3fb099a599420a71ac866deaffda022c6`, created from the live connected SQL receipt snapshot via the local adapter. Output: `LIVE_READONLY_JOIN=PASS`, `stage6_disposition=HOLD_CHAT_ORIGIN_AND_AUTOMATIC_RECEIVER`, `native_chat_ingress_connected=false`, `cloud_mutated=false`, and correct exact job ID.
+
+## Security / contract split
+- A **connected ChatGPT–Supabase management action** did previously enqueue the single Owner-authorized PING; this proved the *assistant can issue a directly approved cloud operation*. It did **not** prove that an ordinary chat message automatically invokes a resident TOOL006 front door or proves a cryptographic message principal to the local guard.
+- A real signed **S9-to-Core** connection and explicit `--poll-once` PING receipt already passed. It did **not** prove a resident S9 receiver that responds without Owner locally launching it.
+- Current Core `/poll` claims a queued job on read, so it is **not** an innocent status/probe endpoint. Do not call it as read-only.
+- Chat origin authentication and automatic inbound device command triggering are still separate open seams. Do not install a long-lived worker or enable recurrent polling without an explicit, reviewed Owner gate and cost/battery/privacy discussion.
+
+## Heartbeat / exact handoff
+**1–5: 🟢 GREEN, 5/6 = 83%. 6: 🟡 SOURCE-ONLY ADAPTER; 🟠 END-TO-END AUTOMATION OPEN; 🟣 remote execution/worker HOLD.** No percentage for offline test counts.
+
+**Whose turn NOW:** GPOS source engineering/mission routing was the assigned task and this bounded slice is completed. **Owner: no Termux command/download/approval required to preserve this work.** Next consequential step requires Owner to select/authorize an appropriate *session-level receiver trigger* (foreground time-bounded service versus a separate approved OS-integrated wake path), preserving no idle cloud polling. Do not quietly select or activate a background polling worker. After that approval, GPOS should reuse the already proven signed Core/Hands source shelf to deliver an exact pinned, restricted adaptation and field-check a real job through the existing TOOL006 admission and receipt contracts. No new factory, no RDC, no arbitrary shell or signing-key changes.
+
+**Real Stage 6 PASS:** a user-authorized command is admitted by existing TOOL006 with verified principal/gate, dispatched to the single approved S9 through existing Core, runs on a live eligible receiver without per-command manual Termux action, and returns a matched job result to TOOL006. A code or synthetic QA receipt alone never qualifies.
+
+## Crew / BONE WATCH
+Mario/Luigi: real existing Core transport/receipt plus no mutation. Jerry: correct distinction between app chat, connector privilege, and native ingress; no Owner courier. Marusya: exact newer state and separate historical provenance in existing home. Independent QA/Onion: 26 new negative/positive source checks and 22 original guard fixture tests, not agents. Dobby/Gertruda/Bone Smuggler: candidate `clock-stale fixture can give false regression failure` and `verified job receipt != authenticated chat ingress`; dedupe/appraise only, **no invented Bones or XP**.

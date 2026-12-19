@@ -1,0 +1,87 @@
+{
+  "actual_fairy_calls": 0,
+  "antfarm_distinct_pids": true,
+  "antfarm_existing_contract_reused": true,
+  "antfarm_message_types": [
+    "SOURCE_PIN_RECEIPT",
+    "EVIDENCE_CHALLENGE",
+    "REVISED_PROPOSAL",
+    "QA_RETURN_RECEIPT"
+  ],
+  "antfarm_messages": 4,
+  "antfarm_subprocesses": 2,
+  "antfarm_trace": [
+    {
+      "from": "TOOL006_BRIDGE",
+      "op": "SOURCE_LOOKUP",
+      "reply_sha256": "b252e2ac053673eec69201be38eda98b097770147df7e6f9c90b217888bc379c",
+      "request_sha256": "b4ab0557b73299781b1518679364bdcbb32bb0a3f7696b9c637335de9debf4b7",
+      "response_type": "SOURCE_PIN_RECEIPT",
+      "to": "SOURCE_EVIDENCE",
+      "worker_pid": 2524
+    },
+    {
+      "from": "SOURCE_EVIDENCE",
+      "op": "CHALLENGE_SOURCE",
+      "reply_sha256": "dc8230d3a135d86d96ef1d6381e21bef24b2d292c3d195aa35ec9f0cd77624fa",
+      "request_sha256": "34b8f1b97a96b8d22adb82ad640a2c0eb46317e06ab113802e590db5094d91ae",
+      "response_type": "EVIDENCE_CHALLENGE",
+      "to": "QA_CHALLENGE",
+      "worker_pid": 2525
+    },
+    {
+      "from": "QA_CHALLENGE",
+      "op": "REVISE_TO_HOLD",
+      "reply_sha256": "7ec7b7e7975c3e9abcab5c2dd65ccd045688bd3c14fdb4610f7cfea177538823",
+      "request_sha256": "3806efb2b2ffa596d125715a42355da508386f76dd554f1f1f04dc3c5f4b0038",
+      "response_type": "REVISED_PROPOSAL",
+      "to": "SOURCE_EVIDENCE",
+      "worker_pid": 2524
+    },
+    {
+      "from": "SOURCE_EVIDENCE",
+      "op": "VERIFY_RETURN",
+      "reply_sha256": "7a3c279e21c49f8de25967b2361cb97c1a5311749fb6ef9ce90897796ae5fdea",
+      "request_sha256": "76cdbe920cb8912a31708a279bdcd49a774f725f093f80a940d72fca5f9c1954",
+      "response_type": "QA_RETURN_RECEIPT",
+      "to": "QA_CHALLENGE",
+      "worker_pid": 2525
+    }
+  ],
+  "antfarm_worker_pids": {
+    "QA_CHALLENGE": 2525,
+    "SOURCE_EVIDENCE": 2524
+  },
+  "chosen_method_lenses": [
+    "jenny_native_source_intake",
+    "jerry_platform_handoff"
+  ],
+  "communication_uses_outer_mission_id": true,
+  "full_character_roster_loaded": false,
+  "independent_ai_agents": 0,
+  "install_release_actions": 0,
+  "is_general_English_router": false,
+  "live_chat_ingress_installed": false,
+  "live_v2_application_modified": false,
+  "memory_db_writes": 0,
+  "mission_id": "GPOS-OWNER-4dd365baaa3e-55b4aa5fb3d4",
+  "next_action": "Review identity propagation and bounded source freshness before integrating this existing Ant Farm route into the actual V2 command UI",
+  "notes": "Real local TOOL006 V2 preview + original Ant Farm two deterministic software processes. Peer challenge text is pre-authored, not new independent AI reasoning.",
+  "original_peer_review_accepted": 1,
+  "owner_gate": "HOLD",
+  "owner_text_sha256": "4dd365baaa3e2831c6a8b2577e618b30c6b6db9f6b7002bdac3972ecf1dbade0",
+  "protected_source_writes": 0,
+  "qualification": "LOCAL_DISPOSABLE_BENCH_NOT_GRANDPA_INSTALLED",
+  "qwen_model_calls": 0,
+  "resulting_decision": "HOLD_UNPROVEN_ACTION",
+  "same_id_inside_original_legacy_v2": false,
+  "schema": "gpos/TOOL006-owner-frontdoor-existing-antfarm-link-lab03/1",
+  "source_integrity": "PINNED_SNAPSHOT_ONLY_NO_LIVE_CURRENTNESS",
+  "source_pin_count": 3,
+  "v2_legacy_case_id": "GPOS-ONE-TEAM-NATIVE-PITSTOP",
+  "v2_mission_category": "pitstop",
+  "v2_owner_route": "COPIED_TOOL006_FRONTDOOR_V2_ADDITIVE_ENTRY",
+  "v2_permission": "PREVIEW_ONLY",
+  "v2_receipt_path": "/mnt/data/gpos_comm_stage01/v2_integrated_bench/GPOS_TOOL006_SHARED_DISPATCH_BRIDGE01/receipts/GPOS_TOOL006_SHARED_BRIDGE01_PITSTOP_bbfa8ba21bb1_Receipt.json",
+  "v2_receipt_sha256": "55b4aa5fb3d4fb27972663836e649d68491774d8346e5e5196d27bef2b7ee9b9"
+}

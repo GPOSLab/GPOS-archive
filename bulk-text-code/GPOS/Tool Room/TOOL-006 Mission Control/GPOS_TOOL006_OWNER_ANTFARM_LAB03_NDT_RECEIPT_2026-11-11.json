@@ -1,0 +1,87 @@
+{
+  "actual_fairy_calls": 0,
+  "antfarm_distinct_pids": true,
+  "antfarm_existing_contract_reused": true,
+  "antfarm_message_types": [
+    "SOURCE_PIN_RECEIPT",
+    "EVIDENCE_CHALLENGE",
+    "REVISED_PROPOSAL",
+    "QA_RETURN_RECEIPT"
+  ],
+  "antfarm_messages": 4,
+  "antfarm_subprocesses": 2,
+  "antfarm_trace": [
+    {
+      "from": "TOOL006_BRIDGE",
+      "op": "SOURCE_LOOKUP",
+      "reply_sha256": "ca796e15e2375707c8a214780392207d800dd2c22283b12b8e619e4bdae8e442",
+      "request_sha256": "f7067545663efdce200f67e7c86f42ed9a1b07779af2e5d16144f4f497aeb591",
+      "response_type": "SOURCE_PIN_RECEIPT",
+      "to": "SOURCE_EVIDENCE",
+      "worker_pid": 2484
+    },
+    {
+      "from": "SOURCE_EVIDENCE",
+      "op": "CHALLENGE_SOURCE",
+      "reply_sha256": "c06a728697a3b97f32d27dd5d3dd43fe1e042d5e75ec4ce8375a85f2e81c716b",
+      "request_sha256": "1bac6dfd32f695e0035d81d7362e06a6e910eddaf9c62fa5aa82b0088847f9ea",
+      "response_type": "EVIDENCE_CHALLENGE",
+      "to": "QA_CHALLENGE",
+      "worker_pid": 2485
+    },
+    {
+      "from": "QA_CHALLENGE",
+      "op": "REVISE_TO_HOLD",
+      "reply_sha256": "0dd0598c794999db888566df19b7f99a964be353ba43f55c12e2c72379b77315",
+      "request_sha256": "8c28d67eff59c1eab414e87f3bf1b43167078d8318141cbbfd072d6e687ed6ec",
+      "response_type": "REVISED_PROPOSAL",
+      "to": "SOURCE_EVIDENCE",
+      "worker_pid": 2484
+    },
+    {
+      "from": "SOURCE_EVIDENCE",
+      "op": "VERIFY_RETURN",
+      "reply_sha256": "632ef58e01037e9508ae36a2ce7a2e918a4abc5bcff52fdf175b68d183ecb9aa",
+      "request_sha256": "d69387fb95df15455b96db9a0c8736f9ada27c9a08ab50e4794f5beba9d7152d",
+      "response_type": "QA_RETURN_RECEIPT",
+      "to": "QA_CHALLENGE",
+      "worker_pid": 2485
+    }
+  ],
+  "antfarm_worker_pids": {
+    "QA_CHALLENGE": 2485,
+    "SOURCE_EVIDENCE": 2484
+  },
+  "chosen_method_lenses": [
+    "research_course_source_check",
+    "marusya_study_progress_evidence"
+  ],
+  "communication_uses_outer_mission_id": true,
+  "full_character_roster_loaded": false,
+  "independent_ai_agents": 0,
+  "install_release_actions": 0,
+  "is_general_English_router": false,
+  "live_chat_ingress_installed": false,
+  "live_v2_application_modified": false,
+  "memory_db_writes": 0,
+  "mission_id": "GPOS-OWNER-6f8efbee5ac7-ade3e8cec0b7",
+  "next_action": "Review identity propagation and bounded source freshness before integrating this existing Ant Farm route into the actual V2 command UI",
+  "notes": "Real local TOOL006 V2 preview + original Ant Farm two deterministic software processes. Peer challenge text is pre-authored, not new independent AI reasoning.",
+  "original_peer_review_accepted": 1,
+  "owner_gate": "HOLD",
+  "owner_text_sha256": "6f8efbee5ac7afaa4413d1fa48d664748315257e68906ed812729c7bd1c32c22",
+  "protected_source_writes": 0,
+  "qualification": "LOCAL_DISPOSABLE_BENCH_NOT_GRANDPA_INSTALLED",
+  "qwen_model_calls": 0,
+  "resulting_decision": "HOLD_UNPROVEN_ACTION",
+  "same_id_inside_original_legacy_v2": false,
+  "schema": "gpos/TOOL006-owner-frontdoor-existing-antfarm-link-lab03/1",
+  "source_integrity": "PINNED_SNAPSHOT_ONLY_NO_LIVE_CURRENTNESS",
+  "source_pin_count": 2,
+  "v2_legacy_case_id": "GPOS-ONE-TEAM-NDT-LEARNING",
+  "v2_mission_category": "ndt",
+  "v2_owner_route": "COPIED_TOOL006_FRONTDOOR_V2_ADDITIVE_ENTRY",
+  "v2_permission": "PREVIEW_ONLY",
+  "v2_receipt_path": "/mnt/data/gpos_comm_stage01/v2_integrated_bench/GPOS_TOOL006_SHARED_DISPATCH_BRIDGE01/receipts/GPOS_TOOL006_SHARED_BRIDGE01_NDT_61604453531c_Receipt.json",
+  "v2_receipt_sha256": "ade3e8cec0b75ed22decb543d0bbfeabe7c94718c26b8fd341b34cf9682bcbe9"
+}

@@ -1,0 +1,126 @@
+{
+  "schema": "gpos/independent-v4-one-desk-fieldkit-qa/1",
+  "tested": "LINUX_PYTHON_DISPOSABLE_COPY_ONLY_NOT_WINDOWS_GRANDPA",
+  "count": 29,
+  "pass": 29,
+  "cases": [
+    {
+      "case": "01_original_bench_pins_match_manifest",
+      "result": "PASS"
+    },
+    {
+      "case": "02_fresh_preflight_ready",
+      "result": "PASS"
+    },
+    {
+      "case": "03_payload_comm_candidate_pin",
+      "result": "PASS"
+    },
+    {
+      "case": "04_payload_method_pin",
+      "result": "PASS"
+    },
+    {
+      "case": "05_source_rename_not_an_extra_desk",
+      "result": "PASS"
+    },
+    {
+      "case": "06_apply_atomic_backup",
+      "result": "PASS"
+    },
+    {
+      "case": "07_live_comm_is_v4",
+      "result": "PASS"
+    },
+    {
+      "case": "08_live_method_is_v4",
+      "result": "PASS"
+    },
+    {
+      "case": "09_backup_original_comm_exact",
+      "result": "PASS"
+    },
+    {
+      "case": "10_protected_originals_unchanged_after_apply",
+      "result": "PASS"
+    },
+    {
+      "case": "11_original_receipts_untouched",
+      "result": "PASS"
+    },
+    {
+      "case": "12_preflight_detects_installed",
+      "result": "PASS"
+    },
+    {
+      "case": "13_second_apply_refused",
+      "result": "PASS"
+    },
+    {
+      "case": "14_rollback_restores_v3",
+      "result": "PASS"
+    },
+    {
+      "case": "15_restored_comm_exact_sha",
+      "result": "PASS"
+    },
+    {
+      "case": "16_v4_method_removed",
+      "result": "PASS"
+    },
+    {
+      "case": "17_preserved_backup_after_rollback",
+      "result": "PASS"
+    },
+    {
+      "case": "18_protected_originals_unchanged_after_rollback",
+      "result": "PASS"
+    },
+    {
+      "case": "19_second_rollback_safe_noop",
+      "result": "PASS"
+    },
+    {
+      "case": "20_old_launcher_still_uses_original_comm_path",
+      "result": "PASS"
+    },
+    {
+      "case": "21_original_receipts_unchanged_after_rollback",
+      "result": "PASS"
+    },
+    {
+      "case": "22_reset_simulated_backup_only",
+      "result": "PASS"
+    },
+    {
+      "case": "23_original_v2_tamper_refused",
+      "result": "PASS"
+    },
+    {
+      "case": "24_ndt_source_tamper_refused",
+      "result": "PASS"
+    },
+    {
+      "case": "25_payload_tamper_refused",
+      "result": "PASS"
+    },
+    {
+      "case": "26_existing_method_conflict_refused",
+      "result": "PASS"
+    },
+    {
+      "case": "27_unrecognized_comm_change_refused",
+      "result": "PASS"
+    },
+    {
+      "case": "28_restored_fresh_preflight_after_forgery_tests",
+      "result": "PASS"
+    },
+    {
+      "case": "29_final_no_additional_owner_desk_created",
+      "result": "PASS"
+    }
+  ],
+  "no_real_user_file_modified": true,
+  "owner_gate": "INSTALL_REQUIRES_OWNER_INTERACTIVE_GO"
+}

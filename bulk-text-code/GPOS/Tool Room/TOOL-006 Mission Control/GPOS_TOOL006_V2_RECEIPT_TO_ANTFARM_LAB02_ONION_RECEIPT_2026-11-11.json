@@ -1,0 +1,94 @@
+{
+  "schema": "gpos/tool006-lab02-independent-onion/1",
+  "checks": [
+    {
+      "name": "actual command-run finishes normally",
+      "passed": true
+    },
+    {
+      "name": "real input not altered",
+      "passed": true
+    },
+    {
+      "name": "owner wording linked by hash",
+      "passed": true
+    },
+    {
+      "name": "one original legacy case explicitly differentiated from new mission",
+      "passed": true
+    },
+    {
+      "name": "two real worker processes differ",
+      "passed": true
+    },
+    {
+      "name": "challenge/response/return sequence complete",
+      "passed": true
+    },
+    {
+      "name": "original Ant Farm peer gate accepts bounded exchange",
+      "passed": true
+    },
+    {
+      "name": "does not fabricate named agents or Fairies",
+      "passed": true
+    },
+    {
+      "name": "real mission boundary remains on HOLD",
+      "passed": true
+    },
+    {
+      "name": "admission route not falsely claimed as installed",
+      "passed": true
+    },
+    {
+      "name": "no learning/release writes claimed",
+      "passed": true
+    },
+    {
+      "name": "two independent-looking Qwen responses are NOT claimed",
+      "passed": true
+    },
+    {
+      "name": "forge autonomous Fairy with correctly updated hash is rejected",
+      "passed": true
+    },
+    {
+      "name": "forge Owner permission with correctly updated hash is rejected",
+      "passed": true
+    },
+    {
+      "name": "forge Owner request hash with correctly updated hash is rejected",
+      "passed": true
+    },
+    {
+      "name": "forge a second executed character with correctly updated hash is rejected",
+      "passed": true
+    },
+    {
+      "name": "forge two different AI models with correctly updated hash is rejected",
+      "passed": true
+    },
+    {
+      "name": "forged whole-project promotion to GREEN rejected",
+      "passed": true
+    },
+    {
+      "name": "checker-of-checker catches disabled Fairy guard in disposable source",
+      "passed": true
+    },
+    {
+      "name": "original worker refuses wrong mission and home",
+      "passed": true
+    },
+    {
+      "name": "checker-of-checker: false autonomous-agent count detected",
+      "passed": true
+    }
+  ],
+  "pass_count": 21,
+  "fail_count": 0,
+  "limit": "Independent black-box checks of deterministic source-only local bench, not human/second AI evaluation or Grandpa test",
+  "owner_gate": "HOLD",
+  "full_one_team_proven": false
+}

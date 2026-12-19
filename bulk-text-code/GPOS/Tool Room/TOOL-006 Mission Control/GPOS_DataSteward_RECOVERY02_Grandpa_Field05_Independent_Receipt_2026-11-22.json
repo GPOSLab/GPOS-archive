@@ -1,0 +1,74 @@
+{
+  "schema": "gpos/data-steward-recovery02/independent-grandpa-file-verification/1",
+  "verification_date": "2026-11-22",
+  "type": "file_evidence_replay_check_not_direct_windows_process_attestation",
+  "source": "owner-uploaded five R02 output files; original sample recovered unchanged from preserved RECOVERY02 Windows trial kit; previous actual R01 approved-trim output",
+  "engine_report_version": "DataSteward-RECOVERY02-2026-11-22",
+  "engine_report_outcome": "EXPORTED",
+  "input_sha256_matches_preserved_practice": true,
+  "file_hash_checks": {
+    "clean": {
+      "reported": "0cdf7390edd51c9513b9daea8149263970bfe730f15a66048a136f9dd8a8e2a1",
+      "actual": "0cdf7390edd51c9513b9daea8149263970bfe730f15a66048a136f9dd8a8e2a1",
+      "match": true
+    },
+    "changes": {
+      "reported": "f5f11f26ef667cf92c5730c0de0627df7b9e09578264eb917bfd7b9ea7f951c4",
+      "actual": "f5f11f26ef667cf92c5730c0de0627df7b9e09578264eb917bfd7b9ea7f951c4",
+      "match": true
+    },
+    "review": {
+      "reported": "f6f8c7b3f022fcfdf0b69dd928d256b9298a7cadb3bb27254c5c1c68620dffa3",
+      "actual": "f6f8c7b3f022fcfdf0b69dd928d256b9298a7cadb3bb27254c5c1c68620dffa3",
+      "match": true
+    },
+    "summary": {
+      "reported": "a034aa020eac9b052028c9ec1409cea7ab66a6a7c4605e118fbc331ef0a53d22",
+      "actual": "a034aa020eac9b052028c9ec1409cea7ab66a6a7c4605e118fbc331ef0a53d22",
+      "match": true
+    }
+  },
+  "report_sha256": "53cb881c17b6fd77315eaee207e2a347c8938a32517f6ca9a4ac797fcefac909",
+  "data_rows_preserved": 13,
+  "columns_preserved": 7,
+  "actual_changed_cells": [
+    {
+      "data_row": 1,
+      "source_record_row": 2,
+      "column": "customer_name",
+      "before": "  Alex Smith  ",
+      "after": "Alex Smith"
+    },
+    {
+      "data_row": 8,
+      "source_record_row": 9,
+      "column": "customer_name",
+      "before": " Noor Ali ",
+      "after": "Noor Ali"
+    },
+    {
+      "data_row": 9,
+      "source_record_row": 10,
+      "column": "notes",
+      "before": "=HYPERLINK(\"https://example.test\",\"click\")",
+      "after": "'=HYPERLINK(\"https://example.test\",\"click\")"
+    }
+  ],
+  "changes_ledger_matches_exact_json": true,
+  "review_ledger_matches_unresolved_issues": true,
+  "reported_issues": 11,
+  "corrected_whitespace": 2,
+  "review_required_including_guard": 9,
+  "formula_guarded_cells": 1,
+  "missing_id_and_amount_both_detected_in_source_record_13": true,
+  "same_cleaned_output_bytes_as_R01_Grandpa_approved_trim_run": true,
+  "prior_R01_cleaned_output_sha256": "0cdf7390edd51c9513b9daea8149263970bfe730f15a66048a136f9dd8a8e2a1",
+  "limits": [
+    "No direct view of Windows execution, process exit status or uptime",
+    "CSV formula-guard effectiveness in Excel or other downstream spreadsheets not verified",
+    "Client approval not independently verified by operator flag",
+    "No commercial/customer release approval",
+    "Does not prove behavior on every practice input or long-running Windows sessions"
+  ],
+  "disposition": "PASS for submitted R02 file integrity, accurate ledger, review mapping, exact three changes and R01 known-good output equivalence; scope-limited"
+}

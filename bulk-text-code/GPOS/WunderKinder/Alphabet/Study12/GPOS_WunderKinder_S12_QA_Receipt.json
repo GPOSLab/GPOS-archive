@@ -1,0 +1,46 @@
+{
+  "study": "S12 lower arch etalon correction",
+  "status": "ISOLATED_CANDIDATE_UNAPPROVED",
+  "source_parent": "GPOS_S_ArtSchool_S11_LowerChisel_Discipline_CANDIDATE.svg",
+  "protected_sha256": {
+    "GPOS_S_ArtSchool_S11_LowerChisel_Discipline_CANDIDATE.svg": "0d19260c60a40253f2cd86bb32d4e9481cf48ec72b445cad0e896a1dd7515d13",
+    "GPOS_D_Vertical_Matched_Bowl_Refinement06_CANDIDATE.svg": "7e06fd2cb5bfec6f5e3d4ab6583ee2f10b049460adf94802fdd7d8d6ec76e06d",
+    "GPOS_S_ArtSchool_S08_SmoothedLeaf_CANDIDATE.svg": "5c24993c33399a23230a49e46c89c4b1451dc118ac83de49fcf88d82ed1d559d",
+    "GPOS_S_ArtSchool_S10_BalancedOuterBows_CANDIDATE.svg": "1dd206870a8cd4b1a633518ceb6441b4028620bf7fa8253ca1c16a2080210e0b"
+  },
+  "protected_unchanged": true,
+  "test": {
+    "xml_parse": true,
+    "polygon_valid": true,
+    "polygon_area_positive": true,
+    "upper_arch_unchanged": true,
+    "terminal_tip_unchanged": true,
+    "engraving_vcut_light_paths_unchanged": true,
+    "stroke_width_distribution_unchanged": true,
+    "upper_half_pixels_unchanged": true,
+    "changed_visible_y_pixel_bounds": [
+      751,
+      1005
+    ],
+    "min_vertical_shift_viewbox": 0.0,
+    "max_vertical_shift_viewbox": 6.499973795251076,
+    "changed_outline_samples": 166,
+    "max_horizontal_shift_viewbox": 4.287701107743162,
+    "optical_reference": "upper arch optical tension reference; local smooth lower-bowl deepening and mild horizontal narrowing, after rejected literal mirror",
+    "repeat_render_sha256_identical": true,
+    "rejected_negative_trial": "First attempt: literal upper-arch mirroring produced visible lower-left kink. Rejected, reworked with smooth bounded bowl-only curve shaping.",
+    "appearance": "Revised lower arch rendered without visible kink; still Owner art review pending."
+  },
+  "limitations": [
+    "Aesthetic Owner judgment open",
+    "No physical print test",
+    "Preview-only document test, not product integration"
+  ],
+  "artifacts": {
+    "GPOS_S_ArtSchool_S12_LowerBow_Etalon_CANDIDATE.svg": "2bd8b9e3dbdd7a095169494b045c62b13f9c9fad38e32b65b88540d862e97ff9",
+    "GPOS_S_ArtSchool_S12_LowerBow_Etalon_CANDIDATE.png": "4473c2e2eca35cba53b77d6fa821d3dca7bcff45fb98b991b5139ed354a642d3",
+    "GPOS_DS_S12_LowerBow_Light_Preview.png": "bb26e8a320fb435cfab9f92fc713c8122460952d8ed2aca8303332ad9b5c182e",
+    "GPOS_S_ArtSchool_S12_LowerBow_Macro.png": "0148fb30bec2ad06bb110893edd4fc6466f903248dada1eacdafbf8b1abaaac5",
+    "GPOS_DS_S12_Document_Size_Comparison.png": "2a43ff0a591c6bdd25654d0aa85baacc68a822e983fa3a43f509dc323e1d6a60"
+  }
+}

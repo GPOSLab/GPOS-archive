@@ -1,0 +1,10 @@
+{
+  "grandpa_field_tested": false,
+  "independent_checker_result": "CHECKER_REJECTED:dispatch-id",
+  "mutated_only_disposable_source": true,
+  "mutation": "shared_dispatch_selection mission_id reverted to historical template",
+  "original_candidate_unmodified": true,
+  "real_original_antfarm_worker_exchange_in_mutant": true,
+  "schema": "gpos/TOOL006-mission-id-checker-of-checker-mutation/1",
+  "status": "PASS"
+}

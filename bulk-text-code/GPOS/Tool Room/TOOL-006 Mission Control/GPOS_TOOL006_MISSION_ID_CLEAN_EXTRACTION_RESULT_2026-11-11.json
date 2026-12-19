@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "checks": [
+    "EXTRACTED_ISOLATED_PYTHON_NDT",
+    "EXTRACTED_ISOLATED_PYTHON_PITSTOP",
+    "UNSUPPORTED_PROTECTED_COMMAND_HELD",
+    "ORIGINAL_RELEASE_FILES_UNCHANGED",
+    "ZIP_NO_OVERWRITES"
+  ],
+  "originals_overwritten": 0,
+  "real_grandpa_field_tested": false,
+  "field_startup_qualified": false,
+  "runtime": "ISOLATED_PYTHON_SOURCE_BENCH_NOT_WINDOWS_EMBED",
+  "jobs": {
+    "ndt": {
+      "mission_id": "GPOS-OWNER-eb7317a126544b2daadb77389cc49e62",
+      "worker_pids": {
+        "QA_CHALLENGE": 3835,
+        "SOURCE_EVIDENCE": 3834
+      },
+      "receipt_status": "BOUNDED_TWO_WORKER_EXCHANGE_VERIFIED"
+    },
+    "pitstop": {
+      "mission_id": "GPOS-OWNER-e8d9ce8d662d4a0b9297eae674da63a5",
+      "worker_pids": {
+        "QA_CHALLENGE": 3880,
+        "SOURCE_EVIDENCE": 3879
+      },
+      "receipt_status": "BOUNDED_TWO_WORKER_EXCHANGE_VERIFIED"
+    }
+  }
+}

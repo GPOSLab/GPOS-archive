@@ -1,0 +1,51 @@
+{
+  "chat_origin_authentication_proven": false,
+  "cloud_mutated": false,
+  "do_not_infer": [
+    "automatic chat-to-TOOL006 integration",
+    "authenticated chat principal",
+    "automatic receiver/daemon",
+    "new device command execution",
+    "source currentness"
+  ],
+  "evidence_provenance": "Tool readback of existing live gpos_core_jobs row, 2026-11-16 UTC; copied into disposable local test; no signed export",
+  "fact": {
+    "core_jobs_row_queried_by_assistant": true,
+    "latest_source": "Supabase connected execute_sql read-only query",
+    "observed_job_id": "16077610-e0b0-4dc3-b6b3-ad7d8f212ab6"
+  },
+  "mission": "universe",
+  "native_chat_ingress_connected": false,
+  "new_job_enqueued": false,
+  "observed_core_receipt": {
+    "action": "PING",
+    "claimed_at": "2026-11-16T05:15:17.134000+00:00",
+    "completed_at": "2026-11-16T05:15:17.686000+00:00",
+    "device_execution_was_not_triggered_by_this_join": true,
+    "device_id": "core-d881358430718cbea4afcb19",
+    "evidence_class": "STRUCTURAL_VALIDATION_OF_SUPPLIED_CORE_ROW_NOT_AUTHENTICATION",
+    "job_id": "16077610-e0b0-4dc3-b6b3-ad7d8f212ab6",
+    "observed_result": "S9_HANDS_PING_OK",
+    "observed_state": "done"
+  },
+  "phone_worker_installed": false,
+  "qualification": "LOCAL_READONLY_JOIN_OF_CONNECTOR_SNAPSHOT_NOT_NATIVE_INGRESS",
+  "schema": "gpos/tool006-existing-guard-s9-core-receipt-join/1",
+  "stage6_disposition": "HOLD_CHAT_ORIGIN_AND_AUTOMATIC_RECEIVER",
+  "tool006_original_guard_sha256": "930c7fd2676f7a7b854c72c2e30fe35a105ccf585af8bb7636fa2ec3c44bdd88",
+  "tool006_owner_intent_guard": {
+    "authenticated_chat_origin_proven": false,
+    "decision": "HOLD_UNAUTHENTICATED_ORIGIN",
+    "mission": "universe",
+    "next_action": "Use previously approved authenticated connector/device ingress; independently verify principal, nonce, purpose and device reachability before TOOL006 execution",
+    "owner_gate": "HOLD",
+    "proposed_operation": "ROUTE_PREVIEW_READONLY",
+    "qualified_method_executed": false,
+    "remote_delivery_proven": false,
+    "request_id": "c5be6137-ef3e-4ae9-8e88-bfe1b7ea35ae",
+    "route": "EXISTING_TOOL006_SHARED_DISPATCH_PREVIEW_ONLY",
+    "schema": "gpos/tool006-owner-intent-admission-receipt/1",
+    "source_admission": "STRICT_SYNTAX_AND_AGE_ONLY_NOT_AUTHENTICATION",
+    "source_currentness_proven": false
+  }
+}

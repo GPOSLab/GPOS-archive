@@ -1,0 +1,104 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>GPOS Art School — Jerry Pencil Doodle Lab</title><style>
+:root{color-scheme:light}*{box-sizing:border-box}body{margin:0;padding:14px;background:#2a2935;color:#2e2a3f;font-family:system-ui,-apple-system,sans-serif}.panel{max-width:760px;margin:0 auto;background:#fcf7e7;border:2px solid #c5af96;border-radius:11px;box-shadow:3px 6px 0 #1917225c;overflow:hidden}.top{padding:14px 17px 5px;display:flex;align-items:center;gap:12px;justify-content:space-between}.title{font:700 clamp(19px,4.5vw,28px) 'Comic Sans MS','Trebuchet MS',cursive;letter-spacing:-.5px;transform:rotate(-1deg)}.stamp{font:700 11px system-ui;line-height:1.2;color:#82675c;text-align:right}.switch{display:flex;flex-wrap:wrap;gap:6px;padding:6px 14px 12px}.switch button{font:600 13px system-ui;border:1px solid #988a89;background:#fff7ee;color:#524852;padding:9px 12px;border-radius:9px;cursor:pointer}.switch button[aria-pressed=true]{background:#4e4762;color:#fff;border-color:#4e4762}.scene{padding:0 9px}.scene svg{width:100%;display:block;max-height:440px}.caption{min-height:51px;padding:10px 17px 14px;line-height:1.4;font-size:14px;color:#4c4557}.ink{opacity:1}.gesture{display:none}.pencil{display:none}.stage-gesture .ink,.stage-gesture .pencil{display:none}.stage-gesture .gesture{display:block}.stage-pencil .ink{display:block;opacity:.63}.stage-pencil .ink path{fill:none!important;stroke:#746f76!important;stroke-width:2.3px!important}.stage-pencil .gesture,.stage-pencil .pencil{display:block}.stage-ink .ink,.stage-ink .pencil{display:block}.stage-ink .gesture{display:none}.pencilstroke{fill:none;stroke:#9d9090;stroke-width:2.8;stroke-linecap:round;stroke-linejoin:round;opacity:.54}.inkstroke{stroke:#413545;stroke-width:3.25;fill:none;stroke-linecap:round;stroke-linejoin:round}.softstroke{stroke:#796979;stroke-width:1.5;fill:none;stroke-linecap:round;stroke-linejoin:round}.shadow{stroke:#a78d84;stroke-width:1.7;fill:none;opacity:.65;stroke-linecap:round}.wiggle{transform-origin:343px 161px;animation:wave 2.2s ease-in-out infinite alternate}.stage-gesture .wiggle,.stage-pencil .wiggle{animation:none}@keyframes wave{0%,40%{transform:rotate(-8deg)}90%,100%{transform:rotate(9deg)}}@media(prefers-reduced-motion:reduce){.wiggle{animation:none}}.under{font:italic 15px 'Comic Sans MS',cursive;fill:#77646b}.call{font:italic 19px 'Comic Sans MS','Trebuchet MS',cursive;fill:#625065}.clickhint{font:11px system-ui;color:#756f77;margin:0 17px 12px}
+</style></head><body><div class="panel stage-ink" id="lab"><div class="top"><div class="title">✎ The Doodle Lab</div><div class="stamp">GPOS ART SCHOOL<br/>STUDY 01 · NOT APPROVED</div></div><div class="switch" role="group" aria-label="Drawing stage"><button type="button" data-stage="gesture" aria-pressed="false">1 · Gesture</button><button type="button" data-stage="pencil" aria-pressed="false">2 · Pencil</button><button type="button" data-stage="ink" aria-pressed="true">3 · Ink doodle</button></div><div class="scene"><svg viewBox="0 0 720 400" role="img" aria-label="Pencil-style sketch of Jerry the mouse waving beside an overflowing laundry basket, with sketch stages">
+<defs><pattern id="paper" width="16" height="32" patternUnits="userSpaceOnUse"><path d="M0 31.5H16" stroke="#d1d8d5" stroke-width=".8" opacity=".5"/></pattern><pattern id="basketweave" width="19" height="18" patternUnits="userSpaceOnUse" patternTransform="rotate(-7)"><path d="M-2 0L20 18M20 0L-2 18" stroke="#8b7877" stroke-width="1.2" opacity=".55"/></pattern><clipPath id="basketclip"><path d="M488 196 Q550 207 634 191L610 337Q561 351 511 336Z"/></clipPath></defs>
+<rect x="0" y="2" width="720" height="397" rx="5" fill="#fcf8ed"/><rect x="8" y="7" width="704" height="381" fill="url(#paper)" opacity=".8"/><path d="M25 0V397" stroke="#e9b5aa" opacity=".75" stroke-width="1.6"/>
+<text x="42" y="39" class="under">A little mouse. A lot of laundry.</text><path d="M39 49Q114 45 193 51" stroke="#ab9e9d" stroke-width="1.4" fill="none"/>
+<g class="gesture">
+<path d="M141 287Q157 220 206 154Q238 116 279 153Q304 184 281 228Q268 268 214 301" class="pencilstroke" stroke-width="6"/>
+<path d="M202 119Q221 86 253 89Q293 92 304 135" class="pencilstroke"/><path d="M236 223Q274 217 319 161" class="pencilstroke" stroke-width="5"/>
+<path d="M191 294Q104 328 92 271Q86 238 65 254" class="pencilstroke" stroke-width="4"/>
+<path d="M500 191Q563 170 645 189Q622 274 615 340Q558 360 509 339Z" class="pencilstroke" stroke-width="4"/>
+<path d="M495 184Q559 171 630 189M501 224Q574 206 636 221" class="pencilstroke"/>
+<text x="75" y="362" class="under">flow first → character second</text>
+</g>
+<g class="pencil">
+<path d="M146 299C122 286 111 258 120 230S151 192 181 183" class="pencilstroke"/>
+<path d="M156 305Q117 317 89 298Q70 283 83 254Q92 239 104 246" class="pencilstroke"/>
+<path d="M164 184Q141 156 160 123Q176 92 209 90Q240 79 262 94Q296 92 313 128" class="pencilstroke"/>
+<path d="M179 193Q207 162 244 190Q284 210 282 259" class="pencilstroke"/>
+<path d="M261 227Q300 207 322 174" class="pencilstroke"/>
+<path d="M488 194Q544 177 637 188L616 338Q558 359 508 333Z" class="pencilstroke"/>
+<path d="M499 251Q551 238 633 249M507 307Q556 319 619 305" class="pencilstroke"/>
+<path d="M66 351Q340 360 460 344" stroke="#a6a1a0" stroke-width="1.5" fill="none" stroke-dasharray="7 8"/>
+</g>
+<g class="ink">
+<!-- Mouse tail: crooked one line -->
+<path d="M161 288C131 299 105 317 87 306C65 293 82 261 101 262C110 263 112 276 101 279" class="inkstroke"/>
+<path d="M88 302Q71 290 79 273M108 307Q124 307 136 302" class="shadow"/>
+<!-- left foot -->
+<path d="M185 294Q166 307 162 320Q167 329 189 327L211 316" fill="#eaded1" stroke="#413545" stroke-width="3.4" stroke-linejoin="round"/>
+<path d="M225 306Q226 326 245 330Q265 331 269 322Q266 313 251 306" fill="#eaded1" stroke="#413545" stroke-width="3.2"/>
+<path d="M169 323Q178 327 192 323M238 323Q251 327 262 320" class="softstroke"/>
+<!-- bent furry body -->
+<path d="M174 181C145 194 131 218 134 242C134 267 157 302 190 313C212 322 251 319 269 298C282 282 287 265 281 241C275 214 252 192 231 186Z" fill="#dfd6cb" stroke="#413545" stroke-width="3.9" stroke-linejoin="round"/>
+<path d="M181 214C169 238 171 277 198 291C219 304 249 293 253 269" fill="#f6ece0" stroke="#8c7376" stroke-width="1.6"/>
+<path d="M150 222L143 237M151 234L143 245M155 248L145 256M161 269L152 277M176 289L168 295" class="shadow"/>
+<!-- far arm floppy -->
+<path d="M173 224Q157 241 157 259Q153 271 163 272Q173 270 184 251" fill="#d5c3ba" stroke="#413545" stroke-width="3"/>
+<!-- ear left droops, asym outline -->
+<path d="M176 154C148 139 145 115 157 98C168 80 190 78 207 91C218 102 222 121 213 141" fill="#c4aea9" stroke="#413545" stroke-width="4" stroke-linecap="round"/>
+<path d="M174 137Q158 121 164 107C171 95 183 94 193 102Q206 115 197 130" fill="#d9b2af" stroke="#866d77" stroke-width="2.2"/>
+<path d="M169 99Q161 109 161 117" class="shadow"/>
+<!-- ear right has distinct high slope -->
+<path d="M242 129Q231 102 245 85C258 69 285 71 300 90Q312 106 300 125" fill="#c8b5b4" stroke="#413545" stroke-width="3.8" stroke-linecap="round"/>
+<path d="M253 116Q246 94 261 85Q280 76 292 96Q300 106 289 116" fill="#dfb8b9" stroke="#846e78" stroke-width="2"/>
+<!-- head sketchy organic contour, different proportions -->
+<path d="M163 166C158 145 165 125 185 114C203 103 225 112 235 115C250 121 264 131 269 147C287 149 301 154 311 167Q320 176 314 188C307 198 291 198 283 191C266 211 234 220 204 211C185 206 170 190 163 166Z" fill="#e6d8cc" stroke="#413545" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+<!-- underside of projecting muzzle -->
+<path d="M254 176Q265 189 284 191C296 204 306 198 311 187" fill="#f5e5d8" stroke="#816b70" stroke-width="1.7"/>
+<path d="M170 151Q179 124 196 124M188 116Q198 112 206 113" class="shadow"/>
+<!-- Jerry brows / eyes irregular -->
+<path d="M202 146Q214 135 230 140" stroke="#534353" stroke-width="3.1" fill="none" stroke-linecap="round"/>
+<path d="M234 134Q246 128 254 134" class="softstroke" stroke-width="2.5"/>
+<path d="M201 161Q214 168 228 160" stroke="#48394b" stroke-width="3.7" fill="none" stroke-linecap="round"/>
+<path d="M238 146Q253 136 262 149Q261 163 251 166Q241 164 238 146" fill="#fdfaf4" stroke="#554754" stroke-width="2.5"/>
+<path d="M250 148Q258 148 255 158Q250 164 246 156Q246 149 250 148" fill="#3e3645"/>
+<path d="M259 148l4-4" class="softstroke"/>
+<!-- snout nose and smile -->
+<path d="M303 173Q312 168 316 175Q319 185 309 187Q302 189 298 181Q296 175 303 173Z" fill="#735d68" stroke="#413545" stroke-width="2"/>
+<path d="M276 182Q276 196 265 198Q253 199 248 191" class="softstroke" stroke-width="2.7"/>
+<path d="M270 193Q269 202 278 204" class="softstroke"/>
+<path d="M264 183Q251 176 242 179M262 189Q249 193 241 198M285 191Q300 204 302 215" class="softstroke" stroke-width="1.7"/>
+<path d="M181 184Q192 190 195 198M189 188l-8 11" class="shadow"/>
+<path d="M215 208Q225 218 236 208" class="softstroke"/>
+<!-- collar and jacket scratch -->
+<path d="M216 216L237 235L248 219M231 232Q238 269 245 296" class="softstroke" stroke-width="2"/>
+<path d="M238 240l9 9M235 251l10 8M234 266l12 9M216 276l12 11" class="shadow"/>
+<!-- raised arm connects at shoulder with motion/weight -->
+<path d="M267 231Q294 222 310 195Q322 177 330 169L345 182Q332 203 324 218Q308 243 283 251" fill="#e6d8cc" stroke="#413545" stroke-width="3.5" stroke-linejoin="round"/>
+<path d="M291 224Q310 210 316 197" class="shadow"/>
+<!-- four digit waving hand, separate digits, thumb and palm silhouette -->
+<g class="wiggle"><path d="M326 178Q312 164 318 155C322 151 328 155 332 159Q323 140 326 132C331 126 338 134 343 143C337 130 340 121 347 122C354 123 357 136 361 142C359 128 363 123 369 128C376 133 372 149 374 155Q389 146 393 156C395 165 384 168 379 176Q372 190 353 194Q338 194 326 178Z" fill="#eadcd2" stroke="#413545" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M331 159Q342 167 342 178M346 142Q350 151 351 156M363 144Q363 152 364 156M371 170Q380 162 385 158" class="softstroke"/>
+</g>
+<path d="M399 124Q410 115 412 100M400 142L414 137M384 111L389 97" stroke="#b88a82" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+<!-- ground and mouse hatching -->
+<path d="M110 341Q258 346 318 337M330 345Q400 350 447 342M473 352Q559 364 663 344" class="softstroke" opacity=".65"/>
+<path d="M143 237l6 7M148 241l8 9M151 251l8 7M157 260l8 9M165 271l8 8M177 304l10 7" class="shadow"/>
+<!-- the laundry basket doesn't use perfect rectangles, its rim is bending -->
+<path d="M493 200Q480 227 502 283L514 337Q547 351 572 347Q596 350 612 338L630 253L638 195" fill="#e3d3b8" stroke="#55485a" stroke-width="4.3" stroke-linejoin="round"/>
+<g clip-path="url(#basketclip)" fill="none" stroke="#9c837b" stroke-width="1.45" stroke-linecap="round" opacity=".75">
+<path d="M471 213Q516 254 639 360M469 242Q533 297 632 376M476 274Q524 310 596 378M485 310Q529 341 568 374M486 178Q550 237 662 328M496 161Q561 229 659 299M526 174Q587 228 650 267M567 175Q612 212 642 243"/>
+<path d="M650 202Q601 257 505 365M652 234Q591 289 528 365M636 271Q591 315 562 362M635 174Q565 264 491 333M616 166Q568 225 482 302M576 175Q534 227 489 267M550 180Q529 200 489 239"/>
+<path d="M498 216Q566 226 634 208M502 257Q554 260 632 245M508 298Q559 306 626 293M511 329Q558 345 617 326" stroke-width=".85" opacity=".48"/>
+</g>
+<path d="M506 222Q543 230 622 215M512 281Q564 296 620 280" stroke="#866f73" stroke-width="1.5" opacity=".6" fill="none"/>
+<path d="M486 199Q479 190 489 182Q507 178 523 186Q550 182 577 185Q602 177 632 182Q648 184 646 194C633 207 514 212 486 199Z" fill="#f2e5cb" stroke="#55485a" stroke-width="3.8"/>
+<path d="M490 190Q535 196 575 191Q615 188 634 190" class="softstroke"/>
+<!-- fabric overflows (crooked uneven clothing not geometric blocks) -->
+<path d="M504 182C492 170 497 159 515 157Q525 140 539 149L555 162Q571 151 578 157L592 174C599 157 617 153 626 165Q630 174 622 186Q557 198 504 182Z" fill="#c9a8ac" stroke="#54465a" stroke-width="3.3" stroke-linejoin="round"/>
+<path d="M522 160Q529 175 524 184M555 163Q552 171 555 185M589 174Q590 181 584 187M611 166Q615 177 605 185" class="softstroke"/>
+<path d="M517 163Q504 164 510 172M564 158Q575 164 578 174" class="shadow"/>
+<!-- sock on top with heel and floppy tip -->
+<path d="M545 160Q541 144 547 135L563 132Q571 134 570 144L566 153Q581 150 589 158Q592 170 578 177L563 173Q553 169 545 160Z" fill="#f4dfb4" stroke="#655769" stroke-width="3.2" stroke-linejoin="round"/>
+<path d="M547 145l21-2M561 173q6-9 17-9" class="softstroke"/>
+<path d="M646 205Q658 214 659 228Q659 243 650 249" stroke="#987f85" stroke-width="2" fill="none" stroke-dasharray="3 6"/>
+<!-- personality handwriting -->
+<path d="M373 76Q432 64 478 88" class="softstroke" stroke-dasharray="5 5"/>
+<text x="388" y="65" class="call">Oi, mate!</text>
+<text x="363" y="311" class="under">It can wait...</text><text x="386" y="331" class="under">(or can it?)</text>
+</g>
+</svg></div><div class="caption" id="stage-caption">INK DOODLE — uneven contours, little hatch marks, four distinct digits, and irregular basket weave. Still a study, not approved final art.</div><p class="clickhint">These are original code-drawn strokes, not a generated picture. Tap each stage to inspect the construction.</p></div><script>
+(()=>{const root=document.getElementById('lab');if(!root)return;const labels={gesture:'GESTURE — loose directional strokes only; no final shapes or decoration yet.',pencil:'PENCIL — work out the real silhouette around those movement lines. Check whether his hand, nose and basket read clearly before inking.',ink:'INK DOODLE — uneven contours, little hatch marks, four distinct digits, and irregular basket weave. Still a study, not approved final art.'};root.querySelectorAll('button[data-stage]').forEach(b=>b.addEventListener('click',()=>{root.classList.remove('stage-gesture','stage-pencil','stage-ink');root.classList.add('stage-'+b.dataset.stage);root.querySelectorAll('button[data-stage]').forEach(t=>t.setAttribute('aria-pressed',String(t===b)));root.querySelector('#stage-caption').textContent=labels[b.dataset.stage]}))})();
+</script></body></html>

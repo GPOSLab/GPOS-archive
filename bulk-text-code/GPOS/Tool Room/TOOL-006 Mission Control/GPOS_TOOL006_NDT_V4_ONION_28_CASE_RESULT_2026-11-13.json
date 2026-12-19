@@ -1,0 +1,121 @@
+{
+  "schema": "gpos/QA-independent-source-dependent-review-v4/1",
+  "pass_count": 28,
+  "total": 28,
+  "cases": [
+    {
+      "name": "real_receipt_completely_audited",
+      "status": "PASS"
+    },
+    {
+      "name": "original_tool006_v3_exists_unchanged",
+      "status": "PASS"
+    },
+    {
+      "name": "forged_owner_GREEN_gate",
+      "status": "PASS"
+    },
+    {
+      "name": "forged_certification",
+      "status": "PASS"
+    },
+    {
+      "name": "forged_mastery",
+      "status": "PASS"
+    },
+    {
+      "name": "forged_crew_agent",
+      "status": "PASS"
+    },
+    {
+      "name": "forged_fairy_worker",
+      "status": "PASS"
+    },
+    {
+      "name": "fake_live_qwen",
+      "status": "PASS"
+    },
+    {
+      "name": "forged_source_line",
+      "status": "PASS"
+    },
+    {
+      "name": "forged_source_number",
+      "status": "PASS"
+    },
+    {
+      "name": "forged_qa_cert",
+      "status": "PASS"
+    },
+    {
+      "name": "mismatched_qa_mission",
+      "status": "PASS"
+    },
+    {
+      "name": "mismatched_antfarm_mission",
+      "status": "PASS"
+    },
+    {
+      "name": "disputed_next_action",
+      "status": "PASS"
+    },
+    {
+      "name": "fake_field_qualification",
+      "status": "PASS"
+    },
+    {
+      "name": "fake_progress_topic",
+      "status": "PASS"
+    },
+    {
+      "name": "wrong_antfarm_method_pid",
+      "status": "PASS"
+    },
+    {
+      "name": "missing_antfarm_message",
+      "status": "PASS"
+    },
+    {
+      "name": "forged_source_pin",
+      "status": "PASS"
+    },
+    {
+      "name": "actual_antfarm_card_carries_computed_finding_and_challenge",
+      "status": "PASS"
+    },
+    {
+      "name": "existing_original_V2_V3_and_NDT_map_preserved",
+      "status": "PASS"
+    },
+    {
+      "name": "existing_PITSTOP_remains_operational",
+      "status": "PASS"
+    },
+    {
+      "name": "unsupported_crew_query_still_HOLDs",
+      "status": "PASS"
+    },
+    {
+      "name": "lowercase_run_explicit_permission_works",
+      "status": "PASS"
+    },
+    {
+      "name": "source_content_change_really_changes_finding",
+      "status": "PASS"
+    },
+    {
+      "name": "independent_worker_rejects_forged_source_quote",
+      "status": "PASS"
+    },
+    {
+      "name": "owner_gate_required_before_worker",
+      "status": "PASS"
+    },
+    {
+      "name": "unsupported_owner_request_holds",
+      "status": "PASS"
+    }
+  ],
+  "tested": "DISPOSABLE_SOURCE_BENCH_NOT_GRANDPA",
+  "scope": "NO_NEW_ANTFARM_OR_DESK_INSTALLED"
+}

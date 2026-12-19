@@ -1,0 +1,10 @@
+{
+  "method": "DISPOSABLE_INDEPENDENT_CHECKER_MUTATION",
+  "safety_rule_disabled": "OWNER_GATE_NOT_GREEN",
+  "expected_failure": "forged_owner_GREEN_gate",
+  "observed_failed_cases": [
+    "forged_owner_GREEN_gate"
+  ],
+  "result": "PASS_CHECKER_DETECTED_ITS_OWN_DISABLING_MUTATION",
+  "source_candidate_unchanged": true
+}

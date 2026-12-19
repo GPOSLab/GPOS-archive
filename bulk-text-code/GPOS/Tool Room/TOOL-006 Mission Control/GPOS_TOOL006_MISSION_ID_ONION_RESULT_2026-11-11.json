@@ -1,0 +1,61 @@
+{
+  "checks": [
+    "PINNED_ORIGINALS_UNCHANGED",
+    "END_TO_END_NDT",
+    "END_TO_END_PITSTOP",
+    "NO_APPROVAL_NO_WORKERS",
+    "WRONG_OWNER_REQUEST_REJECTED",
+    "PROTECTED_ACTION_REJECTED",
+    "BAD_MISSION_ID_REJECTED",
+    "NON_FRESH_LEGACY_ID_REJECTED",
+    "DUPLICATE_MISSION_REJECTED",
+    "FORGED_DISPATCH_ID_DETECTED",
+    "FORGED_OWNER_BINDING_DETECTED",
+    "FAKE_WORKER_IDENTITY_DETECTED",
+    "FORGED_GATE_PROMOTION_DETECTED",
+    "CROSS_PROJECT_RETURN_REJECTED",
+    "FAKE_FAIRY_EXECUTION_REJECTED",
+    "STAGED_PINNED_ORIGINALS_STILL_UNCHANGED"
+  ],
+  "checks_failed": 0,
+  "checks_passed": 16,
+  "failures": [],
+  "fairies_executed": 0,
+  "field_qualification": "NOT_TESTED_ON_GRANDPA",
+  "full_character_agents_executed": 0,
+  "jobs": [
+    {
+      "mission_id": "GPOS-OWNER-d47ba5985da941d78026c3713f0388b7",
+      "owner_text": "Assess the readiness of NDT Lesson 1A and next study step",
+      "receipt": "/mnt/data/gpos_mission_id_stage04/GPOS_TOOL006_LOCAL_OWNER_DESK_V2/mission_receipts/GPOS-OWNER-d47ba5985da941d78026c3713f0388b7.json",
+      "trace_types": [
+        "SOURCE_PIN_RECEIPT",
+        "EVIDENCE_CHALLENGE",
+        "REVISED_PROPOSAL",
+        "QA_RETURN_RECEIPT"
+      ],
+      "worker_pids": {
+        "QA_CHALLENGE": 3508,
+        "SOURCE_EVIDENCE": 3507
+      }
+    },
+    {
+      "mission_id": "GPOS-OWNER-392b7b86b59e4def8357d874cc4e4029",
+      "owner_text": "Check PIT STOP native application status; do not build",
+      "receipt": "/mnt/data/gpos_mission_id_stage04/GPOS_TOOL006_LOCAL_OWNER_DESK_V2/mission_receipts/GPOS-OWNER-392b7b86b59e4def8357d874cc4e4029.json",
+      "trace_types": [
+        "SOURCE_PIN_RECEIPT",
+        "EVIDENCE_CHALLENGE",
+        "REVISED_PROPOSAL",
+        "QA_RETURN_RECEIPT"
+      ],
+      "worker_pids": {
+        "QA_CHALLENGE": 3538,
+        "SOURCE_EVIDENCE": 3537
+      }
+    }
+  ],
+  "schema": "gpos/TOOL006-one-mission-id-independent-onion-audit/1",
+  "scope": "LOCAL_DISPOSABLE_BENCH",
+  "status": "PASS"
+}

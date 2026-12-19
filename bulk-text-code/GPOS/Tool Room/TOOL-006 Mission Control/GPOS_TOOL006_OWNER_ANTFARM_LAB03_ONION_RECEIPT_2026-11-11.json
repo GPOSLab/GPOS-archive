@@ -1,0 +1,94 @@
+{
+  "schema": "gpos/TOOL006-owner-desk-antfarm-lab03-independent-onion/1",
+  "pass": 21,
+  "fail": 0,
+  "checks": [
+    {
+      "check": "original V2 source untouched OPEN_GPOS_LOCAL_COMMAND_DESK_V2.cmd",
+      "pass": true
+    },
+    {
+      "check": "original V2 source untouched gpos_tool006_local_owner_desk_v2.py",
+      "pass": true
+    },
+    {
+      "check": "original V2 source untouched gpos_tool006_frontdoor_owner_v2.py",
+      "pass": true
+    },
+    {
+      "check": "original V2 source untouched gpos_tool006_shared_method_entry_v2.py",
+      "pass": true
+    },
+    {
+      "check": "original V2 source untouched README_BABY_STEPS.txt",
+      "pass": true
+    },
+    {
+      "check": "original Ant Farm source untouched gpos_tool006_antfarm_universal_bridge01.py",
+      "pass": true
+    },
+    {
+      "check": "original Ant Farm source untouched peer_review_bridge.py",
+      "pass": true
+    },
+    {
+      "check": "original Ant Farm source untouched antfarm_cartridge.py",
+      "pass": true
+    },
+    {
+      "check": "ndt returns success from real local Python workers",
+      "pass": true
+    },
+    {
+      "check": "ndt complete genuine source->QA->source->QA trace",
+      "pass": true
+    },
+    {
+      "check": "ndt card source count within original 1-3 pin contract",
+      "pass": true
+    },
+    {
+      "check": "pitstop returns success from real local Python workers",
+      "pass": true
+    },
+    {
+      "check": "pitstop complete genuine source->QA->source->QA trace",
+      "pass": true
+    },
+    {
+      "check": "pitstop card source count within original 1-3 pin contract",
+      "pass": true
+    },
+    {
+      "check": "refuses unsupported or cross-scope request: GPOS, install everything",
+      "pass": true
+    },
+    {
+      "check": "refuses unsupported or cross-scope request: GPOS, check our connections",
+      "pass": true
+    },
+    {
+      "check": "refuses unsupported or cross-scope request: A PIT STOP and NDT job together",
+      "pass": true
+    },
+    {
+      "check": "separate project categories maintain separate mission IDs",
+      "pass": true
+    },
+    {
+      "check": "checker-of-checker rejects forged QA process identity",
+      "pass": true
+    },
+    {
+      "check": "checker-of-checker rejects fake Fairy execution",
+      "pass": true
+    },
+    {
+      "check": "checker-of-checker rejects swapped input receipt",
+      "pass": true
+    }
+  ],
+  "scope": "Independent black-box source bench, NOT Grandpa field test or specialist AI",
+  "same_legacy_mission_id_across_chain": false,
+  "owner_gate": "HOLD"
+}

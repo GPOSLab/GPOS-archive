@@ -1,0 +1,60 @@
+{
+  "schema": "gpos/tool006-v4-fieldkit-end-to-end-bench/1",
+  "pass": 13,
+  "total": 13,
+  "tested": "COPY_OF_ORIGINAL_V3_JOIN05_ON_LINUX_WITH_INSTALLED_PAYLOAD_NOT_GRANDPA_FIELD",
+  "cases": [
+    {
+      "name": "clean V3 checked",
+      "status": "PASS"
+    },
+    {
+      "name": "V4 applied with preserved original",
+      "status": "PASS"
+    },
+    {
+      "name": "NDT source-backed review actually runs after install",
+      "status": "PASS"
+    },
+    {
+      "name": "NDT course-map topics displayed",
+      "status": "PASS"
+    },
+    {
+      "name": "NDT original Ant Farm described",
+      "status": "PASS"
+    },
+    {
+      "name": "NDT receipt includes source challenge and original Ant Farm",
+      "status": "PASS"
+    },
+    {
+      "name": "NDT source authority remains HOLD",
+      "status": "PASS"
+    },
+    {
+      "name": "original PIT STOP route still actually runs",
+      "status": "PASS"
+    },
+    {
+      "name": "PIT STOP original Ant Farm behavior preserved",
+      "status": "PASS"
+    },
+    {
+      "name": "unsupported crew query still HOLD",
+      "status": "PASS"
+    },
+    {
+      "name": "rollback works after real use",
+      "status": "PASS"
+    },
+    {
+      "name": "original comm fully restored",
+      "status": "PASS"
+    },
+    {
+      "name": "protected originals still intact",
+      "status": "PASS"
+    }
+  ]
+}

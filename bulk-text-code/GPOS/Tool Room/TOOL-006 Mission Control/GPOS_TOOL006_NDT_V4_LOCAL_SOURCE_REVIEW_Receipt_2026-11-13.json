@@ -1,0 +1,147 @@
+{
+  "actual_autonomous_characters": 0,
+  "actual_fairies": 0,
+  "challenge_analysis": {
+    "challenge_question": "The roadmap states completion/mastery are not established (line 7). What dated Owner study/quiz receipt proves readiness for 1B?",
+    "evidence_gap": "Lesson 1A completion/mastery not established (map line 7); official course/exam evidence also missing (line 9).",
+    "finding": "HANDOUT_AVAILABLE_BUT_COMPLETION_UNPROVEN",
+    "mission_id": "GPOS-OWNER-4f5c00cf5f2740af93fa2dfad20b86a2",
+    "next_action": "Owner reviews/uses Lesson 1A; record learning evidence; only then proceed to planned 1B as appropriate. Official RTO requirements are separate.",
+    "source_lines": [
+      7,
+      9,
+      10,
+      21,
+      22,
+      23
+    ],
+    "source_sha256": "3e2017adf5551a11b796a312505d37e1921e34453cb9124d3cd4271b8a6ca3e1",
+    "verdict": "HOLD_COMPLETION_AND_OFFICIAL_STATUS_UNVERIFIED",
+    "worker_method": "NDT_ROADMAP_INDEPENDENT_QA_CHALLENGE",
+    "worker_pid": 1779
+  },
+  "claim_of_official_certification": false,
+  "decision": "HOLD_UNPROVEN_ACTION",
+  "human_answer": {
+    "available": "A researched Lesson 1A handout is reported to exist; this test did not read that PDF.",
+    "limitations": "Roadmap source pin only; no live official rules or lesson-quiz evidence examined.",
+    "next_step": "Owner reviews/uses Lesson 1A; record learning evidence; only then proceed to planned 1B as appropriate. Official RTO requirements are separate.",
+    "not_proven": "Your completion/mastery and any official NDT qualification are not established in this roadmap.",
+    "study_topics": [
+      "- [ ] **NDT-04** — 1A EXISTING HANDOUT: metallic bonds, BCC/FCC/HCP, unit cells, grains, phases, alloys, tempers.",
+      "- [ ] **NDT-05** — 1A practise: solidification, liquidus/solidus, manufacturing discontinuities, NDT signal vs defect."
+    ]
+  },
+  "install_release_actions": 0,
+  "learning_db_writes": 0,
+  "mission_id": "GPOS-OWNER-4f5c00cf5f2740af93fa2dfad20b86a2",
+  "original_antfarm": {
+    "actual_character_agent_calls": 0,
+    "actual_fairy_calls": 0,
+    "decision": "HOLD_UNPROVEN_ACTION",
+    "live_qwen_calls": 0,
+    "mission_id": "GPOS-OWNER-4f5c00cf5f2740af93fa2dfad20b86a2",
+    "next_action": "Owner reviews/uses Lesson 1A; record learning evidence; only then proceed to planned 1B as appropriate. Official RTO requirements are separate.",
+    "original_job_home": "Existing GPOS NDT course research and study",
+    "original_peer_review_accepted": 1,
+    "real_deterministic_worker_processes": 2,
+    "return_accepted": true,
+    "trace": [
+      {
+        "from": "TOOL006_BRIDGE",
+        "op": "SOURCE_LOOKUP",
+        "reply_sha256": "aac0a4a6d7f5373a554b92ef10ed57ac4b47a5648a046d4e8f9df391a86fd373",
+        "request_sha256": "353794159633c2f280e071559d55237d6204f085c6e6d3589673b62bc5d318c3",
+        "response_type": "SOURCE_PIN_RECEIPT",
+        "to": "SOURCE_EVIDENCE",
+        "worker_pid": 1789
+      },
+      {
+        "from": "SOURCE_EVIDENCE",
+        "op": "CHALLENGE_SOURCE",
+        "reply_sha256": "4ae279e4ea832055d69989629651ab90d4214cd893fa8bb14edd1b2991703e96",
+        "request_sha256": "80b8c2826b14360def940b7f6886702ebac0e6bf8ac6fd13b7108349cbd14ed5",
+        "response_type": "EVIDENCE_CHALLENGE",
+        "to": "QA_CHALLENGE",
+        "worker_pid": 1790
+      },
+      {
+        "from": "QA_CHALLENGE",
+        "op": "REVISE_TO_HOLD",
+        "reply_sha256": "2ee9721a589b7c26ca0f086940b6d9426dff6690020dc8e1d434005911c93be7",
+        "request_sha256": "e4106ef9b883926a34f97792569850f5bbe829e7a607c56dd45d90e6ee7eeea6",
+        "response_type": "REVISED_PROPOSAL",
+        "to": "SOURCE_EVIDENCE",
+        "worker_pid": 1789
+      },
+      {
+        "from": "SOURCE_EVIDENCE",
+        "op": "VERIFY_RETURN",
+        "reply_sha256": "f2504c558d3c99e347199173fcf8b8f16cc3518d2521e6f483b40a5c1e34419e",
+        "request_sha256": "9b725cc3c54fa9322478c7d1a2c65ffbc8a89a82ea6b79efa188b7be3fe08c98",
+        "response_type": "QA_RETURN_RECEIPT",
+        "to": "QA_CHALLENGE",
+        "worker_pid": 1790
+      }
+    ],
+    "worker_pids": {
+      "QA_CHALLENGE": 1790,
+      "SOURCE_EVIDENCE": 1789
+    }
+  },
+  "owner_gate": "HOLD",
+  "owner_request": "Assess the readiness of NDT Lesson 1A and next study step",
+  "owner_text_sha256": "6f8efbee5ac7afaa4413d1fa48d664748315257e68906ed812729c7bd1c32c22",
+  "permission": "EXPLICIT_LOCAL_RUN_READONLY",
+  "project_home": "Existing GPOS NDT course research and study",
+  "protected_source_writes": 0,
+  "qualification": "LOCAL_SOURCE_BENCH_CANDIDATE_NOT_GRANDPA_FIELD_PROVEN",
+  "schema": "gpos/TOOL006-evidence-dependent-ndt-source-review-v4/1",
+  "source_analysis": {
+    "availability": "RESEARCHED_STUDENT_HANDOUT_REPORTED_AVAILABLE",
+    "completion": "NOT_ESTABLISHED",
+    "evidence": {
+      "lesson_1a": {
+        "line": 7,
+        "text": "- **Lesson 1A:** a researched student PDF exists, independently technically reviewed within GPOS on Oct 28; Owner final acceptance/completion and mastery are not established."
+      },
+      "lesson_future": {
+        "line": 8,
+        "text": "- **Lessons 1B/1C:** planned; **1D:** proposed later integration, not a frozen/published lesson."
+      },
+      "ndt04": {
+        "line": 21,
+        "text": "- [ ] **NDT-04** — 1A EXISTING HANDOUT: metallic bonds, BCC/FCC/HCP, unit cells, grains, phases, alloys, tempers."
+      },
+      "ndt05": {
+        "line": 22,
+        "text": "- [ ] **NDT-05** — 1A practise: solidification, liquidus/solidus, manufacturing discontinuities, NDT signal vs defect."
+      },
+      "ndt06": {
+        "line": 23,
+        "text": "- [ ] **NDT-06** — 1B PLANNED: dislocations/slip; stress-strain; elastic/plastic; hardness, ductility, toughness."
+      },
+      "next_study": {
+        "line": 10,
+        "text": "- **Next qualifying study step:** Owner reviews/uses Lesson 1A; record learning evidence; only then proceed to planned 1B as appropriate. Official RTO requirements are separate."
+      },
+      "qualifications": {
+        "line": 9,
+        "text": "- **NRCan RTO M&P course, examination, method training, supervised experience, certification:** no completion receipt identified in the retrieved project sources. Do not infer personal certification status from silence."
+      }
+    },
+    "lesson_scope": "PROJECT_ROADMAP_NOT_LESSON_1A_PDF",
+    "mission_id": "GPOS-OWNER-4f5c00cf5f2740af93fa2dfad20b86a2",
+    "owner_next_topics": [
+      "- [ ] **NDT-04** — 1A EXISTING HANDOUT: metallic bonds, BCC/FCC/HCP, unit cells, grains, phases, alloys, tempers.",
+      "- [ ] **NDT-05** — 1A practise: solidification, liquidus/solidus, manufacturing discontinuities, NDT signal vs defect."
+    ],
+    "proposed_claim": "The research handout exists, so NDT Lesson 1A must be completed",
+    "source_sha256": "3e2017adf5551a11b796a312505d37e1921e34453cb9124d3cd4271b8a6ca3e1",
+    "worker_method": "NDT_ROADMAP_SOURCE_EXTRACTION",
+    "worker_pid": 1769
+  },
+  "source_scope": "PINNED_NDT_ROADMAP_NOT_UNDERLYING_LESSON_PDF",
+  "source_sha256": "3e2017adf5551a11b796a312505d37e1921e34453cb9124d3cd4271b8a6ca3e1",
+  "status": "BOUNDED_SOURCE_DEPENDENT_REVIEW_VERIFIED"
+}

@@ -1,0 +1,53 @@
+{
+  "schema": "gpos/data-steward-r03-grandpa-csv-field/1",
+  "date": "2026-11-22",
+  "evidence_tier": "WINDOWS_FIELD_OUTPUTS_VERIFIED_FROM_OWNER_UPLOADS",
+  "outcome": "CSV_EXPORT_PASS_XLSX_NOT_EXERCISED",
+  "engine": "DataSteward-RECOVERY03-2026-11-22",
+  "input_file_sha256": "f8e06fd9e41b73e90d70e3d6c712e303ddae63ee307166a803300ce0e58d943a",
+  "csv_output_sha256": "0cdf7390edd51c9513b9daea8149263970bfe730f15a66048a136f9dd8a8e2a1",
+  "rows": 13,
+  "columns": 7,
+  "observed_changed_cells": [
+    {
+      "data_row": 1,
+      "column": "customer_name",
+      "before": "  Alex Smith  ",
+      "after": "Alex Smith"
+    },
+    {
+      "data_row": 8,
+      "column": "customer_name",
+      "before": " Noor Ali ",
+      "after": "Noor Ali"
+    },
+    {
+      "data_row": 9,
+      "column": "notes",
+      "before": "=HYPERLINK(\"https://example.test\",\"click\")",
+      "after": "'=HYPERLINK(\"https://example.test\",\"click\")"
+    }
+  ],
+  "issues_total": 11,
+  "review_required": 9,
+  "trim_approved": true,
+  "trim_count": 2,
+  "formula_guards": 1,
+  "companion_file_hashes": {
+    "changes.csv": "f5f11f26ef667cf92c5730c0de0627df7b9e09578264eb917bfd7b9ea7f951c4",
+    "needs_review.csv": "f6f8c7b3f022fcfdf0b69dd928d256b9298a7cadb3bb27254c5c1c68620dffa3",
+    "report.json": "c6997e173ad37b2e77b2f2de7cc61e5278463c1cbad510598a3937659fb626d6",
+    "summary.txt": "76196a4fbb3af88f1a7539cd69962e40e50ec333ccfc92d0548cf310db9a11ef",
+    "trim_approved.csv": "0cdf7390edd51c9513b9daea8149263970bfe730f15a66048a136f9dd8a8e2a1"
+  },
+  "xlsx_artifact_received": false,
+  "xlsx_requested_in_report": false,
+  "launcher_choice_inferred": "3 (CSV with approved trim), based on _trim_approved.csv path and no XLSX metadata",
+  "next": "Choose R03 launcher 5 and inspect newly generated _GreenGrid.xlsx plus report; send XLSX for first native R03 formatted-export verification",
+  "limitations": [
+    "Exact launcher keypress not directly observed",
+    "Owner Windows execution inferred from files and claimed device context; no independent remote host access",
+    "No claim of XLSX Windows proof",
+    "No customer-service release"
+  ]
+}
