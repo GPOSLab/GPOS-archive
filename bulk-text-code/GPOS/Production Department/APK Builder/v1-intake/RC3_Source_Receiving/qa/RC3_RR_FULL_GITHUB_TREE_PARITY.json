@@ -1,0 +1,59 @@
+{
+  "branch": "gpos-mf-api36-lab",
+  "compiler_invoked": false,
+  "files": [
+    {
+      "exact": true,
+      "path": ".ppf.json",
+      "sha256": "f631aee1433d883e0e8a28b86cd21fe7e138c241eccc8bb3cbfddfa3d9f724ee",
+      "size": 662,
+      "source_git_blob": "4db6b95858108da9aabdbd8192835453dabb6b3b",
+      "staged_git_blob": "4db6b95858108da9aabdbd8192835453dabb6b3b"
+    },
+    {
+      "exact": true,
+      "path": "app/build.gradle",
+      "sha256": "6f280d53ae8a64df9acd5d1a6fca2ad50a1344b5702a526109b8f9c90586b13a",
+      "size": 420,
+      "source_git_blob": "07a52f11ca49e81d7a1ee604255bd6658431541a",
+      "staged_git_blob": "07a52f11ca49e81d7a1ee604255bd6658431541a"
+    },
+    {
+      "exact": true,
+      "path": "app/src/main/AndroidManifest.xml",
+      "sha256": "e53c3c55369bc0e4c1be29deba3797c2162b33eb9b8eab52dfb569b7de0b0e4d",
+      "size": 670,
+      "source_git_blob": "89dedfb15dfefdb68b6c80f2f729523901fe97bf",
+      "staged_git_blob": "89dedfb15dfefdb68b6c80f2f729523901fe97bf"
+    },
+    {
+      "exact": true,
+      "path": "app/src/main/java/com/gpos/rrfilerescuers/MainActivity.java",
+      "sha256": "d11d7e274310d941ff9b7c30dbc41fd440690643c9f06be4ee1d1565ce589e62",
+      "size": 2967,
+      "source_git_blob": "80a2e1162c0f44cd2732dfceddea4c9d93569861",
+      "staged_git_blob": "80a2e1162c0f44cd2732dfceddea4c9d93569861"
+    },
+    {
+      "exact": true,
+      "path": "build.gradle",
+      "sha256": "9779e64941ef00fdb75ecd9ccbf290bad2a4924ea0e1688bb1c617884e2753b6",
+      "size": 73,
+      "source_git_blob": "48d2fa10af0d11f9ed6d2e3309b4c6c59395ff34",
+      "staged_git_blob": "48d2fa10af0d11f9ed6d2e3309b4c6c59395ff34"
+    },
+    {
+      "exact": true,
+      "path": "settings.gradle",
+      "sha256": "51e80c085586f06ea1fa9987dcc95265f5bf0be37a2a1e64794b679ce0da02e4",
+      "size": 269,
+      "source_git_blob": "3c0856989b8ed3fd8950ec649b3d5c3d4b41b370",
+      "staged_git_blob": "3c0856989b8ed3fd8950ec649b3d5c3d4b41b370"
+    }
+  ],
+  "source_branch_tree_truncated": false,
+  "source_package_complete_for_verified_git_branch": true,
+  "source_path": "rr-file-rescuers/",
+  "staged_snapshot_sha256": "d4a02616daec1365ed86bfe347e21f7a3d13a7158ecda3053c0a1dff630899ec",
+  "status": "SIX_OF_SIX_EXACT_GITHUB_BLOB_MATCH"
+}

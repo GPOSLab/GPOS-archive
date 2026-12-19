@@ -1,0 +1,57 @@
+{
+  "lesson_candidate_promotion": "NONE",
+  "local_delivered_archive_sha256": "e45ec343718901dc9a02092f0c9d3d9551609e417fa4071f333f1385869b33ac",
+  "local_entrypoint_receipt_sha256": "de2f1bd1c70a7e7a93f9ee94c570b369b8a329ba195944ce1293b062ed9e6cde",
+  "native_chat_wide_hook": "UNAVAILABLE_NOT_TESTED",
+  "next_step": "Use genuine authorized project-origin metadata when an existing callable host front door exposes it; no global injection",
+  "normal_worker_succeeded": true,
+  "original_slice03_zip_sha256": "611bc27d8f816dee24fa185f51fd2dd4a4f91e05822f1c5df8f21a83ff96b769",
+  "owner_and_production_gates": "PRESERVED",
+  "previous_postcondition_candidate_sha256": "b500062188982a408f8a00b2af0941c4fd3a0c4554a5a14a9218a57b2673fe7b",
+  "project_owner_identity": "NOT_AUTHENTICATED; caller-declared workstream only",
+  "qualified_frontdoor_sha256": "04758ce67f04a33fcd4f31af14c193ededf91cac91cc244dacc163dc49192d56",
+  "real_worker_expected_failures": 0,
+  "real_worker_receipt_sha256": "2c13bc62c67ad477e2c808ba517a16a020ad62d5c3475871c81e2ff4f6eff6a4",
+  "real_worker_successes": 4,
+  "schema": "gpos.antis_kid.tool006.explicit_entrypoint_prework_trial/1",
+  "scope_card_sha256": "13e82da87ded8d7cd4bebd9f682ecc44c50eb49e6cec32cfdc0fbb127f34c47f",
+  "tests_prework_count": 7,
+  "tests_prework_rejected": [
+    {
+      "case": "unidentified_workstream",
+      "no_work_or_learning_written": true,
+      "result": "HOLD_ANTISKID_WRONG_WORKSTREAM"
+    },
+    {
+      "case": "other_chat_KeyGen",
+      "no_work_or_learning_written": true,
+      "result": "HOLD_ANTISKID_WRONG_WORKSTREAM"
+    },
+    {
+      "case": "wrong_scope_prefix",
+      "no_work_or_learning_written": true,
+      "result": "HOLD_ANTISKID_WRONG_MISSION_KEY"
+    },
+    {
+      "case": "unauthorized_actor",
+      "no_work_or_learning_written": true,
+      "result": "HOLD_UNAUTHORIZED_ACTOR_OR_SCOPE"
+    },
+    {
+      "case": "implied_chatwide_activation",
+      "no_work_or_learning_written": true,
+      "result": "HOLD_UNSUPPORTED_OR_AMBIGUOUS_INTENT"
+    },
+    {
+      "case": "tampered_authority_snapshot",
+      "no_work_or_learning_written": true,
+      "result": "HOLD_ANTISKID_SCOPE_CARD_INTEGRITY"
+    },
+    {
+      "case": "changed_pinned_current_snapshot",
+      "no_work_or_learning_written": true,
+      "result": "HOLD_ANTISKID_CURRENT_REFERENCE_CHANGED"
+    }
+  ],
+  "worker_effects": "PASS_VERIFIED_LOCAL_EFFECTS"
+}

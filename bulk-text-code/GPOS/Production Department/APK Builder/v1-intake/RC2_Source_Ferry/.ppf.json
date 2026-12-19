@@ -1,0 +1,31 @@
+{
+  "actions": {
+    "inspect": {
+      "artifacts": [],
+      "command": [
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_apk_intake.py",
+        "-v"
+      ],
+      "timeout_seconds": 120,
+      "working_dir": "."
+    },
+    "test": {
+      "artifacts": [],
+      "command": [
+        "python3",
+        "qa/run_pinned_source_ferry_suite.py"
+      ],
+      "timeout_seconds": 120,
+      "working_dir": "."
+    }
+  },
+  "name": "GPOS Universal APK Builder \u2014 original PPF 0.1 core and Source Ferry v0.1 field qualification",
+  "schema": 1
+}

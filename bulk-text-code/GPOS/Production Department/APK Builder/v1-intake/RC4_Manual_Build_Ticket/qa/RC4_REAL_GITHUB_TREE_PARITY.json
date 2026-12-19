@@ -1,0 +1,44 @@
+{
+  "branch": "gpos-mf-api36-lab",
+  "checked_files": 6,
+  "git_blob_parity": [
+    {
+      "path": ".ppf.json",
+      "sha1": "4db6b95858108da9aabdbd8192835453dabb6b3b",
+      "expected": "4db6b95858108da9aabdbd8192835453dabb6b3b",
+      "matched": true
+    },
+    {
+      "path": "app/build.gradle",
+      "sha1": "07a52f11ca49e81d7a1ee604255bd6658431541a",
+      "expected": "07a52f11ca49e81d7a1ee604255bd6658431541a",
+      "matched": true
+    },
+    {
+      "path": "app/src/main/AndroidManifest.xml",
+      "sha1": "89dedfb15dfefdb68b6c80f2f729523901fe97bf",
+      "expected": "89dedfb15dfefdb68b6c80f2f729523901fe97bf",
+      "matched": true
+    },
+    {
+      "path": "app/src/main/java/com/gpos/rrfilerescuers/MainActivity.java",
+      "sha1": "80a2e1162c0f44cd2732dfceddea4c9d93569861",
+      "expected": "80a2e1162c0f44cd2732dfceddea4c9d93569861",
+      "matched": true
+    },
+    {
+      "path": "build.gradle",
+      "sha1": "48d2fa10af0d11f9ed6d2e3309b4c6c59395ff34",
+      "expected": "48d2fa10af0d11f9ed6d2e3309b4c6c59395ff34",
+      "matched": true
+    },
+    {
+      "path": "settings.gradle",
+      "sha1": "3c0856989b8ed3fd8950ec649b3d5c3d4b41b370",
+      "expected": "3c0856989b8ed3fd8950ec649b3d5c3d4b41b370",
+      "matched": true
+    }
+  ],
+  "all_pass": true,
+  "actual_compilation": false
+}

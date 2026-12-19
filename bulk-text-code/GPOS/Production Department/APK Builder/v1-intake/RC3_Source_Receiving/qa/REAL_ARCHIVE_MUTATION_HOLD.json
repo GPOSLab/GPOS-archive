@@ -1,0 +1,13 @@
+{
+  "malicious_artifact_generated": false,
+  "observed": {
+    "build_executed": false,
+    "decision": "HOLD",
+    "error": "ARCHIVE_HOLD",
+    "reason": "Original Source Ferry verification refused input"
+  },
+  "observed_return_code": 2,
+  "positive_original_snapshot_unchanged": true,
+  "stage_success_reported": false,
+  "test": "REAL_RR_ARCHIVE_TAMPERED_MEMBER"
+}

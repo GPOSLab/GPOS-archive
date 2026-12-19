@@ -1,0 +1,33 @@
+{
+  "apk_generated": false,
+  "build_executed": false,
+  "decision": "DISPOSABLE_PROJECT_STAGED_BUILD_NOT_EXECUTED",
+  "device_tested": false,
+  "github_tree_completeness_independently_verified": false,
+  "next": "Owner-authorized separate PPF build, followed by APK/TOOL002 proof; no automatic execution",
+  "ppf_recipe_reviewed": {
+    "action": "build",
+    "artifact": "app/build/outputs/apk/debug/app-debug.apk",
+    "command": [
+      "gradle",
+      ":app:assembleDebug",
+      "--no-daemon"
+    ],
+    "executed": false,
+    "timeout_seconds": 900
+  },
+  "project_dir": "/mnt/data/gpos_universal_apk_builder_20261021_rc3/stage_final/gpos_apkbuilder_rc3_suxfh77y/rr-file-rescuers",
+  "project_id": "rr-file-rescuers",
+  "release_authorized": false,
+  "schema": "gpos.apkbuilder.rehydrate/1",
+  "signing_performed": false,
+  "snapshot_sha256": "d4a02616daec1365ed86bfe347e21f7a3d13a7158ecda3053c0a1dff630899ec",
+  "source_ferry_sha256": "9acf5ebcceb55c34ff5fc944fdaeca7d886e392b2a07d6b46f8a66baf989ecf8",
+  "source_ferry_version": "0.1-rc1",
+  "source_fingerprint": "9f415b765f312752cfb685ad9ba419e9004891024b511b69d2ebda9b359454e3",
+  "source_is_complete_for_this_snapshot": true,
+  "stage_workspace": "/mnt/data/gpos_universal_apk_builder_20261021_rc3/stage_final/gpos_apkbuilder_rc3_suxfh77y",
+  "tool002_apk_inspection": "NOT_APPLICABLE_NO_APK",
+  "verified_files": 6,
+  "verified_source_bytes": 5061
+}

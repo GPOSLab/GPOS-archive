@@ -1,0 +1,29 @@
+{
+  "schema": "gpos.apkbuilder.intake/1",
+  "project_id": "gpos-example-app",
+  "source": {
+    "kind": "gradle-groovy",
+    "root": "my-app",
+    "pins": {
+      "app/build.gradle": "0000000000000000000000000000000000000000000000000000000000000000",
+      "build.gradle": "0000000000000000000000000000000000000000000000000000000000000000",
+      "settings.gradle": "0000000000000000000000000000000000000000000000000000000000000000"
+    }
+  },
+  "expected": {
+    "application_id": "com.gpos.exampleapp",
+    "compile_sdk": 35,
+    "min_sdk": 28,
+    "target_sdk": 35,
+    "java": 17,
+    "agp": "8.7.3",
+    "dependencies": []
+  },
+  "request": {
+    "road": "auto",
+    "variant": "Debug",
+    "build_authorized": false,
+    "release_authorized": false
+  },
+  "ufo_inputs": []
+}

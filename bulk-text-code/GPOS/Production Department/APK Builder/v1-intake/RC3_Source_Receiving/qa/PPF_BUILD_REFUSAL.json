@@ -1,0 +1,8 @@
+{
+  "apk_generated": false,
+  "build_executed": false,
+  "named_build_action_in_apk_builder_candidate": false,
+  "observed_return_code": 2,
+  "stderr": "PPF_ERROR ACTION_NOT_CONFIGURED",
+  "test": "ORIGINAL_GPOS_PPF_REJECTS_UNCONFIGURED_BUILD"
+}

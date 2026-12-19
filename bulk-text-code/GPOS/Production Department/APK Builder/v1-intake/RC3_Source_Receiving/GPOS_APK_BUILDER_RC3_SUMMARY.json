@@ -1,0 +1,19 @@
+{
+  "actual_compilation": false,
+  "apk_generated": false,
+  "ci_jobs_launched": 0,
+  "degraded_original_builder_v099": "MISSING_SOURCE_REQUIRES_RECOVERY",
+  "evidence_archive_sha256": "731882c795fdf529d2ffc1bf207a0c445b56fe1004e96e546c58bbe05af94fa5",
+  "evidence_manifest_members": 13,
+  "level": "VERIFIED_SOURCE_STAGE_NO_COMPILATION",
+  "original_source_ferry_required_sha256": "9acf5ebcceb55c34ff5fc944fdaeca7d886e392b2a07d6b46f8a66baf989ecf8",
+  "original_v099_source_recovered": false,
+  "ppf_regression_tests_passed": 78,
+  "real_project": "rr-file-rescuers",
+  "release": "OWNER_HOLD",
+  "source_archive_sha256": "8dac16a00d0b3cf16cf3944daca16e5868f7141ec2c65744826310bd449529cd",
+  "source_ferry_archive_sha256": "d4a02616daec1365ed86bfe347e21f7a3d13a7158ecda3053c0a1dff630899ec",
+  "source_files_restaged_and_match_original_github_blobs": 6,
+  "source_manifest_members": 16,
+  "version": "1.0-rc3"
+}

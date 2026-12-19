@@ -1,0 +1,61 @@
+{
+  "apk_generated": false,
+  "candidate": "GPOS Universal APK Builder v1.0 RC2 Source Ferry Hand-off",
+  "ci_triggered": false,
+  "corrupt_zip_negative": "REJECTED_FERRY_FILE_SIZE_MISMATCH",
+  "date_toronto": "2026-10-20",
+  "ferry_zip_sha256": "de838710d4cfd1946272beeaf59de3d1cd77c3d8bb17472d7e024b33b53983c7",
+  "orig_v099_execution": "HOLD_ORIGINAL_V099_SOURCE",
+  "original_ferry_python_sha256": "9acf5ebcceb55c34ff5fc944fdaeca7d886e392b2a07d6b46f8a66baf989ecf8",
+  "ppf_inspect_31": "PASS",
+  "ppf_missing_ferry": "HOLD",
+  "ppf_test_51": "PASS",
+  "production_signer_used": false,
+  "snapshot_receipts": [
+    {
+      "bytes_source": 2689,
+      "decision": "SOURCE_SNAPSHOT_VERIFIED_NOT_BUILT",
+      "files": 3,
+      "project": "keygen",
+      "sha256_receipt": "b6f81c1224bd0ef94f3c10675c3837faf435f1df98ca0c6a63315dff1f86d58b",
+      "source_fingerprint": "a0fbad9e0f6746cfcece8752cd8eae74c4c2b8ceb56da5f9b86daaa434c45e10",
+      "ufo_inputs": 0,
+      "zip_sha256": "5ad73b188e1533bc98714a2cc0db51d889f3bc52c81f434029bf0a617d2b5cde",
+      "zip_size": 2005
+    },
+    {
+      "bytes_source": 762,
+      "decision": "SOURCE_SNAPSHOT_VERIFIED_NOT_BUILT",
+      "files": 3,
+      "project": "rescuers",
+      "sha256_receipt": "78af3ed211098b29b3bbd8820ffcb31f0c8dd5240e37cf9c5073e38defdde8eb",
+      "source_fingerprint": "09ee4b9f7b9d7cedc5ed691425c5fdc386a6420ff9029c3d96468661d3b695c1",
+      "ufo_inputs": 0,
+      "zip_sha256": "0ee40cdc6f7e164cdee205727f74bbbf50766d8accdafc0bbf7ff050f1864a6a",
+      "zip_size": 1391
+    },
+    {
+      "bytes_source": 997,
+      "decision": "SOURCE_SNAPSHOT_VERIFIED_NOT_BUILT",
+      "files": 3,
+      "project": "workshop",
+      "sha256_receipt": "ccc101ef7bd9984aad99b066a2b202551d2c2f288e7ce05a4b960db56e39617d",
+      "source_fingerprint": "0551fc5596130aab924876fdd20508e1a911b0ef852ca1ed11630556007c17e1",
+      "ufo_inputs": 0,
+      "zip_sha256": "caac2cfb60cdeaa1701636ceaafab955ad6a57072dcd7edbba6b13400ba7c5d9",
+      "zip_size": 1577
+    },
+    {
+      "bytes_source": 5061,
+      "decision": "SOURCE_SNAPSHOT_VERIFIED_NOT_BUILT",
+      "files": 6,
+      "project": "rr_full",
+      "sha256_receipt": "25b2ae1a00885dc8be399610936e3b2da6f1711ff4268a240818a1f47d63ab2a",
+      "source_fingerprint": "9f415b765f312752cfb685ad9ba419e9004891024b511b69d2ebda9b359454e3",
+      "ufo_inputs": 0,
+      "zip_sha256": "d4a02616daec1365ed86bfe347e21f7a3d13a7158ecda3053c0a1dff630899ec",
+      "zip_size": 3615
+    }
+  ],
+  "utc_verification_date": "2026-10-21"
+}

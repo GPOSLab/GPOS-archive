@@ -1,0 +1,87 @@
+{
+  "files": [
+    {
+      "bytes": 631,
+      "path": ".ppf.json",
+      "sha256": "dbe085dfc08b3db65f112f977a0f9d135ccb051fe6007cca41117d42acadb24f"
+    },
+    {
+      "bytes": 11588,
+      "path": "README.md",
+      "sha256": "f900254780f7a3fda49090e8980a0f73f605124c2dc4d357eff358786a39ec4d"
+    },
+    {
+      "bytes": 781,
+      "path": "WORK_ORDER_SCHEMA_EXAMPLE.json",
+      "sha256": "06805f98432dd81c3dbe4457a91a78720af5ae708575a0421680f8da5cfb9fb4"
+    },
+    {
+      "bytes": 13296,
+      "path": "apk_intake.py",
+      "sha256": "46cfdbfa76997c219aa0b5bbc68916f82da2dd93dfe2023fdd2724482d295058"
+    },
+    {
+      "bytes": 4862,
+      "path": "qa/GPOS_APK_BUILDER_RC3_DISPOSABLE_RESTAGE_2026-10-21.md",
+      "sha256": "f23302e7a0a3a6d824b7e8871f0659de16cb5a80a82b42cfd294ee32912e54f8"
+    },
+    {
+      "bytes": 246,
+      "path": "qa/PPF_BUILD_REFUSAL.json",
+      "sha256": "a4c2d6cc1916d63597058429ca1b29bc498bf8d0a5845513f029c096af12690f"
+    },
+    {
+      "bytes": 9845,
+      "path": "qa/PPF_RC3_FINAL_78of78_RECEIPT.json",
+      "sha256": "a2da98a115cf14b1cefea9216f14c0507e5bcc0021a206babff86552680291b9"
+    },
+    {
+      "bytes": 2261,
+      "path": "qa/RC3_RR_FULL_GITHUB_TREE_PARITY.json",
+      "sha256": "80405d6994646c24ec078904ce273954c99e4ef0a51bca4b913d0511a9e827f9"
+    },
+    {
+      "bytes": 369,
+      "path": "qa/REAL_ARCHIVE_MUTATION_HOLD.json",
+      "sha256": "65e0b4acd17b5fa85f242ff801d5af6d788bca17f63fce786d5d7bccaa73b118"
+    },
+    {
+      "bytes": 1413,
+      "path": "qa/RR_FULL_STAGE_RC3_FINAL.json",
+      "sha256": "de422c91485a21d916d2e851e7defced6ae3e3c744a523fd69e31d8cef54c0b6"
+    },
+    {
+      "bytes": 893,
+      "path": "qa/run_pinned_source_ferry_suite.py",
+      "sha256": "04b55228c34df5ecd6222c5752e6f148c8241afee811ffb36cbdb7a43fc83a1e"
+    },
+    {
+      "bytes": 9006,
+      "path": "source_ferry_handoff.py",
+      "sha256": "a8eb94cea05990b8b96d192f554350d66162517004e30e8996b066d8087ed083"
+    },
+    {
+      "bytes": 13905,
+      "path": "source_ferry_stage.py",
+      "sha256": "d284347d98813b0388c11e45f3a04c23ff44fc4a93c052fccf73b7c23c0a96dd"
+    },
+    {
+      "bytes": 10046,
+      "path": "tests/test_apk_intake.py",
+      "sha256": "f4acfd202837bf4669cb3024fa6fb43347e25bf94495addfd955b9fb900d80ed"
+    },
+    {
+      "bytes": 9586,
+      "path": "tests/test_source_ferry_handoff.py",
+      "sha256": "0413bb146f2832a360ae3e8ecb0727bc80bf3a1ce4e1256f4eba06441e6d2c53"
+    },
+    {
+      "bytes": 11670,
+      "path": "tests/test_source_ferry_stage.py",
+      "sha256": "82ff4176c3e205cdef8a21de3d51befb373667ef1892656f7c07716e9d7e8224"
+    }
+  ],
+  "original_ferry_required_sha256": "9acf5ebcceb55c34ff5fc944fdaeca7d886e392b2a07d6b46f8a66baf989ecf8",
+  "schema": "gpos.apkbuilder.source-intake-bundle/rc3",
+  "version": "1.0-rc3-source-reassembly-not-apk"
+}

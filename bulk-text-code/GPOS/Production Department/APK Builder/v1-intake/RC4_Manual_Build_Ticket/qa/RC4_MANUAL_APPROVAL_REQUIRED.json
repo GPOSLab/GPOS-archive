@@ -1,0 +1,30 @@
+{
+  "apk_generated": false,
+  "build_executed": false,
+  "decision": "HOLD_BUILD_APPROVAL_REQUIRED",
+  "device_tested": false,
+  "expected_debug_apk_NOT_CREATED": "app/build/outputs/apk/debug/app-debug.apk",
+  "manual_ticket_sha256": "e5b106bb384aa16a516418931278f5e08f6533516f64f0afbe71fa4145161f0d",
+  "next": "Check quota/host and obtain separate Owner approval before PPF build; after build run original TOOL002 or matching evidence inspection",
+  "original_apk_builder_v099_qualified": false,
+  "original_source_ferry_sha256": "9acf5ebcceb55c34ff5fc944fdaeca7d886e392b2a07d6b46f8a66baf989ecf8",
+  "owner_build_authorized": false,
+  "ppf_action": "build",
+  "ppf_manifest": ".ppf.json",
+  "ppf_timeout_cap_seconds": 900,
+  "project_dir": "/mnt/data/gpos_universal_apk_builder_20261021_rc4_work/field/stage/gpos_apkbuilder_rc3_9nbqdlk1/rr-file-rescuers",
+  "project_id": "rr-file-rescuers",
+  "qualification": "SOURCE_REHYDRATION_AND_DEBUG_RECIPE_VALIDATED_ONLY",
+  "release_authorized": false,
+  "reviewed_command_NOT_EXECUTED": [
+    "gradle",
+    ":app:assembleDebug",
+    "--no-daemon"
+  ],
+  "schema": "gpos.apkbuilder.manual-build-ticket/1",
+  "signing_performed": false,
+  "snapshot_sha256": "d4a02616daec1365ed86bfe347e21f7a3d13a7158ecda3053c0a1dff630899ec",
+  "source_files_verified": 6,
+  "source_fingerprint": "9f415b765f312752cfb685ad9ba419e9004891024b511b69d2ebda9b359454e3",
+  "tool002_evidence": "SOURCE_ONLY_BUILD_APK_INSTALL_DEVICE_NOT_OBSERVED"
+}

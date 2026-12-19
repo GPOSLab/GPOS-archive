@@ -1,0 +1,25 @@
+{
+  "actual_six_source_blobs": 6,
+  "apk_generated": false,
+  "build_executed": false,
+  "candidate": "universal-apk-builder-RC4-manual-only",
+  "fixture_sha256": "731882c795fdf529d2ffc1bf207a0c445b56fe1004e96e546c58bbe05af94fa5",
+  "manual_ticket_sha256": "e5b106bb384aa16a516418931278f5e08f6533516f64f0afbe71fa4145161f0d",
+  "negative_mutation": {
+    "both_bypassed": "suite FAILED (failures=2, errors=1)",
+    "two_check_defense": "first individual mutation survived"
+  },
+  "new_ci_runs": 0,
+  "new_tests": 33,
+  "original_ferry_sha256": "9acf5ebcceb55c34ff5fc944fdaeca7d886e392b2a07d6b46f8a66baf989ecf8",
+  "original_ppf_exit": 0,
+  "physical_device_changed": false,
+  "positive_regressions": 111,
+  "rc3_baseline": 78,
+  "real_ticket": "HOLD_BUILD_APPROVAL_REQUIRED",
+  "release_authorized": false,
+  "schema": "gpos.apkbuilder.rc4-proof/1",
+  "source_file_count": 6,
+  "source_fingerprint": "9f415b765f312752cfb685ad9ba419e9004891024b511b69d2ebda9b359454e3",
+  "v099_source_recovered": false
+}

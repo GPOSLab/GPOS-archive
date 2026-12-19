@@ -1,0 +1,36 @@
+{
+  "date": "2026-11-07",
+  "owner_order": "Step 2: repair one existing authenticated v0.2 source delivery connection, no parallel road/manual file courier",
+  "original_function": "gpos-s8-cdu-test-bake-v1",
+  "live_observation": {
+    "version": 8,
+    "status": "ACTIVE",
+    "v02_present": false,
+    "operation": "READ_ONLY"
+  },
+  "baseline_source_sha256": "996d488398b13b822e6b1941d70e49efcd23b4e056678b145b2844be1f6e3fdf",
+  "candidate_source_sha256": "31e55701fdd69fe8f00ef867ffddeffbefbff0defcd7b6eff36a16e69f368f7d",
+  "candidate_source_bytes": 264509,
+  "clean_rebase_packet_sha256": "e8e3f047def7024fdb995035808c7edfb1928783029a1944d3be1bbf6a50b6f8",
+  "v02_bundle_sha256": "69de0f9bdc63947a25357622df93f67b95d4f068168ed016f892e8d5713f1a1d",
+  "v02_baker_sha256": "8b03665396c1eb1ca9c976e888f9f1dd1668ab2430e5db010ee8cc2da94fa4e0",
+  "v02_client_sha256": "536faa42ac861ee50aa174226e367b3e86872c0b2b9affa2e2072cc2edfad9c2",
+  "same_endpoints": [
+    "/client.sh",
+    "/bundle",
+    "/bake.sh"
+  ],
+  "v01_default": "UNCHANGED in mock response equivalence tests",
+  "v02_selector": "?version=2 (candidate only)",
+  "regression_tests": "22/22 LOCAL VM PASS, auth simulated not real HTTP",
+  "candidate_syntax": "Node VM parsed and executed in isolation",
+  "first_candidate_escaping_bug": "FAIL then REPAIRED in disposable candidate before all 22 tests passed",
+  "live_deployment": "NOT_RUN - existing tool safety restriction remains binding",
+  "grandma_v02_fetch": "NOT_RUN",
+  "grandma_v02_native_build": "NOT_RUN",
+  "apk": "NONE",
+  "install": "NOT_RUN",
+  "next_gate": "Clear prior deployment safety restriction through permitted process; then update same original function and verify authenticated exact SHA readback on v02 endpoints",
+  "owner_manual_file_transfer": "NOT_REQUESTED",
+  "supersession": "v02 older baked packet mismatch candidate superseded; v01 live untouched"
+}

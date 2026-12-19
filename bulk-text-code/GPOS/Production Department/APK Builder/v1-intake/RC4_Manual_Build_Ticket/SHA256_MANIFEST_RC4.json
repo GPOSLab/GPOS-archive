@@ -1,0 +1,103 @@
+{
+  "contains_build_or_signing_output": false,
+  "members": [
+    {
+      "path": ".ppf.json",
+      "sha256": "dbe085dfc08b3db65f112f977a0f9d135ccb051fe6007cca41117d42acadb24f",
+      "size_bytes": 631
+    },
+    {
+      "path": "README.md",
+      "sha256": "ad191d36d67390987fc958d2759484240e16ab1d52d23319a11003f04ce77988",
+      "size_bytes": 14995
+    },
+    {
+      "path": "WORK_ORDER_SCHEMA_EXAMPLE.json",
+      "sha256": "06805f98432dd81c3dbe4457a91a78720af5ae708575a0421680f8da5cfb9fb4",
+      "size_bytes": 781
+    },
+    {
+      "path": "apk_intake.py",
+      "sha256": "46cfdbfa76997c219aa0b5bbc68916f82da2dd93dfe2023fdd2724482d295058",
+      "size_bytes": 13296
+    },
+    {
+      "path": "manual_build_ticket.py",
+      "sha256": "a0a558abebe2a50ea8758af3f6d1753e82c4440c0b910390f50ac9cfe9359516",
+      "size_bytes": 11432
+    },
+    {
+      "path": "qa/GPOS_APK_BUILDER_RC4_MANUAL_BUILD_TICKET_2026-10-21.md",
+      "sha256": "6e09ce96dcb47617e9a1444018492acfc83c0bb3fa0dcdd246ce906e9435bf82",
+      "size_bytes": 5519
+    },
+    {
+      "path": "qa/RC4_CHANGED_EVIDENCE_HOLD.log",
+      "sha256": "745acd213781e6d86074f7387882aca10de73115d013e128cc5c8cd82c368010",
+      "size_bytes": 79
+    },
+    {
+      "path": "qa/RC4_FARNSWORTH_MUTATION_NEGATIVE.log",
+      "sha256": "03b1f8e22f54360b7ee7989750e5eca3b5e74f5325ba298daf6529e85a471aca",
+      "size_bytes": 3909
+    },
+    {
+      "path": "qa/RC4_MANUAL_APPROVAL_REQUIRED.json",
+      "sha256": "ff89456d601dfe5a94c7f8373078f13234db3975b5117bea0cc19faaa5e30210",
+      "size_bytes": 1468
+    },
+    {
+      "path": "qa/RC4_PPF_111_TESTS_RECEIPT.json",
+      "sha256": "36576b3139b1f78c2f4456e6c52fecd5fa340d1cd5aaec27a7b99d63b7e1104b",
+      "size_bytes": 13642
+    },
+    {
+      "path": "qa/RC4_REAL_GITHUB_TREE_PARITY.json",
+      "sha256": "e5c772b126bb085d76b0199926a32a05bc3c8fc882afbc4b281ee1f4a3407d8d",
+      "size_bytes": 1317
+    },
+    {
+      "path": "qa/RC4_SUMMARY.json",
+      "sha256": "5650e22b5a0fea2f6c1752ceae619887b77621c654ef021a7e5bf1bdbf997357",
+      "size_bytes": 1002
+    },
+    {
+      "path": "qa/run_pinned_source_ferry_suite.py",
+      "sha256": "bf44c2e232a85db434b159cbadbf223f4542935876f045f8c1fed46d5605deeb",
+      "size_bytes": 1546
+    },
+    {
+      "path": "source_ferry_handoff.py",
+      "sha256": "a8eb94cea05990b8b96d192f554350d66162517004e30e8996b066d8087ed083",
+      "size_bytes": 9006
+    },
+    {
+      "path": "source_ferry_stage.py",
+      "sha256": "d284347d98813b0388c11e45f3a04c23ff44fc4a93c052fccf73b7c23c0a96dd",
+      "size_bytes": 13905
+    },
+    {
+      "path": "tests/test_apk_intake.py",
+      "sha256": "f4acfd202837bf4669cb3024fa6fb43347e25bf94495addfd955b9fb900d80ed",
+      "size_bytes": 10046
+    },
+    {
+      "path": "tests/test_manual_build_ticket.py",
+      "sha256": "643fe5c34699da5146da10e643fb671e6d17a33114f9ff0a6e173311e71cafa7",
+      "size_bytes": 9712
+    },
+    {
+      "path": "tests/test_source_ferry_handoff.py",
+      "sha256": "0413bb146f2832a360ae3e8ecb0727bc80bf3a1ce4e1256f4eba06441e6d2c53",
+      "size_bytes": 9586
+    },
+    {
+      "path": "tests/test_source_ferry_stage.py",
+      "sha256": "82ff4176c3e205cdef8a21de3d51befb373667ef1892656f7c07716e9d7e8224",
+      "size_bytes": 11670
+    }
+  ],
+  "original_v099_engine_included": false,
+  "schema": "gpos.apkbuilder.rc4-filelist/1",
+  "status": "SOURCE_ONLY_NEVER_BUILT"
+}
