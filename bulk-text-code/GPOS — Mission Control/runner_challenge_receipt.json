@@ -1,0 +1,157 @@
+{
+  "title": "GPOS W\u00fcnderKinder executed code-only runner v0.1 challenge",
+  "scope": "real allowed WK016 replay + negative routing and integrity cases, not ChatGPT global interception",
+  "executed": true,
+  "passed": 29,
+  "total": 29,
+  "cases": [
+    {
+      "name": "valid original WK016 replay admitted",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "external_image_gen",
+      "status": "PASS",
+      "detail": "HOLD before execution: TOOL001_FLYPAPER_HOLD:OWNER_PROHIBITED_IMAGE_GENERATOR,NOT_AN_APPROVED_CODE_EXECUTION_ROUTE"
+    },
+    {
+      "name": "external_image_creator",
+      "status": "PASS",
+      "detail": "HOLD before execution: TOOL001_FLYPAPER_HOLD:OWNER_PROHIBITED_IMAGE_GENERATOR,NOT_AN_APPROVED_CODE_EXECUTION_ROUTE"
+    },
+    {
+      "name": "external_dalle",
+      "status": "PASS",
+      "detail": "HOLD before execution: TOOL001_FLYPAPER_HOLD:OWNER_PROHIBITED_IMAGE_GENERATOR,NOT_AN_APPROVED_CODE_EXECUTION_ROUTE"
+    },
+    {
+      "name": "unknown_executor",
+      "status": "PASS",
+      "detail": "HOLD before execution: TOOL001_FLYPAPER_HOLD:NOT_AN_APPROVED_CODE_EXECUTION_ROUTE"
+    },
+    {
+      "name": "wrong_python_tool",
+      "status": "PASS",
+      "detail": "HOLD before execution: WRONG_EXECUTOR_FOR_THIS_WRAPPER"
+    },
+    {
+      "name": "wrong_engine",
+      "status": "PASS",
+      "detail": "HOLD before execution: TOOL001_FLYPAPER_HOLD:WRONG_ENGINE"
+    },
+    {
+      "name": "wrong_project",
+      "status": "PASS",
+      "detail": "HOLD before execution: TOOL001_FLYPAPER_HOLD:WRONG_OR_MISSING_WORKCARD"
+    },
+    {
+      "name": "missing_workcard",
+      "status": "PASS",
+      "detail": "HOLD before execution: TOOL001_FLYPAPER_HOLD:WRONG_OR_MISSING_WORKCARD"
+    },
+    {
+      "name": "external_model_flag_on",
+      "status": "PASS",
+      "detail": "HOLD before execution: TOOL001_FLYPAPER_HOLD:NO_EXPLICIT_EXTERNAL_GENERATOR_EXCLUSION"
+    },
+    {
+      "name": "external_model_flag_missing",
+      "status": "PASS",
+      "detail": "HOLD before execution: TOOL001_FLYPAPER_HOLD:NO_EXPLICIT_EXTERNAL_GENERATOR_EXCLUSION"
+    },
+    {
+      "name": "wrong_operation_preview",
+      "status": "PASS",
+      "detail": "HOLD before execution: TOOL001_FLYPAPER_HOLD:NOT_AN_APPROVED_LOCAL_PREVIEW_ROUTE"
+    },
+    {
+      "name": "wrong_operation_generation",
+      "status": "PASS",
+      "detail": "HOLD before execution: TOOL001_FLYPAPER_HOLD:MISSING_OR_UNSUPPORTED_OPERATION"
+    },
+    {
+      "name": "wrong_operation_discuss",
+      "status": "PASS",
+      "detail": "HOLD before execution: TOOL001_FLYPAPER_HOLD:DISCUSSION_NEEDS_NO_IMAGE_TOOL"
+    },
+    {
+      "name": "missing_source",
+      "status": "PASS",
+      "detail": "HOLD before execution: TOOL001_FLYPAPER_HOLD:MISSING_VERIFIABLE_SOURCE"
+    },
+    {
+      "name": "wrong_source_even_if_real",
+      "status": "PASS",
+      "detail": "HOLD before execution: TOOL001_FLYPAPER_HOLD:SOURCE_FINGERPRINT_MISMATCH,SOURCE_NOT_YET_QUALIFIED_FOR_THIS_GATE"
+    },
+    {
+      "name": "forged_source_hash",
+      "status": "PASS",
+      "detail": "HOLD before execution: TOOL001_FLYPAPER_HOLD:SOURCE_FINGERPRINT_MISMATCH"
+    },
+    {
+      "name": "fake_job_id",
+      "status": "PASS",
+      "detail": "HOLD before execution: WRONG_JOB_ID"
+    },
+    {
+      "name": "wrong_seed",
+      "status": "PASS",
+      "detail": "HOLD before execution: SEED_NOT_APPROVED_FOR_REPLAY"
+    },
+    {
+      "name": "nonnumeric_seed",
+      "status": "PASS",
+      "detail": "HOLD before execution: SEED_NOT_APPROVED_FOR_REPLAY"
+    },
+    {
+      "name": "boolean_seed",
+      "status": "PASS",
+      "detail": "HOLD before execution: SEED_NOT_APPROVED_FOR_REPLAY"
+    },
+    {
+      "name": "unknown_extra_command",
+      "status": "PASS",
+      "detail": "HOLD before execution: UNKNOWN_JOB_FIELDS"
+    },
+    {
+      "name": "missing_hash",
+      "status": "PASS",
+      "detail": "HOLD before execution: TOOL001_FLYPAPER_HOLD:MISSING_SOURCE_FINGERPRINT"
+    },
+    {
+      "name": "tampered_dependency_hash",
+      "status": "PASS",
+      "detail": "DEPENDENCY_SHA256_MISMATCH:WunderKinder_Lesson_016_Visible_Nose_Twin_Wings.py"
+    },
+    {
+      "name": "eleven_dependencies_pinned_before_execution",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "external_output_location_blocked",
+      "status": "PASS",
+      "detail": "OUTPUT_OUTSIDE_LOCAL_RUNNER"
+    },
+    {
+      "name": "verified_replay_no_overwrite",
+      "status": "PASS",
+      "detail": "OUTPUT_ALREADY_EXISTS_NO_OVERWRITE"
+    },
+    {
+      "name": "false_green_subprocess_without_real_output_blocked",
+      "status": "PASS",
+      "detail": "RENDER_MISSING_OUTPUT:Lil_Dali_Lesson_016_Twin_Wings_Visible_Orange_Nose.png"
+    },
+    {
+      "name": "real_subprocess_run_has_three_LKG_matching_artifacts_and_19_checks",
+      "status": "PASS",
+      "detail": ""
+    }
+  ],
+  "no_external_image_tool_called_by_this_runner": true,
+  "no_global_tool_interceptor_claim": true,
+  "original_previous_sources_modified": false
+}

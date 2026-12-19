@@ -1,0 +1,7 @@
+{
+  "site-enriched": {
+    "eventTitle": "Website enriched",
+    "eventDescription": "Charged once for each website successfully processed into a company-level contact result.",
+    "eventPriceUsd": 0.005
+  }
+}

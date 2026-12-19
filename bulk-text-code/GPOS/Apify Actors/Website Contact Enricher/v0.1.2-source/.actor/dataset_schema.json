@@ -1,0 +1,46 @@
+{
+  "actorSpecification": 1,
+  "title": "Enriched website contacts",
+  "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "inputUrl": { "type": "string" },
+      "resolvedUrl": { "type": "string" },
+      "domain": { "type": "string" },
+      "title": { "type": ["string", "null"] },
+      "organizationName": { "type": ["string", "null"] },
+      "emails": { "type": "array", "items": { "type": "string" } },
+      "phones": { "type": "array", "items": { "type": "string" } },
+      "socials": { "type": "object" },
+      "contactPage": { "type": ["string", "null"] },
+      "pagesScanned": { "type": "array", "items": { "type": "string" } },
+      "evidenceCount": { "type": "integer" },
+      "evidence": { "type": "array" },
+      "errors": { "type": "array", "items": { "type": "string" } },
+      "scrapedAt": { "type": "string" }
+    },
+    "required": ["inputUrl", "resolvedUrl", "domain", "emails", "phones", "socials", "pagesScanned", "evidenceCount", "errors", "scrapedAt"]
+  },
+  "views": {
+    "overview": {
+      "title": "Overview",
+      "transformation": {
+        "fields": ["domain", "organizationName", "emails", "phones", "contactPage", "evidenceCount", "errors", "scrapedAt"]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "domain": { "label": "Domain", "format": "text" },
+          "organizationName": { "label": "Organization", "format": "text" },
+          "emails": { "label": "Emails", "format": "array" },
+          "phones": { "label": "Phones", "format": "array" },
+          "contactPage": { "label": "Contact page", "format": "link" },
+          "evidenceCount": { "label": "Evidence", "format": "number" },
+          "errors": { "label": "Errors", "format": "array" },
+          "scrapedAt": { "label": "Scraped", "format": "date" }
+        }
+      }
+    }
+  }
+}

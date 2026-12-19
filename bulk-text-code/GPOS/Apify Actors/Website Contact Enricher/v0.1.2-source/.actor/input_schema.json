@@ -1,0 +1,51 @@
+{
+  "title": "Website Contact Enricher",
+  "description": "Enter public company/homepage URLs. The Actor returns one evidence-backed contact row per site.",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "urls": {
+      "title": "Website URLs",
+      "description": "One public website or company homepage per line.",
+      "type": "array",
+      "editor": "stringList",
+      "items": {
+        "type": "string",
+        "minLength": 3
+      },
+      "minItems": 1,
+      "maxItems": 50,
+      "uniqueItems": true,
+      "prefill": [
+        "https://apify.com"
+      ]
+    },
+    "maxPagesPerSite": {
+      "title": "Maximum pages per site",
+      "description": "Homepage plus a few high-value public pages such as Contact, About, Support, Team, Careers, or Imprint.",
+      "type": "integer",
+      "editor": "number",
+      "minimum": 1,
+      "maximum": 8,
+      "default": 4
+    },
+    "requestTimeoutSecs": {
+      "title": "Request timeout",
+      "description": "Maximum seconds to wait for each page request.",
+      "type": "integer",
+      "editor": "number",
+      "minimum": 5,
+      "maximum": 30,
+      "default": 12,
+      "unit": "seconds"
+    },
+    "includeEvidence": {
+      "title": "Include source evidence",
+      "description": "Keep the exact source page and discovery method for each contact value.",
+      "type": "boolean",
+      "editor": "checkbox",
+      "default": true
+    }
+  },
+  "required": ["urls"]
+}

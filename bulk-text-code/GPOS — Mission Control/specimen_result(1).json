@@ -1,0 +1,342 @@
+{
+  "schema": "gpos/measurement-lab/1",
+  "input_sha256": "42120fbe4d2c8f6b16b1faefaf54c1a522c7b07a60d59279eadbc3ddde157e9f",
+  "original_audit": {
+    "outcome": "AUDITED",
+    "changes": [],
+    "changed_cells": 0,
+    "review_required": 2,
+    "corrections": 0,
+    "schema": "gpos/data-steward-recovery03/report/3",
+    "version": "DataSteward-RECOVERY03-FIX12-2026-11-23",
+    "mode": "audit",
+    "source_format": "csv",
+    "input_file": "/tmp/tmp4_b1zgne/input.csv",
+    "input_sha256": "42120fbe4d2c8f6b16b1faefaf54c1a522c7b07a60d59279eadbc3ddde157e9f",
+    "report_file": "/tmp/tmp4_b1zgne/audit.json",
+    "data_rows": 17,
+    "columns": 6,
+    "trim_approved": false,
+    "proposed_trims": 1,
+    "applied_trims": 0,
+    "formula_guards": 0,
+    "issues": [
+      {
+        "level": "REVIEW",
+        "code": "FORMULA_LIKE_TEXT",
+        "row": 11,
+        "column": "value",
+        "detail": "Formula-like text; export guard is not proof of semantic correctness",
+        "disposition": "REVIEW_REQUIRED"
+      },
+      {
+        "level": "REVIEW",
+        "code": "WHITESPACE",
+        "row": 16,
+        "column": "value",
+        "detail": "Leading/trailing whitespace detected",
+        "disposition": "REVIEW_REQUIRED"
+      }
+    ],
+    "limitations": [
+      "RECOVERY03 is a new recovery branch; RC04/P02 source remains unavailable",
+      "XLSX uses a derived Green Grid v3 presentation; the Owner-frozen master is unchanged and arbitrary schemas remain unsupported",
+      "Green Grid v3 priority coloring remains proposed, not an independently certified decision policy",
+      "Spreadsheet formula text has only an output-text guard; downstream spreadsheet safety is not independently certified",
+      "Operator --approve-trim flag does not identify an individual approver or capture customer consent",
+      "Current file receipt does not certify extended Windows uptime or customer service release"
+    ]
+  },
+  "normalized_count": 9,
+  "review_count": 8,
+  "records": [
+    {
+      "source_record_row": 2,
+      "original": {
+        "id": "A",
+        "dimension": "Length",
+        "value": "1",
+        "source_unit": "in",
+        "target_unit": "mm",
+        "reference": "NONE"
+      },
+      "status": "NORMALIZED",
+      "normalized": {
+        "value": "25.4",
+        "unit": "mm",
+        "reference": "NONE"
+      },
+      "reason": null
+    },
+    {
+      "source_record_row": 3,
+      "original": {
+        "id": "B",
+        "dimension": "Length",
+        "value": "2.54",
+        "source_unit": "cm",
+        "target_unit": "mm",
+        "reference": "NONE"
+      },
+      "status": "NORMALIZED",
+      "normalized": {
+        "value": "25.4",
+        "unit": "mm",
+        "reference": "NONE"
+      },
+      "reason": null
+    },
+    {
+      "source_record_row": 4,
+      "original": {
+        "id": "C",
+        "dimension": "Length",
+        "value": "0.0254",
+        "source_unit": "m",
+        "target_unit": "mm",
+        "reference": "NONE"
+      },
+      "status": "NORMALIZED",
+      "normalized": {
+        "value": "25.4",
+        "unit": "mm",
+        "reference": "NONE"
+      },
+      "reason": null
+    },
+    {
+      "source_record_row": 5,
+      "original": {
+        "id": "D",
+        "dimension": "Length",
+        "value": "25.4",
+        "source_unit": "mm",
+        "target_unit": "mm",
+        "reference": "NONE"
+      },
+      "status": "NORMALIZED",
+      "normalized": {
+        "value": "25.4",
+        "unit": "mm",
+        "reference": "NONE"
+      },
+      "reason": null
+    },
+    {
+      "source_record_row": 6,
+      "original": {
+        "id": "E",
+        "dimension": "Mass",
+        "value": "1",
+        "source_unit": "kg",
+        "target_unit": "g",
+        "reference": "NONE"
+      },
+      "status": "NORMALIZED",
+      "normalized": {
+        "value": "1000",
+        "unit": "g",
+        "reference": "NONE"
+      },
+      "reason": null
+    },
+    {
+      "source_record_row": 7,
+      "original": {
+        "id": "F",
+        "dimension": "Pressure",
+        "value": "1",
+        "source_unit": "bar",
+        "target_unit": "kPa",
+        "reference": "GAUGE"
+      },
+      "status": "NORMALIZED",
+      "normalized": {
+        "value": "100",
+        "unit": "kPa",
+        "reference": "GAUGE"
+      },
+      "reason": null
+    },
+    {
+      "source_record_row": 8,
+      "original": {
+        "id": "G",
+        "dimension": "Pressure",
+        "value": "1",
+        "source_unit": "bar",
+        "target_unit": "kPa",
+        "reference": "ABSOLUTE"
+      },
+      "status": "NORMALIZED",
+      "normalized": {
+        "value": "100",
+        "unit": "kPa",
+        "reference": "ABSOLUTE"
+      },
+      "reason": null
+    },
+    {
+      "source_record_row": 9,
+      "original": {
+        "id": "H",
+        "dimension": "Pressure",
+        "value": "1",
+        "source_unit": "bar",
+        "target_unit": "kPa",
+        "reference": "UNSPECIFIED"
+      },
+      "status": "REVIEW",
+      "normalized": null,
+      "reason": "UNSUPPORTED_OR_INVALID_MEASUREMENT"
+    },
+    {
+      "source_record_row": 10,
+      "original": {
+        "id": "I",
+        "dimension": "Length",
+        "value": "1",
+        "source_unit": "kg",
+        "target_unit": "mm",
+        "reference": "NONE"
+      },
+      "status": "REVIEW",
+      "normalized": null,
+      "reason": "UNSUPPORTED_OR_INVALID_MEASUREMENT"
+    },
+    {
+      "source_record_row": 11,
+      "original": {
+        "id": "J",
+        "dimension": "Length",
+        "value": "=2+2",
+        "source_unit": "cm",
+        "target_unit": "mm",
+        "reference": "NONE"
+      },
+      "status": "REVIEW",
+      "normalized": null,
+      "reason": "AUDIT_REVIEW"
+    },
+    {
+      "source_record_row": 12,
+      "original": {
+        "id": "K",
+        "dimension": "Length",
+        "value": "1.2.3",
+        "source_unit": "cm",
+        "target_unit": "mm",
+        "reference": "NONE"
+      },
+      "status": "REVIEW",
+      "normalized": null,
+      "reason": "INVALID_NUMBER"
+    },
+    {
+      "source_record_row": 13,
+      "original": {
+        "id": "L",
+        "dimension": "Temperature",
+        "value": "32",
+        "source_unit": "°F",
+        "target_unit": "°C",
+        "reference": "NONE"
+      },
+      "status": "REVIEW",
+      "normalized": null,
+      "reason": "UNSUPPORTED_OR_INVALID_MEASUREMENT"
+    },
+    {
+      "source_record_row": 14,
+      "original": {
+        "id": "M",
+        "dimension": "Airflow",
+        "value": "1",
+        "source_unit": "CFM",
+        "target_unit": "L/min",
+        "reference": "NONE"
+      },
+      "status": "REVIEW",
+      "normalized": null,
+      "reason": "UNSUPPORTED_OR_INVALID_MEASUREMENT"
+    },
+    {
+      "source_record_row": 15,
+      "original": {
+        "id": "N",
+        "dimension": "Pressure",
+        "value": "-1",
+        "source_unit": "bar",
+        "target_unit": "kPa",
+        "reference": "ABSOLUTE"
+      },
+      "status": "REVIEW",
+      "normalized": null,
+      "reason": "UNSUPPORTED_OR_INVALID_MEASUREMENT"
+    },
+    {
+      "source_record_row": 16,
+      "original": {
+        "id": "O",
+        "dimension": "Length",
+        "value": " 1",
+        "source_unit": "cm",
+        "target_unit": "mm",
+        "reference": "NONE"
+      },
+      "status": "REVIEW",
+      "normalized": null,
+      "reason": "AUDIT_REVIEW"
+    },
+    {
+      "source_record_row": 17,
+      "original": {
+        "id": "P",
+        "dimension": "Volume",
+        "value": "1",
+        "source_unit": "gal US",
+        "target_unit": "L",
+        "reference": "NONE"
+      },
+      "status": "NORMALIZED",
+      "normalized": {
+        "value": "3.785411784",
+        "unit": "L",
+        "reference": "NONE"
+      },
+      "reason": null
+    },
+    {
+      "source_record_row": 18,
+      "original": {
+        "id": "Q",
+        "dimension": "Volume",
+        "value": "1",
+        "source_unit": "gal UK",
+        "target_unit": "L",
+        "reference": "NONE"
+      },
+      "status": "NORMALIZED",
+      "normalized": {
+        "value": "4.54609",
+        "unit": "L",
+        "reference": "NONE"
+      },
+      "reason": null
+    }
+  ],
+  "equal_value_groups": [
+    {
+      "dimension": "Length",
+      "unit": "mm",
+      "reference": "NONE",
+      "value": "25.4",
+      "ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    }
+  ]
+}

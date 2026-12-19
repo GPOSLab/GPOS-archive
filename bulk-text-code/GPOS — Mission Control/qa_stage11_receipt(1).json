@@ -1,0 +1,46 @@
+{
+  "date_utc": "2026-11-17T17:26:34.258008+00:00",
+  "workstream": "GPOS Grandma Hands Job003 - Stage11 Gulchatay/Tom admission and S9 worker candidate",
+  "verified": "live DB constraint enforced, negative SQL insert probes rejected and safe test job rolled back; S9 worker source only",
+  "live_core": {
+    "version": 9,
+    "sha256": "f383819d32932a25ff90ec826d8b88dc34f70920de1ae9f15e0e37401bf4a066",
+    "source_changes": false
+  },
+  "database": {
+    "migration": "stage11_s9_tom_gulchatay_exact_job_admission_20261117",
+    "constraint": "gpos_core_s9_tom_admission_check",
+    "validated": true,
+    "allowlisted_S9_actions": [
+      "PING",
+      "PPF_SELF_INSPECT"
+    ],
+    "s9_payload": "{}",
+    "policy_cases_passed": 10,
+    "negative_db_insert_cases_passed": 2,
+    "positive_db_insert_rollback_probe_passed": 1,
+    "historical_jobs_preserved": 3,
+    "outstanding_jobs": 0
+  },
+  "worker": {
+    "name": "s9_job003_ppf_auto_worker_v01.sh",
+    "sha256": "c668659f09c358413233ddea6bbb32b8ae71df3016768e2f890ceab2100e4448",
+    "bytes": 3873,
+    "test_file": "test_s9_job003_ppf_auto_worker_v01.py",
+    "test_sha256": "10477b3b1123dd9e210d0dcdccc28cf62ad3e698613c6bbfcc6e6d9bd9a247ba",
+    "tests_passed": 16,
+    "platform": "disposable Linux fixture only",
+    "on_phone_installed": false,
+    "started": false,
+    "boot_hook_installed": false,
+    "source_delivery_published": false
+  },
+  "boundaries": [
+    "No general remote shell",
+    "No Froggy recipe delivery",
+    "No APK build or signing",
+    "Owner command authentication is not native ChatGPT-to-TOOL006 proof",
+    "No unattended S9 startup evidence"
+  ],
+  "next": "Qualify the existing S9 startup/Termux:Boot capability with Owner authorization; safely stage exact worker via existing signed shelf, then test no-touch session restart and STOP."
+}

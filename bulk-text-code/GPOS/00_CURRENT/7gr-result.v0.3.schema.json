@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://7gr.local/contracts/7gr-result.v0.3.schema.json",
+  "title": "7%GR Result Contract for Core v0.3",
+  "type": "object",
+  "additionalProperties": true,
+  "required": [
+    "core_version",
+    "status",
+    "profile",
+    "next_job",
+    "evidence_summary",
+    "evidence_strength_and_freshness",
+    "findings",
+    "remediation_performed",
+    "residual_concerns",
+    "progression_decision",
+    "recheck_trigger_or_stop_decision"
+  ],
+  "properties": {
+    "core_version": { "const": "0.3" },
+    "status": { "enum": ["GREEN", "YELLOW", "ORANGE", "RED"] },
+    "profile": { "type": "string", "minLength": 1 },
+    "next_job": { "type": "string", "minLength": 1 },
+    "evidence_summary": { "type": ["string", "array", "object"] },
+    "evidence_strength_and_freshness": { "type": ["string", "array", "object"] },
+    "findings": { "type": "array" },
+    "remediation_performed": { "type": ["string", "array", "object", "null"] },
+    "recovery_state_when_relevant": { "type": ["string", "object", "null"] },
+    "residual_concerns": { "type": ["string", "array", "object", "null"] },
+    "progression_decision": { "enum": ["ALLOW", "HOLD", "BLOCK"] },
+    "source_revision_when_available": { "type": ["string", "object", "null"] },
+    "recheck_trigger_or_stop_decision": { "type": ["string", "object"] }
+  },
+  "allOf": [
+    {
+      "if": { "properties": { "status": { "const": "RED" } }, "required": ["status"] },
+      "then": { "properties": { "progression_decision": { "const": "BLOCK" } } }
+    },
+    {
+      "if": { "properties": { "status": { "const": "ORANGE" } }, "required": ["status"] },
+      "then": { "properties": { "progression_decision": { "const": "HOLD" } } }
+    }
+  ]
+}

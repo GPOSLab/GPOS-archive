@@ -1,0 +1,11 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Website Contact Enricher output",
+  "properties": {
+    "results": {
+      "type": "string",
+      "title": "Enriched websites",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

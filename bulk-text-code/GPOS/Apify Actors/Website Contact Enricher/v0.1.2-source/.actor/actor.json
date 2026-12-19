@@ -1,0 +1,19 @@
+{
+  "actorSpecification": 1,
+  "name": "website-contact-enricher",
+  "title": "Website Contact Enricher \u2014 Evidence-First",
+  "description": "Turn public company websites into one clean contact row per site: emails, phones, social profiles, organization metadata, source pages, and evidence.",
+  "version": "0.1.2",
+  "buildTag": "latest",
+  "defaultMemoryMbytes": 256,
+  "minMemoryMbytes": 128,
+  "maxMemoryMbytes": 512,
+  "usesStandbyMode": false,
+  "dockerfile": "../Dockerfile",
+  "readme": "../README.md",
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  }
+}
