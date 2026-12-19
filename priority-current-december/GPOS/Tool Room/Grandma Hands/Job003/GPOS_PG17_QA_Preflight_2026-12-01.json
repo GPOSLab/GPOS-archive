@@ -1,0 +1,10 @@
+{
+  "archive_sha256": "e97d1ab0cefa25dd921f159f16ab5743d65967d7dd4be5a1fab48b599d0df9a2",
+  "manifest_pins_verified": 18,
+  "archive_crc": "PASS",
+  "source_check_exit": 0,
+  "source_check_stdout": "SOURCE_PINS_OK; 13 NATIVE CASES NOT RUN",
+  "native_cases_run": 0,
+  "native_cases_planned": 13,
+  "FIX03_sha256": "8cf27d8ebbc63af2434616aac985cb8d3c0e2a44ad2ea464dcb4fff1c57132e5"
+}

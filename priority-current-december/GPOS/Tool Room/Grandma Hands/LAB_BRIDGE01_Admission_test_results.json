@@ -1,0 +1,19 @@
+{
+  "checks": {
+    "actual_receipt_in_synthetic_zip_matches": true,
+    "source_unchanged": true,
+    "alteration_detected": true,
+    "missing_and_extra_detected": true,
+    "traversal_rejected": true,
+    "duplicate_rejected": true,
+    "case_collision_rejected": true,
+    "symlink_rejected": true,
+    "file_ancestor_rejected": true,
+    "actual_wrong_archive_not_accepted": true,
+    "wrong_manifest_pin_rejected": true
+  },
+  "passed": 11,
+  "total": 11,
+  "manifest_entries": 35,
+  "proof": "Local helper tests only, synthetic containers plus actual receipt bytes and wrong Universe ZIP. No target archive, native device or bridge execution."
+}

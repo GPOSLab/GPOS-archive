@@ -1,0 +1,39 @@
+{
+  "scope": "host wrapper mock control-flow ONLY, no PostgreSQL execution",
+  "cases": [
+    {
+      "mode": "pass",
+      "exit": 0,
+      "calls": [
+        "LIFECYCLE",
+        "QA"
+      ],
+      "pass": true
+    },
+    {
+      "mode": "fail",
+      "exit": 7,
+      "calls": [
+        "LIFECYCLE"
+      ],
+      "pass": true
+    },
+    {
+      "mode": "missing",
+      "exit": 2,
+      "calls": [
+        "LIFECYCLE"
+      ],
+      "pass": true
+    },
+    {
+      "mode": "badreceipt",
+      "exit": 2,
+      "calls": [
+        "LIFECYCLE",
+        "QA"
+      ],
+      "pass": true
+    }
+  ]
+}

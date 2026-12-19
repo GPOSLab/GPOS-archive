@@ -1,0 +1,14 @@
+# CURRENT — Dad's Door / GREEN learning runtime restoration
+2026-12-07 Toronto. Owner asks why routine GREEN keep/merge/learn decisions are repeatedly sent for approval despite prior agreement. This is a recurrence of an existing routing defect, not new doctrine or expanded authority.
+
+## Existing authority recovered
+GPOS_CURRENT_TRUTH.md (Library file_00000000e2dc822f8a3c1c70c8d49277), §3H semi-automatic learning, §3I housekeeping, correlation/Owner burden removal. Logic Gate Crate (file_000000002c4081f585de672818de3e48), Dad's Door, DAD-001, 2026-09-14: safe, bounded, evidence-backed, reversible where practical, already authorized, no material unresolved conflict/currentness issue or hard gate. Fix/clean/organize/tighten, verify, record, compact receipt; no pre-interruption. TOOL007 dispositions remain distinct from promotion.
+
+## Apply immediately
+GREEN + existing authority: reuse, KEEP, MERGE or boundedly tighten existing methods where evidence supports the specific action; record actual effect and preserve sources. Do not ask Owner to repeat granted permission. GREEN technical feasibility alone is not authority. YELLOW investigate within scope, bring unresolved material decision with GPOS/DM opinions; ORANGE contain/repair only authorized portions; RED stop/reject affected path and surface material findings; PURPLE respect explicit HOLD. Continue independent authorized work. Permanent new gate/Bone/Core or lesson promotion, new authority, external action, installation/connection, autonomous testing and consequential changes retain controlling gates. No hidden expansion by labels.
+
+## Actual application to preceding work
+KEEP the reported LAB01 bounded specimen and MERGE its demonstrated connection method as an existing Return-to-Service working candidate (parent file_00000000c4b481f59562474e9574b624; evidence file_00000000a48081f59f30fe8269e688e7). Prior Owner MERGE and continue scope applies; this records disposition, not fresh independent test or executable integration. Preserve all original sources, no repeated approval for that KEEP/MERGE. Native authenticated ingress, full composite wiring, production release and independent proof remain at existing maturity/gates. R-014F OPEN. No new test, source mutation, gate, XP, Bone, DB write or install.
+
+## Continuity
+Jerry: repeated approval requests identified as routing defect. Marusya: additive same-home correction, original authority unchanged. Bone Watch: reuse Dad's Door and existing learning default; no duplicate gate or new Bone. Apply in this conversation; future-chat retrieval and automatic operational enforcement remain unproven. Next existing mission remains composite gate integration against ANT Farm admission/return, within prior authorized scope; do not infer new field/production authorization.

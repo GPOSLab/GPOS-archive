@@ -1,0 +1,51 @@
+{
+  "scope": "Read-only examination exhibit review of preserved Dec7 archive; no worker rerun, no independence or external certification claim",
+  "archive": "GPOS_TOOL006_GENESIS_Teen_Gated_Connection_Evidence_2026-12-07.zip",
+  "archive_sha256": "4f17387a76b49389e6d90dcb437c2521ac0be8cc7a1a2ad1a90e17064fd20e4c",
+  "manifest_members": 199,
+  "checks": {
+    "original_archive_hash": true,
+    "manifest_199_exact": true,
+    "same_mission_home": true,
+    "request_and_job_binding": true,
+    "native_log_digest": true,
+    "native_receipt_digest": true,
+    "activation_digest": true,
+    "actual_log_14_ok": true,
+    "one_recorded_child_job": true,
+    "stop_reported": true,
+    "duplicate_refused": true,
+    "four_tamper_holds_no_worker_effect": true,
+    "no_release_native_ingress_or_remote_dispatch": true,
+    "preflight_not_effect_postflight_local": true
+  },
+  "prior_native_jobs_reported": 1,
+  "prior_native_tests_in_log": 14,
+  "prior_tamper_receipts": 4,
+  "current_worker_jobs": 0,
+  "parent_receipt_sha256": "784a36232ff47822ab486a79200f704ace2fdc557bb34f3b8cf322548c400c9f",
+  "native_log_sha256": "25bd518d165603f33c19e0e903fd7720fa3bf6eb88ab153df9ceae9df6f699ed",
+  "native_receipt_sha256": "1e3207b938868d0881fd95b377246181a7211aafca472ad0120a43f5009ed60b",
+  "negative_cases": [
+    {
+      "mission": "GATE-tamper_GPOS_LOGIC_GATE_CRATE_CURRENT",
+      "state": "HOLD",
+      "reason": "Hold:HOLD_GATE_OR_TEST_SOURCE_PIN:GPOS_LOGIC_GATE_CRATE_CURRENT.md"
+    },
+    {
+      "mission": "GATE-tamper_gpos_tool006_gate_aug01",
+      "state": "HOLD",
+      "reason": "Hold:HOLD_GATE_OR_TEST_SOURCE_PIN:gpos_tool006_gate_aug01.py"
+    },
+    {
+      "mission": "GATE-tamper_run_tool006_teen",
+      "state": "HOLD",
+      "reason": "Hold:HOLD_GATE_OR_TEST_SOURCE_PIN:run_tool006_teen.py"
+    },
+    {
+      "mission": "GATE-tamper_gpos_tool006_gate_aug02",
+      "state": "HOLD",
+      "reason": "Hold:HOLD_GATE_OR_TEST_SOURCE_PIN:gpos_tool006_gate_aug02.py"
+    }
+  ]
+}

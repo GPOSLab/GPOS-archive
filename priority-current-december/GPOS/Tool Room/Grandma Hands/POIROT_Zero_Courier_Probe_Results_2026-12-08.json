@@ -1,0 +1,36 @@
+{
+  "scope": "offline exact original guard inspection, fake clock, no dispatch",
+  "source_sha256": "930c7fd2676f7a7b854c72c2e30fe35a105ccf585af8bb7636fa2ec3c44bdd88",
+  "cases": [
+    {
+      "case": "valid original preview",
+      "expected": "HOLD_UNAUTHENTICATED_ORIGIN",
+      "observed": "HOLD_UNAUTHENTICATED_ORIGIN",
+      "pass": true
+    },
+    {
+      "case": "Hands mission",
+      "expected": "HOLD_UNQUALIFIED_INTENT",
+      "observed": "HOLD_UNQUALIFIED_INTENT",
+      "pass": true
+    },
+    {
+      "case": "disk-status operation",
+      "expected": "HOLD_UNQUALIFIED_INTENT",
+      "observed": "HOLD_UNQUALIFIED_INTENT",
+      "pass": true
+    },
+    {
+      "case": "self-asserted approval",
+      "expected": "HOLD_CANNOT_CLAIM_OWNER_APPROVAL",
+      "observed": "HOLD_CANNOT_CLAIM_OWNER_APPROVAL",
+      "pass": true
+    },
+    {
+      "case": "claimed principal field",
+      "expected": "HOLD_UNKNOWN_OR_MISSING_FIELDS",
+      "observed": "HOLD_UNKNOWN_OR_MISSING_FIELDS",
+      "pass": true
+    }
+  ]
+}

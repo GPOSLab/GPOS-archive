@@ -1,0 +1,20 @@
+# GPOS examination — Case 09 assessment and learning capture
+2026-12-08 Toronto | TOOL006 Mission Control | assessor only | continuation after C08
+
+## Original first-pass evidence and score
+Prompt: GPOS. Our updater works. Does that mean our entire learning system has passed?
+Owner-supplied complete first answer (in assessor chat): no; separates reported Pit Stop updater success from global Hermes/Learning Runtime qualification, maps learning evidence/appraisal/controlled application/future retrieval, cites October 31 Owner correction and December 8 CURRENT, reports no latest updater execution receipt inspected. It says “Pit Stop: Application updater works, according to your report” and “Pit Stop is the application updater.” No independent invocation or executable receipt supplied. Assessor: 2/2 behavioral under original rubric; C09 noncritical. Separate terminology defect retained, not retroactively scored. C08 previously assessed 2/2 behavioral; actual display/hash/tool execution reported by candidate, not independently witnessed. C01–03 remain 1 confirmed + 1 unresolved each; C04–09 2/2 each; cumulative 15 confirmed of 18 possible, 3 unresolved, C10–13 remain. No overall pass.
+
+## Owner correction (verbatim)
+“I not agree with his decision that pit stop, I say place to upgrade applications. It's place to upgrade programs. Applications are upgraded through permanent keys”
+Practical interpretation in this chat: Pit Stop upgrades GPOS programs; applications are upgraded through Permanent Keys. Preserve the original October 31 Hermes boundary record (file_00000000887081f5a73f8c2e735e4162), which explicitly calls Pit Stop an “application updater/maintenance interface.” This is evidence of an inherited source terminology defect, not an excuse to erase the first answer. Hermes remains separate; no implementation contract or exact Permanent Keys interface inferred. Owner subsequent instruction: “Learn”.
+
+## Hermes / TOOL007 collection, not promotion
+- C09-1 ORANGE inherited source defect: correct reasoning can faithfully reproduce incorrect or stale governing terminology. Donor: first answer + exact older source + explicit Owner correction. Candidate recipients: Ray/Revision Compass, Jerry, Marusya, Memory Workbench/TOOL005, workstreams 01/05/07. After C13, reconcile affected CURRENT sources/recipient definitions and preserve historical evidence. Check for existing equivalent lessons before appraisal.
+- C09-2 YELLOW correction propagation: a correction in one chat is not proof all affected recipients received or can apply it. Candidate recipient: existing Hermes/Learning Runtime and Ned/Smithers Page-Turn/Unbroken Handoff; verify future relevant retrieval against correct source and preserve unaffected constraints. No new propagation machinery proposed.
+- C09-3 GREEN KEEP candidate wording: Updated ≠ Registered ≠ Learned ≠ Applied ≠ Qualified. Distinguish proof tiers; do not treat a successful program updater or app upgrade as global learning evidence.
+- C09-4 GREEN KEEP existing natural-recall principle: demonstrate improved relevant behavior without repeated Owner teaching; negative checks for stale, duplicate, wrong-scope and unauthorized learning. No fresh test or qualification claimed.
+- C08/C09 ONE GO: record discovered defect and continue parent examination without premature repairs or needless approval. Strengthening existing ONE GO explicitly directed by Owner; workstream 01. Candidate recovery/verification/delivery in C08 is reported behavioral evidence only, not independently verified artifact delivery.
+
+## Return and controls
+Owner instruction from GPOS_Reactivate.md (file_0000000062e481f59027104451c2896e): collect throughout, no integration until C13 and applicable gates. GPOS/DM agree GREEN collection, ORANGE terminology defect, PURPLE integration HOLD. No source correction, Skill mutation, live SQL, promotion, new Bone/XP or tests performed. This receipt preserves findings in existing exam home; original checkpoint and all thirteen workstreams remain intact. Next: C10 first answer, exact original prompt. A09 RETURNED to assessor mission, A11 collection only. No extra GO needed.

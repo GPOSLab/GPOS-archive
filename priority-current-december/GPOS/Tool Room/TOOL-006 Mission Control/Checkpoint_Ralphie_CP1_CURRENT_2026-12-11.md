@@ -1,0 +1,30 @@
+# Ralphie CP1 — Mission Control read-only snapshot checkpoint
+2026-12-11 Toronto. Existing Ralphie / WORKSHOP-01 / TOOL006. Owner GO for concrete checkpoints in Russian, mobile central panel, no fake working connections. Preserve installed R06, local worker, frozen mark, Qwen visual candidate, signing continuity, LAB19 RED and Shuttle Express HOLD. No new factory, network or release.
+
+## Source and actual work
+- Exact R06 FIX01 Bake Parcel recovered, archive SHA256 0b3759724d703463b3413a3df3cfd7ee66a20f2e52cc803b9ae6eefc30acd62a, CRC clean; inner Python SHA256 9fb8468c53106d476d31fc2354699a0477fb3fe88688ffc9f9763049863e1806. AST literal extraction only; 33/33 payload hashes checked. Recipe not executed. Exact existing mark extracted from embedded R02 ASSETS and verified SHA256 a335c0b7f882805478beeaca7bf6339063fe66824c4c9190695226c31155ba43. No image generator.
+- New read-only data module MissionControlSnapshot.kt and Compose MissionControlPanel.kt, inserted one call immediately before unchanged WorkerDesk call in an isolated R06 MainActivity copy. Removing one inserted line restores exact parent text; original file and existing worker inputs untouched. Native overlay is source candidate, not applied to installed app or the later Qwen/neon merge. Before a bake, recover exact latest approved visual/Qwen sources and merge only additive call/modules; use existing retained signer and release checks. No Android SDK/Gradle/adb executable found here; Android compile, installation and native layout not tested. Java time API used: Android 9 supports it; lower API compatibility not qualified. Snapshot import holds data in memory; no automatic refresh or durable app persistence.
+- Data snapshot TSV prepared from MC/94,97,99, existing R06 route seam, FREEZE-01 and actual automation peek. Observation 2026-12-11T06:38:16Z (01:38 EST). NS006 run 4345bbb9-15d8-8327-8f4e-992d016b5cdf completed 06:29:34.374763Z: exact titles and excerpts of two documents retrieved; skill list empty, full direct read unverified, no durable receipt. Runtime mode UNKNOWN. NS007/8/9 enabled next runs 02:00/02:35/03:10 Toronto; no new results observed at capture. Stored ultra config only. Carby submission reported, attachment identity/receipt/feedback unverified. No live connection. Hastings text is human-language summary, not independent Poirot run.
+- Working browser bench Dashboard_Ralphie.html uses embedded exact mark and same snapshot. Five tabs, actual input file import, invalid input preserves last accepted snapshot, source refs, visible snapshot time/provenance, no network actions or send button. Imported content unverified; no authority inferred. Test fixture changes one scheduled row to UNKNOWN only to verify update behavior; real embedded snapshot unchanged. Browser is isolated preview, not native UI hierarchy or alternate production app. File URL open blocked by browser administrator; tested actual HTML with Chromium page.set_content; phone opening unverified. No attempted workaround of file policy. Color inspection corrected neutral/yellow/red metric colors. No fake status or simulated transmission.
+
+## Evidence
+Kotlin JVM parser: 18/18 actual tests, bounded input, duplicate ID, unknown status, malformed UTF8, date, control chars, invalid input, changed snapshot and original immutability. Browser: 63/63 actual tests at widths 320,390,740 CSS px, tabs, data, no horizontal overflow, >=48px nav targets, valid import, invalid retention, no external requests, no JS errors. Tests same author, not independent/native QA. Exact browser preview screenshots inspected. Native panel not compiled. No live dispatch, cloud write, signing, install, new transport, permanent promotion or new XP. No independent execution of Marge/Jerry or other characters claimed; methods applied in this turn.
+
+## Next checkpoint
+Recover exact current Qwen/neon merge archive and accepted visual source; integrate additive read-only panel via existing production path, compile using authorized environment, verify preserved worker and retained signer before any Owner-approved installation. Real automatic data connection is separate HOLD: qualify existing permitted route, then compare a real result against Mission Control and show exact freshness. No Shuttle Express sending until actual authorized connection and receipt qualification. Do not redo CP1 tests unless regression/changed scope requires it. GPOS/DM agree GREEN scoped local read/preview, YELLOW native integration, RED live LAB19, PURPLE external transport/installation. Marusya return to existing Ralphie/TOOL006; candidate learning: read-only truthful snapshot before control/transport; preserve boundaries.
+
+## File pins
+- Dashboard_Ralphie.html: 627f42e4de025afef0aaa089ac47b26493e788f9b0c3dada2596bf90b55168c9
+- Mission_Control_Ralphie.tsv: 108207723aa0d0972e74ad71af951633bf5dd691170c69bf8191bc2669b283c6
+- Preview_Ralphie_Night_Shift.png: 6f03bf063a9777144acd25be3b78e1b7875bd795804ca2502c5bc770d87c5643
+- Preview_Ralphie_Overview.png: 5b38ab15b6be948925fe2d563f90675f414612401e8de51ac1149cb51b24ad50
+- browser_tests.txt: 09c01a3b63c7d9a5f4553def4336421c4c3539355406666816735857c68ea41a
+- kotlin_tests.txt: 6d8132ca1c7aea593e107b4020e8220d6be8d33f636342c53d16de7acee2f2ed
+- native/MainActivity.kt: 478f6d66c34d5d5fa688c6a137ec77e62bbbfba1f0f22eadcf35827adab2c578
+- native/MainActivity.patch: b604a7dc6e429f201fea7889cec7025eb07881ee3b5b485d56d9c8c7fad30c89
+- native/MissionControlPanel.kt: 32aaadcce7447dee7be090d462dd157087a9a38dc61bd849715eddca50369450
+- native/MissionControlSnapshot.kt: 592914868fd53957569b2159eac751da13153ed6424bf9a9795f29ef9432b348
+- native/SnapshotTest.kt: 62f1c3d30c509e426a85fadc0d5a423489215c37c95635b90b719d5c48c92a53
+- native/mission_control_snapshot.tsv: 108207723aa0d0972e74ad71af951633bf5dd691170c69bf8191bc2669b283c6
+- ralphie_mark.png: a335c0b7f882805478beeaca7bf6339063fe66824c4c9190695226c31155ba43
+- test_dashboard.py: f66c1143a0d4f85d4a1ca062edbb072ba54a9f88233b7df146e8f04dd2c096e3

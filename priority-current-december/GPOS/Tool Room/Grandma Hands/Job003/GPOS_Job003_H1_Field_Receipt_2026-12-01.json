@@ -1,0 +1,39 @@
+{
+  "expected_from_publication": {
+    "id": "5095bd4c-7dd6-43c2-9eee-1534353a4417",
+    "device_id": "core-d881358430718cbea4afcb19",
+    "name": "GPOS_H1_Receipt_Recipe_v01.py",
+    "size": 341,
+    "sha256": "4c899405973827c4acfcdc736c7fe43da2d5cc4c89121b641fb9be811099e821",
+    "created_at": "2026-12-01 17:57:36.644706+00",
+    "expires_at": "2026-12-01 18:12:36.644706+00"
+  },
+  "observation_manually_transcribed_from_connected_SQL": {
+    "id": "5095bd4c-7dd6-43c2-9eee-1534353a4417",
+    "device_id": "core-d881358430718cbea4afcb19",
+    "name": "GPOS_H1_Receipt_Recipe_v01.py",
+    "size": 341,
+    "sha256": "4c899405973827c4acfcdc736c7fe43da2d5cc4c89121b641fb9be811099e821",
+    "created_at": "2026-12-01 17:57:36.644706+00",
+    "expires_at": "2026-12-01 18:12:36.644706+00",
+    "received_at": "2026-12-01 17:58:36.59+00",
+    "receipt_in_time": true,
+    "bytes_match": true,
+    "hash_match": true
+  },
+  "checker_observation_clock_local_runtime_utc": "2026-12-01T17:59:37.649234+00:00",
+  "checker_source_sha256": "c03ad0dc661a1b2a62613486d6630a807494ea820a8f16fbc53ef0f09f5d9934",
+  "checker_result": {
+    "observation": "LEGACY_ACK_METADATA_MATCH",
+    "command": "GULCHATAY",
+    "reason": "LEGACY_ACK_ONLY_NOT_H1_AUTHORITY",
+    "h1": "HOLD_AUTHORITY_AND_INTEGRATION",
+    "authorization_granted": false,
+    "retry_authorized": false,
+    "execution_authorized": false
+  },
+  "elapsed_seconds": 59.945294,
+  "screenshot_required_for_acceptance": false,
+  "screenshot_supplied": true,
+  "recipe_execution_on_phone_proved": false
+}
