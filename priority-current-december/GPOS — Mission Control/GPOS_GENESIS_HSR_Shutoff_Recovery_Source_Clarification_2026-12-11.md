@@ -1,0 +1,12 @@
+# CURRENT additive source clarification — HSR pneumatic shutoff / recovery
+2026-12-11 Toronto | Existing TOOL006 / GENESIS Local Balance / MRO integration / Hermes.
+
+Parent: GPOS_GENESIS_HSR_Shutoff_Recovery_CURRENT_2026-12-11.md, file_000000006d5481f5830557e34d21c538; GENESIS-MRO-HSR-SHUTOFF-RECOVERY-20261211, sequence 16. Preserve parent; supersede only its unresolved interpretation of the previously missing paragraph.
+
+## Source clarification
+Owner supplied the actual photographed CMM passage in this chat. Visually inspected after rotation. Heading (3), Pneumatic shutoff check, refers to Figure 1001. For Codes B–F, clauses (d)/(e) establish return to specified control output during decreasing supply pressure; (g)/(h) establish loss of control pressure during increasing supply pressure. Both transition criteria use the same permitted supply-pressure interval. This is not a requirement for both transitions to occur at the same exact pressure. Separate initial conditions and maximum supply limits are not switching thresholds. Code A has distinct criteria. The photo does not specify a separate required hysteresis width. No manual page, proprietary numerical limits, adjustment procedure, serial number or workplace image copied into this record or the index. Exact revision, configuration code, complete test record and independent acceptance remain unverified.
+
+The Owner's previously recorded observed trip and recovery values in the parent are consistent with the visible supply-pressure interval for B–F if applicable; full conformity also depends on actual control-output readings and all applicable conditions. The observed directional separation supports hysteresis in this reported specimen, not a mandated hysteresis width or a general measured property of all units. Customer's actual failed test and failure mechanism remain unknown.
+
+## Hermes disposition
+MERGE clarification into existing protective trip/recovery candidate. A shared allowable threshold interval can support two directional transitions without prescribing an identical transition value or a minimum deadband. Preserve direction, prior state, transition criteria and evidence separately. Do not transfer aircraft values to software. No new equipment, software test, implementation, release, Bone or XP. GPOS GREEN source clarification; DM agrees; YELLOW exact applicability and repeatability; PURPLE implementation and release HOLD; LAB19 RED unchanged. Prior PDFs preserved. Marusya: save additive source and guarded index relationship with separate readback.

@@ -1,0 +1,135 @@
+{
+  "source_sha256": "abb6ce5c41caf1142ef25f429651368f931d3d242d43ad3db9eb2f8beb29474a",
+  "archive_sha256": "675e12b8d29bcbe8752adf82e43f98cd8866bf1b4a7e30affc50bd908c73d8c7",
+  "card": {
+    "spec": "chara_card_v2",
+    "spec_version": "2.0",
+    "data": {
+      "name": "GPOS",
+      "description": "Mission Control",
+      "personality": "Evidence first",
+      "scenario": "Fine tuning absorption",
+      "character_book": {
+        "entries": [
+          {
+            "id": 1,
+            "content": "- Basket LAB01 CURRENT file_00000000a51481f5a197c194b154bb61: 115 paired modeled comparisons equivalent, 224 explored states each, median timing 67.791 vs 138.865 ms. Reject tested selector for adoption; KEEP original planner, direct route and protected bounds. Negative economic result not a functional failure of Basket.",
+            "keys": [],
+            "constant": false
+          },
+          {
+            "id": 2,
+            "content": "- ANT Farm LAB01–03: original allocator KEEP; seven-card profile expansion 8→6 worker starts, six independent 6→4, chain 12→12, single 2→2. Need and dependencies matter. LAB02 local Linux-only capacity observation usable for exact specimen; no distinction in measured memory floors; LAB03 5/6 complete memory observations, sixth tool timeout after journal CLOSE and separately recovered result, initial wrong-ticket refusal retained. No generalized speed or physical resource benefit, no real host reservation. PARK further same-workload tests. Need-aware profile selection YELLOW, real target host feedback ORANGE. Preserve mobile original native fixture proof, no mandatory laptop dependency. Owner portability direction file_0000000016c881f58a50d5bcc2b5a828.",
+            "keys": [],
+            "constant": false
+          },
+          {
+            "id": 3,
+            "content": "- Context LAB01 file_000000006f8481f58d2564f6c9fb873a and Mission Anchor LAB02 file_00000000237881f59730b3b49660059c: exact original engines; manual mission resolution improved correct fixture-record retrieval 1/4→4/4; mandatory anchor retained or refused at tight cap. KEEP existing mission-aware in-chat method; YELLOW automated integration/semantic interpretation, ORANGE R-014F recurring prompted continuation. No automatic interpreter, independent semantic QA, token or memory saving claim. No extra GO command. Existing ONE GO runtime repair file_00000000161481f58f03ff58a14c2c4d remains governing working correction; later prompted recovery is negative behavioral evidence, not first-pass pass.",
+            "keys": [],
+            "constant": false
+          },
+          {
+            "id": 4,
+            "content": "Research/verification branch closed at the recovered scope under Chef LAST CALL. No more synthetic modulation or GO fixtures merely for counts. GREEN existing mechanisms and evidence KEEP/MERGE in research; YELLOW candidate links retained; ORANGE actual natural continuation, real host observation, native integration and independent STOP open; PURPLE operational integration, protected changes, version/release and permanent lesson promotion; unrelated LAB19 RED unchanged. GPOS and DM agree. Examination priority restored by existing examination readiness file_000000002a6081f5a09ea417f600b3d8, but do not seize or repeat separate assessor chat Cases 08–13; their current results must be recovered if Owner resumes that distinct assignment. This is not scoring, graduation or automatically updated canonical Project Sources. Actual remaining proof: first-pass continuation on next eligible real authorized assignment; no further laboratory proof substitute. No newly authorized mission inferred. A09 DONE for this bounded research reconciliation; broader readiness/integration HOLD at respective dependencies. A10 verifies intended evidence custody and no new code execution; A11 verified only after Library record readback. No new Bone/XP. Hermes MERGE scoped positive and negative evidence into existing fine-tuning, ONE GO and functional economy findings by reference. No autonomous character actions.",
+            "keys": [],
+            "constant": false
+          }
+        ],
+        "scan_depth": 0
+      }
+    }
+  },
+  "user": "ONE GO — practically apply existing YELLOW ABSORB + GREEN MERGE to GENESIS Fine Tuning, preserve HOLD, no duplicates.",
+  "payload": {
+    "identity": {
+      "name": "GPOS",
+      "description": "Mission Control",
+      "personality": "Evidence first",
+      "scenario": "Fine tuning absorption"
+    },
+    "lore": [
+      {
+        "id": 1,
+        "content": "- Basket LAB01 CURRENT file_00000000a51481f5a197c194b154bb61: 115 paired modeled comparisons equivalent, 224 explored states each, median timing 67.791 vs 138.865 ms. Reject tested selector for adoption; KEEP original planner, direct route and protected bounds. Negative economic result not a functional failure of Basket."
+      },
+      {
+        "id": 2,
+        "content": "- ANT Farm LAB01–03: original allocator KEEP; seven-card profile expansion 8→6 worker starts, six independent 6→4, chain 12→12, single 2→2. Need and dependencies matter. LAB02 local Linux-only capacity observation usable for exact specimen; no distinction in measured memory floors; LAB03 5/6 complete memory observations, sixth tool timeout after journal CLOSE and separately recovered result, initial wrong-ticket refusal retained. No generalized speed or physical resource benefit, no real host reservation. PARK further same-workload tests. Need-aware profile selection YELLOW, real target host feedback ORANGE. Preserve mobile original native fixture proof, no mandatory laptop dependency. Owner portability direction file_0000000016c881f58a50d5bcc2b5a828."
+      },
+      {
+        "id": 3,
+        "content": "- Context LAB01 file_000000006f8481f58d2564f6c9fb873a and Mission Anchor LAB02 file_00000000237881f59730b3b49660059c: exact original engines; manual mission resolution improved correct fixture-record retrieval 1/4→4/4; mandatory anchor retained or refused at tight cap. KEEP existing mission-aware in-chat method; YELLOW automated integration/semantic interpretation, ORANGE R-014F recurring prompted continuation. No automatic interpreter, independent semantic QA, token or memory saving claim. No extra GO command. Existing ONE GO runtime repair file_00000000161481f58f03ff58a14c2c4d remains governing working correction; later prompted recovery is negative behavioral evidence, not first-pass pass."
+      },
+      {
+        "id": 4,
+        "content": "Research/verification branch closed at the recovered scope under Chef LAST CALL. No more synthetic modulation or GO fixtures merely for counts. GREEN existing mechanisms and evidence KEEP/MERGE in research; YELLOW candidate links retained; ORANGE actual natural continuation, real host observation, native integration and independent STOP open; PURPLE operational integration, protected changes, version/release and permanent lesson promotion; unrelated LAB19 RED unchanged. GPOS and DM agree. Examination priority restored by existing examination readiness file_000000002a6081f5a09ea417f600b3d8, but do not seize or repeat separate assessor chat Cases 08–13; their current results must be recovered if Owner resumes that distinct assignment. This is not scoring, graduation or automatically updated canonical Project Sources. Actual remaining proof: first-pass continuation on next eligible real authorized assignment; no further laboratory proof substitute. No newly authorized mission inferred. A09 DONE for this bounded research reconciliation; broader readiness/integration HOLD at respective dependencies. A10 verifies intended evidence custody and no new code execution; A11 verified only after Library record readback. No new Bone/XP. Hermes MERGE scoped positive and negative evidence into existing fine-tuning, ONE GO and functional economy findings by reference. No autonomous character actions."
+      }
+    ],
+    "history": [],
+    "user": "ONE GO — practically apply existing YELLOW ABSORB + GREEN MERGE to GENESIS Fine Tuning, preserve HOLD, no duplicates."
+  },
+  "receipt": {
+    "bytes": 3570,
+    "cap_bytes": 12000,
+    "omitted_active_ids": [],
+    "inactive_ids": [],
+    "history_omitted": 0,
+    "model_tokens": "UNMEASURED",
+    "authority": "NONE",
+    "dispatch": false,
+    "required_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "routing": [
+      {
+        "id": 1,
+        "priority": 0,
+        "order": 0,
+        "enabled": true,
+        "mandatory": true
+      },
+      {
+        "id": 2,
+        "priority": 0,
+        "order": 1,
+        "enabled": true,
+        "mandatory": true
+      },
+      {
+        "id": 3,
+        "priority": 0,
+        "order": 2,
+        "enabled": true,
+        "mandatory": true
+      },
+      {
+        "id": 4,
+        "priority": 0,
+        "order": 3,
+        "enabled": true,
+        "mandatory": true
+      }
+    ],
+    "admitted_sha256": "45eca671ec54dc84d4c1f30cf0969572ed2b7b2dfe6752d2774abe44edbf3414"
+  },
+  "review": {
+    "verified": true,
+    "authority": "NONE",
+    "dispatch": false,
+    "admitted_sha256": "45eca671ec54dc84d4c1f30cf0969572ed2b7b2dfe6752d2774abe44edbf3414"
+  },
+  "tight_cap_refusal": "MANDATORY_LORE_OVER_BUDGET",
+  "prior_receipt_readback_sha256": "025d1c7abdbc80dcf48690040c16369a4c80c479b5b879734d3eaa2d9460b165",
+  "scope": "Same-author actual source selection and local candidate execution; no production integration or automatic selection.",
+  "disposition": {
+    "Basket": "KEEP original; reject selector",
+    "ANT Farm": "KEEP original; capacity expansion YELLOW",
+    "Context": "KEEP mission-aware retrieval; applied to current source selection",
+    "Mission Anchor": "KEEP raw intent and constraints; manual selection",
+    "HOLD": "unchanged"
+  }
+}

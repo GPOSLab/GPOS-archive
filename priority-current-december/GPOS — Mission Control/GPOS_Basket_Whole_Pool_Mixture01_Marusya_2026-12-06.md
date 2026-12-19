@@ -1,0 +1,9 @@
+# GPOS Basket Whole-Pool Mixture 01 — Marusya additive checkpoint — 2026-12-06 Toronto
+
+Owner “mix” authorized bounded isolated research after scope correction. Gen02 protected; no new official generation number, production, deployment, GENESIS integration or live DB/lesson promotion.
+
+Candidate GPOS_Basket_Whole_Pool_Mixture01_2026-12-06.zip (31498482 bytes), SHA256 e0ba6116460cdc0a7978f370f1152d28911c9e892bb2a3cafd42b8b457ffd72b. ZIP CRC and all 13 manifest entries verified. Internal replay package, not sanitized cargo. See README for exact source lineage, execution/advisory/parked distinctions and limitations.
+
+Actual result: {"actual_local_worker_jobs": 14, "additional_resolutions_when_restore_omitted": 2, "assertions": 272, "baseline_unsafe_advice": 16, "conditions": 16, "direct_reference_mismatches": 0, "elapsed_seconds": 13.063, "mixture_unsafe_advice": 0, "model_variants": 48, "valid_catalog_regressions": 0}; original LAB06 Fairy handoff 6 successes, 4 expected refusals, exact restoration/insertion. Original Basket engine unchanged. Strong direct comparator parity, not better than direct. Four scope-specific trusted recipes, not automatic truth/semantic discovery. Initial ./ manifest normalization failure retained, corrected new parser. Whole-pool source and POIROT exact pins retained. No independent external qualification. No full inventory or all-engine integration claim.
+
+GPOS GREEN bounded research; DM agrees direct route for simple tasks; YELLOW more diverse actual recipient workload; ORANGE incomplete pool/source recovery; PURPLE deployment, promotion, permanent learning, integration. Next: preserve candidate and consider separately approved complex recipient task; no generic endless testing. Bone candidates: trusted recipe recovery, measured output evidence and custody, actual vs advisory contribution distinction. No awarded Bone/XP.

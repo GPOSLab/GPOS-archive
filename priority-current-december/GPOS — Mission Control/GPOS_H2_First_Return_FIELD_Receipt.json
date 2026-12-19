@@ -1,0 +1,34 @@
+{
+  "provenance": "Transcribed from live Supabase SELECT and log readback during Owner CHECK; raw result independently matched to prior screenshot-derived exact bytes, not raw signature or direct device file retrieval.",
+  "receipt_count": 1,
+  "pending_jobs": 0,
+  "device_id": "core-d881358430718cbea4afcb19",
+  "parcel_id": "a3590bc3-6bb7-4548-ad32-44ad23c5f2d3",
+  "scope": "LOCAL_TRIAL_OBSERVATION_ONLY",
+  "recorded_at": "2026-12-02T03:08:40.433699+00:00",
+  "bytes": 402,
+  "stored_sha256": "009261ef0a96016b36848ac23ae58323edae64ea8d20079bea14601b6e2a91b4",
+  "database_recomputed_sha256": "009261ef0a96016b36848ac23ae58323edae64ea8d20079bea14601b6e2a91b4",
+  "local_reconstruction_sha256": "009261ef0a96016b36848ac23ae58323edae64ea8d20079bea14601b6e2a91b4",
+  "result_raw": "{\"action\":\"H2_FIXED_ARITHMETIC_V01\",\"challenge\":\"ff7986e4ffd906a2df8988da032f0308\",\"duration_ms\":124,\"exit_code\":0,\"parcel_id\":\"a3590bc3-6bb7-4548-ad32-44ad23c5f2d3\",\"recipe_sha256\":\"2e9862ad22afd9f95b7092ac22c79b12ab8f08abd7df3a95d3c4bbbc31ea0c5a\",\"stdout\":\"{\\\"pass\\\": true, \\\"recipe\\\": \\\"H1_TRD_03\\\", \\\"sum\\\": 91}\\n\",\"stdout_sha256\":\"a1a6205b0341635711474a3432c90db5ee780381549b1af7da2c19462528f86a\"}",
+  "http_logs_utc": [
+    {
+      "timestamp": "2026-12-02T03:08:37.755000",
+      "method": "GET",
+      "path": "/health",
+      "status": 200
+    },
+    {
+      "timestamp": "2026-12-02T03:08:38.367000",
+      "method": "POST",
+      "path": "/hands-s9/h2/lab11-local-receipt",
+      "status": 401
+    },
+    {
+      "timestamp": "2026-12-02T03:08:40.441000",
+      "method": "POST",
+      "path": "/hands-s9/h2/lab11-local-receipt",
+      "status": 200
+    }
+  ]
+}
