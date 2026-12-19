@@ -1,0 +1,8 @@
+# Receipt 3 — Production Department layer
+Date: 2026-12-19. Source zip GPOS_PHASE_3_PRODUCTION.zip
+SHA-256 79ef264799d79bce2a4e4f826c05ceb1a710fb261d3e7775e0cf6688c641c2f2, 5 entries, not encrypted.
+- GPOS_Full_Production_Cycle_SKILL.md df32b24c2633b277d63d21d4c95fde14ca77c4c3d6618ce29aaeab130f19389a
+- GPOS_PRODUCTION_CYCLE_CURRENT_2026-10-04.md 73cd4b4aeb90e1d479e74582a60406c652f110122a11f00a83f5989b927084f6
+- work-card-and-handoff.md 7aff400571087b099367070c2b4a34447ccc1ce2aa8e944dce632df61faac639
+- GPOS_Marge_UIForge_Winamp_Skin_Design_Review_2026-11-02.md cbd2127eee5b73e69813882b13f2abefb162ca13eb01464c1f2ebcf6472d7e9f
+- GPOS_Jenny_Crew_Work_Order_and_Marusya_Checkpoint_2026-11-02.md edeaf825cf7f1ec37f8e5e3261d792e3f6324e2aa99b532286e1b07083b192cf
