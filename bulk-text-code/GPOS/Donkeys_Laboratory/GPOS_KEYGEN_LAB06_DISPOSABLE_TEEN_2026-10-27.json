@@ -1,0 +1,91 @@
+{
+  "schema": "gpos.donkey.disposable-teen.keygen-functional/1",
+  "date_owner_local": "2026-10-27",
+  "trial": "GPOS KeyGen LAB06 \u2014 Disposable Teen isolated functional runtime",
+  "classification": "ACTUAL_ORIGINAL_JAVA_RUNTIME__SIMULATED_DOCUMENT_PORT__NOT_ANDROID_SAF",
+  "scope": "Temporary RSA/PKCS12 only; no permanent key, install, signing/release, phone or cloud writes",
+  "source_archive_name": "GPOS_KeyGen_LAB04_SourceHandoff_v03_2026-10-24.zip",
+  "source_archive_sha256": "afca3fdce581d99d22c7f6b62ad245c6c5098c13abaf4787a454a43df33a0ecf",
+  "original_source_checks": {
+    "archive_crc": "PASS",
+    "five exact member SHA256 pins": "PASS",
+    "KeyCreator_java_sha256": "e763e660f562ae743141722281ba257bc960f61341f56b96259aeb0149580b7d",
+    "DonkeyTemporaryDocumentTransport_length_and_FNV_parity": "PASS vs active existing Supabase source",
+    "KeyCreator_length_and_FNV_parity": "PASS vs active existing Supabase source"
+  },
+  "environment": {
+    "java": "OpenJDK 21 JDK JVM Linux",
+    "android_device": "NOT USED",
+    "production_signer": "NOT USED",
+    "Android_content_resolver": "NOT USED"
+  },
+  "runs": [
+    {
+      "class": "DisposableTeenTemporaryKeyTest",
+      "observed_checks": 22,
+      "status": "PASS",
+      "log_sha256": "f30e97fb91845c5f298c7b5387bfdf34e8ac6ccbfea5d265e79be55f0bdafd6e",
+      "check_names": [
+        "Application name normalized to bounded alias",
+        "Invalid application name refused",
+        "Weak temporary password refused",
+        "Blank application name refused",
+        "Real temporary RSA/PKCS12 encrypted container created",
+        "Returned alias matches requested app",
+        "Certificate fingerprint has 64 hex characters",
+        "Original KeyCreator result reopens with correct password",
+        "Restored signer has RSA 3072+ public key",
+        "Certificate self-signature uses SHA-256 RSA",
+        "Temporary certificate expiry reasonably covers intended short QA span",
+        "Public certificate fingerprint agrees with result metadata",
+        "Recovered private key signs a valid challenge",
+        "Disposable encrypted file survives save/readback byte-for-byte",
+        "Saved disposable file recovers matching signing key",
+        "Wrong password rejected on saved file",
+        "Corrupted saved file rejected",
+        "Deleted disposable file remains absent",
+        "Missing saved file detected",
+        "Separate temporary generation creates distinct certificate identity",
+        "Separate generation yields distinct PKCS12 contents",
+        "Disposable signer test folder wiped after exit"
+      ]
+    },
+    {
+      "class": "DisposableTeenDocumentPortTest",
+      "observed_checks": 12,
+      "status": "PASS",
+      "log_sha256": "661ca4f500ad70d09523667f1433d3adcf3e832d239e2bbbde50d2d70baeeef6",
+      "check_names": [
+        "Document transport reports only exact readback length",
+        "Write commits on close and is verified after close",
+        "Correct password reopens document-transported PKCS12",
+        "Null payload refused",
+        "Empty payload refused",
+        "Oversized payload refused",
+        "Missing selected document refused",
+        "Document write refusal blocks success",
+        "Document read refusal blocks success",
+        "Truncated provider write detected on readback",
+        "Extra document byte detected",
+        "Modified document byte detected"
+      ]
+    }
+  ],
+  "total_test_checks": 34,
+  "total_passed": 34,
+  "result": "PASS_DISPOSABLE_TEMPORARY_JDK_ONLY",
+  "not_qualified": [
+    "Android 9 SAF real document-picker write/readback",
+    "Android UI real temporary-key create/save/reopen",
+    "Android PackageInstaller/app updater",
+    "permanent backup/release signer",
+    "full Donkey L5 runtime adoption"
+  ],
+  "housekeeping": {
+    "disposable_temp_key_folder": "DELETED_BY_TEST_AFTER_EXIT",
+    "raw_private_key_export": "NONE",
+    "real_Owner_passphrase": "NONE",
+    "compiled_test_classes": "ISOLATED_WORKSPACE_ONLY"
+  },
+  "next_turn": "Owner approval to do one synthetic TEMPORARY key save/recover test on Grandma, after GPOS reviews any UI edge cases; not automatic."
+}

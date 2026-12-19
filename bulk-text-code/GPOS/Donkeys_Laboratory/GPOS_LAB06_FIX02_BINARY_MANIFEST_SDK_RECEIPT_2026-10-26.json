@@ -1,0 +1,43 @@
+{
+  "status": "FIX02_SOURCE_ONLY_QUALIFIED",
+  "date": "2026-10-26",
+  "note": "Fix only binary manifest SDK validator for current LAB06 native signed artifact; not run on Grandma, not shipped, no rebuild",
+  "source_sha256": "a4c54b3b9844a9293acec77cf314bf5554ffaf37be12790155cc0b46728b9b9a",
+  "fixed_sha256": "bcf3d0fcd12b4fa16e101ffc547cf8e41fbc32ac02275fa3579804ba154e854a",
+  "sdk_validator_checks": 16,
+  "sdk_validator_outcomes": {
+    "exact_screenshot": true,
+    "order_reversed": true,
+    "missing_min": true,
+    "missing_target": true,
+    "min27": true,
+    "target34": true,
+    "duplicate_min": true,
+    "duplicate_target": true,
+    "badging_not_proof": true,
+    "bare_value_not_proof": true,
+    "fake_url": true,
+    "wrong_attribute_type": true,
+    "wrong_attr_label": true,
+    "extra_sdk_token": true,
+    "empty": true,
+    "display_wrap_line": true
+  },
+  "test_case": [
+    " A: http://schemas.android.com/apk/res/android:minSdkVersion(0x0101020c)=28\n",
+    " A: http://schemas.android.com/apk/res/android:targetSdkVersion(0x01010270)=35\n"
+  ],
+  "phone_screenshot": "Owner screenshot 2026-10-26 21:49; minSdkVersion=28, targetSdkVersion=35; badging lacks sdkVersion line",
+  "pending": [
+    "apk signature independent validation on phone",
+    "permissions review",
+    "complete APK CRC and DEX",
+    "TEST-shelf verification",
+    "UI Android9 physical acceptance"
+  ],
+  "owner_gates": {
+    "install": "HOLD",
+    "permanent_key": "HOLD",
+    "release": "HOLD"
+  }
+}

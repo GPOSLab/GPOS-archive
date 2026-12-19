@@ -1,0 +1,52 @@
+{
+  "schema": "gpos.keygen.final_preparation.read_only/1",
+  "date_local": "2026-10-27 America/Toronto",
+  "authority": "prepare permanent workflow only; not key generation/install/build/release",
+  "status": "YELLOW_SOURCE_PREPARED_OWNER_HOLD",
+  "actual_actions": [
+    "Source archive KeyCreator/backup SHA256 pins verified",
+    "Lil Baker FIX01 PACK six components verified",
+    "Permanent creation remains hard-coded false",
+    "Read-only Termux public identity script created",
+    "Bash syntax checked; five mock CLI cases executed"
+  ],
+  "source": {
+    "zip_sha256": "afca3fdce581d99d22c7f6b62ad245c6c5098c13abaf4787a454a43df33a0ecf",
+    "lil_baker_fix01_sha256": "a4c54b3b9844a9293acec77cf314bf5554ffaf37be12790155cc0b46728b9b9a",
+    "pinned_keycreator_sha256": "e763e660f562ae743141722281ba257bc960f61341f56b96259aeb0149580b7d",
+    "pinned_encryptedbackup_sha256": "349d877be738aa8a7796a38317ae5884682d3fc8b07fd5cad2f7894685eb7edc"
+  },
+  "artifacts": {
+    "GPOS_KeyGen_AUSWEISE_READ_ONLY_Grandma.sh": {
+      "size": 3520,
+      "sha256": "40f6eb5c5fa040d6d0d3c5ade3592a241858d6fd8032034a30af7a6326d0b859"
+    },
+    "test_keygen_ausweise_readonly.py": {
+      "size": 2309,
+      "sha256": "f08fc3ac43d347edf66b74854449230a23e6b9e5693d81aa73c6476f99f6983f"
+    },
+    "GPOS_KeyGen_Permanent_Workflow_FACTORY_HANDOFF_2026-10-27.md": {
+      "size": 9257,
+      "sha256": "279dbe506f446fc8694f536c4c6ac9b454623a8667250dd5820629ec8a426b29"
+    }
+  },
+  "tests": {
+    "builder_embedded_components": "6/6 SHA256+length checked",
+    "key_source_pins": "2/2 verified",
+    "source_permanent_guard": "PRESENT_AND_FALSE",
+    "termux_script_bash_syntax": "PASS",
+    "synthetic_cli_contract": "5/5 PASS",
+    "physical_phone_inventory": "NOT_RUN",
+    "permanent_key_generation": "NOT_RUN",
+    "native_build": "NOT_RUN",
+    "android_install": "NOT_RUN"
+  },
+  "hold": [
+    "new production signer creation",
+    "independent backup escrow/restoration",
+    "phone install or update",
+    "production release"
+  ],
+  "next_owner_action": "One read-only package identity inventory in existing Termux (no downloads necessary)",
+  "next_gpos_action": "Compare package/version/certificate to protected originals; propose single secure KeyGen self-signer lineage/custody next step"
+}

@@ -1,0 +1,13 @@
+{
+  "checks": [
+    "exact FIX03 loads without invoking client",
+    "one mock call with false authorization and receipt pin",
+    "missing stop",
+    "duplicate",
+    "extra",
+    "empty",
+    "nonjson"
+  ],
+  "actual_model_calls": 0,
+  "receipt_pin": "a0c799f29552d4ebdea6a177d1b74fb68ac64b387181fdd194df75beb48cb499"
+}

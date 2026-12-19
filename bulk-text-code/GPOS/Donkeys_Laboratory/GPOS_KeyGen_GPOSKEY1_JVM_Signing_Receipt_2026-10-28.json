@@ -1,0 +1,71 @@
+{
+  "schema": "gpos.keygen.gposkey1.jdk_signature_bridge_trial/1",
+  "date_local": "2026-10-28 America/Toronto",
+  "operation": "Fresh synthetic KeyGen permanent GPOSKEY1 -> original recovery bridge -> protected PKCS12 -> JDK jarsigner -> certificate pinned verify + negative tamper test",
+  "authority": "Owner continue factory engineering; synthetic one-off source/JDK check only; no real key/phone/release",
+  "execution": {
+    "result": "PASS",
+    "focused_checks": 9,
+    "exact_test": "python3 gpos_donkey_gposkey1_jvm_signing_trial.py",
+    "java_version": "openjdk version \"21.0.12.1\" 2026-08-18",
+    "jdk_signer": "jarsigner (SHA256withRSA); Android build-tools apksigner unavailable",
+    "asserted": "A java archive signed by KeyGen-restored private signing key; JDK verified; signature cert fingerprint matches KeyGen public pin; altered file refused",
+    "not_asserted": "APK Android v2/v3 signing; installable Android package; official apksigner verification; local Termux runtime; Android PackageManager install/update; production custody"
+  },
+  "public_disposable_identity": {
+    "alias": "gpos-keygen-signing-lab",
+    "certificate_sha256": "dfa2d6381b9cd8c750c595afa578b6d0c172990ac4d7a2bead11ec7d6da9230f",
+    "status": "THROWAWAY NEVER PRODUCTION"
+  },
+  "test_checks": [
+    "original KeyGen classes and FIX02 bridge compile",
+    "synthetic GPOSKEY1 permanent encrypted envelope created",
+    "verify: pinned identity recovered without staging",
+    "stage: protected PKCS12 created under private mode 0600",
+    "JDK SHA256withRSA signature made from recovered key",
+    "jarsigner verify independently passed",
+    "PKCS7 signer certificate SHA256 matches original pinned public identity",
+    "archive tampering rejected by jarsigner verify",
+    "bridge refused overwriting prior PKCS12 stage"
+  ],
+  "safety": {
+    "real_signer_used": false,
+    "production_key_generated": false,
+    "real_credential_custody_touched": false,
+    "phone_accessed": false,
+    "github_used": false,
+    "supabase_deployed": false,
+    "apk_built_or_signed": false,
+    "installation": false,
+    "temporary_test_credential_cleaned": true,
+    "copy_of_original_source_modified": false
+  },
+  "source_provenance": {
+    "GposKeygenEncryptedSignerPort.java": {
+      "sha256": "a31d6b11282526ff7a95c685e83e7f0b61cdc9e95e2fffa68c0f2cc3673e0939",
+      "bytes": 6636
+    },
+    "recovered_qualified/KeyCreator.java": {
+      "sha256": "57ffe870900005d4e63dd65ab7571296b99f667298dcd6a655460c7afbc7a1dd",
+      "bytes": 11853
+    },
+    "recovered_original/DonkeyEncryptedBackup.java": {
+      "sha256": "349d877be738aa8a7796a38317ae5884682d3fc8b07fd5cad2f7894685eb7edc",
+      "bytes": 6094
+    },
+    "gpos_keydrainer_termux_GPOSKEY1_FIX02.py": {
+      "sha256": "decb96ff693eeefaf42774e694504af6991cbfab18b7a6158bc752ace4b892f7",
+      "bytes": 25895
+    },
+    "GPOS_GPOSKEY1_JvmBridgeFixture.java": {
+      "sha256": "4bc3f9b7a470f683d412823f87cde04fbc9e2d8f60474ecdab0da936cfd656a3",
+      "bytes": 1737
+    },
+    "gpos_donkey_gposkey1_jvm_signing_trial.py": {
+      "sha256": "5be3f7961859fcf6a370699615ac1dcdd5163bf8343f52471ec623db7c035c05",
+      "bytes": 6255
+    }
+  },
+  "next_qualification": "One Owner-authorized local native Android apksigner v2 trial on a genuinely unsigned isolated-package APK; protect LAB06; afterwards separate real key-custody approval.",
+  "gate": "JVM BRIDGE GREEN / NATIVE ANDROID YELLOW HOLD / PERMANENT KEY AND RELEASE PURPLE HOLD"
+}

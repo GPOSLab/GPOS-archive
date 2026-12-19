@@ -1,0 +1,28 @@
+{
+  "schema": "gpos.keygen.permanent_update_handler_repair/1",
+  "date": "2026-10-30",
+  "target": "com.gpos.keymakerlab.permanent",
+  "buildState": "LOCAL_SOURCE_CANDIDATE_NOT_NATIVE_APK",
+  "observedPhoneFailure": "PROTECTED_FLOW_MISSING lab04Updater.chooseApk()",
+  "rootCause": "Embedded lab04_patch.py was older fcb70792, lacked updater handler and helper class staging",
+  "repair": {
+    "lab04_patch": "935802c2f8c945d14d8c012c61d2fdc6df80ed3dc66b184dfed8cf73f82906fc",
+    "updater": "28ea67382613f93f46cfb38bef1e8870245b408db8bc38be60e4fbd2cbe6cb79",
+    "policy": "867789c10353b455fc5ded1c386119e67dbae09779fd73b9553c0f9747c1ca32"
+  },
+  "runnerSha256": "072b0cd0812cc93e241ad159b39ef51ef2dd476f7d3271358634ff1c30f65879",
+  "launcherSha256": "ed84d251b90b7b4ac90b7e5056206d1e37f3afadf969fce90a2796fe37807ba6",
+  "sourceComponentCount": 13,
+  "tests": [
+    "runner--selftest PASS",
+    "original updater anchors all single-occurrence in actual recovered original",
+    "recovered LAB04 handler patch source test PASS",
+    "updater preserved same package, newer version, same-signature checks",
+    "bash -n PASS"
+  ],
+  "physicalAndroidBuild": "NOT YET RE-RUN",
+  "permanentKey": "NOT GENERATED",
+  "release": "OWNER HOLD",
+  "noGitHub": true,
+  "originalsProtected": true
+}

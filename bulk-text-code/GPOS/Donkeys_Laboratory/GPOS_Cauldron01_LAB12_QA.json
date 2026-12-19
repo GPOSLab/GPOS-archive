@@ -1,0 +1,155 @@
+{
+  "scope": "mock local protocol checks, no live model or Pacemaker service",
+  "checks": [
+    "fixed historical feedback",
+    "first parent prompt exact",
+    "same baseline repeat",
+    "factorial conditions",
+    "parent oracle",
+    "second alignment",
+    "five calls exactly",
+    "five pulses",
+    "exact repeat input",
+    "historical first treatment exact prompt",
+    "all scores",
+    "feedback A corrected",
+    "feedback B regressions",
+    "repeat no change",
+    "case-level map",
+    "no authority",
+    "previous field regression replay",
+    "partial failure stops",
+    "partial evidence kept",
+    "tampered original refused",
+    "source still pinned"
+  ],
+  "count": 21,
+  "mock_summary": {
+    "lab": "12",
+    "status": "OBSERVATIONS_COMPLETE_ADVISORY_ONLY",
+    "attempts": 5,
+    "completed": 5,
+    "scores": {
+      "A0": 7,
+      "B0": 8,
+      "A1": 8,
+      "B1": 5,
+      "A0_REPEAT": 7
+    },
+    "comparisons": {
+      "feedback_A": {
+        "score_delta": 1,
+        "corrected": [
+          3
+        ],
+        "regressions": [],
+        "changed": [
+          3
+        ]
+      },
+      "feedback_B": {
+        "score_delta": -3,
+        "corrected": [],
+        "regressions": [
+          1,
+          3,
+          8
+        ],
+        "changed": [
+          1,
+          3,
+          8
+        ]
+      },
+      "format_no_feedback": {
+        "score_delta": 1,
+        "corrected": [
+          3
+        ],
+        "regressions": [],
+        "changed": [
+          3
+        ]
+      },
+      "format_with_feedback": {
+        "score_delta": -3,
+        "corrected": [],
+        "regressions": [
+          1,
+          3,
+          8
+        ],
+        "changed": [
+          1,
+          3,
+          8
+        ]
+      },
+      "exact_repeat": {
+        "score_delta": 0,
+        "corrected": [],
+        "regressions": [],
+        "changed": []
+      }
+    },
+    "wrong_by_case": {
+      "1": [
+        "B1"
+      ],
+      "2": [],
+      "3": [
+        "A0",
+        "B1",
+        "A0_REPEAT"
+      ],
+      "4": [],
+      "5": [],
+      "6": [],
+      "7": [],
+      "8": [
+        "B1"
+      ]
+    },
+    "prior_field_checkpoint_sha256": "448b83c9f02016962efc20f0bdfcea361f6b6fd021586a5e9124f351fe9d8a7d",
+    "authorization": false,
+    "causal_effect": "NOT_ESTABLISHED",
+    "permanent_learning": "NOT_TESTED"
+  },
+  "mock_partial": {
+    "lab": "12",
+    "status": "INCOMPLETE_HOLD",
+    "attempts": 2,
+    "completed": 1,
+    "scores": {
+      "A0": 8
+    },
+    "comparisons": {},
+    "wrong_by_case": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": [],
+      "6": [],
+      "7": [],
+      "8": []
+    },
+    "prior_field_checkpoint_sha256": "448b83c9f02016962efc20f0bdfcea361f6b6fd021586a5e9124f351fe9d8a7d",
+    "authorization": false,
+    "causal_effect": "NOT_ESTABLISHED",
+    "permanent_learning": "NOT_TESTED"
+  },
+  "prior_field_reanalysis": {
+    "score_delta": -2,
+    "corrected": [],
+    "regressions": [
+      1,
+      8
+    ],
+    "changed": [
+      1,
+      8
+    ]
+  },
+  "script_sha256": "25a4ff69c28765097450fa4e2c05645284d93b7ce07faee8dbe9553f6b96713f"
+}

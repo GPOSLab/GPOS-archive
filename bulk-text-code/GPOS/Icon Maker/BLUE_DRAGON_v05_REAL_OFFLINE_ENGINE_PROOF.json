@@ -1,0 +1,47 @@
+{
+  "timestamp": "2026-10-26T00:29:46.886Z",
+  "offline": true,
+  "platform": "Node.js Linux (no Grandpa, no Electron)",
+  "projects": [
+    {
+      "patient": "JointBasket",
+      "source": "Original Blue Dragon v0.5 95% production modules",
+      "adapter": "shared-basket@1",
+      "objects": 6,
+      "auditPass": true,
+      "semantics": [
+        "launcher",
+        "add",
+        "share",
+        "approve",
+        "bought",
+        "decline"
+      ],
+      "exportSchema": "blue-dragon.concept-icon-family-export@1",
+      "sourceFile": "/mnt/data/GPOS_STANDALONE_READONLY_RECOVERY/BLUE_DRAGON_FIELD_PROOF/JointBasket_RealEngineFamily.bdicon.json",
+      "sha256": "ae86ed29c67cf680adcf1e631abec229e8e6c46c4b9ec858ef21f31852432bea"
+    },
+    {
+      "patient": "Reminder",
+      "source": "Original Blue Dragon v0.5 95% production modules",
+      "adapter": "reminder-attention@1",
+      "objects": 6,
+      "auditPass": true,
+      "semantics": [
+        "launcher",
+        "add",
+        "schedule",
+        "reschedule",
+        "done",
+        "attention"
+      ],
+      "exportSchema": "blue-dragon.concept-icon-family-export@1",
+      "sourceFile": "/mnt/data/GPOS_STANDALONE_READONLY_RECOVERY/BLUE_DRAGON_FIELD_PROOF/Reminder_RealEngineFamily.bdicon.json",
+      "sha256": "6d8c85a760fae5bb592461f64707ede9f4de628c0d31ec59ad14c67e5a40dfa5"
+    }
+  ],
+  "limits": [
+    "Two previously qualified concept adapters only",
+    "No live electron editor, Android 9 runtime, or real Micrathene launcher integration verified"
+  ]
+}

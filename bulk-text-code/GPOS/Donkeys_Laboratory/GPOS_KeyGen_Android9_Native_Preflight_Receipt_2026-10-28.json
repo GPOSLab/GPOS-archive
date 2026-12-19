@@ -1,0 +1,50 @@
+{
+  "schema": "gpos.keygen.gposkey1_android9_native_trial_preflight/1",
+  "date_local": "2026-10-28 America/Toronto",
+  "goal": "Disposable GPOSKEY1 backup -> actual Android9 APK signature via official local aapt2/zipalign/apksigner, no install",
+  "source_lineage": "Existing GPOS KeyGen original recovered and FIX02; Lil Baker tools, no replacement factory",
+  "file_hashes_sha256": {
+    "gpos_donkey_android9_gposkey1_apksigner_once.py": "57c228664a5e00cd154add54c4540dc336d35d26a9e970e105f70a66f19cf8b6",
+    "test_karren_farnsworth_native_trial_contract.py": "417002db28a04b21f969c69158b1b5b39d1490b7563c052b11ab872ef77a607b",
+    "recovered_qualified/KeyCreator.java": "57ffe870900005d4e63dd65ab7571296b99f667298dcd6a655460c7afbc7a1dd",
+    "recovered_original/DonkeyEncryptedBackup.java": "349d877be738aa8a7796a38317ae5884682d3fc8b07fd5cad2f7894685eb7edc",
+    "GposKeygenEncryptedSignerPort.java": "a31d6b11282526ff7a95c685e83e7f0b61cdc9e95e2fffa68c0f2cc3673e0939",
+    "GPOS_GPOSKEY1_JvmBridgeFixture.java": "4bc3f9b7a470f683d412823f87cde04fbc9e2d8f60474ecdab0da936cfd656a3",
+    "deps/bcprov-1.80.jar": "caaf68a5fdf4a8e039b7e2623aa8370038614b14fbcd20ab4835db2f1c7e823d",
+    "deps/bcpkix-1.80.jar": "c4cc7873eda3b123859fc8c6aaa4c0afbb25131e2f796dcfc51beadb54d84993",
+    "deps/bcutil-1.80.jar": "278f097ff10af9b8f0ae317750fcd831f9a0122f5f1be844d2fd9de972d05c94"
+  },
+  "executed_on_current_cloud_workshop": {
+    "python_syntax": "PASS",
+    "source_pins": "7/7 MATCH",
+    "source_and_negative_path_review": "19/19 PASS",
+    "native_preflight_exit_code": 41,
+    "native_preflight": "MISSING_NATIVE_OR_JDK_TOOL_AAPT2",
+    "native_sign_or_verify": "NOT_RUN",
+    "android_apk_created": "NO",
+    "Android9_device_install": "NO",
+    "production_private_key_created": "NO",
+    "originals_mutated": "NO",
+    "mock_android_test_pass": "NO"
+  },
+  "test_code_acceptance_when_owner_local_tools_available": [
+    "Generate synthetic GPOSKEY1 using original KeyCreator",
+    "Recover only synthetic identity through FIX02 bridge",
+    "aapt2 package isolated Android API28 no-code APK",
+    "zipalign and sign with official apksigner v2 and v3",
+    "verify API28 scheme and certificate match public pin",
+    "modify signed APK and confirm official verification refusal",
+    "remove all synthetic key material and APK with private temporary directory"
+  ],
+  "boundaries": {
+    "existing_Keydrainer_enroll_sign_production_code": "NOT_EXERCISED_BY_THIS_SYNTHETIC_HARNESS",
+    "independent_2_location_backup": "NOT_PROVEN",
+    "real_LAB06_or_Owner_keys": "NOT_TOUCHED",
+    "external_network": "NONE",
+    "github": "NONE",
+    "supabase": "READ_ONLY_NOT_USED",
+    "crews": "Source recovery + engineering + Donkey code QA + separate static safety code; same assistant executes, no independent human juror claim"
+  },
+  "gate": "YELLOW SOURCE_PREFLIGHT_PASS_NATIVE_TEST_HOLD; PURPLE OWNER PERMANENT_KEY_INSTALL_RELEASE_HOLD",
+  "next_action": "Use one qualified, existing Lil Baker/Termux Android toolchain to run synthetic apksigner test once, with exact vetted file inputs staged securely through existing GPOS transport; do not install or commission permanent keys."
+}

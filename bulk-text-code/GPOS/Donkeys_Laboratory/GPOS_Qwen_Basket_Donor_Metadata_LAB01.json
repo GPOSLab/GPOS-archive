@@ -1,0 +1,24 @@
+{
+  "archive_sha256": "12e45b96f0a0bdacdfcc23b0e3f9be295c4230f552d2db1de7c35be0af8390db",
+  "source_sha256": "324916fc02103a09b1f63302e57c79e0ef7e1790ee00c0dfdc05a8ef84592878",
+  "function_text_sha256": "3576848ef3f028b7b1d9960b641c89675f0ece73c9a4803c0f5b5909e0b40d98",
+  "original_price_table": {
+    "0": 0,
+    "1": 1,
+    "2": 4,
+    "3": 7,
+    "4": 2,
+    "5": 5,
+    "6": 8,
+    "7": 11,
+    "8": 3,
+    "9": 6,
+    "10": 9,
+    "11": 12,
+    "12": 5,
+    "13": 8,
+    "14": 11,
+    "15": 14
+  },
+  "price_engine_actual_run": true
+}

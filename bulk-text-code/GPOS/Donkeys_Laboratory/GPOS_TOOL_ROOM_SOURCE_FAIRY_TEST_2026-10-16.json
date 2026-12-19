@@ -1,0 +1,99 @@
+{
+  "case": "GPOS-TOOLROOM-SOURCEFAIRY-2026-10-16",
+  "scope": "8 immutable library-sourced Tool Room documents including TOOL001-007 plus Special Tools registry",
+  "fairy": "Source Fairy (role) via existing GPOS Source Ferry v0.1 RC1 Python worker",
+  "state": "PASS_OFFLINE_PACKAGE_ONLY",
+  "source_count": 8,
+  "source_shas": {
+    "TOOL001_PROTECTED_IMAGE_COMPOSER_13_ACCESSORIES.md": "721d0f2745507db0ac79601e094180c7c971ea34f62f5b3f8f37e9db1a6c9607",
+    "TOOL002_ANDROID_READINESS_13_ACCESSORIES.md": "3880896c859596cf8b413cb35cb443a4842d043a024ccaf29c1bb02c7293daae",
+    "TOOL003_PUMPKIN_SURVIVAL_BELT_13_ACCESSORIES.md": "b52954661040bff13a78808c9cab9f23ef0afd04fd86ec69539c2adcb12f6584",
+    "TOOL004_REMINDER_OVER_READY_ACCESSORY_PACK_13.md": "0ad0b1492dc05172489540d2dc3c76cb7d216e0debbe736fb2814913e0d4e83f",
+    "TOOL005_MEMORY_TORQUE_WRENCH_13_ACCESSORIES.md": "ce141bae3f4b501278d365faa9c8ee04058f362030b175e4a34e028d92c1e7e4",
+    "TOOL006_MISSION_CONTROL_v0.1.md": "b6cf06e38463eb0056959c985b3af55f061351f031b26b49c689d1d19ae57bf5",
+    "TOOL007_SALVAGE_HARVESTER_v0.1.md": "b250898a6c59137c5ce733b54f509463fa9b1afb4cd491a58aeed94cbe521dd8",
+    "GPOS_SPECIAL_TOOLS_REGISTRY_CURRENT.md": "8af0949f16320e2cdd7a4bff1e029e953cb4a2ad07ac61dcdb8f025766f3eb9e"
+  },
+  "zip_filename": "GPOS_Source_Ferry_GPOS_Tool_Room_7_Tools_and_Special_Registry_20261016T215054Z.zip",
+  "zip_sha256": "64beff2997e31517e294fd45d7b06404f9f8d4309c88608f4d8efaecb8b0fbeb",
+  "zip_bytes": 27491,
+  "manifest_entries": [
+    {
+      "path": "source/TOOL001_PROTECTED_IMAGE_COMPOSER_13_ACCESSORIES.md",
+      "sha256": "721d0f2745507db0ac79601e094180c7c971ea34f62f5b3f8f37e9db1a6c9607",
+      "size": 7686
+    },
+    {
+      "path": "source/TOOL002_ANDROID_READINESS_13_ACCESSORIES.md",
+      "sha256": "3880896c859596cf8b413cb35cb443a4842d043a024ccaf29c1bb02c7293daae",
+      "size": 7516
+    },
+    {
+      "path": "source/TOOL003_PUMPKIN_SURVIVAL_BELT_13_ACCESSORIES.md",
+      "sha256": "b52954661040bff13a78808c9cab9f23ef0afd04fd86ec69539c2adcb12f6584",
+      "size": 7575
+    },
+    {
+      "path": "source/TOOL004_REMINDER_OVER_READY_ACCESSORY_PACK_13.md",
+      "sha256": "0ad0b1492dc05172489540d2dc3c76cb7d216e0debbe736fb2814913e0d4e83f",
+      "size": 10360
+    },
+    {
+      "path": "source/TOOL005_MEMORY_TORQUE_WRENCH_13_ACCESSORIES.md",
+      "sha256": "ce141bae3f4b501278d365faa9c8ee04058f362030b175e4a34e028d92c1e7e4",
+      "size": 14829
+    },
+    {
+      "path": "source/TOOL006_MISSION_CONTROL_v0.1.md",
+      "sha256": "b6cf06e38463eb0056959c985b3af55f061351f031b26b49c689d1d19ae57bf5",
+      "size": 3578
+    },
+    {
+      "path": "source/TOOL007_SALVAGE_HARVESTER_v0.1.md",
+      "sha256": "b250898a6c59137c5ce733b54f509463fa9b1afb4cd491a58aeed94cbe521dd8",
+      "size": 3693
+    },
+    {
+      "path": "source/GPOS_SPECIAL_TOOLS_REGISTRY_CURRENT.md",
+      "sha256": "8af0949f16320e2cdd7a4bff1e029e953cb4a2ad07ac61dcdb8f025766f3eb9e",
+      "size": 5933
+    }
+  ],
+  "steps": [
+    {
+      "action": "check-config",
+      "returncode": 0,
+      "stdout": "{\n  \"state\": \"CONFIG_SYNTAX_PASS_NO_SOURCE_PROOF\",\n  \"project\": \"GPOS Tool Room 7 Tools and Special Registry\",\n  \"files\": 8\n}",
+      "stderr": ""
+    },
+    {
+      "action": "validate",
+      "returncode": 0,
+      "stdout": "{\n  \"state\": \"FILES_PRESENT_NO_EXPORT_NO_SOURCE_CURRENCY_PROOF\",\n  \"files\": 8,\n  \"source_bytes\": 61170\n}",
+      "stderr": ""
+    },
+    {
+      "action": "export",
+      "returncode": 0,
+      "stdout": "{\n  \"state\": \"ZIP_CREATED_SOURCE_UNQUALIFIED\",\n  \"zip_path\": \"/mnt/data/toolroom_fairy/output/GPOS_Source_Ferry_GPOS_Tool_Room_7_Tools_and_Special_Registry_20261016T215054Z.zip\",\n  \"zip_sha256\": \"64beff2997e31517e294fd45d7b06404f9f8d4309c88608f4d8efaecb8b0fbeb\",\n  \"files\": 8,\n  \"bytes_source\": 61170\n}",
+      "stderr": ""
+    },
+    {
+      "action": "verify",
+      "returncode": 0,
+      "stdout": "{\n  \"state\": \"ARCHIVE_INTEGRITY_PASS_SOURCE_UNQUALIFIED\",\n  \"files_verified\": 8,\n  \"zip_sha256\": \"64beff2997e31517e294fd45d7b06404f9f8d4309c88608f4d8efaecb8b0fbeb\",\n  \"zip_path\": \"/mnt/data/toolroom_fairy/output/GPOS_Source_Ferry_GPOS_Tool_Room_7_Tools_and_Special_Registry_20261016T215054Z.zip\"\n}",
+      "stderr": ""
+    },
+    {
+      "action": "unittest",
+      "returncode": 0,
+      "tail": "st_source_ferry.FerryTests.test_env_prefix) ... ok\ntest_good_export (test_source_ferry.FerryTests.test_good_export) ... ok\ntest_input_count_limit (test_source_ferry.FerryTests.test_input_count_limit) ... ok\ntest_manifest_no_absolute_source_paths (test_source_ferry.FerryTests.test_manifest_no_absolute_source_paths) ... ok\ntest_missing_file (test_source_ferry.FerryTests.test_missing_file) ... ok\ntest_name_syntax (test_source_ferry.FerryTests.test_name_syntax) ... ok\ntest_nested_secret (test_source_ferry.FerryTests.test_nested_secret) ... ok\ntest_no_overwrite (test_source_ferry.FerryTests.test_no_overwrite) ... ok\ntest_output_within_source_denied (test_source_ferry.FerryTests.test_output_within_source_denied) ... ok\ntest_oversize (test_source_ferry.FerryTests.test_oversize) ... ok\ntest_path_traversal (test_source_ferry.FerryTests.test_path_traversal) ... ok\ntest_secret_key (test_source_ferry.FerryTests.test_secret_key) ... ok\ntest_source_inside_output_denied (test_source_ferry.FerryTests.test_source_inside_output_denied) ... ok\ntest_source_symlink (test_source_ferry.FerryTests.test_source_symlink) ... ok\ntest_validation_has_no_writes (test_source_ferry.FerryTests.test_validation_has_no_writes) ... ok\ntest_windows_separator (test_source_ferry.FerryTests.test_windows_separator) ... ok\n\n----------------------------------------------------------------------\nRan 23 tests in 0.050s\n\nOK\n"
+    }
+  ],
+  "limitations": [
+    "Library materialization and sandbox test, not native Windows Fairy shell",
+    "Source currency beyond named Library files not proven",
+    "No install/deploy, QA approval or autonomous dispatch proven",
+    "Archive Fairy executable not implemented; Archive workflow must be credited as existing storage action only"
+  ]
+}

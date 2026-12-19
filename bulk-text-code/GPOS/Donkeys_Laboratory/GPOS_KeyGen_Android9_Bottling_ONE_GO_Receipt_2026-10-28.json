@@ -1,0 +1,83 @@
+{
+  "date": "2026-10-28",
+  "scope": "ONE GO delivery wrapper source/integrity/safety inspection; NO ANDROID RUNTIME",
+  "target": "existing Grandma Termux Lil Baker",
+  "wrapper_filename": "GPOS_KeyGen_Android9_Bottling_ONE_GO_2026-10-28.py",
+  "size_bytes": 22666,
+  "sha256": "3b047e6eab9c23e1656addbd2d859fa5f3fbcb0b481f5fb5c35956529939f49a",
+  "source_checks": 17,
+  "passes": 17,
+  "verdict": "PASS_SOURCE_ONLY",
+  "android_signing": "NOT_RUN",
+  "owner_phone": "UNTOUCHED",
+  "checks": [
+    {
+      "name": "five embedded artifacts, no library jar embedded",
+      "pass": true
+    },
+    {
+      "name": "source integrity recovered_qualified/KeyCreator.java",
+      "pass": true
+    },
+    {
+      "name": "source integrity recovered_original/DonkeyEncryptedBackup.java",
+      "pass": true
+    },
+    {
+      "name": "source integrity GposKeygenEncryptedSignerPort.java",
+      "pass": true
+    },
+    {
+      "name": "source integrity GPOS_GPOSKEY1_JvmBridgeFixture.java",
+      "pass": true
+    },
+    {
+      "name": "source integrity __native_runner.py",
+      "pass": true
+    },
+    {
+      "name": "only isolated package",
+      "pass": true
+    },
+    {
+      "name": "SDK28 v2 signature acceptance required",
+      "pass": true
+    },
+    {
+      "name": "negative tamper proof required",
+      "pass": true
+    },
+    {
+      "name": "original source pins enforced",
+      "pass": true
+    },
+    {
+      "name": "runner temp cleanup",
+      "pass": true
+    },
+    {
+      "name": "wrapper temp cleanup",
+      "pass": true
+    },
+    {
+      "name": "wrapper preflights tools before temporary files",
+      "pass": true
+    },
+    {
+      "name": "no network API in wrapper or runner",
+      "pass": true
+    },
+    {
+      "name": "no installation call",
+      "pass": true
+    },
+    {
+      "name": "synthetic fixed passwords only",
+      "pass": true
+    },
+    {
+      "name": "no persistent output retained",
+      "pass": true
+    }
+  ]
+}

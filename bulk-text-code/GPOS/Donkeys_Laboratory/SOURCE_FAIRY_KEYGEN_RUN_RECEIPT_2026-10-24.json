@@ -1,0 +1,14 @@
+{
+  "exclusions": [
+    "Full Android original source not present in LAB04 package",
+    "Not an APK",
+    "No Owner keys",
+    "No source fetching or device deployment"
+  ],
+  "result": "PASS_SOURCE_SNAPSHOT_ONLY",
+  "sha256": "1a7cf36956dddb4c6b760d97c0a45dad488b03d9d563720260f17ff8ce00d97f",
+  "source_bytes": 51429,
+  "source_files": 7,
+  "worker": "GPOS Fairies v0.2 RC1 Source Fairy",
+  "zip": "/mnt/data/gpos_keygen_live_fairy_evidence/GPOS_Source_Fairy_KeyGen_LAB04_SourceSubset_20261024T163041Z.zip"
+}

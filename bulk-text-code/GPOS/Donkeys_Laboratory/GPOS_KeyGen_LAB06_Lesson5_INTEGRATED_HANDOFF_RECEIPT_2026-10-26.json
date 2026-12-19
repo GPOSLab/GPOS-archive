@@ -1,0 +1,51 @@
+{
+  "date_local": "2026-10-26",
+  "mission": "Learning v0.5 Surprise Expedition 5 \u2014 Bacterial handoff contracts applied to isolated LAB06 native Bakery adapter",
+  "status": "YELLOW_NATIVE_DEVICE_HOLD",
+  "owner_scope": "Owner Lets apply: one bounded lesson integration, isolated test recipe only; no install, production signer, permanent key, cloud/repo write or release",
+  "original_lab05_script_sha256": "558ec2fe6510d7686e02192ecece74ac48dacabc0db66221a307fa00d32876b6",
+  "integrated_onefile_baker": {
+    "path": "/mnt/data/gpos_lesson5_lab06/GPOS_KeyMaker_LAB06_Lesson5_Gated_Baker_2026-10-26.py",
+    "sha256": "e681dd2370ebfc758424dfb8b2db84664a11924a97e5425e4962d7a2d6336d00",
+    "bytes": 28436
+  },
+  "native_recipe_copy": "LAB05_Compact_Temp_Source \u2192 LAB06_Shared_Form_Lesson5_Source; original untouched; mode-switch patch and contracted source tests attached; independent native postcondition required",
+  "source_tests": "18/18 fixture and Java 16/16 previously and reexecuted as part of 15/15 gate suite",
+  "test_results": [
+    {
+      "suite": "original_lesson5_handoff_suite",
+      "expected_tests": 15,
+      "exit": 0,
+      "last_lines": [
+        "Ran 15 tests in 4.290s",
+        "",
+        "OK"
+      ]
+    },
+    {
+      "suite": "packaged_native_gate_suite",
+      "expected_tests": 7,
+      "exit": 0,
+      "last_lines": [
+        "Ran 7 tests in 12.648s",
+        "",
+        "OK"
+      ]
+    }
+  ],
+  "negative_tests": [
+    "wrong original hash -> HOLD",
+    "tampered LAB06 clone -> HOLD",
+    "missing LAB05 input -> HOLD",
+    "no Android SDK -> HOLD before native",
+    "re-hashed miswired UI -> previous checker catches executed behavior"
+  ],
+  "native_compilation": "NOT_RUN_IN_ASSISTANT_HOST; Android SDK/AAPT2/D8 missing",
+  "physical_s8": "NOT_RUN",
+  "permanent_key_creation": "HOLD",
+  "release": "HOLD",
+  "next": "Owner downloads one self-contained Python file into existing GPOS/Downloads, verifies SHA256; optional one manual --bake-once to run verified existing Lil Baker on Grandma; review receipts before install",
+  "learning_v05_status": "POINT_5_CANDIDATE; NOT_OWNER_APPROVED_IN_RUNTIME; NOT_GLOBAL_AUTOMATIC_HOOK",
+  "marusya": "Supplementary handoff; canonical CURRENT not overwritten",
+  "bone_watch": "Existing Point 5 applied; no new Bone or XP"
+}

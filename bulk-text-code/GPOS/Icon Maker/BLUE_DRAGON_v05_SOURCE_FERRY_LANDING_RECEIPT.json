@@ -1,0 +1,10 @@
+{
+  "actual_tool": "GPOS Source Ferry v0.1 RC1 unmodified",
+  "upstream_tests": "23/23 PASS",
+  "blue_dragon_adapter": "CONFIG PASS",
+  "disposable_export": "PASS 9 synthetic JS/HTML files",
+  "disposable_verify": "PASS 9 hashes in Source Ferry package",
+  "source_pin_negative": "PASS rejected synthetic Blue Dragon source",
+  "real_original_source_exported": false,
+  "scope": "isolated synthetic test, no Grandpa and no Android device"
+}

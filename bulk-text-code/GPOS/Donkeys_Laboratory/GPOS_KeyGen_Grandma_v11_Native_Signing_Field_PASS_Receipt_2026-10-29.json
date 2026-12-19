@@ -1,0 +1,52 @@
+{
+  "schema": "gpos.keygen.grandma.android9.synthetic-native-signing-field/1",
+  "date_local": "2026-10-29 15:31 America/Toronto (screenshot status-bar local time)",
+  "witness": "Owner-provided Samsung Galaxy S8 Android 9 Termux screenshot",
+  "witness_filename": "Screenshot_20261029-153100_Termux.jpg",
+  "witness_sha256": "119708f3fc5bf8fee7b75790812aec8015faabcfdf0eef45275d93dc821ab074",
+  "witness_size_bytes": 160301,
+  "observed_terminal": {
+    "check_count": 9,
+    "GPOS_ANDROID9_NATIVE_TRIAL_EXIT": 0,
+    "GPOS_CARD_NATIVE_EXIT": 0,
+    "checks_visible_in_cropped_terminal": [
+      "official apksigner signed the Android9 APK with recovered GPOSKEY1 key",
+      "independent official apksigner verified Android9 v2 or v3 and pinned cert",
+      "independent official apksigner also verified v3",
+      "independent official Android verifier refused tampered signed APK"
+    ],
+    "reported_private_keys_or_apk_retained": false,
+    "reported_grandma_modified": false
+  },
+  "service_current_readback": {
+    "slug": "gpos-s8-keygen-lilbaker-v1",
+    "status": "ACTIVE",
+    "version": 11,
+    "provider_sha256": "bf9432b1f8ff5f84cd099dd29132f51769dec622caf2ce4131c20e4deb5700b5",
+    "fixture_sha256": "de43e219f9d57cced62f76177035fc218aee57ca324392f367365499ef5f4f76",
+    "read_only_current_source": "version/hash/fixture match; original route and auth source still present"
+  },
+  "qualification": "GREEN: One real user-run synthetic Android9 native signing fixture returned exit 0 after reported nine checks; earlier same-fixture certificate HOLD now superseded by this acceptance",
+  "limits": [
+    "Screenshot begins mid-output; entire nine-item list is not independently visible in the photograph",
+    "Terminal report and native exit 0 are field evidence, not an independently captured APK, certificate file, or tool logs",
+    "No production signing identity, permanent key, independent encrypted backup restore, production APK install/update, or release was tested",
+    "No repeat of already passed synthetic fixture is warranted without source/tool drift"
+  ],
+  "owner_gates": "PURPLE HOLD: permanent signing-key custody, backup restore, APK identity, installation/update, production release",
+  "actions_this_assistant_turn": [
+    "Read-only exact live v11 source verification",
+    "Archive field screenshot evidence and scope-specific receipt"
+  ],
+  "actions_not_taken": [
+    "No GitHub",
+    "No RDC",
+    "No new downloads",
+    "No phone remote action",
+    "No Supabase update",
+    "No permanent key",
+    "No installation"
+  ],
+  "next": "Preserve synthetic PASS; resume existing KeyGen production gates and decide v13 two usability improvements without repeating native fixture",
+  "mining_findings": "A fail-closed, source-hash-pinned authenticated test fetched on device can prove local Android9 signing without a manual file courier step; distinguish genuine terminal evidence and release gates. No Bone or XP awarded."
+}

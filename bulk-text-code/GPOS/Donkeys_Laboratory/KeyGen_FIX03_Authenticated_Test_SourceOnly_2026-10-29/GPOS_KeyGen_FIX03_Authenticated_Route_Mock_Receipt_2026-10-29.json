@@ -1,0 +1,15 @@
+{
+  "scope": "MOCK_ROUTER_AND_LIVE_ANCHOR_SOURCE_ONLY",
+  "file_payload_sha256": "e0396b6dbd632d1913a022c73b81b1c2cb5d43e1ff32fea3835c049127d01499",
+  "routes": {
+    "bundle_authenticated_original_preserved": "PASS",
+    "bundle_unauthorized_refused": "PASS",
+    "client_public_original_preserved": "PASS",
+    "health_public_original_preserved": "PASS",
+    "fixture_unauthorized_refused": "PASS",
+    "fixture_authenticated_payload_sha256": "PASS",
+    "fixture_post_refused": "PASS",
+    "unknown_live_version_refused": "PASS"
+  },
+  "live_deployment": false
+}

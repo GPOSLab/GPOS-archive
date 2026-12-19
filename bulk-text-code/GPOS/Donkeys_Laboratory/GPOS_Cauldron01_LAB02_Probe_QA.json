@@ -1,0 +1,13 @@
+{
+  "checks": [
+    "original client loaded",
+    "single call",
+    "unverified and no authorization",
+    "truncated refused",
+    "extra key refused",
+    "duplicate refused",
+    "blank refused"
+  ],
+  "model": "SIMULATED_ONLY",
+  "probe_sha256": "9058a7ff0cc5a018e05f3bb61d539adacb876ab2e2562a7b0d00215f8c8a10e3"
+}

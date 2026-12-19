@@ -1,0 +1,51 @@
+{
+  "original": "STANDALONE.rar",
+  "sha256": "20357c4d22417af752d8b71863cd8d095f6128b6395ea549b4cd8f3d38f84bda",
+  "compressed_bytes": 210000274,
+  "entry_count": 2200,
+  "actual_file_count": 1613,
+  "uncompressed_bytes": 549854665,
+  "top_level": {
+    "Download Manager": {
+      "file_count": 0,
+      "uncompressed_bytes": 0
+    },
+    "Fairies dwelling": {
+      "file_count": 28,
+      "uncompressed_bytes": 17539632
+    },
+    "GPOS Photo Organizer": {
+      "file_count": 249,
+      "uncompressed_bytes": 20958521
+    },
+    "Icon Maker": {
+      "file_count": 976,
+      "uncompressed_bytes": 402605148
+    },
+    "Material Factory": {
+      "file_count": 5,
+      "uncompressed_bytes": 6224283
+    },
+    "Pocket_Helm": {
+      "file_count": 97,
+      "uncompressed_bytes": 19211568
+    },
+    "Reminder": {
+      "file_count": 169,
+      "uncompressed_bytes": 13259235
+    },
+    "UFO": {
+      "file_count": 16,
+      "uncompressed_bytes": 2529781
+    },
+    "UI Forge": {
+      "file_count": 46,
+      "uncompressed_bytes": 23743338
+    },
+    "Watchtower Observer": {
+      "file_count": 27,
+      "uncompressed_bytes": 43783159
+    }
+  },
+  "ad_forge_present": false
+}

@@ -1,0 +1,30 @@
+{
+  "schema": "gpos.keygen.android9_bottling_zipalign_fix01/1",
+  "date": "2026-10-28 America/Toronto",
+  "owner_phone_evidence": {
+    "screenshot": "Screenshot_20261028-005936_Termux.jpg",
+    "previous_original_script_sha_verified": true,
+    "native_test_verdict": "HOLD",
+    "reason": "TOOL_FAILURE_ZIPALIGN",
+    "exit_code": 41,
+    "real_apk_signing": "NOT_RUN"
+  },
+  "original_sha256": "3b047e6eab9c23e1656addbd2d859fa5f3fbcb0b481f5fb5c35956529939f49a",
+  "fix01_sha256": "80d19fd8dd12fedfa7b855905235846369f633f173b67582f6def5b6e1147b71",
+  "fix01_size_bytes": 22681,
+  "changes": [
+    "zipalign -f 4 -> -f -p 4",
+    "Android9 v2-or-v3 verification accepted with matching signer; truthful v2/v3 reporting"
+  ],
+  "qualification": {
+    "byte_preservation": "PASS",
+    "python_parse": "PASS",
+    "embedded_components": "5/5 VERIFIED",
+    "source_only_checks": "14/14 PASS",
+    "android_native_test": "NOT_RUN"
+  },
+  "production_key_created": false,
+  "installed_app_modified": false,
+  "owner_hold": true,
+  "report_sha256": "65e50f29bc9f7a301de7ac80c859dba49baf403d7494ce4aa42d51820926778f"
+}

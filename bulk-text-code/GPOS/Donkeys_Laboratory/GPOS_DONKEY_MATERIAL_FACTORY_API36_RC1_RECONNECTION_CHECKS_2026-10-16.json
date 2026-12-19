@@ -1,0 +1,43 @@
+{
+  "case": "DONKEY-MF-API36-RC1-20261016",
+  "date": "2026-10-16",
+  "specimen": "Material Factory Android API36 RC1 debug APK (isolated candidate, not established as currently installed phone build)",
+  "repository_home": "/GPOS/Projects/Material Factory/",
+  "route": "Owner GO for controlled reconnection => Mission Control selected Donkey without Owner naming it on this GO => TOOL005 exact specimen identity => Dobby read-only retrieved Library files => offline ZIP/SHA/asset checks => Jerry updater semantics => QA boundary/HOLD => Marusya receipt",
+  "measured": {
+    "apk_bytes": 457809,
+    "apk_sha256": "6f7636367a92c1c9588ea100c66c7671ad23d47ad80c30a7d830949652ecffe3",
+    "source_zip_sha256": "fbe05ab28db50ff154bcf0422616d5bf4f6a5a0f45609dada5f63f6fb07d5172",
+    "proof_zip_sha256": "91385f1a67061c41e511f620b092e4433578cea21283d9697630b48c1fc4b776",
+    "zip_integrity_crc": {
+      "MaterialFactory_API36_RC1_DEBUG.apk": true,
+      "MaterialFactory_ANDROID_API36_SOURCE.zip": true,
+      "ANDROID_API36_RC1_BUILD_PROOF.zip": true
+    },
+    "embedded_apk_equals_standalone": true,
+    "source_asset_count": 27,
+    "apk_asset_count": 27,
+    "source_apk_asset_matches": true,
+    "source_manifest_uses_permission": [],
+    "v2_signature_magic_present": true,
+    "archived_apksigner_report_v2_verified": true,
+    "archived_badging": "package: name='com.gpos.materialworkshop' versionCode='3' versionName='0.3.0-rc1' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'\nsdkVersion:'26'\ntargetSdkVersion:'36'\napplication: label='' icon=''\napplication-debuggable\nlaunchable-activity: name='com.gpos.materialworkshop.MainActivity'  label='' icon=''\nfeature-group: label=''\n  uses-feature-not-required: name='android.hardware.to",
+    "updater_ui_not_installer": true,
+    "updater_rc1_disabled": true
+  },
+  "results": {
+    "source_package_integrity": "PASS",
+    "apk_package_integrity": "PASS",
+    "apk_vs_proof_identity": "PASS",
+    "asset_packaging_27_of_27": "PASS",
+    "native_android_install": "NOT RUN",
+    "native_android_launch": "NOT RUN",
+    "gecko_chameleon_function": "NOT RUN",
+    "android_updater_install_rollback": "HOLD",
+    "actual_installed_app_identity": "UNKNOWN",
+    "commercial_release": "HOLD",
+    "automatic_cross_chat_runner": "NOT PROVEN"
+  },
+  "limits": "Read-only local inspection via ChatGPT file Library and Python ZIP/SHA checks. No native Android install, code compilation, cryptographic signing verification, runtime test, remote device access, repo changes, or background dispatcher execution.",
+  "owner_gates": "Do not install this old RC1 onto user phone, change updater, alter signing or data, or claim app release-ready. Separate current phone app is not compared."
+}

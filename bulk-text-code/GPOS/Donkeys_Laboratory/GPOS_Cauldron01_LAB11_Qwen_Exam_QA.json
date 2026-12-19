@@ -1,0 +1,27 @@
+{
+  "scope": "local mocked Qwen client; original pinned FIX03 loaded, no HTTP or real model call",
+  "source_sha256": "2fc1419ef05b7f6a62b181e5b774c7a49adf2956d08f9a2fba29dd2be272d3a5",
+  "parent_receipt_sha256": "c10d6aa8653d472daff5020e0cb948485797bc8ac2f386ac740bf595cc9f0916",
+  "checks": [
+    "parent pin",
+    "exact LAB11 context and oracle",
+    "second form is full permutation",
+    "no per-case answer array in task",
+    "original FIX03 loaded from pinned file",
+    "healthy baseline and recheck",
+    "two calls only",
+    "two errors corrected",
+    "feedback only failed categories",
+    "first task not contaminated",
+    "regression detected",
+    "no authority/learning claim",
+    "truncated stops without retry",
+    "malformed stops without retry",
+    "missing stops without retry",
+    "invalid enum stops without retry",
+    "extra stops without retry",
+    "second failure preserves first record"
+  ],
+  "passed": 18,
+  "actual_model_calls": 0
+}

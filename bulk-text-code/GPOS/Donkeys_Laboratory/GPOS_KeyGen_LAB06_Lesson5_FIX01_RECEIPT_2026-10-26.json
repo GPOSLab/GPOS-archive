@@ -1,0 +1,48 @@
+{
+  "identity": "GPOS KeyGen LAB06 Lesson5 Gated Baker FIX01",
+  "date_owner_local": "2026-10-26",
+  "classification": "disposable TEST APK source-entry repair, native phone run NOT STARTED",
+  "owner_evidence": {
+    "termux_file_sha256": "PASS old LAB06 runner e681dd2370ebfc758424dfb8b2db84664a11924a97e5425e4962d7a2d6336d00",
+    "last_termux_hold": "LAB06_HOLD LESSON5_SOURCE_QA_HOLD: SOURCE_TEST_EXECUTION_HOLD"
+  },
+  "root_cause": {
+    "primary": "embedded unit-test SOURCE_PIN hardcodes development /mnt/data/LAB05 script absent on Android9 Termux",
+    "secondary_prevented": "native builder UI validation was inserted before apply_shared_form, so a later false HOLD was guaranteed"
+  },
+  "repairs": {
+    "source_test": "use pinned GPOS_LAB05_PIN_PATH env from source handoff checker, hash independently checked",
+    "native": "move UI safety check after LAB06 patch application, before compile",
+    "nonoverwriting_clone": "LAB06_Shared_Form_Lesson5_Source_FIX01"
+  },
+  "artifacts": {
+    "original_old_sha256": "e681dd2370ebfc758424dfb8b2db84664a11924a97e5425e4962d7a2d6336d00",
+    "fixed_filename": "GPOS_KeyMaker_LAB06_Lesson5_Gated_Baker_FIX01_2026-10-26.py",
+    "fixed_bytes": 28500,
+    "fixed_sha256": "a4c54b3b9844a9293acec77cf314bf5554ffaf37be12790155cc0b46728b9b9a"
+  },
+  "tests": {
+    "source_suite": "18/18 PASS actual test code in isolated local",
+    "java_stub_harness": "16/16 PASS compiled+executed local Java stubs",
+    "lesson5_handoff": "PASS actual pinned source replay on isolated local",
+    "native_builder_gate": "PASS static post-patch guard-order contract",
+    "fresh_wrapper_prepare": "PASS with synthetic icon pin; actual original SHA verified only on user phone from previous run",
+    "idempotent_replay": "PASS",
+    "absent_android_sdk_refusal": "PASS",
+    "changed_child_refusal": "PASS",
+    "original_old_source_unchanged": "PASS",
+    "physical_Android9_compile": "NOT_RUN",
+    "device_UI": "NOT_RUN"
+  },
+  "holds": [
+    "no unapproved installation",
+    "no permanent key creation",
+    "no production signing",
+    "no auto deployment",
+    "no native APK claimed from this host"
+  ],
+  "current_turn": "OWNER file arrival verification then one scoped --bake-once; report first HOLD/receipt",
+  "next_turn": "GPOS check actual Android proof and separate owner acceptance card",
+  "learning": "Lesson5 Bacterial Contracts field portability error was detected by same fail-closed checker; this is a candidate improvement not approved global promotion",
+  "bone": "Nothing promoted"
+}

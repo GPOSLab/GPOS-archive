@@ -1,0 +1,181 @@
+{
+  "scope": "isolated Linux copy of archived Grandpa tree, actual file mutations only in copies; Windows lock/rename branch not executed; no model call",
+  "passed": 43,
+  "total": 43,
+  "script_sha256": "47515625ab597232d8b825cb49d3dd092a30da90384a6914003c223cfc60c99e",
+  "source_candidate_zip_sha256": "acf2ae77836dfc3075df06ff3d55387e4c8dc343df5ad1a27b39e1a671e6c89a",
+  "checks": [
+    {
+      "check": "exact candidate desk",
+      "pass": true
+    },
+    {
+      "check": "exact candidate advisory",
+      "pass": true
+    },
+    {
+      "check": "backup original bytes",
+      "pass": true
+    },
+    {
+      "check": "all preexisting files except entry unchanged",
+      "pass": true
+    },
+    {
+      "check": "only expected new files",
+      "pass": true
+    },
+    {
+      "check": "reapply refused",
+      "pass": true
+    },
+    {
+      "check": "repeat apply no changes",
+      "pass": true
+    },
+    {
+      "check": "rollback success",
+      "pass": true
+    },
+    {
+      "check": "all original files restored",
+      "pass": true
+    },
+    {
+      "check": "advisory removed",
+      "pass": true
+    },
+    {
+      "check": "new receipt kept",
+      "pass": true
+    },
+    {
+      "check": "rollback repeated safely",
+      "pass": true
+    },
+    {
+      "check": "apply after rollback refuses retained backup",
+      "pass": true
+    },
+    {
+      "check": "changed original refused",
+      "pass": true
+    },
+    {
+      "check": "changed original no changes",
+      "pass": true
+    },
+    {
+      "check": "changed protected launcher refused",
+      "pass": true
+    },
+    {
+      "check": "changed protected launcher no changes",
+      "pass": true
+    },
+    {
+      "check": "changed candidate refused",
+      "pass": true
+    },
+    {
+      "check": "changed candidate no changes",
+      "pass": true
+    },
+    {
+      "check": "existing addon refused",
+      "pass": true
+    },
+    {
+      "check": "existing addon no changes",
+      "pass": true
+    },
+    {
+      "check": "existing backup refused",
+      "pass": true
+    },
+    {
+      "check": "existing backup no changes",
+      "pass": true
+    },
+    {
+      "check": "symlink candidate refused",
+      "pass": true
+    },
+    {
+      "check": "symlink candidate no changes",
+      "pass": true
+    },
+    {
+      "check": "hardlink target refused",
+      "pass": true
+    },
+    {
+      "check": "hardlink target no changes",
+      "pass": true
+    },
+    {
+      "check": "interrupted backup_only rollback",
+      "pass": true
+    },
+    {
+      "check": "interrupted backup_only all originals restored",
+      "pass": true
+    },
+    {
+      "check": "interrupted addon_only rollback",
+      "pass": true
+    },
+    {
+      "check": "interrupted addon_only all originals restored",
+      "pass": true
+    },
+    {
+      "check": "interrupted both rollback",
+      "pass": true
+    },
+    {
+      "check": "interrupted both all originals restored",
+      "pass": true
+    },
+    {
+      "check": "rollback refuses altered backup",
+      "pass": true
+    },
+    {
+      "check": "rollback altered backup no changes",
+      "pass": true
+    },
+    {
+      "check": "rollback refuses altered entry",
+      "pass": true
+    },
+    {
+      "check": "rollback altered entry no changes",
+      "pass": true
+    },
+    {
+      "check": "rollback refuses altered advisory",
+      "pass": true
+    },
+    {
+      "check": "rollback altered advisory no changes",
+      "pass": true
+    },
+    {
+      "check": "rollback restores exact targets even with later unrelated change and reports hold",
+      "pass": true
+    },
+    {
+      "check": "original archive tree untouched",
+      "pass": true
+    },
+    {
+      "check": "same 44 pins and exact 2 candidate hashes",
+      "pass": true
+    },
+    {
+      "check": "no network/subprocess imports",
+      "pass": true
+    }
+  ]
+}

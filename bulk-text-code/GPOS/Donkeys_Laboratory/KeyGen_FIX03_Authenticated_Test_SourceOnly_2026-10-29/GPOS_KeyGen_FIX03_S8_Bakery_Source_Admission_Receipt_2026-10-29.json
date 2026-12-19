@@ -1,0 +1,32 @@
+{
+  "schema": "gpos.keygen.s8_bakery_fix03_synthetic_source_admission/1",
+  "date_local": "2026-10-29 America/Toronto",
+  "scope": "ISOLATED_SOURCE_ONLY_NOT_DEPLOYED_NOT_FOR_OWNER_DOWNLOAD",
+  "original_fix01_sha256": "80d19fd8dd12fedfa7b855905235846369f633f173b67582f6def5b6e1147b71",
+  "java_fix03_sha256": "b4552c2372d61b599ee95086da3bb9563c665222c90d1f0619e70e0c76e19b24",
+  "staged_synthetic_fixture_sha256": "e0396b6dbd632d1913a022c73b81b1c2cb5d43e1ff32fea3835c049127d01499",
+  "staged_synthetic_fixture_size_bytes": 23024,
+  "embedded_source_hashes": {
+    "recovered_qualified/KeyCreator.java": "57ffe870900005d4e63dd65ab7571296b99f667298dcd6a655460c7afbc7a1dd",
+    "recovered_original/DonkeyEncryptedBackup.java": "349d877be738aa8a7796a38317ae5884682d3fc8b07fd5cad2f7894685eb7edc",
+    "GposKeygenEncryptedSignerPort.java": "b4552c2372d61b599ee95086da3bb9563c665222c90d1f0619e70e0c76e19b24",
+    "GPOS_GPOSKEY1_JvmBridgeFixture.java": "4bc3f9b7a470f683d412823f87cde04fbc9e2d8f60474ecdab0da936cfd656a3",
+    "__native_runner.py": "c00fca1b5d46c51be7c8421abda17a5af01e3b68f694608626fb77e78347ed2f"
+  },
+  "checks": {
+    "original_fix01_integrity": "PASS",
+    "hardened_fix03_java_integrity": "PASS",
+    "five_embedded_source_hashes": "PASS",
+    "no_drift_three_unmodified_embedded_sources": "PASS",
+    "native_runner_repin_exactly_once": "PASS",
+    "python_ast_and_compile": "PASS",
+    "fail_closed_without_android_tools": "PASS",
+    "no_key_or_apk_written_in_preflight": "PASS"
+  },
+  "real_gposkey1_android9_apksigner": "NOT_RUN_NO_ANDROID_SDK",
+  "live_supabase_v9_mutation": false,
+  "owner_phone_action": false,
+  "real_signing_key_created": false,
+  "owner_gate": "PURPLE: any live endpoint extension or phone test beyond Owner-approved scope",
+  "next": "Prepare/add authenticated optional endpoint within existing KeyGen Bakery ONLY after separate approval; do not disturb v9 /bundle, client.py, LAB06 or source pins. The endpoint is not yet live."
+}

@@ -1,0 +1,54 @@
+{
+  "date": "2026-10-24",
+  "product": "GPOS Key Generator LAB04",
+  "testType": "Donkey Test #1 build-station native preflight",
+  "status": "HOLD",
+  "exitCode": 69,
+  "reason": "NATIVE_ANDROID_BUILD_PREREQUISITES_ABSENT",
+  "toolLocations": {
+    "java": "/usr/bin/java",
+    "javac": "/usr/bin/javac",
+    "keytool": "/usr/bin/keytool",
+    "aapt2": "MISSING",
+    "d8": "MISSING",
+    "zipalign": "MISSING",
+    "apksigner": "MISSING"
+  },
+  "officialSDK35AndroidJar": "MISSING",
+  "documentfileAar": "MISSING",
+  "fullLocalPinnedCheckout": "MISSING",
+  "remotePinnedSourceGitBlobChecksFromPriorGitHubReadOnlyInspection": "22/22 MATCH at commit d03750cb2c6ee2433bb88bd8c1c33dd1872a1ea3",
+  "bundledBcJars": [
+    {
+      "name": "bcpkix-1.80.jar",
+      "size": 1068983
+    },
+    {
+      "name": "bcprov-1.80.jar",
+      "size": 6484323
+    },
+    {
+      "name": "bcutil-1.80.jar",
+      "size": 652049
+    }
+  ],
+  "packetIntegrity": "PACKET_SHA256_PASS 29 files",
+  "packetIntegrityExit": 0,
+  "missing": [
+    "aapt2",
+    "d8",
+    "zipalign",
+    "apksigner",
+    "official SDK35 android.jar",
+    "official AndroidX documentfile-1.0.1.aar",
+    "full verified local key-maker-android checkout"
+  ],
+  "apkCreated": false,
+  "permanentOwnerSigningKeyCreated": false,
+  "ownerPhoneTouched": false,
+  "installAttempted": false,
+  "githubActionsUsed": false,
+  "remoteDesktopUsed": false,
+  "newInstallPerformed": false,
+  "futureNativeBuildAuthorisedWithoutFreshGate": false
+}

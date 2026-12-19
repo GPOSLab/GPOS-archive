@@ -1,0 +1,123 @@
+{
+  "scope": "offline mocks and finite symbolic equivalence; no live Qwen calls",
+  "checks": [
+    "parent pin",
+    "FIX03 pin",
+    "original FIX03 loader callable",
+    "actual prior field reference pin",
+    "English request exact original",
+    "table same question suffix",
+    "gate same question suffix",
+    "no feedback all conditions",
+    "five precommitted calls",
+    "four unique table entries",
+    "explicit table fallback",
+    "finite truth ('A', 'M1')",
+    "finite truth ('A', 'M2')",
+    "finite truth ('A', 'M3')",
+    "finite truth ('A', None)",
+    "finite truth ('B', 'M1')",
+    "finite truth ('B', 'M2')",
+    "finite truth ('B', 'M3')",
+    "finite truth ('B', None)",
+    "finite truth ('C', 'M1')",
+    "finite truth ('C', 'M2')",
+    "finite truth ('C', 'M3')",
+    "finite truth ('C', None)",
+    "finite truth (None, 'M1')",
+    "finite truth (None, 'M2')",
+    "finite truth (None, 'M3')",
+    "finite truth (None, None)",
+    "original eight contexts",
+    "explicit gate text",
+    "mock complete",
+    "same system unchanged",
+    "same suffix across calls",
+    "repeat exact requests",
+    "mock scores",
+    "table paired correction",
+    "gate equal score masks regression",
+    "repeat comparison",
+    "wrong per case",
+    "no learning/authority",
+    "incomplete stops preserves earlier",
+    "hash mismatch stops preserves earlier",
+    "model change stops preserves earlier",
+    "bad label blocked",
+    "parent tamper blocked",
+    "no flag no calls"
+  ],
+  "passed": 45,
+  "mock_result": {
+    "lab": "13",
+    "status": "OBSERVATIONS_COMPLETE_ADVISORY_ONLY",
+    "attempts": 5,
+    "completed": 5,
+    "scores": {
+      "ENGLISH": 7,
+      "TABLE": 8,
+      "GATE": 7,
+      "TABLE_REPEAT": 8,
+      "ENGLISH_REPEAT": 7
+    },
+    "comparisons": {
+      "table_vs_english": {
+        "delta": 1,
+        "corrected": [
+          3
+        ],
+        "regressions": [],
+        "changed": [
+          3
+        ]
+      },
+      "gate_vs_english": {
+        "delta": 0,
+        "corrected": [
+          3
+        ],
+        "regressions": [
+          8
+        ],
+        "changed": [
+          3,
+          8
+        ]
+      },
+      "table_repeat": {
+        "delta": 0,
+        "corrected": [],
+        "regressions": [],
+        "changed": []
+      },
+      "english_repeat": {
+        "delta": 0,
+        "corrected": [],
+        "regressions": [],
+        "changed": []
+      }
+    },
+    "wrong_by_case": {
+      "1": [],
+      "2": [],
+      "3": [
+        "ENGLISH",
+        "ENGLISH_REPEAT"
+      ],
+      "4": [],
+      "5": [],
+      "6": [],
+      "7": [],
+      "8": [
+        "GATE"
+      ]
+    },
+    "prior_field_reference_sha256": "177099927e533be7df63683d1be1b9201750c272d0e9aa547eae17db8e3c16f2",
+    "authorization": false,
+    "causal_effect": "NOT_ESTABLISHED",
+    "permanent_learning": "NOT_TESTED"
+  },
+  "source_sha256": "f1815f1aefd8ce00c0e5a3065645888e202f32bce674d74c6daf949244334449",
+  "parent_sha256": "2fc1419ef05b7f6a62b181e5b774c7a49adf2956d08f9a2fba29dd2be272d3a5",
+  "prior_field_sha256": "177099927e533be7df63683d1be1b9201750c272d0e9aa547eae17db8e3c16f2"
+}

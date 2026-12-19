@@ -1,0 +1,319 @@
+{
+  "schema": "gpos.tool006.antis_kid/disposable_onebatch_readiness_witness/1",
+  "scope": "OFFLINE_DISPOSABLE_LAB_ONLY",
+  "tests": [
+    {
+      "name": "ZIP_CRC_PASS",
+      "pass": true
+    },
+    {
+      "name": "MEMBER_EVIDENCE_FAIRY_HANDOFF/RECEIPT_sanity.json",
+      "pass": true
+    },
+    {
+      "name": "MEMBER_EVIDENCE_FAIRY_HANDOFF/RECEIPT_step5.json",
+      "pass": true
+    },
+    {
+      "name": "MEMBER_EVIDENCE_FAIRY_HANDOFF/sanity.md",
+      "pass": true
+    },
+    {
+      "name": "MEMBER_EVIDENCE_FAIRY_HANDOFF/step5.md",
+      "pass": true
+    },
+    {
+      "name": "MEMBER_SCOPED_CURRENT/ANTISKID_SCOPE_CARD_LOCAL.json",
+      "pass": true
+    },
+    {
+      "name": "MEMBER_SCOPED_CURRENT/GPOS_AntiSKID_TOOL006_Slice03_Marusya_2026-10-29.md",
+      "pass": true
+    },
+    {
+      "name": "MEMBER_SCOPED_CURRENT/GPOS_CREW_RUNTIME_LOCK_CURRENT.md",
+      "pass": true
+    },
+    {
+      "name": "MEMBER_gpos_fairies_lab06_linux",
+      "pass": true
+    },
+    {
+      "name": "MEMBER_gpos_tool006_frontdoor_slice03.py",
+      "pass": true
+    },
+    {
+      "name": "MEMBER_gpos_tool006_link_slice01.py",
+      "pass": true
+    },
+    {
+      "name": "MEMBER_gpos_tool006_link_slice02.py",
+      "pass": true
+    },
+    {
+      "name": "MEMBER_original_components/GPOS_CHAT_CATCHER_v0.2/CHECKPOINT.md",
+      "pass": true
+    },
+    {
+      "name": "MEMBER_original_components/GPOS_CHAT_CATCHER_v0.2/README.md",
+      "pass": true
+    },
+    {
+      "name": "MEMBER_original_components/GPOS_CHAT_CATCHER_v0.2/SHA256_MANIFEST.txt",
+      "pass": true
+    },
+    {
+      "name": "MEMBER_original_components/GPOS_CHAT_CATCHER_v0.2/TEST_OUTPUT.txt",
+      "pass": true
+    },
+    {
+      "name": "MEMBER_original_components/GPOS_CHAT_CATCHER_v0.2/__pycache__/gpos_chat_catcher.cpython-313.pyc",
+      "pass": true
+    },
+    {
+      "name": "MEMBER_original_components/GPOS_CHAT_CATCHER_v0.2/gpos_chat_catcher.py",
+      "pass": true
+    },
+    {
+      "name": "MEMBER_original_components/GPOS_CHAT_CATCHER_v0.2/tests/test_chat_catcher.py",
+      "pass": true
+    },
+    {
+      "name": "MEMBER_original_components/GPOS_Learning_Runtime_v0.5/GPOS_LEARNING_RUNTIME_V0.1_CHECKPOINT.md",
+      "pass": true
+    },
+    {
+      "name": "MEMBER_original_components/GPOS_Learning_Runtime_v0.5/GPOS_LEARNING_RUNTIME_V0.2_CHECKPOINT.md",
+      "pass": true
+    },
+    {
+      "name": "MEMBER_original_components/GPOS_Learning_Runtime_v0.5/GPOS_LEARNING_RUNTIME_V0.3_CHECKPOINT.md",
+      "pass": true
+    },
+    {
+      "name": "MEMBER_original_components/GPOS_Learning_Runtime_v0.5/GPOS_LEARNING_RUNTIME_V0.4_CHECKPOINT.md",
+      "pass": true
+    },
+    {
+      "name": "MEMBER_original_components/GPOS_Learning_Runtime_v0.5/GPOS_LEARNING_RUNTIME_V0.5_CHECKPOINT.md",
+      "pass": true
+    },
+    {
+      "name": "MEMBER_original_components/GPOS_Learning_Runtime_v0.5/MANIFEST.json",
+      "pass": true
+    },
+    {
+      "name": "MEMBER_original_components/GPOS_Learning_Runtime_v0.5/README.md",
+      "pass": true
+    },
+    {
+      "name": "MEMBER_original_components/GPOS_Learning_Runtime_v0.5/RUN_GPOS_LEARNING.bat",
+      "pass": true
+    },
+    {
+      "name": "MEMBER_original_components/GPOS_Learning_Runtime_v0.5/TEST_REPORT.md",
+      "pass": true
+    },
+    {
+      "name": "MEMBER_original_components/GPOS_Learning_Runtime_v0.5/VERSION",
+      "pass": true
+    },
+    {
+      "name": "MEMBER_original_components/GPOS_Learning_Runtime_v0.5/app.py",
+      "pass": true
+    },
+    {
+      "name": "MEMBER_original_components/GPOS_Learning_Runtime_v0.5/build/BUILD_EXE.bat",
+      "pass": true
+    },
+    {
+      "name": "MEMBER_original_components/GPOS_Learning_Runtime_v0.5/config/crew.json",
+      "pass": true
+    },
+    {
+      "name": "MEMBER_original_components/GPOS_Learning_Runtime_v0.5/config/policy.json",
+      "pass": true
+    },
+    {
+      "name": "MEMBER_original_components/GPOS_Learning_Runtime_v0.5/data/.gitkeep",
+      "pass": true
+    },
+    {
+      "name": "MEMBER_original_components/GPOS_Learning_Runtime_v0.5/docs/ADAPTER_CONTRACT.md",
+      "pass": true
+    },
+    {
+      "name": "MEMBER_original_components/GPOS_Learning_Runtime_v0.5/docs/CHAT_INPUT_FORMAT.md",
+      "pass": true
+    },
+    {
+      "name": "MEMBER_original_components/GPOS_Learning_Runtime_v0.5/docs/DESIGN_AND_CREW_REVIEW.md",
+      "pass": true
+    },
+    {
+      "name": "MEMBER_original_components/GPOS_Learning_Runtime_v0.5/docs/EVALUATOR_CONTRACT.md",
+      "pass": true
+    },
+    {
+      "name": "MEMBER_original_components/GPOS_Learning_Runtime_v0.5/docs/EVENT_FORMAT.md",
+      "pass": true
+    },
+    {
+      "name": "MEMBER_original_components/GPOS_Learning_Runtime_v0.5/docs/GRANDPA_INSTALL_TARGET.md",
+      "pass": true
+    },
+    {
+      "name": "MEMBER_original_components/GPOS_Learning_Runtime_v0.5/docs/PATTERN_MINER_CONTRACT.md",
+      "pass": true
+    },
+    {
+      "name": "MEMBER_original_components/GPOS_Learning_Runtime_v0.5/docs/UPGRADE_FROM_V0.1.md",
+      "pass": true
+    },
+    {
+      "name": "MEMBER_original_components/GPOS_Learning_Runtime_v0.5/docs/UPGRADE_FROM_V0.2.md",
+      "pass": true
+    },
+    {
+      "name": "MEMBER_original_components/GPOS_Learning_Runtime_v0.5/docs/UPGRADE_FROM_V0.3.md",
+      "pass": true
+    },
+    {
+      "name": "MEMBER_original_components/GPOS_Learning_Runtime_v0.5/docs/UPGRADE_FROM_V0.4.md",
+      "pass": true
+    },
+    {
+      "name": "MEMBER_original_components/GPOS_Learning_Runtime_v0.5/examples/chat_transcript.jsonl",
+      "pass": true
+    },
+    {
+      "name": "MEMBER_original_components/GPOS_Learning_Runtime_v0.5/examples/events.jsonl",
+      "pass": true
+    },
+    {
+      "name": "MEMBER_original_components/GPOS_Learning_Runtime_v0.5/gpos_learning/__init__.py",
+      "pass": true
+    },
+    {
+      "name": "MEMBER_original_components/GPOS_Learning_Runtime_v0.5/gpos_learning/__pycache__/__init__.cpython-313.pyc",
+      "pass": true
+    },
+    {
+      "name": "MEMBER_original_components/GPOS_Learning_Runtime_v0.5/gpos_learning/__pycache__/adapter.cpython-313.pyc",
+      "pass": true
+    },
+    {
+      "name": "MEMBER_original_components/GPOS_Learning_Runtime_v0.5/gpos_learning/__pycache__/db.cpython-313.pyc",
+      "pass": true
+    },
+    {
+      "name": "MEMBER_original_components/GPOS_Learning_Runtime_v0.5/gpos_learning/__pycache__/engine.cpython-313.pyc",
+      "pass": true
+    },
+    {
+      "name": "MEMBER_original_components/GPOS_Learning_Runtime_v0.5/gpos_learning/adapter.py",
+      "pass": true
+    },
+    {
+      "name": "MEMBER_original_components/GPOS_Learning_Runtime_v0.5/gpos_learning/cli.py",
+      "pass": true
+    },
+    {
+      "name": "MEMBER_original_components/GPOS_Learning_Runtime_v0.5/gpos_learning/db.py",
+      "pass": true
+    },
+    {
+      "name": "MEMBER_original_components/GPOS_Learning_Runtime_v0.5/gpos_learning/engine.py",
+      "pass": true
+    },
+    {
+      "name": "MEMBER_original_components/GPOS_Learning_Runtime_v0.5/gpos_learning/evaluator.py",
+      "pass": true
+    },
+    {
+      "name": "MEMBER_original_components/GPOS_Learning_Runtime_v0.5/gpos_learning/gui.py",
+      "pass": true
+    },
+    {
+      "name": "MEMBER_original_components/GPOS_Learning_Runtime_v0.5/gpos_learning/patterns.py",
+      "pass": true
+    },
+    {
+      "name": "MEMBER_original_components/GPOS_Learning_Runtime_v0.5/requirements.txt",
+      "pass": true
+    },
+    {
+      "name": "MEMBER_original_components/GPOS_Learning_Runtime_v0.5/tests/test_runtime.py",
+      "pass": true
+    },
+    {
+      "name": "MEMBER_original_components/original_chat_catcher_v0.2.zip",
+      "pass": true
+    },
+    {
+      "name": "MEMBER_original_components/original_runtime_v0.5.zip",
+      "pass": true
+    },
+    {
+      "name": "FRESH_DISPOSABLE_ENTRYPOINT_EXIT_ZERO",
+      "pass": true
+    },
+    {
+      "name": "FRESH_DECISION_EXPLICIT_LOCAL_ONLY",
+      "pass": true
+    },
+    {
+      "name": "ACTUAL_EXISTING_WORKER_METHODS_FOUR",
+      "pass": true
+    },
+    {
+      "name": "PREVIOUS_EVIDENCE_RECEIPTS_CONSUMED",
+      "pass": true
+    },
+    {
+      "name": "SANITY_VERDICT_TRUE_FOR_NORMAL_CASE",
+      "pass": true
+    },
+    {
+      "name": "NO_FAKE_CHAT_NATIVE_HOOK",
+      "pass": true
+    },
+    {
+      "name": "NO_PROTECTED_ORIGINAL_MUTATION",
+      "pass": true
+    },
+    {
+      "name": "NO_FAKE_PROJECT_IDENTITY",
+      "pass": true
+    },
+    {
+      "name": "NO_FAKE_LIVE_CURRENTNESS",
+      "pass": true
+    },
+    {
+      "name": "NO_FAKE_NEW_EVIDENCE_ATTESTATION",
+      "pass": true
+    },
+    {
+      "name": "WRONG_WORKSTREAM_DECLARED_REFUSED",
+      "pass": true
+    }
+  ],
+  "checks_total": 74,
+  "checks_passed": 74,
+  "bundle_sha256": "74c4a29579ba9950d914d697914a9d7e72fab61f014d5de0599a73a1dfadb966",
+  "fresh_entrypoint_log": "SLICE02 PASS: 4 real effects; 0 expected fault; command intent resolved\nSLICE03 VERIFIED_LOCAL_ENTRYPOINT 4 FAIRY_SUCCESS 0 NEW_LEARNING_OBSERVATIONS",
+  "wrong_scope_log": "SLICE03 HOLD HOLD_ANTISKID_WRONG_WORKSTREAM",
+  "fresh_result_sha256": "961fba3ea2c2865f147536f7635dbaf55b7035a6c7692b6fa51e127fdbdc4cc8",
+  "fresh_parent_result_sha256": "4948ed1e6bdd04af18b78ea60466eef04ab70f9a623a0c8511fd6577d149bff7",
+  "batch_workstream_project_authenticated": false,
+  "source_only": true,
+  "live_installed": false,
+  "ferry_new_receipt_generated": false,
+  "prior_20_negative_checks_not_repeated": true,
+  "owner_device_test_performed": false,
+  "owner_action_now": "NONE",
+  "release_approved": false,
+  "R_014F": "OPEN",
+  "qualification": "same-container clean-room restored original worker + one normal run and declared wrong-scope rejection only"
+}

@@ -1,0 +1,51 @@
+{
+  "mission": "GPOS-RELIABILITY-ROOM-FAIRIES-2026-10-16",
+  "real_engine": "GPOS Source Ferry v0.1 RC1 Python engine under existing Source Fairy role",
+  "scope": "read-only package of existing-current building evidence; no Fairy OS app execution",
+  "source_files": {
+    "GPOS_RELIABILITY_DEPARTMENT_CURRENT.md": "9e48d68f968295a1ee1f0f64024835c119487fb581790cae501f151aee3b94ee",
+    "GPOS_OVERNIGHT_SHEEP_CURRENT.md": "b3017077259625e15c075a065f68b1f755afdb7b3505a0cf4666cd44f9d74775",
+    "GPOS_DONKEY_TEST1_13_SPECIMEN_QUALIFICATION_HARNESS_CURRENT.md": "63c0a0679caacb7525177431dee7ccb0748254c463bbd7403273fa64648e8d52",
+    "GPOS_TOOL_ROOM_BUILDING_FAIRY_COMMISSIONING_CURRENT_2026-10-16.md": "f19980dfb0e0ce450eb26cb4b4d99ca01f6411d6f8e9ccbe060d16af0e0159f2",
+    "GPOS_FAIRIES_DWELLING_FAMILY_CURRENT_2026-10-16.md": "8f030a722ea57dfc2edb4025a9a3b9aa47599d2eb9b8c30f6b9c8423c24ddcae"
+  },
+  "source_count": 5,
+  "zip_path": "/mnt/data/reliability_commission/fairy_output/GPOS_Source_Ferry_GPOS_Reliability_Room_Current_Natural_Case_Evidenc_20261016T215914Z.zip",
+  "zip_sha256": "37381345f44d6d6339986621acd142699734b7de3c1214dba8b913b7958f19b1",
+  "zip_bytes": 57275,
+  "steps": [
+    {
+      "action": "check-config",
+      "return_code": 0,
+      "stdout": "{\n  \"state\": \"CONFIG_SYNTAX_PASS_NO_SOURCE_PROOF\",\n  \"project\": \"GPOS Reliability Room Current Natural Case Evidence\",\n  \"files\": 5\n}",
+      "stderr": ""
+    },
+    {
+      "action": "validate",
+      "return_code": 0,
+      "stdout": "{\n  \"state\": \"FILES_PRESENT_NO_EXPORT_NO_SOURCE_CURRENCY_PROOF\",\n  \"files\": 5,\n  \"source_bytes\": 154901\n}",
+      "stderr": ""
+    },
+    {
+      "action": "export",
+      "return_code": 0,
+      "stdout": "{\n  \"state\": \"ZIP_CREATED_SOURCE_UNQUALIFIED\",\n  \"zip_path\": \"/mnt/data/reliability_commission/fairy_output/GPOS_Source_Ferry_GPOS_Reliability_Room_Current_Natural_Case_Evidenc_20261016T215914Z.zip\",\n  \"zip_sha256\": \"37381345f44d6d6339986621acd142699734b7de3c1214dba8b913b7958f19b1\",\n  \"files\": 5,\n  \"bytes_source\": 154901\n}",
+      "stderr": ""
+    },
+    {
+      "action": "verify",
+      "return_code": 0,
+      "stdout": "{\n  \"state\": \"ARCHIVE_INTEGRITY_PASS_SOURCE_UNQUALIFIED\",\n  \"files_verified\": 5,\n  \"zip_sha256\": \"37381345f44d6d6339986621acd142699734b7de3c1214dba8b913b7958f19b1\",\n  \"zip_path\": \"/mnt/data/reliability_commission/fairy_output/GPOS_Source_Ferry_GPOS_Reliability_Room_Current_Natural_Case_Evidenc_20261016T215914Z.zip\"\n}",
+      "stderr": ""
+    }
+  ],
+  "reliability_updated_sha256": "9e48d68f968295a1ee1f0f64024835c119487fb581790cae501f151aee3b94ee",
+  "limitations": [
+    "The source engine ran in the current Linux container, not Windows or Android Fairy Dwelling",
+    "The package is an archive, not proof of automated future dispatch",
+    "Archive Fairy executable and Evidence Fairy independent executable were NOT run; actual ZIP stored and independently verified by available archive/hash routines",
+    "R-014D/F, R-002 record sync remain open for future natural re-proof",
+    "No extra XP awarded and no system stat change",
+    "No task/automation enabled or modified"
+  ]
+}

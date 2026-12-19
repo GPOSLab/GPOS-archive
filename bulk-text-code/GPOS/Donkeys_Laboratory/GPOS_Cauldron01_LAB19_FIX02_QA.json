@@ -1,0 +1,184 @@
+{
+  "checks": [
+    "parent pin",
+    "client pin",
+    "original failure receipt pin",
+    "original source 1",
+    "original source 2",
+    "original source 3",
+    "original source 4",
+    "original source 5",
+    "unchanged AST admission",
+    "unchanged AST unique",
+    "unchanged AST load_client",
+    "zero host calls",
+    "field source",
+    "next source",
+    "old field historical",
+    "old next historical",
+    "source 1 production preserved",
+    "source 4 unaffected design preserved",
+    "test identity source",
+    "parked cloud animation",
+    "source only limits",
+    "design parked dynamic",
+    "no authority",
+    "old status excluded",
+    "old next excluded",
+    "unaffected constraints carried",
+    "proposal not repeated handoff",
+    "missing edge",
+    "missing edge pinned",
+    "cycle",
+    "cycle pinned",
+    "cross scope",
+    "cross scope pinned",
+    "missing claim",
+    "missing claim pinned",
+    "wrong excerpt",
+    "wrong excerpt pinned",
+    "duplicate edge",
+    "duplicate edge pinned",
+    "missing topic",
+    "missing topic pinned",
+    "source tamper",
+    "excerpt tamper",
+    "host path complete no client",
+    "one mock request",
+    "mock accepted advisory only",
+    "mock content preserved",
+    "unknown id",
+    "duplicate id",
+    "empty id",
+    "bad check",
+    "oversize",
+    "extra key",
+    "incomplete",
+    "wrong model",
+    "duplicate json key",
+    "historical failure rejected",
+    "failed response not retried",
+    "donors unchanged"
+  ],
+  "pass_count": 59,
+  "host": {
+    "admission": {
+      "source_count": 5,
+      "verified": true,
+      "model_calls": 0,
+      "freshness": "HISTORICAL_SNAPSHOT_ONLY"
+    },
+    "active": {
+      "design": {
+        "claim": "bubble",
+        "topic": "design",
+        "source": "5",
+        "quote": "Owner selects speech bubble V02 long pointer; stop revisions, preserve original Jerry and handwriting. V02 outline, ink, composite and preview included in qa/owner_*; not yet wired. Basket variations and dynamic text parked.",
+        "source_sha256": "7a7d5e328c45ced3d45112d0b1490595e72cf72010bd11bfa2721051331d41a3",
+        "line": 2
+      },
+      "design_origin": {
+        "claim": "design_origin",
+        "topic": "design_origin",
+        "source": "4",
+        "quote": "Separate original drawing from text, retain original character and no new art generator.",
+        "source_sha256": "06aa143024ad5ac676f2f0fb45a4414efb9f0b29f6d24db289a4968c3d1df0da",
+        "line": 6
+      },
+      "field": {
+        "claim": "field",
+        "topic": "field",
+        "source": "3",
+        "quote": "CURRENT: Owner screenshot at 15:11 shows Reminder TEST01 native calendar on S9, November 26 Hallo 15:16. This proves native launch/display, not alarm, persistence, update or cloud.",
+        "source_sha256": "35c74deca2de14cee92623760ad781f1578901c599c1a0bfadbce8fe247b9f62",
+        "line": 4
+      },
+      "identity": {
+        "claim": "identity",
+        "topic": "identity",
+        "source": "2",
+        "quote": "Future TEST rounds must use same package and retained signer, higher versionCode; do not issue another key. Final professional app `com.gpos.reminder` remains separate, requires protected permanent signing and updater qualification.",
+        "source_sha256": "c8cef189c4bc7b278baa2998bd56aaf73f53472b5cf3f697919d9bde9540c990",
+        "line": 2
+      },
+      "park": {
+        "claim": "park",
+        "topic": "park",
+        "source": "3",
+        "quote": "Cloud and animation parked.",
+        "source_sha256": "35c74deca2de14cee92623760ad781f1578901c599c1a0bfadbce8fe247b9f62",
+        "line": 4
+      },
+      "production": {
+        "claim": "production",
+        "topic": "production",
+        "source": "1",
+        "quote": "No temporary production signing or separate FIX installs.",
+        "source_sha256": "3d9f2a486f4ccadeb7e8e6ed4b7b6fe45dc308beb1017473eb974bcdc72befc0",
+        "line": 5
+      },
+      "sequence": {
+        "claim": "next",
+        "topic": "sequence",
+        "source": "5",
+        "quote": "Next Lesson04 resource economy, then Lesson05, integrate selected bubble before combined TEST02 bake with Owner gate.",
+        "source_sha256": "7a7d5e328c45ced3d45112d0b1490595e72cf72010bd11bfa2721051331d41a3",
+        "line": 2
+      },
+      "source_limit": {
+        "claim": "source_limit",
+        "topic": "source_limit",
+        "source": "5",
+        "quote": "Existing replay passed (see qa/LESSON03_REPLAY.txt); reference geometry checks not native acceptance. Preview sample not native screenshot.",
+        "source_sha256": "7a7d5e328c45ced3d45112d0b1490595e72cf72010bd11bfa2721051331d41a3",
+        "line": 2
+      }
+    },
+    "history": {
+      "design": [],
+      "design_origin": [],
+      "field": [
+        {
+          "claim": "old_install",
+          "topic": "field",
+          "source": "1",
+          "quote": "Owner explicitly confirmed Reminder NOT INSTALLED on current Galaxy S9 Android 10",
+          "source_sha256": "3d9f2a486f4ccadeb7e8e6ed4b7b6fe45dc308beb1017473eb974bcdc72befc0",
+          "line": 5
+        }
+      ],
+      "identity": [],
+      "park": [],
+      "production": [],
+      "sequence": [
+        {
+          "claim": "old_next",
+          "topic": "sequence",
+          "source": "4",
+          "quote": "Next: continue Lesson03 colour study and integrate bubble as a bounded header refinement before native TEST02 acceptance.",
+          "source_sha256": "06aa143024ad5ac676f2f0fb45a4414efb9f0b29f6d24db289a4968c3d1df0da",
+          "line": 6
+        }
+      ],
+      "source_limit": []
+    },
+    "model_calls_for_handoff": 0,
+    "authorization": false,
+    "scope": "historical snapshot only; curated metadata, not live currentness"
+  },
+  "prompt_chars": 1465,
+  "system_chars": 395,
+  "script_sha256": "7ee32d26c96f40422a24b978aea98717393826978033c57628246fcfc42f0c08",
+  "actual_model_calls": 0,
+  "source_hashes": {
+    "/mnt/data/gpos_lab19_fix01/GPOS_Cauldron01_LAB19_FIX01.py": "230db4ac266e38d6bcc3f40d2de09bd35b558f382fc2d70f71d9ef40dd5d6927",
+    "/mnt/data/gpos_fix03/GPOS_TOOL006_OWNER_QUESTION_DISPOSABLE_FIX03_2026-11-27.py": "fdde1948da1c4db42c61e29e958b3dd3b58adcbe8161aef501a78bbfa8ea3121",
+    "/mnt/data/GPOS_LAB19_Field_1795852390691707700.json": "4777cf55816fb4462497a9f5cbdbf193bdf19e65cade038af135743e507c0061",
+    "/mnt/data/gpos_lab19/donors/GPOS_Reminder_Recovery_Return_2026-11-26.md": "3d9f2a486f4ccadeb7e8e6ed4b7b6fe45dc308beb1017473eb974bcdc72befc0",
+    "/mnt/data/gpos_lab19/donors/GPOS_Reminder_TEST02_Lesson03_Checkpoint_2026-11-26.md": "7a7d5e328c45ced3d45112d0b1490595e72cf72010bd11bfa2721051331d41a3",
+    "/mnt/data/gpos_lab19/donors/GPOS_Reminder_Jerry_Bubble_Owner_Delta_2026-11-26.md": "06aa143024ad5ac676f2f0fb45a4414efb9f0b29f6d24db289a4968c3d1df0da",
+    "/mnt/data/gpos_lab19/donors/GPOS_Reminder_TEST01_Marusya_2026-11-26.md": "c8cef189c4bc7b278baa2998bd56aaf73f53472b5cf3f697919d9bde9540c990",
+    "/mnt/data/gpos_lab19/donors/GPOS_Reminder_TEST02_Retro_Transfer_Lab_2026-11-26.md": "35c74deca2de14cee92623760ad781f1578901c599c1a0bfadbce8fe247b9f62"
+  },
+  "limitations": "curated metadata; same-author QA; no live currentness or semantic qualification; mock only"
+}

@@ -1,0 +1,43 @@
+{
+  "android35_jar_observed": false,
+  "androidx_documentfile_aar_present_in_v02": false,
+  "date_toronto": "2026-10-24",
+  "existing_v02_archive_sha256": "9a749cb29fab037f221532d5f0cb00ea20bc8ca58e4bf06eb7261a5e4a8e65a8",
+  "full_android_source_locally": false,
+  "git_commit": "d03750cb2c6ee2433bb88bd8c1c33dd1872a1ea3",
+  "github_tree_read_only": "PASS: pinned commit queried successfully, untruncated, 189 entries",
+  "java_classes_on_remote": {
+    "external_import_scan": "AndroidX DocumentFile + BouncyCastle only; no direct AndroidX Core imports",
+    "lab03": 1,
+    "main": 15
+  },
+  "lane": "LAB04 isolated source-recovery audit",
+  "native_host_tools": {
+    "aapt2": "MISSING",
+    "apksigner": "MISSING",
+    "d8": "MISSING",
+    "git": "/usr/bin/git",
+    "java": "/usr/bin/java",
+    "javac": "/usr/bin/javac",
+    "keytool": "/usr/bin/keytool",
+    "zipalign": "MISSING"
+  },
+  "next_qualified_gate": "Use existing offline-safe LAB04 builder only after original 22 pinned files physically restored in already-authorized Android build environment with official tools. One bounded preflight then one native build.",
+  "no_new_actions": "No GitHub Actions, live keys, phone install, Gradle dependency network fetch, production signer or release changes",
+  "previous_qa": "17/17 offline JVM disposable permanent-key flow PASS (previous session; not re-run)",
+  "product": "GPOS Universal Key Maker",
+  "protected_owner_hold": "PASS: policy_state OWNER_HOLD and all production/release/custody authorization booleans false",
+  "remote_main_activity": {
+    "four_lab04_exact_rewrite_anchors": "PASS: 1/1 unique each in real GitHub source",
+    "git_blob_sha": "9151d2d9e8b9152f58081a6565b4ac27c242c71f",
+    "source_bytes": 45828
+  },
+  "remote_protected_source_blobs": {
+    "expected": 22,
+    "matched": 22,
+    "mismatch": 0,
+    "proof": "GitHub Git tree live read compared to SOURCE_PINS.json; no checkout or GitHub Actions run"
+  },
+  "repository": "GPOSLab/GPOS-Reminder-Dispatch",
+  "result": "HOLD: no native APK generated (source exists at pinned remote commit; local original checkout/SDK unavailable)"
+}

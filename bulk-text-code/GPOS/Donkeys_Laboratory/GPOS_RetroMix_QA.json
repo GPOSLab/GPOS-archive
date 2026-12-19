@@ -1,0 +1,26 @@
+{
+  "checks": [
+    "all 25 cards unique",
+    "emphasis drawn from first four",
+    "all cards included",
+    "host no calls",
+    "client pin loads",
+    "one request",
+    "advisory only",
+    "missing",
+    "duplicate",
+    "oversize",
+    "not json",
+    "wrong model rejected",
+    "bounded prompt"
+  ],
+  "actual_model_calls": 0,
+  "emphasis": [
+    "Rock n Roll Racing",
+    "Pajama Sam",
+    "Sid and Al Incredible Toons",
+    "random funny Flash games"
+  ],
+  "prompt_chars": 2006,
+  "pack_pin": "6f67286a3db04f259c22edb977c15f5cdb8a84757a7df6503e24631a8647621b"
+}

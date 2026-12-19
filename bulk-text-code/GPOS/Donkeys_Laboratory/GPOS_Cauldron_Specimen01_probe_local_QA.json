@@ -1,0 +1,15 @@
+{
+  "tests": [
+    "pinned client loaded without request",
+    "wrong pin rejected",
+    "mock shape accepted, action false",
+    "bad response rejected",
+    "bad response rejected",
+    "bad response rejected",
+    "bad response rejected",
+    "bad response rejected"
+  ],
+  "count": 8,
+  "live_model_calls": 0,
+  "scope": "source pin and simulated response checks, not semantic or creative qualification"
+}

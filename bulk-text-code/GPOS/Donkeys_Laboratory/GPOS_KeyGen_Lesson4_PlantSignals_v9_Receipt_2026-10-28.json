@@ -1,0 +1,33 @@
+{
+  "schema": "gpos.keygen.lilbaker.plant4.live-repair/1",
+  "date": "2026-10-28 America/Toronto",
+  "source_service": "gpos-s8-keygen-lilbaker-v1",
+  "status": "ACTIVE_v9_SOURCE_READBACK_VERIFIED_NATIVE_HOLD",
+  "prior_version": 8,
+  "new_version": 9,
+  "prior_v8_problem": "DOUBLE_PYTHON_MAIN_TRUNCATED_REGEX_FROM_JAVASCRIPT_REPLACE_SUFFIX_EXPANSION",
+  "root_cause": "JavaScript .replace with a replacement string containing $' inserted the original source suffix; callback replacement is required",
+  "v7_original_recovered_sha256": "8a36f8fdb705633b68e05bfa40798455a50b6c0d9591944e06fecc4bf2f61f9e",
+  "v8_broken_builder_sha256": "bf9d43f06941ea02d87116cd65159bd45f2c84365640a7c0265fdd99f613ea0d",
+  "v9_builder_sha256": "2befd298c3edf3652354746806a69c126357cd6a082b39d8506f81afeb5a8cfe",
+  "v9_client_sha256": "adeb4d689185993588acfc75cf66a1751e11ea8a182f89566b1085085e5dc3c9",
+  "v9_function_index_sha256": "3f4d7f291539bd890b9384641bbb53478d032fb8c7b8b881121852b4a79b2a05",
+  "v9_provider_deployment_sha256": "a56a11bcdcb82ffc0e158fdb8641bb0e6d3aae3387649811c3e8a2275ddbaf9d",
+  "helper_exact_test_sha256": "9def4f89884212e09db808432b3bb32d0b62e045dc9521d86c2f0873b1ce267a",
+  "checks": {
+    "python_helper_cases": "23/23 PASS",
+    "historical_builder_integration_cases": "8/8 PASS",
+    "literal_js_replacement_negative_oracle": "PASS",
+    "live_v9_full_source_readback": "PASS",
+    "live_v9_main_definition_count": 1,
+    "all_other_seven_recipe_bundle_hashes": "PASS",
+    "preserved_device_auth_and_owner_hold": "PASS",
+    "full_exact_live_v9_python_ast_parse": "NOT_EXECUTED",
+    "native_android_apk_signing": "NOT_EXECUTED",
+    "Grandma_or_KeyGen_installed_modified": false,
+    "GitHub_used": false,
+    "Python_downloads_to_Owner": 0
+  },
+  "Owner_HOLD": ["permanent key creation", "production signer", "KeyGen installation", "release", "same-signer self-update"],
+  "next": "Whole-source Python syntax verification and one authenticated disposable Android9 GPOSKEY1 signing bridge trial using existing qualified runner; no new Owner Python downloads"
+}

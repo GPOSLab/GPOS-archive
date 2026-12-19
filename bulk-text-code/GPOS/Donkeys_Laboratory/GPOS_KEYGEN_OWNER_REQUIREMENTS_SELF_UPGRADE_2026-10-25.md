@@ -1,0 +1,20 @@
+# GPOS Key Generator — Owner requirements checkpoint — 2026-10-25
+
+**Source of authority:** Explicit Owner correction in current GPOS Bakery/Keygen conversation, 25 October 2026.
+**Type:** Supplementary requirement capture. It does not replace existing canonical Keygen CURRENT, original source pins, build receipt, release/custody HOLD, or signer authority. **No APK build, install, key generation, key custody operation or source mutation authorized by this document alone.**
+
+## Product/UI freeze and narrow revision
+1. **EXISTING ICON:** Key Generator already has an app icon. Preserve and reuse the approved existing icon and launcher/resource identity. Do not introduce a replacement icon or initiate new Art Factory design just because building resumes. Lil Baker LAB04 recipe has `originalIconPreserved=true`; validate actual packaged icon during build and compare with the accepted reference.
+2. **ALPHANUMERIC RANDOM:** Owner requests the currently numeric-only random display/generator become letters + digits (alphanumeric), with a securely random implementation appropriate for the exact feature. Confirm which UI field existing source implements before changing it; do not conflate display token/passphrase with the underlying cryptographic signing key. Do not arbitrarily invent a new length, alphabet, entropy target, exclusions or unrelated product features. Design should use cryptographically secure randomness wherever a secret is produced.
+3. **SLEEKER KEY APPEARANCE:** Refine the *existing* key illustration/control to look a little sleeker, preserving original style, overall screen layout and approved icon; small, targeted visual modification only. Do not redesign the entire app. If owner meant the same graphical key in icon and UI, preserve approved icon until a specific revised asset is accepted.
+
+## First permanent key — named purpose and proof
+4. The FIRST long-term signing key produced by the Key Generator is intended for **the Key Generator itself**, with the goal of signing its next upgrade and proving a real repeatable self-upgrade path. Do not first allocate it to Material Factory or another app.
+5. Distinguish cryptographic key creation + encrypted storage/recovery from Android package signing identity. A new private key cannot ordinarily sign an in-place update to an APK installed under another signing certificate. Before attempting any in-place upgrade, independently inspect the installed Keygen package ID, signing certificate/lineage, versionCode, app-data safety and availability of an authorized matching existing signer or approved migration path.
+6. A safe proof may require a separate, intentionally isolated Keygen signing lineage: build/install an initial test specimen under the intended new self-key, then sign a higher-version test update with **the same key**, verify Android accepts the upgrade and app data remains correct. Do not claim this updates an incompatible existing install; never silently uninstall or replace existing Original/BETA/last-known-good. Owner must authorize device installation and production signing separately.
+7. Permanent key flow must include appropriate authentication, encrypted custody, independent recoverability and signing continuity checks, and no key/seed/password publication in chat, GitHub, logs, screenshots or artifacts. Owner release/install/key custody gates remain HOLD until explicitly satisfied.
+
+## Production and routing reminder
+Use existing GPOS Production Factory, Mission Control, Lil Baker, Source Fairy, relevant Art specialist for narrow design refinement, Donkey/Farnsworth, Karren/Spike, Shaun, Marusya and Bone Watch only where their actual methods materially apply. No new project, branch, logo, factory or ceremony. Prioritize finishing a real Keygen test APK and Grandma Android 9 testing; first permanent key self-upgrade proof follows separate security/custody authorization.
+
+**Status:** 🟢 Owner requirement captured. 🟡 UI implementation/app identity inspection pending. 🟣 Build, installation, signing and permanent-key creation not performed in this checkpoint.

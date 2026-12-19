@@ -1,0 +1,50 @@
+{
+  "schema": "gpos.keygen.lilbaker.lesson6.live_correction/1",
+  "date": "2026-10-28",
+  "status": "LIVE_SUPABASE_SOURCE_DEPLOYED_READBACK_PASS_NATIVE_SIGNING_HOLD",
+  "service": "gpos-s8-keygen-lilbaker-v1",
+  "supabase_project": "jovkiokgorpwfblcmyce",
+  "prior_version": 7,
+  "new_version": 8,
+  "prior_builder_sha256": "8a36f8fdb705633b68e05bfa40798455a50b6c0d9591944e06fecc4bf2f61f9e",
+  "new_builder_sha256": "bf9d43f06941ea02d87116cd65159bd45f2c84365640a7c0265fdd99f613ea0d",
+  "prior_delivery_client_sha256": "d8bfe50d42d29192fac191c9bf9a0f670b87b05553c92488dd02335b7ed319e1",
+  "new_delivery_client_sha256": "55273dec29dd9073e8988931b7062db23d59010ac464bc399673d4072b9f2165",
+  "new_function_index_sha256": "23150994f7b117de2c66d7ab7540c7a937516472e57f0e58f44f4d147530de0e",
+  "provider_deploy_ezbr_sha256": "bb78d2fa89340ea2f522fcc92587b1d4145c9b5427d18b3d7a8b8d7d64b98492",
+  "original_source_commit": "d03750cb2c6ee2433bb88bd8c1c33dd1872a1ea3",
+  "original_icon_sha256": "ba5561c4983430c27323d9f5d7a242631943fb9eee10eac6f9a70e1fe5aa806a",
+  "actions": {
+    "v7_original_matches_source_sha": true,
+    "recipe_changes": [
+      "zipalign requires -f -p 4",
+      "apksigner verify constrained to API28",
+      "binary minSdk and targetSdk verification",
+      "API28 v2 OR v3 plus single signer"
+    ],
+    "client_migration_updates_old_and_new_sha": true,
+    "delivery_auth_function_preserved": true,
+    "source_other_seven_recipe_files_preserved_and_hashed": true,
+    "supabase_deployed_active": true,
+    "fresh_separate_readback": true,
+    "physical_android_apk_signing": false,
+    "keygen_lab06_installed_change": false,
+    "production_private_key_operation": false,
+    "new_user_python_download": false,
+    "github_operation": false
+  },
+  "limitations": [
+    "Actual Android9 end-to-end KeyGen GPOSKEY1 bridge signing not tested by this cloud deployment.",
+    "The upgraded endpoint is the older LAB04 recipe source/delivery route, not the installed LAB06 APK or newer LAB06 local builder.",
+    "Python syntax of the exact v8 downloaded source and full authenticated phone delivery/runtime were not executed in this turn; analogous helper functions passed isolated checks in a preserved LAB05 descendant.",
+    "Live provider maintains versioned deployment records; explicit independently materialized offline rollback bytes for version 7 were not produced by this turn."
+  ],
+  "owner_holds": [
+    "permanent signing key creation",
+    "private key custody",
+    "APK installation",
+    "release",
+    "keygen self-update"
+  ],
+  "next_step": "No Grandma chores by default. Verify v8 authorized delivery and corrected recipe on an isolated qualified runner only when its actual runtime is available; then one bounded disposable GPOSKEY1 Android9 signing trial. Avoid GitHub and new phone .py files unless Owner changes policy."
+}

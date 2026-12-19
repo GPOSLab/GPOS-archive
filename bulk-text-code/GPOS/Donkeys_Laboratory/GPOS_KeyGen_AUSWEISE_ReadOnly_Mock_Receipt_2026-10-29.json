@@ -1,0 +1,48 @@
+{
+  "date": "2026-10-29",
+  "purpose": "Read-only existing KeyGen installed public certificate inventory card",
+  "script_sha256": "010b3ae4a934ff59e2fb275c30bbd14c6eef9eed9cd8790129771cbf694b05c0",
+  "bash_syntax": "PASS",
+  "mock_cases": {
+    "legacy_public_report": {
+      "pass": true,
+      "exit": 0,
+      "report_excerpt": "\nPACKAGE=com.gpos.keymakerlab.sharedtrial\nVERSION_CODE=6\nNumber of signers: 1\nSigner #1 certificate SHA-256 digest: abcdefabcdefabcdefabcdefabcdefabcdefabcdefabcdefabcdefabcdefabcd\nSTATUS=PUBLIC_REPORT_FOR_GPOS_REVIEW\nAUSWEISE_DONE=NO_SIGNER_OR_INSTALL_ACTION\n"
+    },
+    "modern_public_report": {
+      "pass": true,
+      "exit": 0,
+      "report_excerpt": "6 digest: abcdefabcdefabcdefabcdefabcdefabcdefabcdefabcdefabcdefabcdefabcd\nV3.0 Signer: certificate SHA-256 digest: abcdefabcdefabcdefabcdefabcdefabcdefabcdefabcdefabcdefabcdefabcd\nSTATUS=PUBLIC_REPORT_FOR_GPOS_REVIEW\nAUSWEISE_DONE=NO_SIGNER_OR_INSTALL_ACTION\n"
+    },
+    "absent_package_holds": {
+      "pass": true,
+      "exit": 41,
+      "report_excerpt": "GPOS_AUSWEISE=READ_ONLY_PUBLIC_IDENTITY\nHOLD_NO_KEYGEN_PACKAGES_VISIBLE\n"
+    },
+    "package_listing_denied_holds": {
+      "pass": true,
+      "exit": 41,
+      "report_excerpt": "GPOS_AUSWEISE=READ_ONLY_PUBLIC_IDENTITY\nHOLD_PACKAGE_LIST_INACCESSIBLE\n"
+    },
+    "pm_path_denied_holds": {
+      "pass": true,
+      "exit": 0,
+      "report_excerpt": "GPOS_AUSWEISE=READ_ONLY_PUBLIC_IDENTITY\nPACKAGE=com.gpos.keymakerlab.sharedtrial\nSTATUS=HOLD_APK_PATH_NOT_READABLE\nAUSWEISE_DONE=NO_SIGNER_OR_INSTALL_ACTION\n"
+    },
+    "package_name_mismatch_holds": {
+      "pass": true,
+      "exit": 0,
+      "report_excerpt": "GPOS_AUSWEISE=READ_ONLY_PUBLIC_IDENTITY\nPACKAGE=com.gpos.keymakerlab.sharedtrial\nSTATUS=HOLD_PACKAGE_VERSION_NOT_VERIFIED\nAUSWEISE_DONE=NO_SIGNER_OR_INSTALL_ACTION\n"
+    },
+    "signature_verify_failure_holds": {
+      "pass": true,
+      "exit": 0,
+      "report_excerpt": "GPOS_AUSWEISE=READ_ONLY_PUBLIC_IDENTITY\nPACKAGE=com.gpos.keymakerlab.sharedtrial\nVERSION_CODE=6\nSTATUS=HOLD_APKSIGNER_VERIFY\nAUSWEISE_DONE=NO_SIGNER_OR_INSTALL_ACTION\n"
+    }
+  },
+  "passed": 7,
+  "total": 7,
+  "scope": "OFFLINE MOCK TEST; no actual Samsung inventory or permanent key handling",
+  "phone_action": "NOT_RUN",
+  "installation": "NOT_RUN"
+}

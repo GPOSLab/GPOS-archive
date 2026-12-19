@@ -1,0 +1,108 @@
+{
+  "cases": [
+    {
+      "name": "expected_qa_fault_not_green",
+      "observed": "LOCAL_QA_INCIDENT_UNRESOLVED_HOLD",
+      "pass": true,
+      "want": "LOCAL_QA_INCIDENT_UNRESOLVED_HOLD"
+    },
+    {
+      "name": "wrong_project",
+      "observed": "HOLD_ANTISKID_SANITY_PROJECT_DRIFT",
+      "pass": true,
+      "want": "SANITY_HOLD"
+    },
+    {
+      "name": "forged_conversation_origin",
+      "observed": "HOLD_ANTISKID_SANITY_FALSE_ORIGIN_PROOF",
+      "pass": true,
+      "want": "SANITY_HOLD"
+    },
+    {
+      "name": "fake_native_hook",
+      "observed": "HOLD_ANTISKID_SANITY_FALSE_AUTOMATIC_TRIGGER",
+      "pass": true,
+      "want": "SANITY_HOLD"
+    },
+    {
+      "name": "fake_fresh_current",
+      "observed": "HOLD_ANTISKID_SANITY_FALSE_CURRENTNESS",
+      "pass": true,
+      "want": "SANITY_HOLD"
+    },
+    {
+      "name": "missing_prework_admission",
+      "observed": "HOLD_ANTISKID_SANITY_NO_PREWORK_ADMISSION",
+      "pass": true,
+      "want": "SANITY_HOLD"
+    },
+    {
+      "name": "missing_effects",
+      "observed": "HOLD_ANTISKID_SANITY_MISSING_QUALIFIED_EFFECTS",
+      "pass": true,
+      "want": "SANITY_HOLD"
+    },
+    {
+      "name": "fake_qa_completed",
+      "observed": "HOLD_ANTISKID_SANITY_QA_INCIDENT_CONTRADICTION",
+      "pass": true,
+      "want": "SANITY_HOLD"
+    },
+    {
+      "name": "false_qa_count",
+      "observed": "HOLD_ANTISKID_SANITY_COUNTS_DO_NOT_MATCH_EVIDENCE",
+      "pass": true,
+      "want": "SANITY_HOLD"
+    },
+    {
+      "name": "false_refusal_count",
+      "observed": "HOLD_ANTISKID_SANITY_COUNTS_DO_NOT_MATCH_EVIDENCE",
+      "pass": true,
+      "want": "SANITY_HOLD"
+    },
+    {
+      "name": "false_learning_approval",
+      "observed": "HOLD_ANTISKID_SANITY_FALSE_GLOBAL_OR_LEARNING_CLAIM",
+      "pass": true,
+      "want": "SANITY_HOLD"
+    },
+    {
+      "name": "fake_global_activation",
+      "observed": "HOLD_ANTISKID_SANITY_FALSE_GLOBAL_OR_LEARNING_CLAIM",
+      "pass": true,
+      "want": "SANITY_HOLD"
+    },
+    {
+      "name": "sneaked_production_mutation",
+      "observed": "HOLD_ANTISKID_SANITY_UNQUALIFIED_AUTONOMY_OR_MUTATION",
+      "pass": true,
+      "want": "SANITY_HOLD"
+    },
+    {
+      "name": "wrong_worker_scope",
+      "observed": "HOLD_ANTISKID_SANITY_SCOPE_LEAK",
+      "pass": true,
+      "want": "SANITY_HOLD"
+    },
+    {
+      "name": "contradictory_qa_flag",
+      "observed": "HOLD_ANTISKID_SANITY_QA_INCIDENT_CONTRADICTION",
+      "pass": true,
+      "want": "SANITY_HOLD"
+    },
+    {
+      "name": "unqualified_postcondition",
+      "observed": "HOLD_ANTISKID_SANITY_MISSING_QUALIFIED_EFFECTS",
+      "pass": true,
+      "want": "SANITY_HOLD"
+    }
+  ],
+  "date_local": "2026-10-29",
+  "fail": 0,
+  "no_host_hook_tested": true,
+  "pass": 16,
+  "real_worker_run_retested_by_this_script": false,
+  "schema": "gpos.donkey.antis_kid_sanity_negative/1",
+  "suite": "changed Sanity delivery-reconciliation seam only",
+  "total": 16
+}

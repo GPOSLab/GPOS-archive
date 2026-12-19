@@ -1,0 +1,56 @@
+--- original (preserved)
++++ FIX03 (isolated)
+@@ -9,6 +9,8 @@
+ import java.nio.file.Path;
+ import java.nio.file.StandardOpenOption;
+ import java.nio.file.attribute.PosixFilePermissions;
++import java.nio.file.attribute.PosixFilePermission;
++import java.util.Set;
+ import java.security.GeneralSecurityException;
+ import java.util.Arrays;
+ import java.util.Locale;
+@@ -29,9 +31,25 @@
+     private static final int MAX_ENVELOPE = 1024 * 1024 + 128;
+     private GposKeygenEncryptedSignerPort() {}
+ 
++    private static void requireOwnerOnly(Path path, boolean directory) throws Exception {
++        if (Files.isSymbolicLink(path) ||
++                (directory ? !Files.isDirectory(path, LinkOption.NOFOLLOW_LINKS)
++                           : !Files.isRegularFile(path, LinkOption.NOFOLLOW_LINKS)))
++            throw new GeneralSecurityException("Private filesystem location refused.");
++        // Fail closed on filesystems where private POSIX permissions cannot be verified.
++        // In particular, do not stage signing keys in shared phone storage.
++        Set<PosixFilePermission> mode = Files.getPosixFilePermissions(path, LinkOption.NOFOLLOW_LINKS);
++        for (PosixFilePermission permission : mode) {
++            if (permission.name().startsWith("GROUP_") || permission.name().startsWith("OTHERS_"))
++                throw new GeneralSecurityException("Private filesystem permissions refused.");
++        }
++        if (!mode.contains(PosixFilePermission.OWNER_READ) ||
++                (directory && !mode.contains(PosixFilePermission.OWNER_EXECUTE)))
++            throw new GeneralSecurityException("Private filesystem access refused.");
++    }
++
+     private static char[] readPassword(Path path) throws Exception {
+-        if (Files.isSymbolicLink(path) || !Files.isRegularFile(path, LinkOption.NOFOLLOW_LINKS))
+-            throw new GeneralSecurityException("Private password input unavailable.");
++        requireOwnerOnly(path, false);
+         byte[] bytes = Files.readAllBytes(path);
+         try {
+             if (bytes.length < 25 || bytes.length > 4096)
+@@ -73,10 +91,12 @@
+                 !Files.isRegularFile(encryptedPath, LinkOption.NOFOLLOW_LINKS) ||
+                 Files.size(encryptedPath) > MAX_ENVELOPE)
+             throw new GeneralSecurityException("Encrypted backup unavailable.");
+-        if ("stage".equals(mode) && (stagedPkcs12 == null ||
+-                Files.exists(stagedPkcs12, LinkOption.NOFOLLOW_LINKS) ||
+-                !Files.isDirectory(stagedPkcs12.getParent())))
+-            throw new GeneralSecurityException("Private staging target refused.");
++        if ("stage".equals(mode)) {
++            if (stagedPkcs12 == null || stagedPkcs12.getParent() == null ||
++                    Files.exists(stagedPkcs12, LinkOption.NOFOLLOW_LINKS))
++                throw new GeneralSecurityException("Private staging target refused.");
++            requireOwnerOnly(stagedPkcs12.getParent(), true);
++        }
+         if ("verify".equals(mode) && stagedPkcs12 != null)
+             throw new GeneralSecurityException("Verify must not write a key file.");
+ 

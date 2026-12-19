@@ -1,0 +1,50 @@
+{
+  "schema": "gpos.keygen.lilbaker.longevity_fix02_source_restrict/1",
+  "date_local": "2026-10-28 America/Toronto",
+  "authority": "Owner Go to continue narrow engineering and real source QA through existing factory; permanent credentials, installation, release still held",
+  "identity": {
+    "original_KeyCreator_sha256": "e763e660f562ae743141722281ba257bc960f61341f56b96259aeb0149580b7d",
+    "original_untouched": true,
+    "installed_LAB06_untouched": true
+  },
+  "source_artifacts": {
+    "recovered_qualified/KeyCreator.java": {
+      "bytes": 11853,
+      "sha256": "57ffe870900005d4e63dd65ab7571296b99f667298dcd6a655460c7afbc7a1dd"
+    },
+    "recovered_original/DonkeyEncryptedBackup.java": {
+      "bytes": 6094,
+      "sha256": "349d877be738aa8a7796a38317ae5884682d3fc8b07fd5cad2f7894685eb7edc"
+    },
+    "GposKeygenEncryptedSignerPort.java": {
+      "bytes": 6636,
+      "sha256": "a31d6b11282526ff7a95c685e83e7f0b61cdc9e95e2fffa68c0f2cc3673e0939"
+    },
+    "gpos_keydrainer_termux_GPOSKEY1_FIX02.py": {
+      "bytes": 25895,
+      "sha256": "decb96ff693eeefaf42774e694504af6991cbfab18b7a6158bc752ace4b892f7"
+    },
+    "GposKeygenLongevityRegression.java": {
+      "bytes": 5663,
+      "sha256": "ab21258871fd041d7f4759d5e7d68695ce602efc42eee78d55c4684235ac0038"
+    },
+    "test_fix02_karren_farnsworth_gate.py": {
+      "bytes": 4169,
+      "sha256": "6dec1caea77ce27aa27cac81543401e48b8a193740cfc75c2e8043d4837a2eba"
+    }
+  },
+  "actual_evidence": {
+    "java_javac_real_compile": "PASS",
+    "targeted_longevity_regression": "7/7 PASS",
+    "separate_karren_farnsworth_source_check": "19/19 PASS",
+    "python_source_parse": "PASS",
+    "native_apksigner_signing": "NOT RUN (binary unavailable; requires separate approved Android9 run)",
+    "phone_install": "NOT RUN",
+    "production_key_created": "NO",
+    "backups_offphone_tested": "NO"
+  },
+  "behavior": "For valid pinned cert: recovery checks current certificate validity rather than 25 years remaining; 30yr new permanent issuance unchanged; exact Owner alias and SHA pin, RSA3072, cert signature and real private key challenge unchanged.",
+  "key_staging_risk": "Existing sign-gposkey1 briefly stages password-encrypted PKCS12 and password file in owner-private 0700 directory. 0600 PKCS12 removed after sign; no guarantee of forensic deletion; Android 9 host/root compromise risk persists. Reviewed as conditional Owner-local lab risk, NOT production approval.",
+  "gate": "SOURCE_ONLY_RESTRICT; SPIKE_PURPLE_HOLD_OWNER_KEY_INSTALL_RELEASE",
+  "qualified_next_action": "Prepare one protected native APK signing trial through existing local Lil Baker only if Owner explicitly authorizes; verify APK v2 Android9 cert pinned; no actual signer until two independently retrievable encrypted backups and custody signoff"
+}

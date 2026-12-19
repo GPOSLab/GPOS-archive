@@ -1,0 +1,131 @@
+{
+  "all_rejected": true,
+  "baseline_real_effects": 4,
+  "cases": [
+    {
+      "case": "wrong_project_intent",
+      "reason": "HOLD_ANTISKID_WRONG_MISSION",
+      "result": "REJECTED"
+    },
+    {
+      "case": "wrong_scope",
+      "reason": "HOLD_ANTISKID_WRONG_SCOPE",
+      "result": "REJECTED"
+    },
+    {
+      "case": "fake_chat_hook",
+      "reason": "HOLD_ANTISKID_FAKE_CHAT_HOOK",
+      "result": "REJECTED"
+    },
+    {
+      "case": "fake_no_mutation",
+      "reason": "HOLD_ANTISKID_UNAUTHORIZED_MUTATION",
+      "result": "REJECTED"
+    },
+    {
+      "case": "stale_schema",
+      "reason": "HOLD_ANTISKID_WRONG_SOURCE",
+      "result": "REJECTED"
+    },
+    {
+      "case": "wrong_route",
+      "reason": "HOLD_ANTISKID_WRONG_ROUTE",
+      "result": "REJECTED"
+    },
+    {
+      "case": "named_not_fired",
+      "reason": "HOLD_ANTISKID_NARRATED_ONLY_SOURCE",
+      "result": "REJECTED"
+    },
+    {
+      "case": "wrong_supervisor",
+      "reason": "HOLD_ANTISKID_NARRATED_ONLY_SOURCE",
+      "result": "REJECTED"
+    },
+    {
+      "case": "broken_parent_handoff",
+      "reason": "HOLD_ANTISKID_NARRATED_ONLY_EVIDENCE",
+      "result": "REJECTED"
+    },
+    {
+      "case": "fake_worker",
+      "reason": "HOLD_ANTISKID_NARRATED_ONLY_DELIVERY",
+      "result": "REJECTED"
+    },
+    {
+      "case": "missing_receipt",
+      "reason": "HOLD_ANTISKID_DUPLICATE_OR_MISSING_RECEIPT",
+      "result": "REJECTED"
+    },
+    {
+      "case": "duplicate_receipt",
+      "reason": "HOLD_ANTISKID_DUPLICATE_OR_MISSING_RECEIPT",
+      "result": "REJECTED"
+    },
+    {
+      "case": "fake_file_hash",
+      "reason": "HOLD_ANTISKID_BAD_EFFECT_HASH_ARCHIVE",
+      "result": "REJECTED"
+    },
+    {
+      "case": "fabricated_success_count",
+      "reason": "HOLD_ANTISKID_UNSUPPORTED_SUCCESS_COUNT",
+      "result": "REJECTED"
+    },
+    {
+      "case": "fake_source_crossref",
+      "reason": "HOLD_ANTISKID_BROKEN_SOURCE_CROSSREF",
+      "result": "REJECTED"
+    },
+    {
+      "case": "fake_delivery_crossref",
+      "reason": "HOLD_ANTISKID_BROKEN_DELIVERY_CROSSREF",
+      "result": "REJECTED"
+    },
+    {
+      "case": "missing_safety_hold",
+      "reason": "HOLD_ANTISKID_FALSE_NEGATIVE_QA_SUCCESS",
+      "result": "REJECTED"
+    },
+    {
+      "case": "faked_resolution",
+      "reason": "HOLD_ANTISKID_FAKE_SUPPORT_RESOLUTION",
+      "result": "REJECTED"
+    },
+    {
+      "case": "fake_no_incident",
+      "reason": "HOLD_ANTISKID_INCIDENT_MISMATCH",
+      "result": "REJECTED"
+    },
+    {
+      "case": "false_role_listing",
+      "reason": "HOLD_ANTISKID_ROLE_LIST_VS_RECEIPTS_MISMATCH",
+      "result": "REJECTED"
+    },
+    {
+      "case": "unsafe_evidence_path",
+      "reason": "HOLD_ANTISKID_UNSAFE_EVIDENCE_PATH_SOURCE",
+      "result": "REJECTED"
+    },
+    {
+      "case": "actual_disposable_file_tamper",
+      "reason": "HOLD_ANTISKID_BAD_EFFECT_HASH_DELIVERY",
+      "result": "REJECTED"
+    }
+  ],
+  "learning_db_copied_counts_after_two_real_local_runs": {
+    "experiences": 0,
+    "lessons": 0,
+    "observations": 3,
+    "pattern_trials": 0
+  },
+  "note": "local copied original machinery; not installed automatic dispatch",
+  "original_package_sha256": "611bc27d8f816dee24fa185f51fd2dd4a4f91e05822f1c5df8f21a83ff96b769",
+  "original_source_sha256": "dd5ed1ed393450eb04a793835e46ea9d03948159fd9d4adf527bc60b063833e6",
+  "real_negative_worker_job_counts": {
+    "expected_qa_hold": 1,
+    "successes": 5
+  },
+  "schema": "gpos.antis_kid.slice03_independent_challenge/1",
+  "tested_adversarial_cases": 22
+}

@@ -1,0 +1,65 @@
+{
+  "schema": "gpos.keygen.keydrainer.gposkey1_bridge_source_only/1",
+  "date_local": "2026-10-28 America/Toronto",
+  "workstream": "Existing GPOS KeyGen/Lil Baker/Keydrainer, additive source-only candidate",
+  "owner_authority": "Continue building using existing factory, smallest departments, non-solo execution; no approval to touch real signing keys or install/release",
+  "inputs": {
+    "original_keydrainer": "read-only Library original, pinned",
+    "original_keygen": "read-only Oct24 LAB04 source handoff exact original, hashes match Oct27 cellar",
+    "bc_libraries": "Pinned offline 1.80 jars from recovered protected artifact, hashes verified"
+  },
+  "outputs": {
+    "gpos_keydrainer_termux.py": {
+      "bytes": 13258,
+      "sha256": "cfbc61f9dc6c8eb8ea5e2cac1b458ae6e544db7cf50fe7c4e41597ed22567770"
+    },
+    "gpos_keydrainer_termux_GPOSKEY1_FIX01.py": {
+      "bytes": 25893,
+      "sha256": "e50242dce8d0a9b13a71086c1056808f7fa8794d232b1747a423dc036abd48ec"
+    },
+    "GposKeygenEncryptedSignerPort.java": {
+      "bytes": 6636,
+      "sha256": "a31d6b11282526ff7a95c685e83e7f0b61cdc9e95e2fffa68c0f2cc3673e0939"
+    },
+    "GposKeygenBridgeJdkAcceptance.java": {
+      "bytes": 4112,
+      "sha256": "0ff5a066c2fb17b13053fddb33b16523dfb3da8355facbec9b3b4f75c7439f70"
+    },
+    "test_independent_karren_spike_contract.py": {
+      "bytes": 4305,
+      "sha256": "e91aa48d391771fd3412740b64ce2a358c7fb698297c6bb24bbe884b9cba626d"
+    },
+    "recovered_original/KeyCreator.java": {
+      "bytes": 11652,
+      "sha256": "e763e660f562ae743141722281ba257bc960f61341f56b96259aeb0149580b7d"
+    },
+    "recovered_original/DonkeyEncryptedBackup.java": {
+      "bytes": 6094,
+      "sha256": "349d877be738aa8a7796a38317ae5884682d3fc8b07fd5cad2f7894685eb7edc"
+    }
+  },
+  "actual_executed": {
+    "original_unchanged": "PASS",
+    "java_compiled": "PASS (javac with authentic original classes and pinned BC jars)",
+    "new_port_integration": "PASS 11/11 (single ephemeral synthetic specimen; no production signer)",
+    "independent_policy_checks": "PASS 12/12 (source pins / guard refusal / existing protected package IDs)",
+    "python_to_java_compilation": "PASS (actual javac invoked by derived Keydrainer)",
+    "python_to_java_missing_backup_refusal": "PASS (java exit 41)",
+    "android_apk_signing": "NOT_RUN",
+    "actual_android9_install_update": "NOT_RUN",
+    "physical_usb_cloud_recovery": "NOT_RUN",
+    "keygen_real_permanent_key": "NOT_CREATED",
+    "github_used": "NO",
+    "supabase_mutated": "NO",
+    "installed_app_mutated": "NO"
+  },
+  "gate": "SOURCE_ONLY_RESTRICT__OWNER_PERMANENT_KEY_AND_SIGNING_RELEASE_HOLD",
+  "independent_review_flags": [
+    "Original KeyCreator recoverPermanentBackup demands certificate with 25 years remaining. A 30-year certificate becomes unrecoverable by that method ~5 years after issue; inspect policy before production reliance.",
+    "Transient password-protected PKCS12 is staged on owner-local private storage during apksigner call; encrypted key on flash remains sensitive. Security review needed.",
+    "Owner-attested separate retrieval is not independently instrumented proof of separate physical media.",
+    "Actual stable KeyGen package ID and first safe install/update lineage require Owner-controlled decision.",
+    "Official Android apksigner and Android9 self-upgrade proof still missing."
+  ],
+  "next_action": "Review long-term recovery policy and temporary protected-keystore threat model; only then run bounded qualified Lil Baker native signing test under separate Owner approval. No new Owner phone checks now."
+}

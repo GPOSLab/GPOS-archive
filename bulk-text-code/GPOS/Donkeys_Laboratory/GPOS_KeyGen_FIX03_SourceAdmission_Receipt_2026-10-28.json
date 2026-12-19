@@ -1,0 +1,23 @@
+{
+  "schema": "gpos.keygen.fix03_source_admission_receipt/1",
+  "date": "2026-10-28 America/Toronto",
+  "scope": "ISOLATED_SOURCE_CANDIDATE_ONLY",
+  "original_sha256": "decb96ff693eeefaf42774e694504af6991cbfab18b7a6158bc752ace4b892f7",
+  "fixed_candidate_sha256": "da4fb81610a4df684c460845fed39662c755d506db7c7c7ceebf089fe652ac30",
+  "fixed_bridge_java_sha256": "b4552c2372d61b599ee95086da3bb9563c665222c90d1f0619e70e0c76e19b24",
+  "original_protected": true,
+  "diff_change_lines": 2,
+  "diff_remove_lines": 2,
+  "python_syntax": "PASS_NOT_EXECUTED",
+  "function_entrypoints": {
+    "main": 1,
+    "enroll_gposkey1": 1,
+    "sign_gposkey1": 1
+  },
+  "legacy_signer_branch_unchanged": true,
+  "android_native_signing": "NOT_RUN",
+  "signing_identity": "NOT_GENERATED",
+  "installed_device": "UNTOUCHED",
+  "cloud_service": "UNTOUCHED",
+  "owner_gate": "PURPLE_HOLD"
+}

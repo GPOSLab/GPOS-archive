@@ -1,0 +1,12 @@
+{
+  "check": "separate method re-reads receipt + expected oracle; in-memory defect mutation",
+  "baseline_cases": 14,
+  "oracle_match": true,
+  "mutant_failures": [
+    "keygen_project_drift"
+  ],
+  "mutant_caught": true,
+  "approved_lessons": 0,
+  "original_db_sha256": "435276dc5a28f59d366bed41fd60281453d046ad90cbde95f0f49a8da04a1b8d",
+  "automatic_hook_tested": false
+}

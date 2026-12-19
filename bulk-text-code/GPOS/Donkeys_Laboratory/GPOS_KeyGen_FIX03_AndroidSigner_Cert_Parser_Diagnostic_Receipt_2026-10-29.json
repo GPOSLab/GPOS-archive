@@ -1,0 +1,33 @@
+{
+  "schema": "gpos.keygen.fix03.apksigner_cert_diag_source_only/1",
+  "date": "2026-10-29",
+  "owner_field_result": "HOLD:ACTUAL_ANDROID_SIGNATURE_WRONG_KEY / native exit 41",
+  "source_sha256": "e0396b6dbd632d1913a022c73b81b1c2cb5d43e1ff32fea3835c049127d01499",
+  "candidate_sha256": "8673b0c1f49ed304383ac6cbe62bf7e6928ee3474b789e0e278f57ef12af5a03",
+  "old_runner_sha256": "c00fca1b5d46c51be7c8421abda17a5af01e3b68f694608626fb77e78347ed2f",
+  "new_runner_sha256": "30f16766a40682ed162feb34c857cbbfc467b40cb0cec6398aa2d55c9cf451d7",
+  "unchanged_source_members": [
+    "GPOS_GPOSKEY1_JvmBridgeFixture.java",
+    "GposKeygenEncryptedSignerPort.java",
+    "recovered_original/DonkeyEncryptedBackup.java",
+    "recovered_qualified/KeyCreator.java"
+  ],
+  "test_count": 9,
+  "pure_diagnostic_cases": {
+    "canonical_match": "ACCEPT",
+    "case_whitespace_match": "ACCEPT",
+    "colon_separated_digest_match": "ACCEPT",
+    "true_wrong_certificate_refused": "ACTUAL_ANDROID_SIGNATURE_CERTIFICATE_PIN_MISMATCH",
+    "unrecognizable_stdout_distinguished": "APKSIGNER_PUBLIC_CERTIFICATE_REPORT_UNREADABLE",
+    "missing_digest_refused": "APKSIGNER_PUBLIC_CERTIFICATE_REPORT_UNREADABLE",
+    "second_signer_refused": "APKSIGNER_EXPECTED_EXACTLY_ONE_CERTIFICATE_SIGNER",
+    "unexpected_signer_number_refused": "APKSIGNER_EXPECTED_EXACTLY_ONE_CERTIFICATE_SIGNER",
+    "false_positive_substring_refused": "APKSIGNER_PUBLIC_CERTIFICATE_REPORT_UNREADABLE"
+  },
+  "source_only": true,
+  "deployed": false,
+  "android_apksigner_executed": false,
+  "phone_retest": false,
+  "real_keys_created": false,
+  "product_release": "PURPLE HOLD"
+}

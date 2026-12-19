@@ -1,0 +1,40 @@
+{
+  "schema": "gpos.keygen.fix03.cert_diagnostic_guard_addendum_source_only/1",
+  "date": "2026-10-29",
+  "current_service_version_at_design": "v10 (read-only from connected Supabase; currentness must be rechecked before any later deployment)",
+  "recovered_candidate_sha256": "8673b0c1f49ed304383ac6cbe62bf7e6928ee3474b789e0e278f57ef12af5a03",
+  "hardened_guard_addendum_sha256": "36cfc789f56cbe10a496e671c42bb088520fee7b3bf61e61268c54b8de1253ef",
+  "runner_before_sha256": "30f16766a40682ed162feb34c857cbbfc467b40cb0cec6398aa2d55c9cf451d7",
+  "runner_after_sha256": "703579625941daf7532fd7d11913e706c368482a1f7e13b256afcc2304db94a7",
+  "unmodified_embedded_members": {
+    "recovered_qualified/KeyCreator.java": "57ffe870900005d4e63dd65ab7571296b99f667298dcd6a655460c7afbc7a1dd",
+    "recovered_original/DonkeyEncryptedBackup.java": "349d877be738aa8a7796a38317ae5884682d3fc8b07fd5cad2f7894685eb7edc",
+    "GposKeygenEncryptedSignerPort.java": "b4552c2372d61b599ee95086da3bb9563c665222c90d1f0619e70e0c76e19b24",
+    "GPOS_GPOSKEY1_JvmBridgeFixture.java": "4bc3f9b7a470f683d412823f87cde04fbc9e2d8f60474ecdab0da936cfd656a3"
+  },
+  "changes": "2 fail-closed raw report-header guards inside existing verify_reported_signing_certificate only",
+  "reversible_exact_source": true,
+  "python_ast_and_compile_only": true,
+  "pure_parser_cases": {
+    "canonical_match": "ACCEPT",
+    "case_whitespace_match": "ACCEPT",
+    "colon_separated_digest_match": "ACCEPT",
+    "wrong_key": "ACTUAL_ANDROID_SIGNATURE_CERTIFICATE_PIN_MISMATCH",
+    "missing_digest": "APKSIGNER_PUBLIC_CERTIFICATE_REPORT_UNREADABLE",
+    "unrecognized_report": "APKSIGNER_PUBLIC_CERTIFICATE_REPORT_UNREADABLE",
+    "two_valid_signers": "APKSIGNER_EXPECTED_EXACTLY_ONE_CERTIFICATE_SIGNER",
+    "second_malformed_signer": "APKSIGNER_EXPECTED_EXACTLY_ONE_CERTIFICATE_SIGNER",
+    "second_only_sha1": "APKSIGNER_EXPECTED_EXACTLY_ONE_CERTIFICATE_SIGNER",
+    "duplicate_valid_digest": "APKSIGNER_EXPECTED_EXACTLY_ONE_CERTIFICATE_SIGNER",
+    "duplicate_malformed_digest": "APKSIGNER_EXPECTED_EXACTLY_ONE_CERTIFICATE_SIGNER",
+    "wrong_signer_number": "APKSIGNER_EXPECTED_EXACTLY_ONE_CERTIFICATE_SIGNER",
+    "partial_digest": "APKSIGNER_PUBLIC_CERTIFICATE_FORMAT_INVALID",
+    "substring_fake": "APKSIGNER_PUBLIC_CERTIFICATE_REPORT_UNREADABLE"
+  },
+  "checks_passed": 14,
+  "android_apksigner_executed": false,
+  "live_deployment": false,
+  "phone_test": false,
+  "permanent_keys": false,
+  "next_approval": "Specific Owner permission before any live v10 update and separate one-shot Termux test."
+}

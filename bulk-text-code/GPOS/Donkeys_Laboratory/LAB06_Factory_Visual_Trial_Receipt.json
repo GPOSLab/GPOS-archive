@@ -1,0 +1,140 @@
+{
+  "work_order": "GPOS LAB06/UI Forge M7.1 x Ad Forge v0.6.2 x Material Factory Chameleon v0.2 isolated visual trial",
+  "date": "2026-10-26",
+  "source_provenance": {
+    "ui_forge": "original m7_gate_engine.js Library bytes",
+    "ad_forge": "original AdForge_v0.6.2-visual-proportion.html Library bytes",
+    "material_factory": "original chameleon-v02-engine.js Library bytes, v0.1 dependency NOT recovered, off-mode fixture only"
+  },
+  "source_work_unchanged": true,
+  "no_native_apk": true,
+  "no_signer": true,
+  "no_release": true,
+  "owner_lab06_6_of_6_field_pass_preserved": true,
+  "ad_forge": {
+    "originalEditorLoaded": true,
+    "originalLayoutAuditLoaded": true,
+    "audit": {
+      "safe": 42,
+      "hard": 0,
+      "warn": 1,
+      "info": 0,
+      "score": 94,
+      "grade": "GREEN",
+      "issues": [
+        {
+          "level": "warn",
+          "code": "CTA_SCALE",
+          "msg": "CTA is taking unusually high visual weight.",
+          "ids": [
+            3
+          ]
+        }
+      ]
+    }
+  },
+  "ui_forge": {
+    "exit": 0,
+    "result": "GREEN",
+    "profiles": [
+      {
+        "name": "360px-scroll-surface",
+        "status": "GREEN",
+        "problems": 0
+      },
+      {
+        "name": "390px-scroll-surface",
+        "status": "GREEN",
+        "problems": 0
+      },
+      {
+        "name": "412px-scroll-surface",
+        "status": "GREEN",
+        "problems": 0
+      }
+    ],
+    "global_problems": [],
+    "scope": "HTML scroll-surface geometry; not Android UI package acceptance"
+  },
+  "material_factory": {
+    "module": "original chameleon-v02-engine.js",
+    "version": "0.2.0",
+    "legacy": "restricted test fixture; v0.1 original not recovered",
+    "options": {
+      "finish": "off",
+      "strength": 100,
+      "warmth": 16,
+      "saturation": 112,
+      "lightStrength": 25,
+      "lightAngle": 22
+    },
+    "input_px": [
+      392,
+      64
+    ],
+    "changes": true,
+    "recipe": {
+      "asset": "LAB06 gold CTA visual specimen",
+      "chameleon": {
+        "schema": "material-factory.chameleon-finish/2",
+        "engineVersion": "0.2.0",
+        "finish": "off",
+        "strength": 100,
+        "warmth": 16,
+        "saturation": 112,
+        "lightStrength": 25,
+        "lightAngle": 22
+      }
+    },
+    "preproduction_only": true
+  },
+  "browser": {
+    "widths": [
+      "360",
+      "390",
+      "412"
+    ],
+    "horizontal_overflow": [],
+    "states": {
+      "permanent": {
+        "mode": "Permanent",
+        "backupVisible": true,
+        "button": "CREATE PERMANENT KEY \u00b7 HOLD",
+        "disabled": true
+      },
+      "temporary": {
+        "mode": "Temporary",
+        "backupHidden": true,
+        "button": "CREATE TEMPORARY KEY"
+      },
+      "settings": {
+        "open": true,
+        "manualUpdate": true
+      },
+      "eye": {
+        "before": "password",
+        "after": "text"
+      },
+      "noCrypto": true
+    }
+  },
+  "failures": [],
+  "overall": "VISUAL_TRIAL_PASS_NATIVE_HOLD",
+  "independent_negative_gates": {
+    "uiBaselineGreen": true,
+    "uiDuplicateRegionRed": true,
+    "uiDetectedCode": "DUPLICATE_REGION_NAME",
+    "chameleonUnsupportedLegacyFinishRejected": true,
+    "chameleonBadRGBARejected": true,
+    "ad_forge_overlap_red": true
+  },
+  "html_self_contained_material_png": true,
+  "original_lab06_owner_field_6_of_6_pass": "Owner-reported on Galaxy S8 Android 9; preserved, not rerun in current trial",
+  "installed_app_untouched": true,
+  "material_factory_status": "PARTIAL: original Chameleon v0.2 math used with off-mode shim; authentic Chameleon v0.1 core, Gecko native integration and finish presets NOT re-executed",
+  "source_files_sha256": {
+    "KeyGen_LAB06_UI_AdForge_MaterialFactory_TRIAL.html": "e362d8b2a8eedd6b3cabfc97ecb64bb939bf282e21e361f36cc6b5656be33ca1",
+    "sources/m7_gate_engine.js": "19a225f999d2fd3d42bc99ee24dcd06d7a8e4c3f6b735d9d09b350bccc9c4986",
+    "sources/chameleon-v02-engine.js": "8e55acc7ed00afd9fc2a89230f5fb74538a11e1f180e5fbbbbf19ab6c23b96e9"
+  }
+}

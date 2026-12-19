@@ -1,0 +1,15 @@
+{
+  "schema": "gpos.antis_kid.onebatch/independent_static_recheck/1",
+  "pass": true,
+  "bundle_sha256": "74c4a29579ba9950d914d697914a9d7e72fab61f014d5de0599a73a1dfadb966",
+  "files_sha_rechecked": 62,
+  "zip_member_count": 64,
+  "coldstart_witness_check_count": 74,
+  "disposable_run_verified_from_witness": true,
+  "new_worker_invoked_in_this_static_audit": false,
+  "no_production_install": true,
+  "no_owner_device": true,
+  "native_chat_host_ingress": "HOLD",
+  "legacy_r014f": "OPEN",
+  "conditional_live_batch_requires_specific_authorization": true
+}

@@ -1,0 +1,14 @@
+{
+  "checks": [
+    "exact pinned original client loads",
+    "one simulated call, advisory only",
+    "unfinished rejected",
+    "extra field rejected",
+    "duplicate key rejected",
+    "overlong rejected",
+    "blank rejected"
+  ],
+  "count": 7,
+  "real_qwen_calls": 0,
+  "probe_sha256": "5a537c0d5276c18ea484db2e4421fa5119f139093e6a861b46c1832783992d32"
+}
