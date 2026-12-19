@@ -1,0 +1,4 @@
+record_id,customer,item,quantity,unit_price,currency
+A001,Harbour Pub,Lager,6,4.50,CAD
+A002,Oak Cellar,Stout,4,5.75,CAD
+A003,Maple Taproom,Water,2,0.00,CAD

@@ -1,0 +1,24 @@
+{
+  "changed": true,
+  "claim_agrees": false,
+  "claimed_colour": "GREEN",
+  "colour_alert": "FALSE_GREEN",
+  "is_live_gpos_proven": false,
+  "previous_sensor": "YELLOW",
+  "previous_verdict": "ORANGE",
+  "quick_recheck": true,
+  "reason_codes": [
+    "ARTIFACT_SET_CHANGED_SINCE_SNAPSHOT",
+    "LOCAL_EVIDENCE_NOT_AUTHENTICATED_OR_INDEPENDENT",
+    "MISSING_REQUIRED_COMMAND",
+    "REQUEST_HASH_MISMATCH",
+    "STAGE_COUNT_INCOMPLETE"
+  ],
+  "scope": "LOCAL_UNATTESTED",
+  "sensor": "RED",
+  "source_digest": "4657ece598e1ed359faf5669e7d3c688b358def76592706d195905fd5b3cbd66",
+  "verdict": "RED",
+  "verified_artifacts": {
+    "owner_work_order.txt": "7d5a01880cb17ba1977ec0124a9676f87a96561446a257360820ab75bef00251"
+  }
+}

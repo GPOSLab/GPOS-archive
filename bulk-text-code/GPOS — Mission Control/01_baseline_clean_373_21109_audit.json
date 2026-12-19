@@ -1,0 +1,21 @@
+{
+  "schema": "gpos/data-steward-recovery01/report/1",
+  "version": "DataSteward-RECOVERY01-2026-11-21",
+  "mode": "audit",
+  "source_format": "csv",
+  "input_file": "C:\\Users\\GPOS\\Desktop\\DATA STEWARD\\R01\\practice\\01_baseline_clean.csv",
+  "input_sha256": "61c5cde6e5ee8087ee355587d3f40a63fdbb9c633a63a7501a12e9630025a72f",
+  "report_file": "C:\\Users\\GPOS\\Desktop\\DATA STEWARD\\R01\\output\\01_baseline_clean_373_21109_audit.json",
+  "data_rows": 3,
+  "columns": 6,
+  "trim_approved": false,
+  "proposed_trims": 0,
+  "applied_trims": 0,
+  "formula_guards": 0,
+  "issues": [],
+  "limitations": [
+    "New recovery source branch; original RC04/P02 unavailable",
+    "CSV export only; XLSX original never modified",
+    "No native Windows device result, no C LIGHT integration"
+  ]
+}

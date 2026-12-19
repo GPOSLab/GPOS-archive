@@ -1,0 +1,10 @@
+source_record_row,column,issue_code,disposition,reason
+4,amount,PRECISION_TAIL,REVIEW_REQUIRED,More than two decimal places; exact text preserved
+6,amount,NONSTANDARD_AMOUNT,REVIEW_REQUIRED,Unrecognized money format; no automatic conversion
+8,id,DUPLICATE_ID,REVIEW_REQUIRED,Repeated identifier; no automatic deletion
+9,amount,PRECISION_TAIL,REVIEW_REQUIRED,More than two decimal places; exact text preserved
+10,notes,FORMULA_LIKE_TEXT,GUARDED_REVIEW_REQUIRED,Leading apostrophe added to export; confirm intended text and downstream spreadsheet behavior
+12,amount,NONSTANDARD_AMOUNT,REVIEW_REQUIRED,Unrecognized money format; no automatic conversion
+13,id,MISSING_ID,REVIEW_REQUIRED,Missing identifier; no value invented
+13,amount,MISSING_AMOUNT,REVIEW_REQUIRED,Missing amount; do not invent a value
+14,amount,PRECISION_TAIL,REVIEW_REQUIRED,More than two decimal places; exact text preserved

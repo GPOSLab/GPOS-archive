@@ -1,0 +1,123 @@
+{
+  "schema": "gpos/micrathene/s04/actual-lab05-fairy-jobs/0.1",
+  "scope": "Existing LAB05 offline Fairy workers in disposable Micrathene child; no phone/device/build/signing/release",
+  "baseline_sha256": {
+    "MB_BLUE_DRAGON_VECTOR.svg": "3d66d435861aa456334f925f4feee93b27ac94d34b1ba374ea9dc8bd52ee5028",
+    "S04_EVIDENCE.json": "1631e5a31ca6c473700a4b3f06b58967f6db627b38306b0bd44a05aba2e0ee4c",
+    "expected_signoffs.json": "1dcd3a1f18cb652d7863253c518d6683996189add8cdce87b4c49ee8bc1f053c"
+  },
+  "binary_sha256": "218f57ebffb912f33c48e0337df34a5a213287581b09e919f48d91387783b4bc",
+  "cards": [
+    {
+      "id": "MICRATHENE_S04_001",
+      "worker": "art",
+      "supervisor": "Engineering",
+      "tool": "svg-inspector",
+      "result_http": 403,
+      "code": "HOLD_ASSIGNMENT",
+      "output": "receipts/forged_art.json",
+      "data": null
+    },
+    {
+      "id": "MICRATHENE_S04_002",
+      "worker": "evidence",
+      "supervisor": "QA",
+      "tool": "sha256",
+      "result_http": 422,
+      "code": "HOLD_WORKER",
+      "output": "receipts/badsha.json",
+      "data": null
+    },
+    {
+      "id": "MICRATHENE_S04_003",
+      "worker": "source",
+      "supervisor": "Production",
+      "tool": "source-ferry",
+      "result_http": 200,
+      "code": "LAB_JOB_COMPLETED",
+      "output": "out/source_export",
+      "data": {
+        "state": "ZIP_CREATED_SOURCE_UNQUALIFIED",
+        "zip_path": "/mnt/data/GPOS_Micrathene_Correction/S04/IndependentQA/ActualFairyJobs/out/source_export/GPOS_Source_Fairy_MICRATHENE_S04_003_20261025T013605Z.zip",
+        "zip_sha256": "b8ce02c04ca155cade7b7960636a9c0b4838377ca18dfa84746b352b0e1a914d",
+        "files": 2,
+        "bytes_source": 4625
+      }
+    },
+    {
+      "id": "MICRATHENE_S04_004",
+      "worker": "evidence",
+      "supervisor": "QA",
+      "tool": "sha256",
+      "result_http": 200,
+      "code": "LAB_JOB_COMPLETED",
+      "output": "receipts/fairy_evidence.json",
+      "data": {
+        "bytes": 1078,
+        "evidence": "observed_bytes_not_product_pass",
+        "path": "data/MB_BLUE_DRAGON_VECTOR.svg",
+        "sha256": "3d66d435861aa456334f925f4feee93b27ac94d34b1ba374ea9dc8bd52ee5028"
+      }
+    },
+    {
+      "id": "MICRATHENE_S04_005",
+      "worker": "art",
+      "supervisor": "Art School",
+      "tool": "svg-inspector",
+      "result_http": 200,
+      "code": "LAB_JOB_COMPLETED",
+      "output": "receipts/fairy_art.json",
+      "data": {
+        "altered": false,
+        "attributes": {
+          "height": "512",
+          "viewBox": "0 0 512 512",
+          "width": "512"
+        },
+        "operation": "inspection_only",
+        "sha256": "3d66d435861aa456334f925f4feee93b27ac94d34b1ba374ea9dc8bd52ee5028",
+        "svg": "data/MB_BLUE_DRAGON_VECTOR.svg"
+      }
+    },
+    {
+      "id": "MICRATHENE_S04_006",
+      "worker": "barrymore-support",
+      "supervisor": "Operations",
+      "tool": "receipt-watch",
+      "result_http": 200,
+      "code": "LAB_JOB_COMPLETED",
+      "output": "receipts/barrymore_missing.json",
+      "data": {
+        "missing": [
+          "receipts/marge_final_cut.json",
+          "receipts/spike_approval.json",
+          "receipts/ui_forge_signoff.json"
+        ],
+        "present_count": 2,
+        "stale": [],
+        "status": "OBSERVED_ONLY_NO_AUTONOMOUS_HEARTBEAT"
+      }
+    }
+  ],
+  "independent_checks": {
+    "negative_wrong_supervisor_rejected": true,
+    "negative_wrong_sha_rejected": true,
+    "source_fairy_exact_source_bytes": true,
+    "evidence_fairy_hash_matches_source": true,
+    "art_fairy_inspection_only_did_not_approve_geometry": true,
+    "barrymore_missing_signoffs_detected": true,
+    "input_files_preserved": true
+  },
+  "barrymore_result": {
+    "missing": [
+      "receipts/marge_final_cut.json",
+      "receipts/spike_approval.json",
+      "receipts/ui_forge_signoff.json"
+    ],
+    "present_count": 2,
+    "stale": [],
+    "status": "OBSERVED_ONLY_NO_AUTONOMOUS_HEARTBEAT"
+  },
+  "verdict": "LAB_REAL_WORKERS_EXECUTED__PRODUCT_RELEASE_HOLD",
+  "note": "Fairy job receipt is worker/process evidence, not credential-backed independent character sign-off."
+}

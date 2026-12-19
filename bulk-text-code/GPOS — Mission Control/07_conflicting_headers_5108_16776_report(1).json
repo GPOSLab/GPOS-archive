@@ -1,0 +1,39 @@
+{
+  "outcome": "HOLD",
+  "error": "export blocked by ambiguous headers, ragged row, XLSX formula, or unapproved Green Grid schema; inspect HOLD issues",
+  "changes": [],
+  "changed_cells": 0,
+  "review_required": 1,
+  "corrections": 0,
+  "schema": "gpos/data-steward-recovery03/report/3",
+  "version": "DataSteward-RECOVERY03-2026-11-22",
+  "mode": "export",
+  "source_format": "csv",
+  "input_file": "C:\\Users\\GPOS\\Desktop\\DATA STEWARD\\R02\\practice\\07_conflicting_headers.csv",
+  "input_sha256": "a6aa6239e561551f3428266bc24c55d365c45d67e63c01934b6dce9cc38e4769",
+  "report_file": "C:\\Users\\GPOS\\Desktop\\DATA STEWARD\\R03\\output\\07_conflicting_headers_5108_16776_report.json",
+  "data_rows": 1,
+  "columns": 6,
+  "trim_approved": false,
+  "proposed_trims": 0,
+  "applied_trims": 0,
+  "formula_guards": 0,
+  "issues": [
+    {
+      "level": "HOLD",
+      "code": "DUPLICATE_HEADER",
+      "row": 1,
+      "column": "customer",
+      "detail": "Same header after whitespace/case comparison",
+      "disposition": "EXPORT_BLOCKED"
+    }
+  ],
+  "limitations": [
+    "RECOVERY03 is a new recovery branch; RC04/P02 source remains unavailable",
+    "XLSX output uses frozen Green Grid v3 orders presentation only; arbitrary input schemas and workbook semantics remain unsupported",
+    "Green Grid v3 priority coloring remains proposed, not an independently certified decision policy",
+    "Spreadsheet formula text has only an output-text guard; downstream spreadsheet safety is not independently certified",
+    "Operator --approve-trim flag does not identify an individual approver or capture customer consent",
+    "Current file receipt does not certify extended Windows uptime or customer service release"
+  ]
+}

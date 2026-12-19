@@ -1,0 +1,131 @@
+{
+  "schema": "gpos/micrathene/s06/lab05/real-workers/0.1",
+  "worker_binary_sha256": "218f57ebffb912f33c48e0337df34a5a213287581b09e919f48d91387783b4bc",
+  "executed_worker_jobs": [
+    {
+      "job": {
+        "job_id": "MICRATHENE_S06_01",
+        "worker": "evidence",
+        "supervisor": "Art School",
+        "tool": "sha256",
+        "approved": true,
+        "inputs": [
+          "data/MainActivity.java"
+        ],
+        "output": "receipts/wrong_supervisor.json",
+        "expected_sha": "a21102effc0a200df4536d3f822030c77475071d57c08561670f938ef29a9d73"
+      },
+      "status": 403,
+      "response_code": "HOLD_ASSIGNMENT"
+    },
+    {
+      "job": {
+        "job_id": "MICRATHENE_S06_02",
+        "worker": "source",
+        "supervisor": "Production",
+        "tool": "source-ferry",
+        "approved": true,
+        "inputs": [
+          "data/MainActivity.java",
+          "data/ControlLayoutPolicy.java",
+          "data/TabSessionPolicy.java",
+          "data/MediaScriptContract.java",
+          "data/AdShieldPolicy.java",
+          "data/UI_FORGE_S06_RECEIPT.json",
+          "data/portrait_report.json",
+          "data/S06_DONKEY_INDEPENDENT_RECEIPT.json"
+        ],
+        "output": "out/s06-source-escrow"
+      },
+      "status": 200,
+      "response_code": "LAB_JOB_COMPLETED"
+    },
+    {
+      "job": {
+        "job_id": "MICRATHENE_S06_03",
+        "worker": "evidence",
+        "supervisor": "QA",
+        "tool": "sha256",
+        "approved": true,
+        "inputs": [
+          "data/MainActivity.java"
+        ],
+        "output": "receipts/witness_0.json",
+        "expected_sha": "a21102effc0a200df4536d3f822030c77475071d57c08561670f938ef29a9d73"
+      },
+      "status": 200,
+      "response_code": "LAB_JOB_COMPLETED"
+    },
+    {
+      "job": {
+        "job_id": "MICRATHENE_S06_04",
+        "worker": "evidence",
+        "supervisor": "QA",
+        "tool": "sha256",
+        "approved": true,
+        "inputs": [
+          "data/MediaScriptContract.java"
+        ],
+        "output": "receipts/witness_1.json",
+        "expected_sha": "7bc05ef4b524529700afd6146f88a7451f4ac22944abb613bd2fba947b9c9dd0"
+      },
+      "status": 200,
+      "response_code": "LAB_JOB_COMPLETED"
+    },
+    {
+      "job": {
+        "job_id": "MICRATHENE_S06_05",
+        "worker": "evidence",
+        "supervisor": "QA",
+        "tool": "sha256",
+        "approved": true,
+        "inputs": [
+          "data/UI_FORGE_S06_RECEIPT.json"
+        ],
+        "output": "receipts/witness_2.json",
+        "expected_sha": "5f79a3489cb506ede0f5b5402eb0506ae1b257b0ce1f983774f7486d12cfda25"
+      },
+      "status": 200,
+      "response_code": "LAB_JOB_COMPLETED"
+    },
+    {
+      "job": {
+        "job_id": "MICRATHENE_S06_06",
+        "worker": "barrymore-support",
+        "supervisor": "Operations",
+        "tool": "receipt-watch",
+        "approved": true,
+        "inputs": [
+          "data/required_signoffs.json"
+        ],
+        "output": "receipts/missing_signoffs.json",
+        "max_age_seconds": 86400
+      },
+      "status": 200,
+      "response_code": "LAB_JOB_COMPLETED"
+    }
+  ],
+  "intake_hashes": {
+    "MainActivity.java": "a21102effc0a200df4536d3f822030c77475071d57c08561670f938ef29a9d73",
+    "ControlLayoutPolicy.java": "f0f116b4cab04bafd6282a7d1a742586e2d9aa640934d126f7210696ab951260",
+    "TabSessionPolicy.java": "c32829e0b2442f74ab080346435f558864f60b6a0bd3f769e73254cc7d898f20",
+    "MediaScriptContract.java": "7bc05ef4b524529700afd6146f88a7451f4ac22944abb613bd2fba947b9c9dd0",
+    "AdShieldPolicy.java": "b502d3e3ef621f8d60d808f0ac67cd08ade6c230927aa8eb1847a0e2727b15f9",
+    "UI_FORGE_S06_RECEIPT.json": "5f79a3489cb506ede0f5b5402eb0506ae1b257b0ce1f983774f7486d12cfda25",
+    "portrait_report.json": "6dba26e8de02c94bab3f31b114b4bce57900b32ac6a3fcdf0b5a670dce513a69",
+    "S06_DONKEY_INDEPENDENT_RECEIPT.json": "5e632900c16caff55dfce213947fe505fa94d1cf0cb0d5f44a50180ac6de2de4"
+  },
+  "source_fairy_exact_archive": true,
+  "evidence_fairy_witnesses": 3,
+  "false_supervisor_rejected": true,
+  "barrymore_missing_signoffs": [
+    "receipts/blue_dragon_mb_approved.json",
+    "receipts/marge_final_cut.json",
+    "receipts/jenny_android9_acceptance.json",
+    "receipts/farnsworth_independent_runtime.json",
+    "receipts/spike_factory_pass.json",
+    "receipts/owner_deployment_approval.json"
+  ],
+  "independent_department_signatures": {},
+  "status": "LAB_EVIDENCE_ONLY_RELEASE_HOLD"
+}

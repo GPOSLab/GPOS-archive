@@ -1,0 +1,110 @@
+{
+  "template_id": "CHA_IMAGE_JOB",
+  "version": 1,
+  "status": "active",
+  "project": "CHA",
+  "factory_lane": "F1",
+  "purpose": "Turn a plain-language Owner image request into a complete, provenance-bound CHA job without requiring the Owner to fill technical fields.",
+  "owner_interface": {
+    "normal_usage": "Owner simply asks CHA to paint/draw/create something in plain language.",
+    "minimum_required_input": "A meaningful image request.",
+    "clarification_policy": "Do not ask follow-up questions unless essential information is genuinely missing or the request is ambiguous enough to prevent execution.",
+    "default_behavior": "F1 resolves technical details automatically and keeps the Owner-facing interaction simple."
+  },
+  "identity": {
+    "job_name": "AUTO_FROM_REQUEST",
+    "job_type": "cha_image_generation",
+    "priority_default": "normal"
+  },
+  "worker_requirements": {
+    "worker_role": "CHA_artist",
+    "required_capabilities": [
+      "prompt_to_image",
+      "png_output",
+      "hash_receipt",
+      "preview_output"
+    ],
+    "paid_provider_allowed": false,
+    "substitute_image_generator_allowed": false,
+    "fallback_policy": "HOLD rather than silently substituting a non-CHA generator"
+  },
+  "prompt_resolution": {
+    "preserve_owner_intent": true,
+    "auto_fill_unstated_technical_fields": true,
+    "do_not_overcomplicate_simple_requests": true,
+    "default_negative_constraints": [
+      "no unrelated characters",
+      "no unwanted extra text",
+      "no unnecessary clutter"
+    ],
+    "text_handling": {
+      "owner_text_must_be_preserved_in_prompt": true,
+      "exact_text_is_a_capability_test_when_backend_native_typography_is_false": true,
+      "do_not_mark_whole_image_failed_only_because_typography_is_imperfect": true
+    }
+  },
+  "output_contract": {
+    "image_count_default": 1,
+    "canonical_format": "PNG",
+    "default_target_size": "512x512",
+    "preserve_original_output": true,
+    "source_sha256_required": true,
+    "preview_required": true,
+    "preview_sha256_required": true,
+    "preview_must_be_derived_from_exact_source": true,
+    "artifact_destination": "GPOS/CHA/ARTIFACTS",
+    "preview_destination": "GPOS/CHA/PREVIEWS"
+  },
+  "provenance": {
+    "must_be_actual_CHA_output": true,
+    "record_worker_id": true,
+    "record_backend": true,
+    "record_model_version": true,
+    "record_seed_if_available": true,
+    "record_resolved_prompt": true,
+    "record_source_sha256": true,
+    "record_preview_sha256": true
+  },
+  "machine_gate": {
+    "required": true,
+    "checks": [
+      "output_exists",
+      "output_decodes",
+      "mime_is_image",
+      "dimensions_recorded",
+      "source_hash_recorded",
+      "preview_generated",
+      "preview_hash_recorded",
+      "preview_bound_to_exact_source",
+      "receipt_recorded"
+    ],
+    "failure_action": "HOLD"
+  },
+  "human_gate": {
+    "required": true,
+    "allowed_decisions": ["KEEP", "REJECT"],
+    "reject_reason_required": true,
+    "decision_bound_to_exact_source_hash": true,
+    "no_promotion_before_decision": true
+  },
+  "failure_policy": {
+    "worker_unavailable": "HOLD",
+    "transport_failure": "HOLD_AND_REPAIR_SMALLEST_SEAM",
+    "preview_failure": "HOLD_VISUAL_GATE",
+    "never_silently_substitute_external_image_model": true,
+    "preserve_green_components": true
+  },
+  "delivery": {
+    "show_preview_in_chat": true,
+    "owner_should_not_need_manual_file_transfer": true,
+    "normal_path": "Owner request -> F1 resolves job -> CHA worker -> PNG -> hash -> preview -> chat -> KEEP/REJECT -> receipt"
+  },
+  "future_owner_experience": {
+    "expected_command_style": [
+      "CHA, paint me ...",
+      "CHA, make me ...",
+      "Try my machine on ..."
+    ],
+    "technical_forms_required_from_owner": false
+  }
+}

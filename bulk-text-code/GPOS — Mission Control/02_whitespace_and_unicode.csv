@@ -1,0 +1,4 @@
+﻿record_id,customer,item,quantity,unit_price,currency
+ W001 ,  Brasserie Été  ,Café crème, 3 , 5.25 ,CAD
+W002,Le Château,Crème brûlée,2,7.00,CAD
+W003, pub	name ,Привет / سلام / 你好,1,0.99,CAD

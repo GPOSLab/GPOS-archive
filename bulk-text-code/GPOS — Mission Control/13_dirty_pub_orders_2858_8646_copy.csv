@@ -1,0 +1,15 @@
+id,customer_name,email,amount,currency,status,notes
+0001,"  Alex Smith  ",alex@example.test,19.50,CAD,Paid,Regular Friday order
+0002,Émilie Tremblay,emilie@example.test,0.10,CAD,Paid,Accents should survive unchanged
+0003,Priya Shah,priya@example.test,0.30000000000000004,CAD,Pending,Do not round decimals
+0004,Sam O'Brien,sam@example.test,-12.50,CAD,Refund,A negative number is not a formula
+0005,Morgan Lee,morgan@example.test,"1,234.50",CAD,Review,Thousands separator is a review item
+0006,Jess Rivera,jess@example.test,29.00,CAD,Paid,"Quoted speech: ""Last call!"""
+0006,Jess Rivera,jess@example.test,29.00,CAD,Duplicate,Duplicate ID; do not auto-delete
+0008," Noor Ali ",noor@example.test,18.990000000000001,CAD,Paid,Leading/trailing name spaces
+0009,Wei Chen,wei@example.test,7.25,CAD,Paid,"'=HYPERLINK(""https://example.test"",""click"")"
+0010,Taylor Jordan,taylor@example.test,13.13,CAD,Pending,"First line
+Second line of same cell"
+0011,Luca Rossi,luca@example.test,1e6,CAD,Review,Scientific notation as text
+,Casey Kim,casey@example.test,,CAD,Review,Missing id and amount for manual review
+0013,Zoë Martin,zoe@example.test,12345678901234567890.00000000000000000001,CAD,Paid,Large exact decimal retained as text

@@ -1,0 +1,4 @@
+source_record_row,data_row,column,before_display,after_display,rule,reason,authorization,exact_values_in_json
+2,1,customer_name,"  Alex Smith  ",Alex Smith,TRIM-001,Remove leading/trailing whitespace only,operator flag --approve-trim; customer approval not independently verified,YES
+9,8,customer_name," Noor Ali ",Noor Ali,TRIM-001,Remove leading/trailing whitespace only,operator flag --approve-trim; customer approval not independently verified,YES
+10,9,notes,[FORMULA-LIKE VALUE: inspect JSON report as text],"'=HYPERLINK(""https://example.test"",""click"")",FORMULA-GUARD-001,Prefix formula-like value with apostrophe in exported CSV,automatic output guard; downstream safety unverified,YES

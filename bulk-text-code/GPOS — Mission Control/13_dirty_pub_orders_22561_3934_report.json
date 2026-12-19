@@ -1,0 +1,157 @@
+{
+  "outcome": "EXPORTED",
+  "changes": [
+    {
+      "source_record_row": 2,
+      "data_row": 1,
+      "column": "customer_name",
+      "before": "  Alex Smith  ",
+      "after": "Alex Smith",
+      "rule": "TRIM-001",
+      "why": "Remove leading/trailing whitespace only",
+      "authorization": "operator flag --approve-trim; customer approval not independently verified"
+    },
+    {
+      "source_record_row": 9,
+      "data_row": 8,
+      "column": "customer_name",
+      "before": " Noor Ali ",
+      "after": "Noor Ali",
+      "rule": "TRIM-001",
+      "why": "Remove leading/trailing whitespace only",
+      "authorization": "operator flag --approve-trim; customer approval not independently verified"
+    },
+    {
+      "source_record_row": 10,
+      "data_row": 9,
+      "column": "notes",
+      "before": "=HYPERLINK(\"https://example.test\",\"click\")",
+      "after": "'=HYPERLINK(\"https://example.test\",\"click\")",
+      "rule": "FORMULA-GUARD-001",
+      "why": "Prefix formula-like value with apostrophe in exported CSV",
+      "authorization": "automatic output guard; downstream safety unverified"
+    }
+  ],
+  "changed_cells": 3,
+  "review_required": 9,
+  "corrections": 2,
+  "changes_file": "C:\\Users\\GPOS\\Desktop\\DATA STEWARD\\R03\\output\\13_dirty_pub_orders_22561_3934_changes.csv",
+  "review_file": "C:\\Users\\GPOS\\Desktop\\DATA STEWARD\\R03\\output\\13_dirty_pub_orders_22561_3934_needs_review.csv",
+  "summary_file": "C:\\Users\\GPOS\\Desktop\\DATA STEWARD\\R03\\output\\13_dirty_pub_orders_22561_3934_summary.txt",
+  "changes_sha256": "f5f11f26ef667cf92c5730c0de0627df7b9e09578264eb917bfd7b9ea7f951c4",
+  "review_sha256": "f6f8c7b3f022fcfdf0b69dd928d256b9298a7cadb3bb27254c5c1c68620dffa3",
+  "summary_sha256": "76196a4fbb3af88f1a7539cd69962e40e50ec333ccfc92d0548cf310db9a11ef",
+  "schema": "gpos/data-steward-recovery03/report/3",
+  "version": "DataSteward-RECOVERY03-2026-11-22",
+  "mode": "export",
+  "source_format": "csv",
+  "input_file": "C:\\Users\\GPOS\\Desktop\\DATA STEWARD\\R03\\practice\\13_dirty_pub_orders.csv",
+  "input_sha256": "f8e06fd9e41b73e90d70e3d6c712e303ddae63ee307166a803300ce0e58d943a",
+  "output_file": "C:\\Users\\GPOS\\Desktop\\DATA STEWARD\\R03\\output\\13_dirty_pub_orders_22561_3934_trim_approved.csv",
+  "output_sha256": "0cdf7390edd51c9513b9daea8149263970bfe730f15a66048a136f9dd8a8e2a1",
+  "report_file": "C:\\Users\\GPOS\\Desktop\\DATA STEWARD\\R03\\output\\13_dirty_pub_orders_22561_3934_report.json",
+  "data_rows": 13,
+  "columns": 7,
+  "trim_approved": true,
+  "proposed_trims": 2,
+  "applied_trims": 2,
+  "formula_guards": 1,
+  "issues": [
+    {
+      "level": "REVIEW",
+      "code": "WHITESPACE",
+      "row": 2,
+      "column": "customer_name",
+      "detail": "Whitespace removed from the exported copy under --approve-trim",
+      "disposition": "CORRECTED"
+    },
+    {
+      "level": "REVIEW",
+      "code": "PRECISION_TAIL",
+      "row": 4,
+      "column": "amount",
+      "detail": "More than two decimal places; exact text preserved",
+      "disposition": "REVIEW_REQUIRED"
+    },
+    {
+      "level": "REVIEW",
+      "code": "NONSTANDARD_AMOUNT",
+      "row": 6,
+      "column": "amount",
+      "detail": "Unrecognized money format; no automatic conversion",
+      "disposition": "REVIEW_REQUIRED"
+    },
+    {
+      "level": "REVIEW",
+      "code": "DUPLICATE_ID",
+      "row": 8,
+      "column": "id",
+      "detail": "Repeated identifier; no automatic deletion",
+      "disposition": "REVIEW_REQUIRED"
+    },
+    {
+      "level": "REVIEW",
+      "code": "WHITESPACE",
+      "row": 9,
+      "column": "customer_name",
+      "detail": "Whitespace removed from the exported copy under --approve-trim",
+      "disposition": "CORRECTED"
+    },
+    {
+      "level": "REVIEW",
+      "code": "PRECISION_TAIL",
+      "row": 9,
+      "column": "amount",
+      "detail": "More than two decimal places; exact text preserved",
+      "disposition": "REVIEW_REQUIRED"
+    },
+    {
+      "level": "REVIEW",
+      "code": "FORMULA_LIKE_TEXT",
+      "row": 10,
+      "column": "notes",
+      "detail": "Leading apostrophe added to export; confirm intended text and downstream spreadsheet behavior",
+      "disposition": "GUARDED_REVIEW_REQUIRED"
+    },
+    {
+      "level": "REVIEW",
+      "code": "NONSTANDARD_AMOUNT",
+      "row": 12,
+      "column": "amount",
+      "detail": "Unrecognized money format; no automatic conversion",
+      "disposition": "REVIEW_REQUIRED"
+    },
+    {
+      "level": "REVIEW",
+      "code": "MISSING_ID",
+      "row": 13,
+      "column": "id",
+      "detail": "Missing identifier; no value invented",
+      "disposition": "REVIEW_REQUIRED"
+    },
+    {
+      "level": "REVIEW",
+      "code": "MISSING_AMOUNT",
+      "row": 13,
+      "column": "amount",
+      "detail": "Missing amount; do not invent a value",
+      "disposition": "REVIEW_REQUIRED"
+    },
+    {
+      "level": "REVIEW",
+      "code": "PRECISION_TAIL",
+      "row": 14,
+      "column": "amount",
+      "detail": "More than two decimal places; exact text preserved",
+      "disposition": "REVIEW_REQUIRED"
+    }
+  ],
+  "limitations": [
+    "RECOVERY03 is a new recovery branch; RC04/P02 source remains unavailable",
+    "XLSX output uses frozen Green Grid v3 orders presentation only; arbitrary input schemas and workbook semantics remain unsupported",
+    "Green Grid v3 priority coloring remains proposed, not an independently certified decision policy",
+    "Spreadsheet formula text has only an output-text guard; downstream spreadsheet safety is not independently certified",
+    "Operator --approve-trim flag does not identify an individual approver or capture customer consent",
+    "Current file receipt does not certify extended Windows uptime or customer service release"
+  ]
+}
