@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<title>Data Steward DS monogram — WünderKinder WK002 stroke-rendered candidate REV01</title>
+<desc>Product-specific geometric D and S paths made from straight segments. Rendered through existing WünderKinder Lesson 002 Canvas; no font or image generator.</desc>
+<rect width="512" height="512" fill="#274838"/>
+<rect x="24" y="24" width="464" height="464" rx="34" fill="none" stroke="#A7834B" stroke-width="4.5"/>
+<rect x="31" y="31" width="450" height="450" rx="28" fill="none" stroke="#365949" stroke-width="1.1"/>
+<g fill="none" stroke="#E8D7AE" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"><polyline points="112,132 176,132 219,148 250,176 270,216 278,256 270,296 250,336 219,364 176,380 112,380 112,132"/><polyline points="416,158 389,137 354,128 322,138 296,160 283,190 286,218 307,240 341,255 377,269 403,290 414,318 406,345 384,367 352,381 319,379 286,363 266,345"/></g>
+<path d="M 96 420 L 420 420" fill="none" stroke="#E8D7AE" stroke-width="6.4" stroke-linecap="round"/>
+</svg>

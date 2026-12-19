@@ -1,0 +1,218 @@
+/* eslint-disable @stylistic/semi */
+/* Webamp integration */
+
+import Webamp from 'https://esm.archive.org/webamp@2.2.0/butterchurn'
+import Cookies from 'https://esm.archive.org/js-cookie'
+import 'https://av.archive.org/js/playset.js'
+
+
+import $ from '../util/jquery.js'
+import log from '../util/log.js'
+import cgiarg from '../util/cgiarg.js'
+import onclick from '../util/onclick.js'
+import AJS from '../archive/archive.js'
+
+/* Add To User List Button */
+import '../ia-item-userlists/ia-item-userlists.js'
+
+import '../flags/flags.js'
+
+// xxx  hook in to future 'onComplete()' for history replaceState url updaate
+// xxx  hook in to future 'onComplete()' for playset
+// xxx  responsive + resize
+//
+// Optional CGI arg pattern: '?webamp=ID' -- use if ID (from /details/winampskins) has .wsz in it.
+// eg: ?webamp=winampskin_wonder_woman_wonder_woman_s_wrath_by_orgie666-dbeyyw4
+class IAWebamp {
+  constructor() {
+    log('webamp constructor')
+    onclick('.js-webamp-use_skin_for_audio_items', IAWebamp.use_skin_for_audio_items)
+    onclick('.js-webamp-exit_webamp', IAWebamp.remove_webamp_cookie, 'default');
+
+    const playlistJSON = $('.js-webamp-playlist').val()
+    if (playlistJSON === undefined  &&  !$('body').hasClass('js-webamp-skin-item'))
+      return
+
+    // Maybe we should also disable Webamp on mobile.
+    // Touch targets make it pretty unusable.
+    if (!Webamp  ||  !Webamp.browserIsSupported()) {
+      AJS.modal_add(IAWebamp.modal_selector, {
+        title: "Browser doesn't seem to support WebAmp",
+        body: '<center>Microsoft Internet Explorer and some other browsers cannot use WebAmp yet.<br/><img src="/images/llama.png"/></center>',
+      }).modal('show');
+      $('#theatre-controls').css('visibility', 'visible')
+
+      return
+    }
+
+    const playlist = (playlistJSON === undefined ? false : JSON.parse(playlistJSON))
+    // log('webamp', playlist)
+
+    const pre = 'https://archive.org/cors/'
+
+    const options = {
+      zIndex: 999,
+      // This info would need to be supplied by the server to reflect the tracks in this item.
+      initialTracks: [
+        {
+          // Explicitly define metadata and duration so that Webamp does not attempt to
+          // proactively fetch the file to read id3 tags/length.
+          metaData: { artist: 'DJ Mike Llama', title: "Llama Whippin' Intro" },
+          duration: 5.322286,
+          url: 'https://archive.org/download/webamp/llama-2.91.mp3',
+        },
+      ],
+      availableSkins: [{
+        name: 'Internet Archive',
+        url: `${pre}winamp_skin_internet_archive/Internet_Archive_Winamp_Skin.wsz`,
+      }, {
+        name: 'The Hustler',
+        url: `${pre}winampskin_The_Hustler/The_Hustler.wsz`,
+      }, {
+        name: 'Classic Mario',
+        url: `${pre}winampskin_classic_mario/classic_mario.wsz`,
+      }, {
+        name: 'zlomp',
+        url: `${pre}winampskin_zlomp/zlomp.wsz`,
+      }, {
+        name: 'Old Mac OS',
+        url: `${pre}winampskin_Old_Mac-OS/Old_Mac-OS.wsz`,
+      }, {
+        name: 'v2 technics white resting',
+        url: `${pre}winampskin_v2_technics_white_resting_by_johnnyg0/v2_technics_white_resting_by_johnnyg0.wsz`,
+      }, {
+        name: 'nightcrawler',
+        url: `${pre}winampskin_nightcrawler_by_t_k/nightcrawler_by_t_k.wsz`,
+      }, {
+        name: 'Windows Classic',
+        url: `${pre}winampskin_Windows_Classic/Windows_Classic.wsz`,
+      }, {
+        name: "Wonder Woman's Wrath",
+        url: `${pre}winampskin_wonder_woman_wonder_woman_s_wrath_by_orgie666-dbeyyw4/wonder_woman_wonder_woman_s_wrath_by_orgie666-dbeyyw4.wsz`,
+      }, /* {
+        name: '',
+        url: `${pre}`,
+      }, */
+      ],
+    }
+
+    const trax = []
+    if (playlist) {
+      log('playlist found')
+
+      const artist = $('*[itemprop="creator"]').text() || 'somebody' // xxx lame tray, lame
+      for (const trk of playlist) {
+        trax.push({
+          metaData: { artist, title: trk.title },
+          duration: trk.duration,
+          url: trk.sources[0].file, // xxx canPlayType iterate?
+        })
+      }
+      IAWebamp.applySafariFix(trax)
+      log(trax)
+      if (trax.length)
+        options.initialTracks = trax
+    }
+
+    const skinID = (
+      (cgiarg('webamp', true) !== 'default'  &&
+        cgiarg('webamp', true) !== '1'  &&
+        cgiarg('webamp', true))  ||  // CGI arg
+        Cookies.get('webamp')  || // user previously elected to use webamp with this skin
+        (!trax.length  &&  IAWebamp.skinID())  // user is looking at a skin item
+    )
+
+    if (skinID) {
+      $.getJSON(`https://archive.org/metadata/${skinID}`, (json) => {
+        log(json)
+
+        for (const fi of json.files) {
+          if (fi.name.match(/\.wsz$/i)) {
+            options.initialSkin = { url: `https://${json.server}${json.dir}/${fi.name}` }
+            log('using skin:', options.initialSkin)
+          }
+        }
+
+        this.render(options)
+      })
+    } else {
+      this.render(options)
+    }
+  }
+
+
+  /**
+   * Sets up webamp in the 'theatre' area, using a skin if/as relevant
+   * @param options array hashmap of options -- @see constructor
+   */
+  render(options) {
+    const $theatre = $($('#js-webamp').get(0)  ||  $('#ia-carousel').get(0))
+
+    // Give the theatre a non-dynamic height. Webamp will try to center itself in this
+    // node, so we don't want it to change height when we replace its content.
+    $theatre.css('height', '500')
+
+    // Show theatre controls (so user can pop out of webamp mode if desired)
+    $('#theatre-controls').css('visibility', 'visible')
+
+    log(options)
+    new Webamp(options).renderWhenReady($theatre.get(0)).then(() => {
+      // Webamp is done loading!
+      // Could clear a loading indicator here.
+    })
+  }
+
+
+  /**
+   * Sets cookie on a webamp skin item to both use webamp and the skin going forward for
+   * audio items
+   */
+  static use_skin_for_audio_items() {
+    const skinID = IAWebamp.skinID()
+
+    Cookies.set('webamp', skinID, { path: '/details', expires: 365, domain: '.archive.org' })
+
+    AJS.modal_add(IAWebamp.modal_selector, {
+      title: 'Enjoy WebAmp!',
+      body: '<center>Browse around the archive for audio items and you will experience them using WebAmp and this skin.<br/><img src="/images/llama.png"/></center>',
+    }).modal('show');
+
+    return false
+  }
+
+  static remove_webamp_cookie() {
+    Cookies.remove('webamp', { path: '/details', domain: '.archive.org' })
+  }
+
+
+  /**
+   * Safari has some issue with CORS and 301 redirections.
+   * It ends up thinking we should be subjet to CORs and silences the audio.
+   * So instead, do a new tunnel option through our webheads
+   * @param tracks array of audio
+   */
+  static applySafariFix(tracks) {
+    if (!navigator.userAgent.toLowerCase().includes('safari/'))
+      return
+
+    log('safari detected - trying to workaround CORS/301 issue and muted audio..')
+
+    for (const trk of tracks)
+      trk.url += '?tunnel=1'
+  }
+
+
+  /**
+   * Returns skinID (identifier) of the given item being displayed by url parsing
+   */
+  static skinID() {
+    return (location.pathname.match(/^\/details\/([^/&?]+)/) || []).pop()
+  }
+}
+
+IAWebamp.modal_selector = '#my-modal';
+
+// on DOM ready, invoke constructor to setup
+$(() => {
+  void import('https://esm.archive.org/bootstrap@^3.0.0').then(() => new IAWebamp())
+})

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+<defs>
+<linearGradient id="paint" x1="0" x2="1" y1="1" y2="0">
+ <stop offset="0" stop-color="#FF8B89"/><stop offset=".5" stop-color="#F8B583"/><stop offset="1" stop-color="#FFE7A0"/>
+</linearGradient>
+<linearGradient id="orchid" x1="0" x2="1" y1="1" y2="0">
+ <stop offset="0" stop-color="#8874E9"/><stop offset="1" stop-color="#D3A3EC"/>
+</linearGradient>
+<linearGradient id="iconbg" x1="0" x2="1" y1="0" y2="1">
+ <stop offset="0" stop-color="#FEA8A4"/><stop offset="1" stop-color="#F4D7A0"/>
+</linearGradient>
+<filter id="ds" x="-30%" y="-30%" width="160%" height="170%">
+ <feDropShadow dx="0" dy="13" stdDeviation="16" flood-color="#BFAEB1" flood-opacity=".23"/>
+</filter>
+</defs>
+<rect x="18" y="18" width="564" height="564" rx="139" fill="url(#iconbg)"/>
+<circle cx="115" cy="112" r="48" fill="#FFF2E8" opacity=".55"/>
+<circle cx="500" cy="466" r="102" fill="#CBB7EE" opacity=".48"/>
+<path d="M475 114 Q480.58 139.42 506 145 Q480.58 150.58 475 176 Q469.42 150.58 444 145 Q469.42 139.42 475 114Z" fill="#FFF5E0"/>
+<path d="M157 415 Q160.78 432.22 178 436 Q160.78 439.78 157 457 Q153.22 439.78 136 436 Q153.22 432.22 157 415Z" fill="#F1FFF5"/>
+<text x="300" y="277" font-family="Comfortaa, DejaVu Sans, sans-serif" font-size="176" font-weight="bold" fill="#353C5A" text-anchor="middle">WK</text>
+<path d="M150 304 Q308 340 460 293" fill="none" stroke="#FFF8EC" stroke-width="22" stroke-linecap="round"/>
+<g transform="translate(323 352) rotate(90)">
+<text x="0" y="0" font-family="DejaVu Sans Mono, monospace" font-size="83" font-weight="bold" letter-spacing="-6" fill="#4F4775">:-)</text>
+</g>
+</svg>

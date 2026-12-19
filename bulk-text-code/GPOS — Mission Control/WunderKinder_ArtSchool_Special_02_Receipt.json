@@ -1,0 +1,47 @@
+{
+  "project": "GPOS WünderKinder / Lil Dalí Art School",
+  "lesson": "Special 02 / Engine 008",
+  "scope": "Standalone childlike control-panel illustration; not Aero Deck B.2 software",
+  "method": "Original Python geometry and handcrafted pixel shading; borrowed only WK prior own geometry methods",
+  "external_image_generation": false,
+  "pretrained_model": false,
+  "copied_player_pixels": false,
+  "seed": 20261108,
+  "source": "WunderKinder_Lesson_008_ArtSchool_Control_Panel.py",
+  "source_sha256": "43d298186df7a1ce0ae98232852cce9ee577e9779e90c2a1e3b8de2c76a16fed",
+  "source_parent": "WunderKinder_Lesson_007_Grandpa_Wallpaper.py",
+  "source_parent_sha256": "15cb343c645a4529587cbe92f6d5c146f5d8cc39f4e5c85952926ade678763b9",
+  "protected_file_count": 69,
+  "output_hashes": {
+    "WunderKinder_ArtSchool_Special_02_Gesture.png": "a43dbac37cf656e8538542fb1e78383b63204baa308efae526d86faa5254643d",
+    "WunderKinder_ArtSchool_Special_02_Pencil.png": "30aa0021df193e52806a543f02255b777d2ff0cf26f664cee0db5f97476e3d9c",
+    "WunderKinder_ArtSchool_Special_02_First_Control_Panel.png": "93bd6016e6b18410c00465661ba1b28fe7cd896b1cf1f52c65a9f8f9a6961848",
+    "WunderKinder_ArtSchool_Special_02_Process.png": "3988c8131bd6b1b44bc07bd29caef80322b0e449f30621fe760b7549512dc2d2"
+  },
+  "checks": {
+    "1360x820_final_png": true,
+    "ink_stage_different_from_gesture": true,
+    "ink_stage_different_from_pencil": true,
+    "same_seed_exact_rgb": true,
+    "different_seed_changes_paper": true,
+    "title_top_visible": true,
+    "display_clock_luminous": true,
+    "standby_indicator_bright": true,
+    "three_buttons_visible": true,
+    "slider_control_visible": true,
+    "screen_has_dark_pixels": true,
+    "screen_right_info_separate": true,
+    "file_png_valid": true,
+    "protect_source_and_old_artwork": true,
+    "no_external_picture_or_model": true
+  },
+  "passed": 15,
+  "total": 15,
+  "qualification": "LOCAL RENDERER TEST ONLY / OWNER VISUAL REVIEW OPEN",
+  "hold": [
+    "Aero Deck B.2 approved mockup untouched",
+    "No real media player",
+    "No app deployment",
+    "No autonomous Art Fairy"
+  ]
+}

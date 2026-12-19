@@ -1,0 +1,114 @@
+{
+  "outcome": "EXPORTED",
+  "changes": [
+    {
+      "source_record_row": 4,
+      "data_row": 3,
+      "column": "notes",
+      "before": "POPPY'S PLAYHOUSE BEDROOM ",
+      "after": "POPPY'S PLAYHOUSE BEDROOM",
+      "rule": "TRIM-001",
+      "why": "Remove leading/trailing whitespace only",
+      "authorization": "operator flag --approve-trim; customer approval not independently verified"
+    },
+    {
+      "source_record_row": 8,
+      "data_row": 7,
+      "column": "notes",
+      "before": "SMALL HEART FLOWERS HOOK ",
+      "after": "SMALL HEART FLOWERS HOOK",
+      "rule": "TRIM-001",
+      "why": "Remove leading/trailing whitespace only",
+      "authorization": "operator flag --approve-trim; customer approval not independently verified"
+    },
+    {
+      "source_record_row": 12,
+      "data_row": 11,
+      "column": "notes",
+      "before": "PLASTERS IN TIN CIRCUS PARADE ",
+      "after": "PLASTERS IN TIN CIRCUS PARADE",
+      "rule": "TRIM-001",
+      "why": "Remove leading/trailing whitespace only",
+      "authorization": "operator flag --approve-trim; customer approval not independently verified"
+    },
+    {
+      "source_record_row": 14,
+      "data_row": 13,
+      "column": "notes",
+      "before": "FANCY FONT BIRTHDAY CARD, ",
+      "after": "FANCY FONT BIRTHDAY CARD,",
+      "rule": "TRIM-001",
+      "why": "Remove leading/trailing whitespace only",
+      "authorization": "operator flag --approve-trim; customer approval not independently verified"
+    }
+  ],
+  "changed_cells": 4,
+  "review_required": 0,
+  "corrections": 4,
+  "changes_file": "C:\\Users\\GPOS\\Desktop\\DATA STEWARD\\FIX018\\output\\UCI352_MAPPED_LINE_LEVEL_14_11693_5285_changes.csv",
+  "review_file": "C:\\Users\\GPOS\\Desktop\\DATA STEWARD\\FIX018\\output\\UCI352_MAPPED_LINE_LEVEL_14_11693_5285_needs_review.csv",
+  "summary_file": "C:\\Users\\GPOS\\Desktop\\DATA STEWARD\\FIX018\\output\\UCI352_MAPPED_LINE_LEVEL_14_11693_5285_summary.txt",
+  "changes_sha256": "43369a3d902908eee016514adb667585064235d6441b0f2b3941a0cca4e6e10a",
+  "review_sha256": "ae7d7d5b320fb99eaae41b45aed4f609f3db2bf3962a4e6f1fcc94085a741000",
+  "summary_sha256": "4a5de7aa7db1281aab0012ccda3f5c37e6f65298d2719a25431a76b0451f5c26",
+  "xlsx_file": "C:\\Users\\GPOS\\Desktop\\DATA STEWARD\\FIX018\\output\\UCI352_MAPPED_LINE_LEVEL_14_11693_5285_GreenGrid.xlsx",
+  "xlsx_sha256": "43013b0db73b50052937508a287cac85c25d61cb85f8124b5656dbbf6d5d9fd3",
+  "xlsx_template_sha256": "46eb76bf8ce53989df170e57fd046fba86f112e45900d47c1ebe2995e1390d70",
+  "schema": "gpos/data-steward-recovery03/report/3",
+  "version": "DataSteward-RECOVERY03-FIX12-2026-11-23",
+  "mode": "export",
+  "source_format": "csv",
+  "input_file": "C:\\Users\\GPOS\\Desktop\\DATA STEWARD\\FIX018\\practice\\UCI352_MAPPED_LINE_LEVEL_14.csv",
+  "input_sha256": "e168465953f3b91ddbd1b28cf79cb64856ef397a73c2ae42c774a063f365deaa",
+  "output_file": "C:\\Users\\GPOS\\Desktop\\DATA STEWARD\\FIX018\\output\\UCI352_MAPPED_LINE_LEVEL_14_11693_5285_trim_approved.csv",
+  "output_sha256": "964bb31bde39736af8f039be7ba862b4755ed94b526c1c715e88a14891c66521",
+  "report_file": "C:\\Users\\GPOS\\Desktop\\DATA STEWARD\\FIX018\\output\\UCI352_MAPPED_LINE_LEVEL_14_11693_5285_report.json",
+  "data_rows": 14,
+  "columns": 7,
+  "trim_approved": true,
+  "proposed_trims": 4,
+  "applied_trims": 4,
+  "formula_guards": 0,
+  "issues": [
+    {
+      "level": "REVIEW",
+      "code": "WHITESPACE",
+      "row": 4,
+      "column": "notes",
+      "detail": "Whitespace removed from the exported copy under --approve-trim",
+      "disposition": "CORRECTED"
+    },
+    {
+      "level": "REVIEW",
+      "code": "WHITESPACE",
+      "row": 8,
+      "column": "notes",
+      "detail": "Whitespace removed from the exported copy under --approve-trim",
+      "disposition": "CORRECTED"
+    },
+    {
+      "level": "REVIEW",
+      "code": "WHITESPACE",
+      "row": 12,
+      "column": "notes",
+      "detail": "Whitespace removed from the exported copy under --approve-trim",
+      "disposition": "CORRECTED"
+    },
+    {
+      "level": "REVIEW",
+      "code": "WHITESPACE",
+      "row": 14,
+      "column": "notes",
+      "detail": "Whitespace removed from the exported copy under --approve-trim",
+      "disposition": "CORRECTED"
+    }
+  ],
+  "limitations": [
+    "RECOVERY03 is a new recovery branch; RC04/P02 source remains unavailable",
+    "XLSX uses a derived Green Grid v3 presentation; the Owner-frozen master is unchanged and arbitrary schemas remain unsupported",
+    "Green Grid v3 priority coloring remains proposed, not an independently certified decision policy",
+    "Spreadsheet formula text has only an output-text guard; downstream spreadsheet safety is not independently certified",
+    "Operator --approve-trim flag does not identify an individual approver or capture customer consent",
+    "Current file receipt does not certify extended Windows uptime or customer service release"
+  ]
+}

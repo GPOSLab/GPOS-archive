@@ -1,0 +1,71 @@
+{
+  "title": "GPOS WünderKinder — Lil Dalí Art School Lesson 02",
+  "qualification": "LOCAL PROCEDURAL RENDER / GEOMETRY PASS; VISUAL OWNER GATE OPEN; DEVICE NOT TESTED",
+  "curriculum": "Recovered Art School gesture -> pencil -> ink -> prove method",
+  "teacher": "Art Fairy v004 conceptual instructor only; no autonomous actor run",
+  "source_file": "WunderKinder_Lesson_006_ArtSchool_02.py",
+  "source_sha256": "385abe6a0b2133b15d29c6e9abccc98c7b0ed16f004e30f818439d31f901e9b5",
+  "parents_readonly": {
+    "WunderKinder_Lesson_002.py": "9fdf60bd8096e218c894ea4c1e988956e1073a2eeb54187ccd42a8819cbc8ce5",
+    "WunderKinder_Lesson_004.py": "50993e39e981400ea69eddce3858edab93bbddc29d588c3f2127dc27f2237d66",
+    "WunderKinder_Lesson_005_ArtSchool_01.py": "ba13822cd2799ce463cd2700cc2d867dd87e6b35f83a8d3c3b2a9bcb24ac57a5"
+  },
+  "parameters": {
+    "seed": 20261106,
+    "calm_strength": 0.0,
+    "breeze_strength": 1.0,
+    "head_shift_x_px": [
+      61.0,
+      46.0
+    ],
+    "petal_counts": [
+      12,
+      11
+    ]
+  },
+  "checks": {
+    "two_camomiles": true,
+    "expected_petal_counts": true,
+    "both_flower_heads_move_downwind": true,
+    "roots_stay_in_same_positions": true,
+    "stems_reach_heads_and_roots": true,
+    "wind_visual_exists_only_when_breezy": true,
+    "floating_petal_only_in_wind": true,
+    "three_drawing_stages": true,
+    "stages_visibly_distinct": true,
+    "calm_and_breeze_visibly_distinct": true,
+    "same_seed_png_exact_replay": true,
+    "same_seed_svg_exact_replay": true,
+    "different_seed_changes_art": true,
+    "png_dimensions_512": true,
+    "transparent_corners": true,
+    "matte_corners": true,
+    "svg_has_two_yellow_centres": true,
+    "svg_contains_wind_and_detached_petal": true,
+    "svg_without_external_images_or_fonts": true,
+    "parent_sources_exist": true,
+    "previous_assets_protected": true
+  },
+  "pass_count": 21,
+  "check_count": 21,
+  "protected_previous_file_count": 50,
+  "files_sha256": {
+    "WunderKinder_ArtSchool_02_Calm.png": "4af438756747eb18659ec5f3e3c341dfcd515d600d394ddb194be401a0ce6d0f",
+    "WunderKinder_ArtSchool_02_Gesture.png": "4ec3dfcedba34b5dc2096bb0243998400f688e1137b1561fbeaec1bd5d0dfc6c",
+    "WunderKinder_ArtSchool_02_Pencil.png": "b9e45aa8bdb7a721b4191a7408e491683bbc7ec3fcf1a45a6ef385d39f9011f7",
+    "WunderKinder_ArtSchool_02_Breeze.png": "bb482a061a909771114606db0f207df66e7e48719186fc39e0e608607776c628",
+    "WunderKinder_ArtSchool_02_Transparent.png": "50a5565f9e8dd04932d084e884e4c12f7cbe4f3632bf967c475307e75899bf16",
+    "WunderKinder_ArtSchool_02_Breeze.svg": "53600d934fce87338cc3d63474a75f2f51fbeec28ce450f8d09450c926173ddd",
+    "WunderKinder_ArtSchool_02_Before_After.png": "ede166fe616fd854f0f8000489034e41ef03bbcdbf6a04af8da8c731e5d0a25b",
+    "WunderKinder_ArtSchool_02_Progress.png": "133ba123645d770902d562acdeee59c7224255ae34b1ea180a8fc58545cb23c7"
+  },
+  "external_image_generation": false,
+  "pretrained_model": false,
+  "autonomous_fairy_worker": false,
+  "next_recommended_lesson": "Art School 03: petals in motion or a tiny butterfly, after Owner review",
+  "hold": [
+    "Owner artistic acceptance",
+    "no device field test",
+    "no source promotion or app integration"
+  ]
+}

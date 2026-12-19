@@ -1,0 +1,380 @@
+{
+  "work_order": "Cypress dual deep-metal visual-only trial",
+  "source": "Project indexed index.html; exact raw bytes unavailable, app card reconstructed from recovered CSS/markup",
+  "chromium": {
+    "before_reconstructed_360": {
+      "viewport": [
+        360,
+        800
+      ],
+      "els": {
+        "login-panel": {
+          "x": 15,
+          "y": 91.0625,
+          "w": 330,
+          "h": 575.859375
+        },
+        "material-banner": {
+          "x": 16,
+          "y": 92.0625,
+          "w": 328,
+          "h": 122
+        },
+        "email": {
+          "x": 34,
+          "y": 368.921875,
+          "w": 292,
+          "h": 52
+        },
+        "password": {
+          "x": 34,
+          "y": 463.921875,
+          "w": 292,
+          "h": 52
+        },
+        "show-pass": {
+          "x": 256,
+          "y": 466.921875,
+          "w": 65,
+          "h": 48
+        },
+        "sign-in": {
+          "x": 34,
+          "y": 537.921875,
+          "w": 292,
+          "h": 54
+        },
+        "login-title": {
+          "x": 34,
+          "y": 239.0625,
+          "w": 292,
+          "h": 31.859375
+        }
+      },
+      "overflow": false,
+      "txt": [
+        "Welcome back.",
+        "Sign in"
+      ],
+      "inputTypes": [
+        "email",
+        "password"
+      ],
+      "errors": []
+    },
+    "after_deep_metal_360": {
+      "viewport": [
+        360,
+        800
+      ],
+      "els": {
+        "login-panel": {
+          "x": 15,
+          "y": 91.0625,
+          "w": 330,
+          "h": 575.859375
+        },
+        "material-banner": {
+          "x": 16,
+          "y": 92.0625,
+          "w": 328,
+          "h": 122
+        },
+        "email": {
+          "x": 34,
+          "y": 368.921875,
+          "w": 292,
+          "h": 52
+        },
+        "password": {
+          "x": 34,
+          "y": 463.921875,
+          "w": 292,
+          "h": 52
+        },
+        "show-pass": {
+          "x": 256,
+          "y": 466.921875,
+          "w": 65,
+          "h": 48
+        },
+        "sign-in": {
+          "x": 34,
+          "y": 537.921875,
+          "w": 292,
+          "h": 54
+        },
+        "login-title": {
+          "x": 34,
+          "y": 239.0625,
+          "w": 292,
+          "h": 31.859375
+        }
+      },
+      "overflow": false,
+      "txt": [
+        "Welcome back.",
+        "Sign in"
+      ],
+      "inputTypes": [
+        "email",
+        "password"
+      ],
+      "errors": []
+    },
+    "before_reconstructed_390": {
+      "viewport": [
+        390,
+        844
+      ],
+      "els": {
+        "login-panel": {
+          "x": 15,
+          "y": 121.640625,
+          "w": 360,
+          "h": 558.71875
+        },
+        "material-banner": {
+          "x": 16,
+          "y": 122.640625,
+          "w": 358,
+          "h": 122
+        },
+        "email": {
+          "x": 36,
+          "y": 382.359375,
+          "w": 318,
+          "h": 52
+        },
+        "password": {
+          "x": 36,
+          "y": 477.359375,
+          "w": 318,
+          "h": 52
+        },
+        "show-pass": {
+          "x": 284,
+          "y": 480.359375,
+          "w": 65,
+          "h": 48
+        },
+        "sign-in": {
+          "x": 36,
+          "y": 551.359375,
+          "w": 318,
+          "h": 54
+        },
+        "login-title": {
+          "x": 36,
+          "y": 269.640625,
+          "w": 318,
+          "h": 34.21875
+        }
+      },
+      "overflow": false,
+      "txt": [
+        "Welcome back.",
+        "Sign in"
+      ],
+      "inputTypes": [
+        "email",
+        "password"
+      ],
+      "errors": []
+    },
+    "after_deep_metal_390": {
+      "viewport": [
+        390,
+        844
+      ],
+      "els": {
+        "login-panel": {
+          "x": 15,
+          "y": 121.640625,
+          "w": 360,
+          "h": 558.71875
+        },
+        "material-banner": {
+          "x": 16,
+          "y": 122.640625,
+          "w": 358,
+          "h": 122
+        },
+        "email": {
+          "x": 36,
+          "y": 382.359375,
+          "w": 318,
+          "h": 52
+        },
+        "password": {
+          "x": 36,
+          "y": 477.359375,
+          "w": 318,
+          "h": 52
+        },
+        "show-pass": {
+          "x": 284,
+          "y": 480.359375,
+          "w": 65,
+          "h": 48
+        },
+        "sign-in": {
+          "x": 36,
+          "y": 551.359375,
+          "w": 318,
+          "h": 54
+        },
+        "login-title": {
+          "x": 36,
+          "y": 269.640625,
+          "w": 318,
+          "h": 34.21875
+        }
+      },
+      "overflow": false,
+      "txt": [
+        "Welcome back.",
+        "Sign in"
+      ],
+      "inputTypes": [
+        "email",
+        "password"
+      ],
+      "errors": []
+    },
+    "before_reconstructed_412": {
+      "viewport": [
+        412,
+        915
+      ],
+      "els": {
+        "login-panel": {
+          "x": 15,
+          "y": 165.390625,
+          "w": 382,
+          "h": 542.21875
+        },
+        "material-banner": {
+          "x": 16,
+          "y": 166.390625,
+          "w": 380,
+          "h": 122
+        },
+        "email": {
+          "x": 36,
+          "y": 426.109375,
+          "w": 340,
+          "h": 52
+        },
+        "password": {
+          "x": 36,
+          "y": 521.109375,
+          "w": 340,
+          "h": 52
+        },
+        "show-pass": {
+          "x": 306,
+          "y": 524.109375,
+          "w": 65,
+          "h": 48
+        },
+        "sign-in": {
+          "x": 36,
+          "y": 595.109375,
+          "w": 340,
+          "h": 54
+        },
+        "login-title": {
+          "x": 36,
+          "y": 313.390625,
+          "w": 340,
+          "h": 34.21875
+        }
+      },
+      "overflow": false,
+      "txt": [
+        "Welcome back.",
+        "Sign in"
+      ],
+      "inputTypes": [
+        "email",
+        "password"
+      ],
+      "errors": []
+    },
+    "after_deep_metal_412": {
+      "viewport": [
+        412,
+        915
+      ],
+      "els": {
+        "login-panel": {
+          "x": 15,
+          "y": 165.390625,
+          "w": 382,
+          "h": 542.21875
+        },
+        "material-banner": {
+          "x": 16,
+          "y": 166.390625,
+          "w": 380,
+          "h": 122
+        },
+        "email": {
+          "x": 36,
+          "y": 426.109375,
+          "w": 340,
+          "h": 52
+        },
+        "password": {
+          "x": 36,
+          "y": 521.109375,
+          "w": 340,
+          "h": 52
+        },
+        "show-pass": {
+          "x": 306,
+          "y": 524.109375,
+          "w": 65,
+          "h": 48
+        },
+        "sign-in": {
+          "x": 36,
+          "y": 595.109375,
+          "w": 340,
+          "h": 54
+        },
+        "login-title": {
+          "x": 36,
+          "y": 313.390625,
+          "w": 340,
+          "h": 34.21875
+        }
+      },
+      "overflow": false,
+      "txt": [
+        "Welcome back.",
+        "Sign in"
+      ],
+      "inputTypes": [
+        "email",
+        "password"
+      ],
+      "errors": []
+    }
+  },
+  "qa": "PASS source-derived geometry parity / 3 browser profiles / visual-only; original exact before screenshot unavailable",
+  "hashes": {
+    "before_reconstructed.png": "bf063c228fa36bdee5b1cf69480e739f60b3086b5099accbfc4160de30f8dd71",
+    "after_deep_metal.png": "11f27be5bd72727da6b6841fd58fbe8a9ff0019037a7059267084d11dabf71a4",
+    "cypress_deep_metal_texture.png": "e7abdfb26d391fc4482cc0f0c3847c8fbc0b1e92c3f830394a43dacb1259fbfd",
+    "chameleon-v02-engine.js": "8e55acc7ed00afd9fc2a89230f5fb74538a11e1f180e5fbbbbf19ab6c23b96e9"
+  },
+  "ui_forge": {
+    "initial_negative": "RED interactive overlap when password input and Show overlay both treated as full clickable rectangles; corrected with effective pointer zone, no DOM change",
+    "version": "M7.1",
+    "result": "GREEN",
+    "problems": [],
+    "screen": "390x844 only; direct DOM parity independently checked at 360/390/412"
+  }
+}

@@ -1,0 +1,214 @@
+{
+  "title": "WünderKinder Botanical Growth Grammars — Source Study v0.1",
+  "date": "2026-11-09",
+  "status": "RESEARCH/PROPOSED — no WünderKinder source or controller updated; no rendering or training run",
+  "purpose": "Teach drawing engine distinct plant construction patterns instead of applying petiole rule universally",
+  "source_basis": "External botanical references and GPOS owner morphology correction; these are reference rules to implement/test later",
+  "references": {
+    "leaf_arrangement": "https://woodyplantstutorial.nres.illinois.edu/arrangement/index.html",
+    "tulip": "https://www.rhs.org.uk/plants/tulip",
+    "tulip_clasp": "https://www.worldfloraonline.org/taxon/wfo-4000039559",
+    "fern": "https://www.rhs.org.uk/plants/types/ferns/growing-guide",
+    "grass": "https://extension.umn.edu/agriculture/crop-production/weed-management/annual-grass-weeds",
+    "rosette": "https://www.rhs.org.uk/weeds/dandelion",
+    "succulent": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/cacti-and-succulents",
+    "woody": "https://www.arborday.org/tree-guide/classification-glossary",
+    "vine": "https://plants.ces.ncsu.edu/plants/clematis-cirrhosa/",
+    "conifer": "https://extension.umn.edu/garden-and-home/yard-and-garden/lawns-and-landscapes-in-minnesota/trees-and-shrubs",
+    "compound": "https://www.arborday.org/tree-guide/classification-glossary",
+    "flower_forms": "https://www.rhs.org.uk/plants/lilies"
+  },
+  "universal_rules": [
+    "Choose species/growth-form preset BEFORE creating leaves; leaf attachment differs among plants.",
+    "Keep growth-form, leaf arrangement, leaf attachment, leaf geometry, and flowers/fronds/seedheads as separate selectable parameters.",
+    "Step07 visible-petiole rule applies ONLY to petiolate-leaf specimens; it is NOT a universal plant rule.",
+    "Plant form (e.g. shrub, vine, bulb) is not necessarily a taxonomic family; presets can combine traits.",
+    "No neural learning or autonomous artistic generalization is implied by this dataset."
+  ],
+  "presets": [
+    {
+      "id": "alternate_herb",
+      "example": "herb with alternating leaves",
+      "architecture": "upright herbaceous stem",
+      "phyllotaxy": "alternate",
+      "attachment": "species-dependent",
+      "rules": [
+        "Exactly one leaf per node",
+        "Successive leaf nodes at different heights",
+        "Short visible petiole only if the chosen species has one"
+      ],
+      "source": "leaf_arrangement"
+    },
+    {
+      "id": "opposite_pair",
+      "example": "opposite-leaved twig or herb",
+      "architecture": "upright stem with paired nodes",
+      "phyllotaxy": "opposite",
+      "attachment": "species-dependent",
+      "rules": [
+        "Two leaves originate from the SAME node",
+        "Both may have petioles or be sessile depending on species",
+        "Successive pairs can rotate along stem"
+      ],
+      "source": "leaf_arrangement"
+    },
+    {
+      "id": "whorled",
+      "example": "whorled leafy stem",
+      "architecture": "upright stem",
+      "phyllotaxy": "whorled",
+      "attachment": "species-dependent",
+      "rules": [
+        "Three or more leaves originate from ONE node",
+        "Separate node identity from overlapping leaf tips"
+      ],
+      "source": "leaf_arrangement"
+    },
+    {
+      "id": "tulip",
+      "example": "Tulipa",
+      "architecture": "bulbous flower with erect stem",
+      "phyllotaxy": "often alternate lower leaves",
+      "attachment": "sessile / clasping",
+      "rules": [
+        "Wide straplike leaves emerge low and/or clasp the stem",
+        "Do NOT force a long petiole",
+        "Cup-shaped flower on upright stalk; species/cultivar affects flower form"
+      ],
+      "source": "tulip_clasp"
+    },
+    {
+      "id": "fern",
+      "example": "typical feathery fern",
+      "architecture": "arched fronds from crown/rhizome",
+      "phyllotaxy": "frond divisions; NOT standard stem nodes",
+      "attachment": "frond stipe and rachis",
+      "rules": [
+        "One curved central rachis",
+        "Pinnae/leaflets decrease toward tip in many feathery species",
+        "Young fronds may unroll in a fiddlehead",
+        "NO true flower or seed head"
+      ],
+      "source": "fern"
+    },
+    {
+      "id": "grass",
+      "example": "meadow grass",
+      "architecture": "clumping or creeping grass",
+      "phyllotaxy": "alternate grass leaves",
+      "attachment": "sheathing",
+      "rules": [
+        "Long narrow leaf blade with parallel veins",
+        "Leaf sheath partly surrounds stem",
+        "Nodes and internodes; seedheads are spikelets or panicles",
+        "Do NOT add independent petiole to each blade"
+      ],
+      "source": "grass"
+    },
+    {
+      "id": "rosette",
+      "example": "dandelion",
+      "architecture": "basal leaf rosette",
+      "phyllotaxy": "basal radial cluster",
+      "attachment": "from crown at ground",
+      "rules": [
+        "Multiple leaves radiate near ground",
+        "Individual leaf margins vary; dandelions commonly lobed",
+        "Separate flower stalk(s) rise from rosette"
+      ],
+      "source": "rosette"
+    },
+    {
+      "id": "succulent",
+      "example": "aloe/sempervivum",
+      "architecture": "fleshy rosette or branching succulent",
+      "phyllotaxy": "species-dependent",
+      "attachment": "often sessile or compact",
+      "rules": [
+        "Leaf or stem thickness is a primary shape parameter",
+        "Use volume and light/shadow on fleshy surfaces",
+        "Not all succulents are cacti; many have large leaves"
+      ],
+      "source": "succulent"
+    },
+    {
+      "id": "woody_branch",
+      "example": "tree or shrub twig",
+      "architecture": "woody hierarchical branch network",
+      "phyllotaxy": "variable by species",
+      "attachment": "petiolate or sessile depending on species",
+      "rules": [
+        "Branch hierarchy from trunk to twigs",
+        "Track buds/leaf nodes and junction taper",
+        "Distinguish simple versus compound leaves"
+      ],
+      "source": "woody"
+    },
+    {
+      "id": "vine",
+      "example": "clematis",
+      "architecture": "climbing or twining stem supported by environment",
+      "phyllotaxy": "species-dependent",
+      "attachment": "including twining petioles",
+      "rules": [
+        "Give vine a surface or support to climb",
+        "Draw actual attachment method: twining stem, petiole or tendril",
+        "Do not confuse attachment structures with leaf stalks"
+      ],
+      "source": "vine"
+    },
+    {
+      "id": "conifer",
+      "example": "pine/spruce type",
+      "architecture": "woody trunk and branches",
+      "phyllotaxy": "needle/scale structure varies",
+      "attachment": "needle or scale",
+      "rules": [
+        "Use needle or scale foliage instead of broad oval leaves",
+        "Branch silhouette and tiering define recognizable form",
+        "Do not draw a daisy-style flower"
+      ],
+      "source": "conifer"
+    },
+    {
+      "id": "compound_leaf",
+      "example": "pinnately or palmately compound broadleaf",
+      "architecture": "one compound leaf on a twig",
+      "phyllotaxy": "parent leaf follows species arrangement",
+      "attachment": "one leaf rachis bearing leaflets",
+      "rules": [
+        "Leaflets attach to a shared leaf rachis; not the same as multiple twig branches",
+        "Make leaflet size and angle vary",
+        "Keep the overall leaf boundary coherent"
+      ],
+      "source": "compound"
+    }
+  ],
+  "proposed_next_tests": [
+    {
+      "name": "A",
+      "task": "opposite leaf pair",
+      "pass": "two blade origins have same stem node, not two unrelated nodes"
+    },
+    {
+      "name": "B",
+      "task": "tulip leaf",
+      "pass": "strap-like blade clasps stem directly; no false petiole"
+    },
+    {
+      "name": "C",
+      "task": "fern frond",
+      "pass": "tapered pinnae on curved rachis and no flower"
+    },
+    {
+      "name": "D",
+      "task": "cross-family",
+      "pass": "same controller selects A/B/C accurately, source-only rendering, direct inline preview, saved receipt"
+    }
+  ],
+  "limitations": [
+    "Study only, not code-integrated",
+    "Visual botanical fidelity not field-tested",
+    "Real species vary; preset rules are illustrative"
+  ]
+}

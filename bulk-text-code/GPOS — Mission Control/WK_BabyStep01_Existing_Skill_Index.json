@@ -1,0 +1,127 @@
+{
+  "title": "WünderKinder Baby Step 01 — Existing Skill Inventory",
+  "created": "2026-11-09",
+  "state": "READ-ONLY INDEX ONLY; NO ENGINE EXECUTION / NO SKILL MIGRATION",
+  "owner_goal": "One original WünderKinder art engine to eventually make premium project art and beautiful cards",
+  "not_new_runtime": true,
+  "existing_execution_route": "Existing TOOL006 and guarded WünderKinder code-only runner; not invoked by this inventory",
+  "provenance": "Existing archived lesson Python source text reviewed through Library; SHA-256 values transcribed from corresponding pre-existing receipts, NOT recalculated from raw source bytes in this workspace",
+  "modules": [
+    {
+      "source": "WunderKinder_Lesson_002.py",
+      "role": "CORE",
+      "capabilities": [
+        "antialiased procedural canvas",
+        "quadratic Bézier",
+        "handwritten glyphs"
+      ],
+      "depends_on": [
+        "WunderKinder_Lesson_001.py"
+      ],
+      "source_text_reviewed_here": true,
+      "runtime_here": "HOLD",
+      "recorded_sha256_from_existing_receipt": "9fdf60bd8096e218c894ea4c1e988956e1073a2eeb54187ccd42a8819cbc8ce5"
+    },
+    {
+      "source": "WunderKinder_Lesson_004.py",
+      "role": "SKILL_FAMILY",
+      "capabilities": [
+        "rotated oval/petal",
+        "camomile",
+        "stem and leaf layering"
+      ],
+      "depends_on": [
+        "WunderKinder_Lesson_002.py"
+      ],
+      "source_text_reviewed_here": true,
+      "runtime_here": "HOLD",
+      "recorded_sha256_from_existing_receipt": "50993e39e981400ea69eddce3858edab93bbddc29d588c3f2127dc27f2237d66"
+    },
+    {
+      "source": "WunderKinder_Lesson_006_ArtSchool_02.py",
+      "role": "SKILL_FAMILY",
+      "capabilities": [
+        "two-flower scene",
+        "wind-bent stems",
+        "gesture-pencil-final"
+      ],
+      "depends_on": [
+        "WunderKinder_Lesson_002.py",
+        "WunderKinder_Lesson_004.py"
+      ],
+      "source_text_reviewed_here": true,
+      "runtime_here": "HOLD",
+      "recorded_sha256_from_existing_receipt": "385abe6a0b2133b15d29c6e9abccc98c7b0ed16f004e30f818439d31f901e9b5"
+    },
+    {
+      "source": "WunderKinder_Lesson_009_ArtSchool_Butterfly.py",
+      "role": "SKILL_FAMILY",
+      "capabilities": [
+        "four-wing butterfly",
+        "wing patterns",
+        "hover/landing states"
+      ],
+      "depends_on": [
+        "WunderKinder_Lesson_002.py",
+        "WunderKinder_Lesson_004.py",
+        "WunderKinder_Lesson_006_ArtSchool_02.py"
+      ],
+      "source_text_reviewed_here": true,
+      "runtime_here": "HOLD",
+      "recorded_sha256_from_existing_receipt": "469e09894a804b7ddc849c6ef4fd660001680acb8e0b54ff8f8d8386b59a8d1e"
+    },
+    {
+      "source": "WunderKinder_Lesson_019A_GPOS_Monogram.py",
+      "role": "CANDIDATE_SKILL_FAMILY",
+      "capabilities": [
+        "custom letter strokes"
+      ],
+      "depends_on": [],
+      "source_text_reviewed_here": false,
+      "runtime_here": "HOLD",
+      "recorded_sha256_from_existing_receipt": "984e19e8e73b86bfb70721be76fc9ad4ee2088b015912968ee73d882d04070e0"
+    },
+    {
+      "source": "WunderKinder_Lesson_020B_Three_Face_Cube.py",
+      "role": "CANDIDATE_SKILL_FAMILY",
+      "capabilities": [
+        "three-face cube",
+        "geometric logo arrangement"
+      ],
+      "depends_on": [
+        "WunderKinder_Lesson_002.py",
+        "WunderKinder_Lesson_004.py",
+        "WunderKinder_Lesson_019A_GPOS_Monogram.py"
+      ],
+      "source_text_reviewed_here": true,
+      "runtime_here": "HOLD",
+      "recorded_sha256_from_existing_receipt": "476785ecb0f649df1d924a42ddd961630aeaa6b610961e9b7b006fa97e168552"
+    }
+  ],
+  "missing_or_unqualified": [
+    {
+      "source": "WunderKinder_Lesson_001.py",
+      "issue": "Original parent source not available to run/verify here; previous experiments used explicit compatibility shim; DO NOT silently substitute it"
+    },
+    {
+      "source": "WunderKinder_Lesson_019A_GPOS_Monogram.py",
+      "issue": "SHA recorded from 020B parent receipt, full source not independently reviewed here"
+    },
+    {
+      "family": "frog-foot 14M/14O/14P",
+      "issue": "Reported existing asset/lessons, exact latest executable source not recovered and no reusable API qualified"
+    },
+    {
+      "capability": "single prompt -> composition -> original engine render -> inline preview",
+      "issue": "Not implemented/qualified"
+    }
+  ],
+  "first_implementation_goal": "Reconcile and stage read-only WK001, 002, 004 via existing guarded code-only runner; render flower baseline without adding geometry; show inline output",
+  "no_actions": [
+    "no protected file modified",
+    "no downloads",
+    "no Grandpa or Grandma installation",
+    "no automatic character/TOOL006 integration claimed",
+    "no new artist-agent or learned model claimed"
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "project": "WünderKinder",
+  "lesson": "002 — size, spacing, colour and self-drawn wordmark",
+  "status": "LOCAL SOURCE-ONLY PASS; Grandpa/Grandma, UI and release NOT TESTED",
+  "method": "Custom stroke glyphs and geometric smiley rasterized using original Python, no model or image generation service",
+  "external_image_creator": false,
+  "pretrained_model": false,
+  "reused_source": "WunderKinder_Lesson_001.py (only PNG chunks, distance and clamp helpers)",
+  "parameters": {
+    "scale": 1.0,
+    "gap": 37.0,
+    "palette": "violet"
+  },
+  "geometry": {
+    "name_face_center_delta_px": 0.5,
+    "text": "WünderKinder",
+    "unit_px": 15.0,
+    "gap_px": 37.0,
+    "word_width_px": 985.0,
+    "face_span_px": 154.0,
+    "word_right_x": 1147.0,
+    "face_left_x": 1184.0,
+    "eyes": [
+      [
+        1231.0,
+        150.0
+      ],
+      [
+        1291.0,
+        150.0
+      ]
+    ],
+    "eye_radius_px": 11.4,
+    "name_color_rgb": [
+      91,
+      70,
+      153
+    ],
+    "face_color_rgb": [
+      241,
+      148,
+      158
+    ],
+    "canvas_size": [
+      1500,
+      430
+    ],
+    "primitives": {
+      "glyph_strokes": 20,
+      "round_umlaut_dots": 2,
+      "round_smiley_eyes": 2,
+      "quadratic_smile": 1
+    }
+  },
+  "tests": {
+    "source_001_hashes_unchanged": true,
+    "two_round_eyes": true,
+    "custom_stroke_lettering_exact": true,
+    "umlaut_two_round_dots": true,
+    "positive_layout_gap": true,
+    "face_centre_inside_canvas": true,
+    "face_vertically_centred_to_name": true,
+    "different_ink_colours": true,
+    "png_encoded_by_our_writer": true,
+    "svg_retains_native_shapes": true,
+    "ink_visible": true
+  },
+  "passed": 11,
+  "total": 11,
+  "protected_originals_sha256": {
+    "WunderKinder_Lesson_001.py": "f694135596719da5940847ac0bad9b04b7152fb865a5e77fd09527d96817ac16",
+    "WunderKinder_First_Smiley.png": "2fbb1ba4942f53e34ca09e38c170e262610a729bf34781fb2384b30d1e88a292",
+    "WunderKinder_Lesson_001_Receipt.json": "89bb371feac8572a6da7a30d98e6213db08cba1f8e0c663514c8bd7a0f879f6e",
+    "WunderKinder_Logo_Concept.svg": "62e4e82e66e2ba587364c946672e79f08f71591ba3f057a78de7c25528331cdd",
+    "WunderKinder_Logo_Concept.png": "3c5299fb35d416ec88295c014399ab72280f812ff3792b669fd114e0b1526a3b"
+  },
+  "protected_originals_unchanged": true,
+  "outputs": {
+    "WunderKinder_Lesson_002_Wordmark.png": "a471fef5e3cad7a642ec7916063cc234573271787979d7967da23ec71714f053",
+    "WunderKinder_Lesson_002_Preview.png": "a51e5f22a5f10786c1a536317e62c14d268a5f5b54c4a128b781681042931782",
+    "WunderKinder_Lesson_002_Wordmark.svg": "a93f1aec751d030726ddf121a1410eec91fbbaefc7a874613239b0344c3bf8e6"
+  },
+  "source_sha256": "9fdf60bd8096e218c894ea4c1e988956e1073a2eeb54187ccd42a8819cbc8ce5",
+  "next_lesson": "003 — teach choice: generate multiple controlled arrangements from the same shapes and seed",
+  "owner_gate": "Original approved-looking logo remains protected; integration and public branding HOLD"
+}

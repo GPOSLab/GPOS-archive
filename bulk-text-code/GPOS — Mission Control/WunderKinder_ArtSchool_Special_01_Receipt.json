@@ -1,0 +1,58 @@
+{
+  "project": "GPOS WünderKinder / Lil Dalí - Art School Special 01",
+  "task": "Original Grandpa desktop wallpaper, no taskbar or icons",
+  "status": "LOCAL GEOMETRY/RASTER QUALIFIED; OWNER VISUAL GATE OPEN",
+  "technical_route": "Authored terminal glyph geometry + CRT paths + procedural phosphor pixels, Pillow/NumPy local raster only",
+  "external_image_generation": false,
+  "pretrained_model": false,
+  "borrowed_wallpaper_pixels": false,
+  "teacher": "Adult Art Fairy as teaching character, not autonomous running software",
+  "render_resolution": [
+    1920,
+    1080
+  ],
+  "seed": 20261107,
+  "source_file": "WunderKinder_Lesson_007_Grandpa_Wallpaper.py",
+  "source_sha256": "15cb343c645a4529587cbe92f6d5c146f5d8cc39f4e5c85952926ade678763b9",
+  "parents_read_only_sha256": {
+    "WunderKinder_Lesson_001.py": "f694135596719da5940847ac0bad9b04b7152fb865a5e77fd09527d96817ac16",
+    "WunderKinder_Lesson_002.py": "9fdf60bd8096e218c894ea4c1e988956e1073a2eeb54187ccd42a8819cbc8ce5",
+    "WunderKinder_Lesson_004.py": "50993e39e981400ea69eddce3858edab93bbddc29d588c3f2127dc27f2237d66",
+    "WunderKinder_Lesson_006_ArtSchool_02.py": "385abe6a0b2133b15d29c6e9abccc98c7b0ed16f004e30f818439d31f901e9b5"
+  },
+  "protected_previous_file_count": 61,
+  "checks": {
+    "parent_sources_present_and_unchanged": true,
+    "previous_artwork_protected": true,
+    "native_1920x1080_wallpaper": true,
+    "rgb_not_screenshot_or_screen_capture": true,
+    "all_generated_art_from_geometry": true,
+    "desktop_left_side_dark": true,
+    "title_region_brighter_than_left": true,
+    "no_windows_shortcut_region_overlays": true,
+    "crt_composition_has_green_light": true,
+    "scanline_variation_exists": true,
+    "calm_vs_final_different": true,
+    "pencil_vs_final_different": true,
+    "same_seed_reproduces_exact_rgb": true,
+    "different_seed_changes_texture": true,
+    "png_decodes_correctly": true,
+    "no_remote_assets_or_model": true
+  },
+  "pass_count": 16,
+  "check_count": 16,
+  "outputs_sha256": {
+    "WunderKinder_ArtSchool_Special_01_Grandpa_Wallpaper_1920x1080.png": "b725821715a827437b9b05974c3ae55a204c611114ee8b00317c568a8675fc8a",
+    "WunderKinder_ArtSchool_Special_01_Preview.png": "e34840ac8fc2000ff281515bc240c2b23b9400ac662594f14debd2493ee40725",
+    "WunderKinder_ArtSchool_Special_01_Paper.png": "9798df57e6bd4e61b47f1b9edd4c29d25afd95f0c44e6ef3a910909061530144",
+    "WunderKinder_ArtSchool_Special_01_Pencil.png": "e8d32983c982c79a5fa031466aca451cd50254ad3f194a8f6262b00e96f3c961",
+    "WunderKinder_ArtSchool_Special_01_Progress.png": "54dc2d4961e49afc7501a4d35a50cee84d4b455a949154ea35388ce1dffb66cd"
+  },
+  "next_recommended_lesson": "Art School special 02: make perspective/glow less geometric or learn butterfly; Owner chooses artistic direction",
+  "hold": [
+    "No Windows installation",
+    "No original wallpaper replacement",
+    "No final brand release",
+    "Owner artistic acceptance pending"
+  ]
+}

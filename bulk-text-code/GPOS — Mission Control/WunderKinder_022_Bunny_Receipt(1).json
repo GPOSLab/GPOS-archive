@@ -1,0 +1,227 @@
+{
+  "project": "GPOS — WünderKinder / Art School",
+  "lesson": "022 Bunny / Option B storybook",
+  "status": "LOCAL ORIGINAL-ENGINE PROCEDURAL RENDER PASS; OWNER VISUAL GATE OPEN",
+  "renderer": "SHA-pinned original WünderKinder Lesson 002.Canvas + Lesson 004.ellipse; supervised new composition",
+  "source_sha256": "fcaaf9a97b40a923f5a7cf7dc5fe03aef6ee888e0428129694b0752cfb9855c1",
+  "original_sources_sha256": {
+    "WunderKinder_Lesson_002.py": "9fdf60bd8096e218c894ea4c1e988956e1073a2eeb54187ccd42a8819cbc8ce5",
+    "WunderKinder_Lesson_001.py": "28dd0788ae334b85d8754b3273974f8381eea636353bc5a0010b85a79a7da10a",
+    "WunderKinder_Lesson_004.py": "50993e39e981400ea69eddce3858edab93bbddc29d588c3f2127dc27f2237d66"
+  },
+  "artifacts_sha256": {
+    "WunderKinder_022_Bunny_Storybook.svg": "be79cf35a575744639fa6e4c99644ecf01907df6693593b7dc5f7debef7588c0",
+    "WunderKinder_022_Bunny_Storybook.png": "459c8c28445b372fa6654e09df077c1897e084cfd940781cedc08ae9e647a6d5",
+    "WunderKinder_022_Bunny_Preview.png": "8933a00f7a07f84bffe6d5e5698ad98a381300dfdded8264c262631556d20010"
+  },
+  "tests": {
+    "verified_original_parent_hashes": true,
+    "rendered_png_decodes_at_target_size": true,
+    "vector_xml_parses": true,
+    "two_eyes_present": true,
+    "two_ears_present": true,
+    "scarf_is_red": true,
+    "source_originals_still_identical": true,
+    "source_code_imports_only_local_renderer": true,
+    "all_svg_elements_from_authored_geometry": true
+  },
+  "passed": 9,
+  "total": 9,
+  "canvas": [
+    600,
+    780
+  ],
+  "shape_layers": 202,
+  "palette": {
+    "paper": [
+      217,
+      226,
+      226
+    ],
+    "skyblue": [
+      198,
+      213,
+      218
+    ],
+    "mist": [
+      229,
+      232,
+      222
+    ],
+    "halo": [
+      237,
+      233,
+      210
+    ],
+    "moon": [
+      255,
+      241,
+      197
+    ],
+    "moonlight": [
+      255,
+      250,
+      223
+    ],
+    "fir_distant": [
+      144,
+      169,
+      164
+    ],
+    "fir_dark": [
+      85,
+      127,
+      127
+    ],
+    "fir_light": [
+      113,
+      148,
+      140
+    ],
+    "tree_bark": [
+      111,
+      132,
+      132
+    ],
+    "branch_frost": [
+      222,
+      234,
+      229
+    ],
+    "snow_shade": [
+      198,
+      215,
+      215
+    ],
+    "snow": [
+      242,
+      241,
+      229
+    ],
+    "snowlight": [
+      250,
+      248,
+      234
+    ],
+    "outline": [
+      149,
+      147,
+      136
+    ],
+    "fur_shadow": [
+      205,
+      201,
+      185
+    ],
+    "fur_mid": [
+      230,
+      224,
+      205
+    ],
+    "fur": [
+      250,
+      246,
+      230
+    ],
+    "fur_high": [
+      255,
+      253,
+      243
+    ],
+    "fur_pink": [
+      233,
+      179,
+      178
+    ],
+    "inner_ear": [
+      225,
+      166,
+      164
+    ],
+    "inner_high": [
+      247,
+      202,
+      194
+    ],
+    "eye_shadow": [
+      154,
+      143,
+      131
+    ],
+    "eye": [
+      81,
+      75,
+      66
+    ],
+    "eye_high": [
+      255,
+      251,
+      234
+    ],
+    "blush": [
+      240,
+      204,
+      194
+    ],
+    "muzzle": [
+      255,
+      250,
+      238
+    ],
+    "nose": [
+      182,
+      115,
+      120
+    ],
+    "mouth": [
+      130,
+      109,
+      109
+    ],
+    "scarf_shadow": [
+      119,
+      57,
+      62
+    ],
+    "scarf_deep": [
+      159,
+      64,
+      68
+    ],
+    "scarf": [
+      183,
+      77,
+      73
+    ],
+    "scarf_light": [
+      209,
+      108,
+      93
+    ],
+    "scarf_trim": [
+      226,
+      162,
+      125
+    ],
+    "star": [
+      220,
+      178,
+      91
+    ],
+    "signature": [
+      138,
+      149,
+      145
+    ]
+  },
+  "no_image_creator": true,
+  "not_an_autonomous_artist": true,
+  "no_owner_approval_claimed": true,
+  "holds": [
+    "Owner visual acceptance",
+    "repeated character pose/consistency QA",
+    "book page integration",
+    "shipping/release"
+  ],
+  "next": "Owner visual review of single bunny study; do not alter book files without explicit authorized scope"
+}

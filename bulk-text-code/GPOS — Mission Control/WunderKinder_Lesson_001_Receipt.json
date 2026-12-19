@@ -1,0 +1,22 @@
+{
+  "project": "WünderKinder",
+  "lesson": "001 — rounded-eye smile",
+  "status": "local source-only first-render prototype; not AI training; no field/device test",
+  "rendering": "original Python standard-library geometry and PNG writer",
+  "external_image_generator": false,
+  "pretrained_model": false,
+  "output_size": [
+    512,
+    512
+  ],
+  "transparent_background": true,
+  "eyes": 2,
+  "checks": "seven source-local assertions passed",
+  "solid_ink_pixels_at_alpha_gt_128": 15616,
+  "source_sha256": "f694135596719da5940847ac0bad9b04b7152fb865a5e77fd09527d96817ac16",
+  "png_sha256": "2fbb1ba4942f53e34ca09e38c170e262610a729bf34781fb2384b30d1e88a292",
+  "preview_png_sha256": "33c57f85483c8f4aafce8e07acdc763943a9e71a2088e7992146380acb865eac",
+  "svg_sha256": "fa5bbe3dab1ab82d24fe93a68a186038675935cefe54b7fe2cab444aed98edec",
+  "protected_reference_touched": false,
+  "next_owner_gate": "approve use in logo or next drawing lesson"
+}

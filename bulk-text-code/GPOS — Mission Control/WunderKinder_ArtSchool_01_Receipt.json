@@ -1,0 +1,60 @@
+{
+  "project": "GPOS / WünderKinder / Lil Dalí",
+  "lesson": "Art School 01 / engine 005",
+  "qualification": "LOCAL GEOMETRY/RENDER PASS ONLY; owner visual gate pending; no Grandpa/Grandma field test",
+  "school_method": "gesture -> pencil construction -> ink -> show/prove (Art School Doodle Lesson 01)",
+  "teacher": "Art Fairy v004 conceptual story teacher; no autonomous software worker invoked",
+  "source": "WunderKinder_Lesson_005_ArtSchool_01.py",
+  "source_sha256": "ba13822cd2799ce463cd2700cc2d867dd87e6b35f83a8d3c3b2a9bcb24ac57a5",
+  "reused_source_readonly": [
+    "WunderKinder_Lesson_002.py",
+    "WunderKinder_Lesson_004.py"
+  ],
+  "parameters": {
+    "seed": 20261105,
+    "tall_scale": 1.0,
+    "little_scale": 0.72,
+    "petal_counts": [
+      12,
+      11
+    ]
+  },
+  "test_results": {
+    "stage_gesture_present": true,
+    "stage_pencil_present": true,
+    "stage_ink_present": true,
+    "gesture_differs_from_pencil": true,
+    "pencil_differs_from_ink": true,
+    "two_subjects_exact": true,
+    "petals_tall_12_small_11": true,
+    "tall_greater_than_small": true,
+    "stems_lean_toward_each_other": true,
+    "same_seed_byte_identical_png": true,
+    "same_seed_byte_identical_svg": true,
+    "different_seed_varies_petals": true,
+    "pngs_decode_512_rgba": true,
+    "transparent_canvas_corners": true,
+    "opaque_preview_corners": true,
+    "golden_center_two_places": true,
+    "two_yellow_disc_ids": true,
+    "svg_has_no_image_or_font": true,
+    "source_count_protected": true,
+    "previous_files_untouched": true
+  },
+  "passed": 20,
+  "tests": 20,
+  "protected_file_count": 41,
+  "previous_sources_untouched": true,
+  "output_sha256": {
+    "WunderKinder_ArtSchool_01_Gesture.png": "444a7e8877a2aa96849ff27596d698f72aaad63dd4ccd3bcdc034e90dccf29a8",
+    "WunderKinder_ArtSchool_01_Pencil.png": "38060c0fbd9de024f4dacfdfb19ce078ef2df88c35aac3f5c26c0a23b87954c5",
+    "WunderKinder_ArtSchool_01_Final.png": "212d21bac7b21f379e51b930a1523bec7e7f325365b455193156f23e589677d8",
+    "WunderKinder_ArtSchool_01_Transparent.png": "b1242c19fb735989250f1a8bc7fce61135fdd553acd625291f85ba7afa5f3285",
+    "WunderKinder_ArtSchool_01_Final.svg": "9fea1cc3bb796148188be1c3a5d01135b81cacf7e9e607d1d20931d9ebb1552e",
+    "WunderKinder_ArtSchool_01_Progress.png": "03b6262fff147a69dcb527fb95822811d690db74d3fb38be981fb7d936090afd"
+  },
+  "external_image_generator": false,
+  "pretrained_model": false,
+  "owner_gate": "No integration; artistic acceptance and name lock remain OWNER HOLD.",
+  "next_assignment": "Art School 02 — observation/gesture: compare leaning flowers vs stiff geometry; optionally draw one small leaf variation."
+}

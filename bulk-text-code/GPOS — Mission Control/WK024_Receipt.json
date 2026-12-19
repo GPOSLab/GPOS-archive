@@ -1,0 +1,43 @@
+{
+  "project": "GPOS / WünderKinder / Art School",
+  "lesson": 24,
+  "description": "Pencil-first two independently authored wing halves and fuselage construction",
+  "execution": "actual original local Python renderer; no image-generation model invoked",
+  "scope": "local pencil drawing exercise, not visually approved complete aircraft",
+  "source_sha256": "4bb76e716716f4669f925040e911140415678b6d889e8faa915cfc1bb5dd8843",
+  "parents_sha256": {
+    "WunderKinder_Lessons_011_to_014_Glider_Evolution.py": "6c28b7eb5eaea8c21d38dd9a93fedf8dcd60f7e2769203e48bf0b5d0df42244f",
+    "WunderKinder_Lesson_009_ArtSchool_Butterfly.py": "469e09894a804b7ddc849c6ef4fd660001680acb8e0b54ff8f8d8386b59a8d1e",
+    "WunderKinder_Lesson_023_Glider_By_Parts.py": "e8f61762c971678de4b260dc9eb09e7788dcab00c165faf0dd45627198795932",
+    "20261102_232758.jpg": "f488b2d4b249defe3f073320e48d2d0884a1ffc5df5ce22ea5fe964741af8f7f"
+  },
+  "checks": {
+    "four_pencil_stages": true,
+    "monochrome_art_and_sheet": true,
+    "independent_curves_not_flipped": true,
+    "no_ink_colour_sky": true,
+    "no_tail_until_separate_lesson": true,
+    "stage01_no_canopy_or_panel_contours": true,
+    "stage02_only_body_and_canopy": true,
+    "stage03_both_separate_wings": true,
+    "stage04_joins_both_wings_to_body": true,
+    "no_external_embedded_bitmaps": true,
+    "reproduction_exact": true,
+    "original_reference_photo_unchanged": true,
+    "parent_sources_unchanged": true
+  },
+  "passed": 13,
+  "total": 13,
+  "outputs_sha256": {
+    "WK024_01_Gesture_Only.png": "9d5d8db741e2d823ae2ac3e61f367b4f1d43c5da8dd10a5ea1b5cccf99161e69",
+    "WK024_01_Gesture_Only.svg": "fe1d3a358a0ddd7a4dc8888513ac53678ae847eebbc5dff8101bd84abfa890c5",
+    "WK024_02_Fuselage_Pencil.png": "a9a9f43e5d91dbd686edec0746046d80f0fe81176634475ac40d712c1da04619",
+    "WK024_02_Fuselage_Pencil.svg": "a18e110ac63089637a3740bd688debac319345927c0e2c411cc3fd25d837e255",
+    "WK024_03_Two_Independently_Drawn_Wings.png": "bc2f4889a66e6a006f949e31b11c1e509204c02f1f23da7889978945120b8d3c",
+    "WK024_03_Two_Independently_Drawn_Wings.svg": "c546bf948878e63e6c81ce0e38d0195751f36c8a4b91c8790f5c75fe72fe600f",
+    "WK024_04_Pencil_Assembly.png": "afc838058af9d6cc512ebe8f925caa9d80c4afafb0a0d1ee8aa69b6c33b71c7d",
+    "WK024_04_Pencil_Assembly.svg": "b58b16090ec12e8ebf8b06c8c23ab3b23dd1ed4b40e62609ce365fe91682d139",
+    "WK024_Pencil_First_Contact_Sheet.png": "bd22f3247de12a13e8b4a04ffbe0d8891b1bc3db2e50fa23489fd8b962dc20f8"
+  },
+  "next": "Art Fairy visually inspect; if accepted, separate tail pencil lesson; no color until components approved"
+}

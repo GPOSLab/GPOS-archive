@@ -1,0 +1,46 @@
+{
+  "job": "GPOS-WK018-021-CODE-ONLY-REVIEW",
+  "date_utc": "2026-11-03T06:34:02.053577+00:00",
+  "result": "QUALIFIED_BOUNDED_CODE_ONLY_EXECUTION",
+  "engine": "Pinned original W\u00fcnderKinder procedural source",
+  "platform_image_gen_used": false,
+  "platform_image_gen_available_in_runner": false,
+  "sources_sha256": {
+    "WunderKinder_Lesson_001.py": "f694135596719da5940847ac0bad9b04b7152fb865a5e77fd09527d96817ac16",
+    "WunderKinder_Lesson_002.py": "9fdf60bd8096e218c894ea4c1e988956e1073a2eeb54187ccd42a8819cbc8ce5",
+    "WunderKinder_Lesson_004.py": "50993e39e981400ea69eddce3858edab93bbddc29d588c3f2127dc27f2237d66",
+    "WunderKinder_Lesson_006_ArtSchool_02.py": "385abe6a0b2133b15d29c6e9abccc98c7b0ed16f004e30f818439d31f901e9b5",
+    "WunderKinder_Lesson_009_ArtSchool_Butterfly.py": "469e09894a804b7ddc849c6ef4fd660001680acb8e0b54ff8f8d8386b59a8d1e",
+    "WunderKinder_Lesson_010_Grandma_Glider_Sky.py": "07eafe3b38412c40faa464189a579e574bcf3e136c6beef978eef403584984bc",
+    "WunderKinder_Lessons_011_to_014_Glider_Evolution.py": "6c28b7eb5eaea8c21d38dd9a93fedf8dcd60f7e2769203e48bf0b5d0df42244f",
+    "WunderKinder_Lesson_015_Glider_Geometry_Repair.py": "c538210df11d01271ba639602ef189c8f95954674867c8462011e4fb542ebcc8",
+    "WunderKinder_Lesson_016_Visible_Nose_Twin_Wings.py": "51ad2b6a5a57f09d524e471fdf18221aada381625255d9eb793aab70a02784b8",
+    "20261102_232758.jpg": "f488b2d4b249defe3f073320e48d2d0884a1ffc5df5ce22ea5fe964741af8f7f",
+    "WK_Glider_Lesson_015_Repair/Lil_Dali_Lesson_015_Connected_Glider.png": "24b3b1dd4647f00cbe1e1ca71334b360df3843f4514adc015542758ee3cefea0",
+    "WunderKinder_Lesson_017_Glider_Contoured_Cockpit_Tailplane.py": "fc88a338d24dbf36a5fc670bb70dc226c464f7cdcf9d7c849f2217625f8d5188",
+    "WK_Glider_Lesson_016_Twin_Wing_Visible_Nose/Lil_Dali_Lesson_016_Twin_Wings_Visible_Orange_Nose.png": "f336d652fb41580c7373621e1731968a014650041233c33d4b122cf700abe48d",
+    "WunderKinder_Lessons_018_to_021_Original_Glider_Study.py": "125ddec0b8a03b3dfefd891a43a948ac2d0c90c3d093175ff5f53a71d1e65374",
+    "GPOS_WK_Image_Routing_Incident_2026-11-03/Code_Only_Runner_v02/qualified_lesson017/Lil_Dali_Lesson_017_Form_Fitting_Cockpit.png": "e344d6213118de3f86f5e70365123c4d30872695028209512df04c359c8a1b37"
+  },
+  "outputs_sha256": {
+    "WK_018_021_Self_Review_Grid.png": "762f2e6b10e61f3323a52c718045ff0c7859899aae02ee19fb9cb2c39ae20eb9",
+    "WK_Lesson_018_Wing_Silhouette.png": "a4f390a2dd14b568ac451311ed55095f8b7498c1a3e38c255ee8afd18f0c1ac1",
+    "WK_Lesson_018_Wing_Silhouette.svg": "5d55b43dac1d06292284bae30a77e6e844b3350d9e27f22923cae2aa9542bcb5",
+    "WK_Lesson_019_Fuselage_and_Canopy.png": "a9aa830856407ac8aa69e176d4adfb71006b76612a882762cda94d641a224ee3",
+    "WK_Lesson_019_Fuselage_and_Canopy.svg": "4aae1e5fbbd99de800041c1c7d98ca88c56b7c3cd817cec3883d2c9754968f3e",
+    "WK_Lesson_020_Tail_Assembly.png": "4183a92f2e20dbbf55380ec2dd0c69605dbb1a8992b7bb550c7f3a60538e08b6",
+    "WK_Lesson_020_Tail_Assembly.svg": "b5190d50a417778617998f109b449465f49de892ce2a14919456d84288015fdd",
+    "WK_Lesson_021_Orange_Glider_Study.png": "5949b6e0e9dfce504c81252adcae208bd6742a15cab64d372ac2262897aadc7e",
+    "WK_Lesson_021_Orange_Glider_Study.svg": "babf08017aac84ac101f9f434e3676ba8d3a26c23ab53eb133e99b43ec92dc3e",
+    "WK_Owner_Photo_vs_Lesson_021_Inspection.png": "072e72b106dd1b40bca9c132e9cc7e36149d3fe90530ef09f5733619bd27babe"
+  },
+  "original_art_preserved": true,
+  "classroom_tests": "22/22",
+  "limitations": [
+    "No ChatGPT-wide image-tool interception",
+    "No hardened OS network isolation",
+    "No automatic Owner visual approval",
+    "No actual Android phone code execution"
+  ],
+  "stdout_tail": "{\"passed\": 22, \"total\": 22, \"out\": \"/tmp/wk_original_018_021_3c8mjx0s/outputs\"}\n"
+}

@@ -1,0 +1,5 @@
+source_record_row,data_row,column,before_display,after_display,rule,reason,authorization,exact_values_in_json
+4,3,notes,POPPY'S PLAYHOUSE BEDROOM ,POPPY'S PLAYHOUSE BEDROOM,TRIM-001,Remove leading/trailing whitespace only,operator flag --approve-trim; customer approval not independently verified,YES
+8,7,notes,SMALL HEART FLOWERS HOOK ,SMALL HEART FLOWERS HOOK,TRIM-001,Remove leading/trailing whitespace only,operator flag --approve-trim; customer approval not independently verified,YES
+12,11,notes,PLASTERS IN TIN CIRCUS PARADE ,PLASTERS IN TIN CIRCUS PARADE,TRIM-001,Remove leading/trailing whitespace only,operator flag --approve-trim; customer approval not independently verified,YES
+14,13,notes,"FANCY FONT BIRTHDAY CARD, ","FANCY FONT BIRTHDAY CARD,",TRIM-001,Remove leading/trailing whitespace only,operator flag --approve-trim; customer approval not independently verified,YES

@@ -1,0 +1,73 @@
+{
+  "project": "GPOS Mission Control / WünderKinder / Lil Dalí",
+  "lesson": "Art School 03 / engine Lesson 009 — The Tiny Visitor",
+  "date": "2026-11-02",
+  "qualification": "Local procedural geometry and image tests only, not artistic Owner acceptance or Grandpa install",
+  "teacher": "Art Fairy as existing adult school character; autonomous Fairy worker not invoked",
+  "new_skill": "Original four-wing butterfly with handmade Bezier silhouettes, wing patterns, antennae, legs, hover/land states",
+  "seed": 20261109,
+  "source_file": "WunderKinder_Lesson_009_ArtSchool_Butterfly.py",
+  "source_sha256": "469e09894a804b7ddc849c6ef4fd660001680acb8e0b54ff8f8d8386b59a8d1e",
+  "reused_sources": {
+    "WunderKinder_Lesson_002.py": "9fdf60bd8096e218c894ea4c1e988956e1073a2eeb54187ccd42a8819cbc8ce5",
+    "WunderKinder_Lesson_004.py": "50993e39e981400ea69eddce3858edab93bbddc29d588c3f2127dc27f2237d66",
+    "WunderKinder_Lesson_006_ArtSchool_02.py": "385abe6a0b2133b15d29c6e9abccc98c7b0ed16f004e30f818439d31f901e9b5"
+  },
+  "tests": {
+    "uses_existing_flower_engine_readonly": true,
+    "two_wing_pairs_four_wings": true,
+    "all_four_wing_contours": true,
+    "both_antennae": true,
+    "two_legs_contact_petal": true,
+    "distinct_hover_and_landing": true,
+    "hover_has_no_petal_contact": true,
+    "three_school_stages_present": true,
+    "three_school_artworks_distinct": true,
+    "same_seed_png_exact": true,
+    "same_seed_svg_exact": true,
+    "different_seed_changes_wings": true,
+    "preview_512_square": true,
+    "alpha_original_512_square": true,
+    "transparent_corners": true,
+    "opaque_preview_corners": true,
+    "raster_has_multiple_wing_colours": true,
+    "vector_editable_no_embedded_image": true,
+    "vector_contains_butterfly_group": true,
+    "wk_smiley_signature_in_vector": true,
+    "provenance_no_neural_or_external_generator": true,
+    "prior_source_and_artwork_untouched": true
+  },
+  "passed": 22,
+  "total": 22,
+  "old_file_count_protected": 76,
+  "outputs_sha256": {
+    "WunderKinder_ArtSchool_03_Butterfly_Gesture.png": "944e517117a0fac246c9a7704fd0746861984856bfd723e77e01f88a44570172",
+    "WunderKinder_ArtSchool_03_Butterfly_Pencil.png": "fa5a0bbcba6f5c455598916170efa8cf526580ad37d33d823b9faa907928ad65",
+    "WunderKinder_ArtSchool_03_Tiny_Visitor.png": "1a06efc54d68dc57791c485cc94b1e3ac43aa6bb8d390fea19d0c0702f523c3f",
+    "WunderKinder_ArtSchool_03_Tiny_Visitor_Transparent.png": "f983ebcab3d09a0110407b1e5ed409c1172e156e3e4dd2b020779ae310267462",
+    "WunderKinder_ArtSchool_03_Tiny_Visitor.svg": "7841fe8139d2a56799d6756caa3b0f43d55df1fbd46c483a18f157dfc1ef8491",
+    "WunderKinder_ArtSchool_03_Butterfly_Hovering.png": "64053c15b26191b39c1a8c8f403db6446e3f2aaa18979b3de4c1fe2378fce6bb",
+    "WunderKinder_ArtSchool_03_Hover_vs_Landing.png": "e156508de4bd7427482738e6afa4751b42469cbc718a972a3fa9a31cec8d4c52",
+    "WunderKinder_ArtSchool_03_Art_School_Stages.png": "c912eca5c9c24ef52896be038017e88871d270b7a2fe0da062205ed5b07dc783"
+  },
+  "notes": [
+    "Pillow only decodes output and arranges inspection sheets; raster created by the original WünderKinder Canvas and polygon routines.",
+    "Butterfly legs touch the upper petal region by drawn placement; collision response is not simulated.",
+    "No new AI understanding or autonomous art critique is claimed."
+  ],
+  "next_lesson": "Art School 04 — Leaves and Living Shapes: replace rigid ellipse leaves with tapered hand-drawn contour leaves; first test a single leaf, then compare the flower scene.",
+  "owner_hold": [
+    "No changes to protected Art Fairy v004",
+    "No Aero Deck B.2 changes",
+    "No installation or release",
+    "No public name approval"
+  ],
+  "separate_process_replay": {
+    "matching_artwork_files": 8,
+    "all_output_sha256_match": true,
+    "second_process_completed_full_internal_qa": false,
+    "reason": "Second execution produced and saved all eight matching PNG/SVG output files, but the combined command timed out before the second execution finished its own test-and-receipt stage. Main run finished 22/22 checks.",
+    "process_output_location": "/mnt/data/_wk009_replay/"
+  },
+  "qa_scope_note": "No external renderer; owner visual acceptance remains open. Source test uses Pillow only for decoding and contact sheets."
+}

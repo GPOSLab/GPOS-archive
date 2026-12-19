@@ -1,0 +1,40 @@
+{
+  "step": "WK_BABY_STEP_03_SOURCE_GATE",
+  "skill": "flower",
+  "current_status": "HOLD_SOURCE_PREFLIGHT",
+  "required_sources_in_dependency_order": [
+    "WunderKinder_Lesson_001.py",
+    "WunderKinder_Lesson_002.py",
+    "WunderKinder_Lesson_004.py"
+  ],
+  "checks": [
+    {
+      "source": "WunderKinder_Lesson_001.py",
+      "status": "HOLD_MISSING_SOURCE",
+      "expected_sha256": null,
+      "file_exists": false
+    },
+    {
+      "source": "WunderKinder_Lesson_002.py",
+      "status": "HOLD_MISSING_SOURCE",
+      "expected_sha256": "9fdf60bd8096e218c894ea4c1e988956e1073a2eeb54187ccd42a8819cbc8ce5",
+      "file_exists": false
+    },
+    {
+      "source": "WunderKinder_Lesson_004.py",
+      "status": "HOLD_MISSING_SOURCE",
+      "expected_sha256": "50993e39e981400ea69eddce3858edab93bbddc29d588c3f2127dc27f2237d66",
+      "file_exists": false
+    }
+  ],
+  "blocked_by": [
+    "WunderKinder_Lesson_001.py:HOLD_MISSING_SOURCE",
+    "WunderKinder_Lesson_002.py:HOLD_MISSING_SOURCE",
+    "WunderKinder_Lesson_004.py:HOLD_MISSING_SOURCE"
+  ],
+  "actual_engine_rendered": false,
+  "light_preview_produced": false,
+  "existing_code_only_runner_invoked": false,
+  "tool006_trigger_installed": false,
+  "next_when_ready": "Use existing qualified code-only runner; then existing Preview-First adapter; direct image display in chat"
+}

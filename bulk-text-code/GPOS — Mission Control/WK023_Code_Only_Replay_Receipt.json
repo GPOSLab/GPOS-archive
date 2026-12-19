@@ -1,0 +1,52 @@
+{
+  "overall": "PASS",
+  "qualified_scope": "Isolated local code-only replay of Lesson 023, not ChatGPT-global interception nor Windows field test",
+  "checks": {
+    "wrong_image_tool_rejected": true,
+    "wrong_engine_rejected": true,
+    "correct_engine_admitted": true,
+    "tampered_source_rejected": true,
+    "independent_python_execution_completed": true,
+    "all_images_and_vectors_present": true,
+    "all_results_byte_identical": true,
+    "lesson_inner_tests_pass": true,
+    "original_sources_still_match": true,
+    "only_python_rendering_produced_artwork": true
+  },
+  "passed": 10,
+  "total": 10,
+  "source_manifest_sha256": {
+    "20261102_232758.jpg": "f488b2d4b249defe3f073320e48d2d0884a1ffc5df5ce22ea5fe964741af8f7f",
+    "WunderKinder_Lesson_001.py": "f694135596719da5940847ac0bad9b04b7152fb865a5e77fd09527d96817ac16",
+    "WunderKinder_Lesson_002.py": "9fdf60bd8096e218c894ea4c1e988956e1073a2eeb54187ccd42a8819cbc8ce5",
+    "WunderKinder_Lesson_003.py": "c7820fe8606ace27852e67d31af42e964a2939277a49b567a7fafa7c59d8e5f6",
+    "WunderKinder_Lesson_003B_Rainbow_Letters.py": "8ff35229073ea285b5dc1d44dfcc3893d2672b405d3268a10e2a9d2e66b8f18e",
+    "WunderKinder_Lesson_004.py": "50993e39e981400ea69eddce3858edab93bbddc29d588c3f2127dc27f2237d66",
+    "WunderKinder_Lesson_005_ArtSchool_01.py": "ba13822cd2799ce463cd2700cc2d867dd87e6b35f83a8d3c3b2a9bcb24ac57a5",
+    "WunderKinder_Lesson_006_ArtSchool_02.py": "385abe6a0b2133b15d29c6e9abccc98c7b0ed16f004e30f818439d31f901e9b5",
+    "WunderKinder_Lesson_007_Grandpa_Wallpaper.py": "15cb343c645a4529587cbe92f6d5c146f5d8cc39f4e5c85952926ade678763b9",
+    "WunderKinder_Lesson_008_ArtSchool_Control_Panel.py": "43d298186df7a1ce0ae98232852cce9ee577e9779e90c2a1e3b8de2c76a16fed",
+    "WunderKinder_Lesson_009_ArtSchool_Butterfly.py": "469e09894a804b7ddc849c6ef4fd660001680acb8e0b54ff8f8d8386b59a8d1e",
+    "WunderKinder_Lesson_010_Grandma_Glider_Sky.py": "07eafe3b38412c40faa464189a579e574bcf3e136c6beef978eef403584984bc",
+    "WunderKinder_Lesson_015_Glider_Geometry_Repair.py": "c538210df11d01271ba639602ef189c8f95954674867c8462011e4fb542ebcc8",
+    "WunderKinder_Lesson_016_Visible_Nose_Twin_Wings.py": "51ad2b6a5a57f09d524e471fdf18221aada381625255d9eb793aab70a02784b8",
+    "WunderKinder_Lesson_017_Glider_Contoured_Cockpit_Tailplane.py": "fc88a338d24dbf36a5fc670bb70dc226c464f7cdcf9d7c849f2217625f8d5188",
+    "WunderKinder_Lesson_022_Living_Leaves.py": "42fc91b5914cdbda881b1c879649c426060ef4c9a1d275eb2a4a0441607068d8",
+    "WunderKinder_Lesson_023_Glider_By_Parts.py": "e8f61762c971678de4b260dc9eb09e7788dcab00c165faf0dd45627198795932",
+    "WunderKinder_Lessons_011_to_014_Glider_Evolution.py": "6c28b7eb5eaea8c21d38dd9a93fedf8dcd60f7e2769203e48bf0b5d0df42244f",
+    "WunderKinder_Lessons_018_to_021_Original_Glider_Study.py": "125ddec0b8a03b3dfefd891a43a948ac2d0c90c3d093175ff5f53a71d1e65374"
+  },
+  "output_sha256": {
+    "WK023_01_Fuselage_Pencil.png": "5bbb86e506d52d31057adb293526f4ebb3c1b39a94932edd07b1a17238eb78f5",
+    "WK023_01_Fuselage_Pencil.svg": "979959062a212e235801d6e463c56bfbd683e98302db364e1a37ff9d86ae130a",
+    "WK023_02_Two_Wings_Separate.png": "cee2c363b85423284fd17931d6a3ab1194720bf3ecda4594995e96bdcb1e3eb1",
+    "WK023_02_Two_Wings_Separate.svg": "8ae5e6fe41dfb239e7ef9a685c87309f3d8d3c72eefa4f127eb7cca5de4d2bf9",
+    "WK023_03_Attach_The_Wings.png": "d4b5a792df7c8bf0c0531df6eb69b75e61ec2d945b3e3e5ef9399935a71dd3a3",
+    "WK023_03_Attach_The_Wings.svg": "ee6cdbe382760eac43d4774783985270df41374df0de2fca0bd034625c54412d",
+    "WK023_04_Tail_Assembly_Practice.png": "e1aa1a8c5e4afd0daf3c99fce3e4defb3fd65a605d1bf313e87aea1b2e60a8c4",
+    "WK023_04_Tail_Assembly_Practice.svg": "b6621f5ca698752d032afd13b9a6a268e12ecbd30be4258b6cd16f98c340c5ba",
+    "WK023_Construction_Contact_Sheet.png": "56236c03c94b31ba69581c83ab436db2bb45633ccb65702f8a2d511d4300a8aa"
+  },
+  "stderr_on_failure": "",
+  "engine": "WunderKinder Python geometry, local PNG/SVG, no model-generated images"
+}

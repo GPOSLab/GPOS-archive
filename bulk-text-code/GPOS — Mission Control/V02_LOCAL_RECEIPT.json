@@ -1,0 +1,48 @@
+{
+  "scope": "Isolated Cockpit B real material specimen, not whole Art Pipe or remote Disposable Teen",
+  "sourceFiles": {
+    "gecko-engine.js": "1bd9179503697f9d4765690b450fa9d96379b7dd83be25069048247253039716",
+    "gecko-v02-extension.js": "def032e57fc58371010db3a3f160d23c4d8a0c88b7ffa69b373f426527f33938",
+    "chameleon-engine.js": "749140c1573eecb0cb9d75ce63870203380768ee2e0e6b3076f08b78b816550d",
+    "chameleon-v02-engine.js": "8e55acc7ed00afd9fc2a89230f5fb74538a11e1f180e5fbbbbf19ab6c23b96e9"
+  },
+  "engineVersions": {
+    "gecko": "0.2.0",
+    "chameleon": "0.2.0",
+    "legacyChameleon": "0.1.0"
+  },
+  "settings": {
+    "material": "metal",
+    "style": "realistic",
+    "color": "#303b37",
+    "scale": 39,
+    "contrast": 31,
+    "variation": 23,
+    "direction": "horizontal",
+    "seed": "GPOS-COCKPIT-B-001",
+    "size": 512
+  },
+  "finish": {
+    "finish": "satin",
+    "strength": 86,
+    "warmth": -10,
+    "saturation": 86,
+    "lightStrength": 21,
+    "lightAngle": 55
+  },
+  "size": [
+    512,
+    512
+  ],
+  "raw_rgba_sha256": "083eff56c999d944a288f506be0723aef1cf1cc030718164850e1acafc930237",
+  "finished_rgba_sha256": "4f0bbad95eca27321ced81c30cea7c3231474cd94a6a9b66b223b1c6be3eac32",
+  "repeat_finished_sha256": "4f0bbad95eca27321ced81c30cea7c3231474cd94a6a9b66b223b1c6be3eac32",
+  "changed_pixels": 262144,
+  "total_pixels": 262144,
+  "tests": {
+    "passed": 13,
+    "failed": 0
+  },
+  "original_source_mutated": false,
+  "remote_runner_executed": false
+}

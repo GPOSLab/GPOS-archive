@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <title>WünderKinder — First smile, Lesson 001</title>
+  <desc>Two round eyes, a small central dash, and a curved smile. Original simple geometry.</desc>
+  <g fill="#7455c7" stroke="#7455c7" stroke-linecap="round">
+    <circle cx="172.0" cy="166.0" r="33.0"/>
+    <circle cx="340.0" cy="166.0" r="33.0"/>
+    <path d="M256.0 233.0 L256.0 261.0" fill="none" stroke-width="17.0"/>
+    <path d="M119.0 322.0 Q256.0 466.0 393.0 322.0" fill="none" stroke-width="24.0"/>
+  </g>
+</svg>
