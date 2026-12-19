@@ -1,0 +1,58 @@
+{
+  "pilot_id": "GPOS-LRN-P001",
+  "date": "2026-10-28",
+  "purpose": "Learning continuity and versioned teaching-material pilot",
+  "authority": "Owner GO for bounded pilot; no permanent runtime integrations",
+  "originals": [
+    {
+      "title": "Lesson_1A_Materials_and_Processes_99_9_GREEN_A4.pdf",
+      "library_file_id": "libfile_61f4b7cc98d4819181a807c41ddfa25c",
+      "source_file_id": "file_0000000078d481f5b4324b2afd40be38",
+      "sha256": "23e093236b476a3753579c94bb0339db5020609cec9e2cd615a008fa4ce6d3eb",
+      "original_unchanged": true,
+      "pages": 13
+    },
+    {
+      "title": "Grade_7_Decimals_Practice_1.pdf",
+      "library_file_id": "libfile_467c7012c8fc8191a5b446eed00b0483",
+      "source_file_id": "file_00000000ef8c81f58c7dfa2ab89b0e4e",
+      "sha256": "ced5d3a2e93cb376606d3abc8a90076584481f9fd73795545c4fcbed8296b3fd",
+      "original_unchanged": true,
+      "pages": 1
+    }
+  ],
+  "derivatives": [
+    {
+      "name": "Grade_7_Decimals_Practice_1_REV01_Student_Copy.pdf",
+      "sha256": "7d330898f9e40b0444bdc3052bc0583bc6a49412feaeade20d27ddd67d432828",
+      "pages": 2,
+      "based_on": "Grade_7_Decimals_Practice_1.pdf"
+    },
+    {
+      "name": "Grade_7_Decimals_Practice_1_REV01_Teacher_Answer_Key.pdf",
+      "sha256": "900056a15714dfac8f5adee0fc10317680d490201576f3415cbb7ed6c2cf648e",
+      "pages": 1,
+      "based_on": "Grade_7_Decimals_Practice_1.pdf"
+    }
+  ],
+  "verification": {
+    "source_sha256_unchanged": true,
+    "original_worksheet_page_render_pixel_identical_in_REV01": true,
+    "teacher_answer_decimal_arithmetic_verified": true,
+    "NDT_13_pages_quiz_page_12_key_page_13_found": true,
+    "retrieval_in_same_session": "PASS: files.search name; files.list exact folder; files.materialize exact byte roundtrip all 3 checked artifacts",
+    "cross_chat_retrieval": "NOT TESTED",
+    "learning_runtime_v05_new_execution": "NOT TESTED",
+    "owner_teacher_approval": "HOLD",
+    "library_upload": "PASS: student PDF, key PDF, manifest and handoff receipt uploaded to /GPOS/School Learning Inbox"
+  },
+  "provenance_warning": "No authorship verification that classroom source was made by Owner spouse; retain attribution as unknown.",
+  "next_gate": "After Library upload, search by stable pilot ID. Then independent fresh-chat retrieval and Owner/teacher review before claiming full continuity.",
+  "library_destinations": {
+    "student": "/GPOS/School Learning Inbox/Grade_7_Decimals_Practice_1_REV01_Student_Copy.pdf",
+    "teacher_key": "/GPOS/School Learning Inbox/Grade_7_Decimals_Practice_1_REV01_Teacher_Answer_Key.pdf",
+    "manifest": "/GPOS/School Learning Inbox/GPOS_Learning_Pilot_P001_Manifest_2026-10-28.json",
+    "handoff": "/GPOS/School Learning Inbox/GPOS_Learning_Pilot_P001_Receipt_2026-10-28.md"
+  },
+  "verification_note": "Byte-for-byte Library roundtrip was performed against the pre-update first upload of the manifest. Current manifest content includes these subsequent results."
+}

@@ -1,0 +1,104 @@
+#!/data/data/com.termux/files/usr/bin/bash
+# GPOS existing Permanent KeyGen v1 -- local OWNER finalizer.
+# Signs ONLY the SHA256-pinned native unsigned APK already on Grandma.
+# Does not rebuild/replace the app, change installed apps, or send secrets online.
+set -euo pipefail
+umask 077
+
+ROOT="$HOME/GPOS/LilBaker_KeyGen/runs/PERMANENT_gyk9wfnp/native-out"
+SRC="$ROOT/GPOS_KeyGen_PERMANENT_v1_UNSIGNED.apk"
+OUT="$ROOT/GPOS_KeyGen_PERMANENT_v1_SIGNED.apk"
+EXPECTED="849ece1f2e5c2963270bb3deb8b39e1305fed88c19f0e4f28a723fbc64d81e0c"
+KEYDIR="$HOME/GPOS/KeyGen_Signer_Custody"
+KEY="$KEYDIR/GPOSKEY1_RELEASE_v1.p12"
+PASSFILE="$KEYDIR/GPOSKEY1_PASSWORD_LOCAL_KEEP_PRIVATE"
+ZIPALIGN="$HOME/GPOS/LilBaker_KeyGen/bin/zipalign"
+
+hold() { printf '\n🔴 KEYGEN HOLD: %s\n' "$*" >&2; exit 1; }
+command -v keytool >/dev/null || hold 'keytool unavailable'
+command -v openssl >/dev/null || hold 'openssl unavailable'
+command -v apksigner >/dev/null || hold 'apksigner unavailable'
+command -v sha256sum >/dev/null || hold 'sha256sum unavailable'
+[ -f "$SRC" ] && [ ! -L "$SRC" ] || hold 'original unsigned APK missing'
+actual=$(sha256sum "$SRC" | awk '{print $1}')
+[ "$actual" = "$EXPECTED" ] || hold 'original APK SHA256 differs; nothing changed'
+[ -x "$ZIPALIGN" ] || hold 'Lil Baker alignment tool unavailable'
+[ ! -L "$KEYDIR" ] && [ ! -L "$KEY" ] && [ ! -L "$PASSFILE" ] || hold 'unsafe signer symlink'
+
+printf '🟢 Original permanent APK verified.\n'
+if [ -f "$OUT" ]; then
+  apksigner verify --min-sdk-version 28 --print-certs "$OUT" >/dev/null || hold 'existing signed APK failed signature verification'
+  printf '🟢 Existing signed APK found; no replacement.\n'
+else
+  mkdir -p "$KEYDIR"
+  chmod 700 "$KEYDIR"
+  if [ -e "$KEY" ] && [ ! -s "$PASSFILE" ]; then
+    hold 'existing signing identity has no saved local password; do not replace it'
+  fi
+  if [ ! -e "$KEY" ] && [ -e "$PASSFILE" ]; then
+    hold 'password file exists without signer; inspect before proceeding'
+  fi
+
+  if [ ! -e "$KEY" ]; then
+    # User never needs to type a signing password. Password stays on Grandma.
+    openssl rand -hex 24 > "$PASSFILE"
+    chmod 600 "$PASSFILE"
+    GPOS_SIGNPASS=$(cat "$PASSFILE"); export GPOS_SIGNPASS
+    if ! keytool -genkeypair -noprompt \
+      -alias GPOSKEY1 -keyalg RSA -keysize 4096 \
+      -sigalg SHA256withRSA -validity 12000 \
+      -storetype PKCS12 -keystore "$KEY" \
+      -dname 'CN=GPOS KeyGen Permanent,OU=Owner Signing,O=GPOS,C=CA' \
+      -storepass:env GPOS_SIGNPASS -keypass:env GPOS_SIGNPASS; then
+      hold 'key generation failed; inspect local custody files without regenerating'
+    fi
+    chmod 600 "$KEY"
+    printf '🟢 GPOSKEY1 created ON GRANDMA; password generated locally.\n'
+  else
+    GPOS_SIGNPASS=$(cat "$PASSFILE"); export GPOS_SIGNPASS
+    keytool -list -storetype PKCS12 -keystore "$KEY" \
+      -alias GPOSKEY1 -storepass:env GPOS_SIGNPASS >/dev/null || hold 'existing GPOSKEY1 identity inaccessible'
+    printf '🟢 Existing GPOSKEY1 reused without replacement.\n'
+  fi
+
+  TMP=$(mktemp -d "$ROOT/.signing.XXXXXX") || hold 'cannot stage signed APK'
+  trap 'rm -f -- "$TMP/aligned.apk" "$TMP/signed.apk"; rmdir "$TMP" 2>/dev/null || :; unset GPOS_SIGNPASS' EXIT
+  if ! "$ZIPALIGN" -f -p 4 "$SRC" "$TMP/aligned.apk"; then
+    hold 'Lil Baker zipalign failed: original APK intact'
+  fi
+  [ -s "$TMP/aligned.apk" ] || hold 'alignment did not produce an APK'
+
+  if ! apksigner sign \
+      --ks "$KEY" --ks-type PKCS12 --ks-key-alias GPOSKEY1 \
+      --ks-pass env:GPOS_SIGNPASS --key-pass env:GPOS_SIGNPASS \
+      --v1-signing-enabled true --v2-signing-enabled true \
+      --out "$TMP/signed.apk" "$TMP/aligned.apk"; then
+    hold 'APK signing failed; original and signer preserved'
+  fi
+  [ -s "$TMP/signed.apk" ] || hold 'signed output missing'
+  apksigner verify --min-sdk-version 28 --print-certs "$TMP/signed.apk" >/dev/null || hold 'Android 9 signature verification failed'
+  mv -n -- "$TMP/signed.apk" "$OUT"
+  [ -s "$OUT" ] || hold 'final APK was not saved'
+  printf '🟢 Signed APK created and Android 9 signature VERIFIED.\n'
+fi
+
+printf '\nGPOS_KEYGEN_PERMANENT_SIGNED_APK=%s\n' "$OUT"
+printf 'SIGNED_SHA256=%s\n' "$(sha256sum "$OUT" | awk '{print $1}')"
+apksigner verify --min-sdk-version 28 --print-certs "$OUT" | grep -i -m 1 'SHA-256' || :
+
+# Make it tappable from Android Files without modifying an installed package.
+DL="$HOME/storage/downloads"
+if [ -d "$DL" ] && [ -w "$DL" ]; then
+  PUBLIC="$DL/GPOS_KeyGen_PERMANENT_v1_SIGNED.apk"
+  if [ ! -e "$PUBLIC" ]; then
+    cp -- "$OUT" "$PUBLIC"
+  elif [ "$(sha256sum "$PUBLIC" | awk '{print $1}')" != "$(sha256sum "$OUT" | awk '{print $1}')" ]; then
+    hold 'Downloads already contains a DIFFERENT signed APK; did not overwrite'
+  fi
+  printf 'ANDROID_DOWNLOADS_APK=%s\n' "$PUBLIC"
+else
+  printf 'ANDROID_DOWNLOADS=NOT_CONNECTED (signed APK retained in Termux)\n'
+fi
+printf 'SIGNED_APK_READY=YES\n'
+printf 'INSTALLED=NO (open the signed APK from Downloads to install)\n'
+printf 'CUSTODY=ON_PHONE_ONLY; BACKUP_SIGNING_IDENTITY_OFF_PHONE\n'
