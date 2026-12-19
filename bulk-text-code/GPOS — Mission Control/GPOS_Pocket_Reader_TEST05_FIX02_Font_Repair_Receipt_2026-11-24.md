@@ -1,0 +1,22 @@
+# GPOS Pocket Reader FIX02 — font transport incident and bounded repair
+2026-11-24, Toronto. Existing APK Builder v1-intake. Owner GO for FIX02 menu-only; narrow corrective source/recipe repair, not new UI features, device execution, installation or release.
+
+## Observed field return
+Owner screenshot Screenshot_20261124-130520_Termux.jpg: source member checks OK; STAGE=FONT_ASSET_ADMISSION; pinned commit 06bfe0d62a98375cb09c942fa18e68bd32cff057; Python JSONDecodeError Unterminated string at line 1 column 705; HOLD=APPROVED_FONT_ASSETS_UNAVAILABLE. Native compilation not reached. Existing FIX01 remains the protected working parent. Original loader uses GitHub Contents API JSON and one r.read(2000000); incomplete/malformed JSON observed, exact transport cause unverified. Do not repeat original recipe blindly.
+
+## Dobby PAWS OFF / Jenny technical correction
+Parent FIX02 source SHA256 18357ecb2b4b3f81efdd120851de82cc57fc98714ebd0a5e0e1e813c14914e16 and recipe SHA256 2405f1e23c4d54e8261d0c0ba2b4baa5c5295156693a16731db82599c5ada9a0 verified. Original preserved. Changed only tools/admit_fonts.py and regenerated BAKE_SOURCE_SHA256SUMS.txt. 25 of 27 ZIP members byte-identical, including ALL Java, artwork, theme, menu, manifest and native baker. Same FIX02 identity and output name; collision guards preserved; no prior successful FIX02 APK evidenced. No signer changes. No separate new product. No font bytes distributed as standalone files.
+
+Font admission now checks only exact known existing Reader FIX01/TEST05 APK filenames on the shared GPOS/APKs shelf, reads three assets from ZIP, checks the exact original SHA256 values and format, then admits the full set. If local assets absent/invalid, fallback downloads raw bytes from same pinned Google Fonts commit, bounded chunked reads, up to two attempts per asset, same hash and format checks. No moving/removing existing files, no extra permissions or spend, no substitution. Network fetch actual success not verified here; local APK presence on Grandma unverified. Exact pins preserved:
+- AlegreyaSans-Regular.ttf 8fab634196007afca839f1e5a6fb300976daff55d8528b590ef032f01b14ea10
+- AlegreyaSans-Medium.ttf 4b89fe7804fd1485ec2757795a53ffdb66e1206dd56f844c2d72b3c944815b43
+- OFL.txt 0677891e6a143f297350d260ad766ad33bfc18ed5fa4f213acf648d6b597ec1a
+
+## Mayya / AntiSKID evidence
+10/10 local unit tests using synthetic font-shaped fixture bytes and temporary fixture pin substitution ONLY inside tests: local offline success, no-local chunked fallback, corrupted local fallback, short read retry, incomplete HTTP retry, persistent bad bytes rejected/no output, missing license rejected, oversize rejected, entire set required/no output, original production pins reject synthetic fixture. Production pins and commit independently compared against parent. 7/7 mocked wrapper negative/intake tests rerun: wrong device, wrong Android, missing oven, missing shelf, collision preserving sentinel, tampered archive, valid intake missing SDK; all exit 69, no new APK, scratch cleaned. ZIP CRC, 26/26 manifest checks, bash -n, Python compile, embedded ZIP exact match and changed-file allowlist pass. No genuine font bytes fetched or Android compilation performed here. Roles applied as in-chat methods; no independent crew dispatch.
+
+## Supersession / next step
+Use GPOS_Pocket_Reader_TEST05_FIX02_FONT_REPAIR_ONE_PASTE.txt SHA256 07ac53a490e271c505484c08d69fb0e95883a37feca86cdac1325a51b2585a84 instead of original FIX02 recipe; source GPOS_Pocket_Reader_TEST05_FIX02_FONT_REPAIR_SOURCE.zip SHA256 cef7aed7b74bfb3324b2d8eadc0fecbcafb01694bd44c7e7596c695b91c177db. Open text viewer, select all, copy, paste in existing S9 Termux. Expected GPOS_APPROVED_FONT_SET_PASS then existing GPOS_READER_T05_FIX02_SIGNED_TEST_APK_PASS. If HOLD, send exact evidence; no installation automatic. Installation/release gates remain. GPOS/DM agree GREEN local narrow repair, YELLOW actual font admission and native bake, ORANGE original incident until field confirmation, PURPLE install/release. Existing menu field acceptance, pinch discrepancy and other prior limits unchanged.
+
+## Bone Watch / Office learning addendum
+Previously approved immutable assets should be recovered locally with exact hashes before relying on remote transport. Retry only bounded transport failures, never loosen admission. Candidate, local test evidence only, no permanent Bakery change or new Bone/XP. Reuse for Table Reader when its separate font set is approved.

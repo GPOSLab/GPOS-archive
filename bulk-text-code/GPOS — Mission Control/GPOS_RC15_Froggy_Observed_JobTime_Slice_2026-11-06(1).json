@@ -1,0 +1,78 @@
+{
+  "antfarm_communication": {
+    "independent_ai_agents": 0,
+    "messages": 4,
+    "result": "ORANGE",
+    "status": "LOCAL_TWO_PROCESS_EXCHANGE_PASS",
+    "worker_processes": 2
+  },
+  "apk_file_created": false,
+  "date": "2026-11-06",
+  "device_connection": "NOT_VERIFIED",
+  "flypaper_wrong_delivery_test": {
+    "failures": [
+      "WRONG_ROAD_OWNER_COPY_PASTE"
+    ],
+    "status": "ROUTE_REJECTED"
+  },
+  "input_cartridge_sha256": "182b7239fef730265e113e2a89c9d97d93252e0474dc8cc90a6a4b8b67ed1dc9",
+  "input_recipe_sha256": "9e363cfd08cc6f4520262c31ae4d5ca2877c1b8f408fa30637578e8cfc9f0d51",
+  "native_termux_bake": "NOT_RUN",
+  "new_tool_installed": false,
+  "next": "EXISTING_AUTHENTICATED_SOURCE_ROUTE_OR_PREVIOUSLY_STAGED_DEVICE_RECIPE_REQUIRED",
+  "owner_manual_files_requested": false,
+  "protected_source_mutated": false,
+  "remote_delivery": "NOT_RUN",
+  "route": {
+    "android_apk_built": false,
+    "build_road": "GRANDMA_TERMUX_LIL_BAKER",
+    "crew_method_handoff": {
+      "jenny": "VERIFY_SOURCE_AND_EXISTING_TERMUX_TOOLCHAIN",
+      "jerry": "REJECT_MANUAL_DELIVERY_AND_LOOP",
+      "kirill": "SELECT_EXISTING_TOOL006_ANTFARM_CARTRIDGE",
+      "mario_luigi": "TRACE_EXISTING_AUTHENTICATED_TRANSPORT",
+      "marusya": "PRESERVE_CURRENT_AND_HOLD",
+      "mayya": "CHALLENGE_NATIVE_PROOF_AND_WRONG_ROUTE"
+    },
+    "crew_processes_called": 0,
+    "decision": "ROUTE_MATCHES_EXISTING_POLICY",
+    "deployment_performed": false,
+    "execution_allowed_by_this_receipt": false,
+    "failures": [],
+    "forbidden_fallbacks": [
+      "GITHUB_FOR_CONVENIENCE",
+      "OWNER_MANUAL_FILE_COURIER",
+      "BYPASS_BLOCKED_DEPLOY"
+    ],
+    "independent_ai_agent_calls": 0,
+    "installed": false,
+    "job_id": "FROGGY_V02_RC15_20261106_OBSERVED_SLICE",
+    "native_chat_trigger_proven": false,
+    "next_step": "CHECK_EXISTING_GRANDMA_RECIPE_WITH_QUALIFIED_EXISTING_TOOL_OR_HOLD",
+    "phone_state_independently_verified": false,
+    "real_device_command_executed": false,
+    "recipe_hash_verified_on_this_host": true,
+    "schema": "gpos.tool006.android-route-prework/1",
+    "signed": false,
+    "source_transport": "EXISTING_AUTHENTICATED_SUPABASE_SHELF_IF_AUTHORIZED_AND_AVAILABLE"
+  },
+  "schema": "gpos.rc15.jobtime-disposable-source-to-routing/1",
+  "scope": "OFFLINE_DISPOSABLE_NON_DEPLOYMENT",
+  "source_custody": {
+    "android_build": "NOT_RUN",
+    "apk_install": "NOT_RUN",
+    "cloud_delivery": "NOT_RUN",
+    "embedded": {
+      "member_count": 78,
+      "package": "com.gpos.mediaplayer.cdu",
+      "source_sha256": "0101e348024524bc003b225fc035c4072589a629e1cba37d42dc261d73f6ea56",
+      "version_code": 2
+    },
+    "product": "froggy",
+    "recipe_revision": "sdk35_fix01",
+    "recipe_sha256": "9e363cfd08cc6f4520262c31ae4d5ca2877c1b8f408fa30637578e8cfc9f0d51",
+    "schema": "gpos.apkbuilder.recipe-intake/1",
+    "status": "SOURCE_ADMITTED_LOCAL_ONLY"
+  },
+  "staged_copy_sha256": "9e363cfd08cc6f4520262c31ae4d5ca2877c1b8f408fa30637578e8cfc9f0d51"
+}

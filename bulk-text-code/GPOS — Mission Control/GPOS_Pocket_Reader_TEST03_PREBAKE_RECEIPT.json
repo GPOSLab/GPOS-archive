@@ -1,0 +1,57 @@
+{
+  "parent_sha256": "e0ee09e6bd8e6ad5bee98cd3f6d85efb348ed55c4c8efe115b085ee31c7a3937",
+  "recipe_sha256": "308ee7b981c60247415af4655b3789abaf1fd53dfa7544e5f0a631e68bf43094",
+  "payload_sha256": "c3c5030fd1f0cdd752a4214ad40a57cdfe8e9f5bb544a9a8993686f07ff571e3",
+  "source_hashes": {
+    "AndroidManifest.xml": "e1f4e2b768a0c4ce34dcc904d1232cb069a50a2bb95212dbafb0fbec56b7932d",
+    "src/gpos/pocketreader/MainActivity.java": "11cdf4531e74a6be3ca6edbaa88b7b97ac6a0fd2aee863df002e7e5f5d4ad234",
+    "tools/S9_bake_signed_test.sh": "bba5d0350ddc1d3decf64f98b6ccc34f94bab48977d89a5fcf55a7c0bce45ec1",
+    "tools/admit_fonts.py": "a2e11221628423fda0f3faecbbfe55c47098d50d6b794ea6d6b5ecb12a56e437",
+    "BAKE_SOURCE_SHA256SUMS.txt": "bea90de67f4083f129bc1cdc8693c5f0c51d14a3117ed2b5c17d20d3e41402f0"
+  },
+  "checks": [
+    "Java syntax parse",
+    "shell syntax",
+    "Python syntax",
+    "payload round-trip",
+    "protected parent unchanged",
+    "manifest no permissions",
+    "design/disabled search/read-only/render source guards",
+    "no install commands"
+  ],
+  "not_run": [
+    "native javac Android type checking",
+    "aapt2",
+    "D8",
+    "font network acquisition",
+    "native signing",
+    "device install",
+    "printer test"
+  ],
+  "local_negative_tests": [
+    {
+      "case": "missing oven",
+      "exit": 69,
+      "expected": "EXISTING_LILBAKER_NOT_FOUND",
+      "observed": "GPOS_READER_T03_FROZEN_ENVELOPE_SHA_PASS\nGPOS_READER_T03_SOURCE_MEMBERS_SHA_PASS\nGPOS_READER_T03_HOLD=EXISTING_LILBAKER_NOT_FOUND"
+    },
+    {
+      "case": "missing shelf",
+      "exit": 69,
+      "expected": "EXISTING_GPOS_APK_SHELF_NOT_FOUND",
+      "observed": "GPOS_READER_T03_FROZEN_ENVELOPE_SHA_PASS\nGPOS_READER_T03_SOURCE_MEMBERS_SHA_PASS\nGPOS_READER_T03_HOLD=EXISTING_GPOS_APK_SHELF_NOT_FOUND"
+    },
+    {
+      "case": "existing APK collision",
+      "exit": 69,
+      "expected": "TEST_APK_ALREADY_EXISTS_NO_OVERWRITE",
+      "observed": "GPOS_READER_T03_FROZEN_ENVELOPE_SHA_PASS\nGPOS_READER_T03_SOURCE_MEMBERS_SHA_PASS\nGPOS_READER_T03_HOLD=TEST_APK_ALREADY_EXISTS_NO_OVERWRITE"
+    },
+    {
+      "case": "altered payload",
+      "exit": 69,
+      "expected": "PASTE_CORRUPTED_SHA256",
+      "observed": "GPOS_READER_T03_HOLD=PASTE_CORRUPTED_SHA256"
+    }
+  ]
+}

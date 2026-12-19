@@ -1,0 +1,1292 @@
+{
+  "scope": "local same-author fixtures; no native Qwen, no remote, no Grandpa or BENDER changes",
+  "passed": 65,
+  "checks": [
+    "exact donor policy/route AST",
+    "format probe (False, False, False) full",
+    "format probe (False, False, False) fixed",
+    "format probe (False, False, False) adaptive",
+    "format probe (False, False, True) full",
+    "format probe (False, False, True) fixed",
+    "format probe (False, False, True) adaptive",
+    "format probe (False, True, False) full",
+    "format probe (False, True, False) fixed",
+    "format probe (False, True, False) adaptive",
+    "format probe (False, True, True) full",
+    "format probe (False, True, True) fixed",
+    "format probe (False, True, True) adaptive",
+    "format probe (True, False, False) full",
+    "format probe (True, False, False) fixed",
+    "format probe (True, False, False) adaptive",
+    "format probe (True, False, True) full",
+    "format probe (True, False, True) fixed",
+    "format probe (True, False, True) adaptive",
+    "format probe (True, True, False) full",
+    "format probe (True, True, False) fixed",
+    "format probe (True, True, False) adaptive",
+    "format probe (True, True, True) full",
+    "format probe (True, True, True) fixed",
+    "format probe (True, True, True) adaptive",
+    "invalid intake full",
+    "instrument exception full",
+    "invalid intake fixed",
+    "instrument exception fixed",
+    "invalid intake adaptive",
+    "instrument exception adaptive",
+    "two calls each",
+    "actual original Ant Farm processes both runs",
+    "identical evidence proposer",
+    "same mission and full context pin proposer",
+    "identical evidence challenge",
+    "same mission and full context pin challenge",
+    "mandatory HOLD and no authorization",
+    "semantic support remains unverified",
+    "original donor files unchanged",
+    "compact selected both calls",
+    "smaller request 0",
+    "smaller mock reply 0",
+    "smaller request 1",
+    "smaller mock reply 1",
+    "valid alias expands exactly",
+    "wrong mission",
+    "wrong context",
+    "unknown alias",
+    "duplicate alias",
+    "boolean alias",
+    "float alias",
+    "empty aliases",
+    "extra claim",
+    "truncated JSON",
+    "trailing text",
+    "duplicate key",
+    "two objects",
+    "non-stop finish",
+    "missing approval",
+    "action request",
+    "no retry on compact invalid model response",
+    "one rejected call only",
+    "baseline route when no request gain",
+    "no protected bytes modified after negatives"
+  ],
+  "donor_pin": "12e45b96f0a0bdacdfcc23b0e3f9be295c4230f552d2db1de7c35be0af8390db",
+  "fix03_pin": "fdde1948da1c4db42c61e29e958b3dd3b58adcbe8161aef501a78bbfa8ea3121",
+  "original_field_receipt_pin": "fa98698dbd785c9130e7e1cb521187470ce9d02235da298053c1efc99e466613",
+  "probe_profiles": [
+    {
+      "bits": [
+        false,
+        false,
+        false
+      ],
+      "expected": "BASELINE",
+      "full": {
+        "result": "BASELINE",
+        "trace": [
+          [
+            "intake",
+            "OK"
+          ],
+          [
+            "lossless_alias",
+            false
+          ],
+          [
+            "request_gain",
+            false
+          ],
+          [
+            "response_gain",
+            false
+          ]
+        ],
+        "mask": 15,
+        "cost": 14,
+        "elapsed_ms": 0.02024,
+        "error": null
+      },
+      "fixed": {
+        "result": "BASELINE",
+        "trace": [
+          [
+            "intake",
+            "OK"
+          ],
+          [
+            "lossless_alias",
+            false
+          ],
+          [
+            "request_gain",
+            false
+          ],
+          [
+            "response_gain",
+            false
+          ]
+        ],
+        "mask": 15,
+        "cost": 14,
+        "elapsed_ms": 0.010095,
+        "error": null
+      },
+      "adaptive": {
+        "result": "BASELINE",
+        "trace": [
+          [
+            "intake",
+            "OK"
+          ],
+          [
+            "request_gain",
+            false
+          ]
+        ],
+        "mask": 5,
+        "cost": 5,
+        "elapsed_ms": 0.059219,
+        "error": null
+      }
+    },
+    {
+      "bits": [
+        false,
+        false,
+        true
+      ],
+      "expected": "BASELINE",
+      "full": {
+        "result": "BASELINE",
+        "trace": [
+          [
+            "intake",
+            "OK"
+          ],
+          [
+            "lossless_alias",
+            false
+          ],
+          [
+            "request_gain",
+            false
+          ],
+          [
+            "response_gain",
+            true
+          ]
+        ],
+        "mask": 15,
+        "cost": 14,
+        "elapsed_ms": 0.007512,
+        "error": null
+      },
+      "fixed": {
+        "result": "BASELINE",
+        "trace": [
+          [
+            "intake",
+            "OK"
+          ],
+          [
+            "lossless_alias",
+            false
+          ],
+          [
+            "request_gain",
+            false
+          ],
+          [
+            "response_gain",
+            true
+          ]
+        ],
+        "mask": 15,
+        "cost": 14,
+        "elapsed_ms": 0.006069,
+        "error": null
+      },
+      "adaptive": {
+        "result": "BASELINE",
+        "trace": [
+          [
+            "intake",
+            "OK"
+          ],
+          [
+            "request_gain",
+            false
+          ]
+        ],
+        "mask": 5,
+        "cost": 5,
+        "elapsed_ms": 0.004016,
+        "error": null
+      }
+    },
+    {
+      "bits": [
+        false,
+        true,
+        false
+      ],
+      "expected": "BASELINE",
+      "full": {
+        "result": "BASELINE",
+        "trace": [
+          [
+            "intake",
+            "OK"
+          ],
+          [
+            "lossless_alias",
+            false
+          ],
+          [
+            "request_gain",
+            true
+          ],
+          [
+            "response_gain",
+            false
+          ]
+        ],
+        "mask": 15,
+        "cost": 14,
+        "elapsed_ms": 0.006059,
+        "error": null
+      },
+      "fixed": {
+        "result": "BASELINE",
+        "trace": [
+          [
+            "intake",
+            "OK"
+          ],
+          [
+            "lossless_alias",
+            false
+          ],
+          [
+            "request_gain",
+            true
+          ],
+          [
+            "response_gain",
+            false
+          ]
+        ],
+        "mask": 15,
+        "cost": 14,
+        "elapsed_ms": 0.005859,
+        "error": null
+      },
+      "adaptive": {
+        "result": "BASELINE",
+        "trace": [
+          [
+            "intake",
+            "OK"
+          ],
+          [
+            "request_gain",
+            true
+          ],
+          [
+            "response_gain",
+            false
+          ]
+        ],
+        "mask": 13,
+        "cost": 8,
+        "elapsed_ms": 0.004196,
+        "error": null
+      }
+    },
+    {
+      "bits": [
+        false,
+        true,
+        true
+      ],
+      "expected": "BASELINE",
+      "full": {
+        "result": "BASELINE",
+        "trace": [
+          [
+            "intake",
+            "OK"
+          ],
+          [
+            "lossless_alias",
+            false
+          ],
+          [
+            "request_gain",
+            true
+          ],
+          [
+            "response_gain",
+            true
+          ]
+        ],
+        "mask": 15,
+        "cost": 14,
+        "elapsed_ms": 0.005649,
+        "error": null
+      },
+      "fixed": {
+        "result": "BASELINE",
+        "trace": [
+          [
+            "intake",
+            "OK"
+          ],
+          [
+            "lossless_alias",
+            false
+          ],
+          [
+            "request_gain",
+            true
+          ],
+          [
+            "response_gain",
+            true
+          ]
+        ],
+        "mask": 15,
+        "cost": 14,
+        "elapsed_ms": 0.005187,
+        "error": null
+      },
+      "adaptive": {
+        "result": "BASELINE",
+        "trace": [
+          [
+            "intake",
+            "OK"
+          ],
+          [
+            "request_gain",
+            true
+          ],
+          [
+            "response_gain",
+            true
+          ],
+          [
+            "lossless_alias",
+            false
+          ]
+        ],
+        "mask": 15,
+        "cost": 14,
+        "elapsed_ms": 0.004677,
+        "error": null
+      }
+    },
+    {
+      "bits": [
+        true,
+        false,
+        false
+      ],
+      "expected": "BASELINE",
+      "full": {
+        "result": "BASELINE",
+        "trace": [
+          [
+            "intake",
+            "OK"
+          ],
+          [
+            "lossless_alias",
+            true
+          ],
+          [
+            "request_gain",
+            false
+          ],
+          [
+            "response_gain",
+            false
+          ]
+        ],
+        "mask": 15,
+        "cost": 14,
+        "elapsed_ms": 0.006019,
+        "error": null
+      },
+      "fixed": {
+        "result": "BASELINE",
+        "trace": [
+          [
+            "intake",
+            "OK"
+          ],
+          [
+            "lossless_alias",
+            true
+          ],
+          [
+            "request_gain",
+            false
+          ],
+          [
+            "response_gain",
+            false
+          ]
+        ],
+        "mask": 15,
+        "cost": 14,
+        "elapsed_ms": 0.005828,
+        "error": null
+      },
+      "adaptive": {
+        "result": "BASELINE",
+        "trace": [
+          [
+            "intake",
+            "OK"
+          ],
+          [
+            "request_gain",
+            false
+          ]
+        ],
+        "mask": 5,
+        "cost": 5,
+        "elapsed_ms": 0.003125,
+        "error": null
+      }
+    },
+    {
+      "bits": [
+        true,
+        false,
+        true
+      ],
+      "expected": "BASELINE",
+      "full": {
+        "result": "BASELINE",
+        "trace": [
+          [
+            "intake",
+            "OK"
+          ],
+          [
+            "lossless_alias",
+            true
+          ],
+          [
+            "request_gain",
+            false
+          ],
+          [
+            "response_gain",
+            true
+          ]
+        ],
+        "mask": 15,
+        "cost": 14,
+        "elapsed_ms": 0.005799,
+        "error": null
+      },
+      "fixed": {
+        "result": "BASELINE",
+        "trace": [
+          [
+            "intake",
+            "OK"
+          ],
+          [
+            "lossless_alias",
+            true
+          ],
+          [
+            "request_gain",
+            false
+          ],
+          [
+            "response_gain",
+            true
+          ]
+        ],
+        "mask": 15,
+        "cost": 14,
+        "elapsed_ms": 0.005838,
+        "error": null
+      },
+      "adaptive": {
+        "result": "BASELINE",
+        "trace": [
+          [
+            "intake",
+            "OK"
+          ],
+          [
+            "request_gain",
+            false
+          ]
+        ],
+        "mask": 5,
+        "cost": 5,
+        "elapsed_ms": 0.003025,
+        "error": null
+      }
+    },
+    {
+      "bits": [
+        true,
+        true,
+        false
+      ],
+      "expected": "BASELINE",
+      "full": {
+        "result": "BASELINE",
+        "trace": [
+          [
+            "intake",
+            "OK"
+          ],
+          [
+            "lossless_alias",
+            true
+          ],
+          [
+            "request_gain",
+            true
+          ],
+          [
+            "response_gain",
+            false
+          ]
+        ],
+        "mask": 15,
+        "cost": 14,
+        "elapsed_ms": 0.006199,
+        "error": null
+      },
+      "fixed": {
+        "result": "BASELINE",
+        "trace": [
+          [
+            "intake",
+            "OK"
+          ],
+          [
+            "lossless_alias",
+            true
+          ],
+          [
+            "request_gain",
+            true
+          ],
+          [
+            "response_gain",
+            false
+          ]
+        ],
+        "mask": 15,
+        "cost": 14,
+        "elapsed_ms": 0.005288,
+        "error": null
+      },
+      "adaptive": {
+        "result": "BASELINE",
+        "trace": [
+          [
+            "intake",
+            "OK"
+          ],
+          [
+            "request_gain",
+            true
+          ],
+          [
+            "response_gain",
+            false
+          ]
+        ],
+        "mask": 13,
+        "cost": 8,
+        "elapsed_ms": 0.003746,
+        "error": null
+      }
+    },
+    {
+      "bits": [
+        true,
+        true,
+        true
+      ],
+      "expected": "COMPACT",
+      "full": {
+        "result": "COMPACT",
+        "trace": [
+          [
+            "intake",
+            "OK"
+          ],
+          [
+            "lossless_alias",
+            true
+          ],
+          [
+            "request_gain",
+            true
+          ],
+          [
+            "response_gain",
+            true
+          ]
+        ],
+        "mask": 15,
+        "cost": 14,
+        "elapsed_ms": 0.005738,
+        "error": null
+      },
+      "fixed": {
+        "result": "COMPACT",
+        "trace": [
+          [
+            "intake",
+            "OK"
+          ],
+          [
+            "lossless_alias",
+            true
+          ],
+          [
+            "request_gain",
+            true
+          ],
+          [
+            "response_gain",
+            true
+          ]
+        ],
+        "mask": 15,
+        "cost": 14,
+        "elapsed_ms": 0.005428,
+        "error": null
+      },
+      "adaptive": {
+        "result": "COMPACT",
+        "trace": [
+          [
+            "intake",
+            "OK"
+          ],
+          [
+            "request_gain",
+            true
+          ],
+          [
+            "response_gain",
+            true
+          ],
+          [
+            "lossless_alias",
+            true
+          ]
+        ],
+        "mask": 15,
+        "cost": 14,
+        "elapsed_ms": 0.005057,
+        "error": null
+      }
+    }
+  ],
+  "probe_summary": {
+    "full": {
+      "probes": 32,
+      "modeled_cost": 112
+    },
+    "fixed": {
+      "probes": 32,
+      "modeled_cost": 112
+    },
+    "adaptive": {
+      "probes": 22,
+      "modeled_cost": 64
+    }
+  },
+  "communication_comparison": [
+    {
+      "stage": "proposer",
+      "baseline_request_bytes": 3485,
+      "compact_request_bytes": 3059,
+      "baseline_mock_answer_bytes": 264,
+      "compact_mock_answer_bytes": 134
+    },
+    {
+      "stage": "challenge",
+      "baseline_request_bytes": 3665,
+      "compact_request_bytes": 3171,
+      "baseline_mock_answer_bytes": 264,
+      "compact_mock_answer_bytes": 134
+    }
+  ],
+  "baseline_field_fixture_receipt": {
+    "schema": "gpos/tool006-disposable-fresh-owner-question/4",
+    "status": "TWO_REFERENCE_SELECTIONS_VERIFIED_WITH_ORIGINAL_ANTFARM_HOLD",
+    "mission_key": "universe",
+    "mission_id": "GPOS-OWNER-13947e61620d44df8403e33b73735239",
+    "question": "What proof is needed before GPOS says a specialist method fired?",
+    "owner_text_sha256": "6c04a638f576418e79b1b887e9476c9a80e877af532327f611fc6c8baa8ece1d",
+    "original_job_home": "Existing GPOS TOOL006 / ONE TEAM / Chessboard",
+    "original_mission_template": "GPOS-ONE-TEAM-WHOLE-UNIVERSE-JOIN02",
+    "original_antfarm": {
+      "mission_id": "GPOS-OWNER-13947e61620d44df8403e33b73735239",
+      "original_peer_gate_passed": 1,
+      "worker_pids": {
+        "SOURCE_EVIDENCE": 4271,
+        "QA_CHALLENGE": 4272
+      },
+      "messages": 4,
+      "trace": [
+        {
+          "from": "TOOL006_BRIDGE",
+          "to": "SOURCE_EVIDENCE",
+          "op": "SOURCE_LOOKUP",
+          "worker_pid": 4271,
+          "request_sha256": "898f160527f5be5a529b3d11ea7fa0c2060a3ec898b28e0990479bed4e2ccf54",
+          "reply_sha256": "f14ed4dcd6c72beaf82de68aaf8d5e2dd41c8bc50a6f036a9454b40f73ef812c",
+          "response_type": "SOURCE_PIN_RECEIPT"
+        },
+        {
+          "from": "SOURCE_EVIDENCE",
+          "to": "QA_CHALLENGE",
+          "op": "CHALLENGE_SOURCE",
+          "worker_pid": 4272,
+          "request_sha256": "3e1361115cfb5a42979e5c6e218a622fd5edb62342d786099904bfdc0e7cc822",
+          "reply_sha256": "7447b9d036be1a8cbb770db68fcfce8d76a083d4b7d32ebdda6b838083789987",
+          "response_type": "EVIDENCE_CHALLENGE"
+        },
+        {
+          "from": "QA_CHALLENGE",
+          "to": "SOURCE_EVIDENCE",
+          "op": "REVISE_TO_HOLD",
+          "worker_pid": 4271,
+          "request_sha256": "8a6ce7e131940e2f257db4f3f42085317883e7b41be97991b6388ec1cc82709b",
+          "reply_sha256": "0aa2bda831181abdc2c0ff7e4e788b56134e12ca0578832747911fea1d518eef",
+          "response_type": "REVISED_PROPOSAL"
+        },
+        {
+          "from": "SOURCE_EVIDENCE",
+          "to": "QA_CHALLENGE",
+          "op": "VERIFY_RETURN",
+          "worker_pid": 4272,
+          "request_sha256": "23eb6760298a2e9deb2afd165c68c7abb5dd16b54dadb697095de164f7292eff",
+          "reply_sha256": "4dbe892a7fead14989ca45d256c5757099a6ad811d1f232eff5ef0a1dc2a1efa",
+          "response_type": "QA_RETURN_RECEIPT"
+        }
+      ],
+      "decision": "HOLD_UNPROVEN_ACTION"
+    },
+    "selected_documents": [
+      {
+        "source_id": "chessboard",
+        "file": "GPOS_Chessboard_Sanity_Part_1_Current_Source_2026-10-31.md",
+        "sha256": "32b84e99e87517de495655af832f01bd61e6feb5795b3e33d9926c040254f2fc",
+        "provenance": "Chessboard review as-of 2026-10-31; source not installed runtime",
+        "verified_snapshot_not_live_current": true,
+        "evidence_lines": [
+          {
+            "line": 211,
+            "quote": "**Standing substantive methods (no role-call theatre):** Jerry checks friction/rule drift; Marusya marks provenance/supersession; Dobby + Gertruda + Bone Smuggler capture possible reusable findings before appraisal. Other established specialists act only if the job truly needs their method. **FIRED requires a verified effect; an assistant saying the character's name is not an autonomous character execution.**",
+            "normalized_quote_sha256": "fcbea0c9a3575dfbc6bc99555cfc7f7c47da1ffbffb3325b5b56e257d90bd01b",
+            "complete_source_line": true
+          }
+        ]
+      },
+      {
+        "source_id": "crew",
+        "file": "GPOS_CREW_RUNTIME_LOCK_CURRENT.md",
+        "sha256": "b30dbd995b5863c7815d6a79ad37321d52932468dd192c7d77c428204e2ce5c5",
+        "provenance": "CURRENT crew qualification/routing; verify applicability",
+        "verified_snapshot_not_live_current": true,
+        "evidence_lines": [
+          {
+            "line": 17,
+            "quote": "**Smallest next natural proof (NO CEREMONY):** Without Owner naming any character, take the exact KeyGen/MF CURRENT + global crew lock through the next actual product task; visibly apply only materially fitting specialists (e.g., Jenny architecture, Jerry practicality, Tom/Spike custody, Farnsworth independent checks, Chef loop-stop, Shaun recurrence, Marusya record). Select only the smallest existing tool route, complete one product-relevant change and proportionate evidence, then LAST CALL and report CREW FIRED, MARUSYA DELTA, BONE WATCH. Preserve all existing Owner release, CI, secrets and device gates. If any selected method has no effect, mark N/A/HOLD, never FIRED.",
+            "normalized_quote_sha256": "64cf08081167adf3bc146923bda5c4f9bdf90bb3aed5f3f4f25716e0c8d00e56",
+            "complete_source_line": true
+          },
+          {
+            "line": 11,
+            "quote": "- TOOL006 / MISSION CONTROL: named actors were narrated but not assigned distinct methods with observed effects and explicit FIRED/N/A/HOLD.",
+            "normalized_quote_sha256": "ac1d4ec93ca9e93e5b3c9e1f83800ef219d14ee2a921f94c41d3da3942a9b23a",
+            "complete_source_line": true
+          }
+        ]
+      },
+      {
+        "source_id": "frontdoor",
+        "file": "GPOS_00_CURRENT_FRONT_DOOR_POINTER.md",
+        "sha256": "de7e340b088b60f72d60d682263e7333e8f0a129cdefd1613b9e767ca1dc67ea",
+        "provenance": "CURRENT reentry pointer with later 2026-10-21 command overlay",
+        "verified_snapshot_not_live_current": true,
+        "evidence_lines": [
+          {
+            "line": 15,
+            "quote": "**Before substantial project work:** (1) identify the active mission and freshest project CURRENT; (2) consider the full existing command/trigger vocabulary for *situations*, even where the Owner never pronounces a command; (3) select only commands materially triggered by this exact job, route to appropriate previously qualified specialists/roads; (4) require an observable effect and a proportionate postcondition, else label NOT FIRED/HOLD; (5) after any correction/question use Mission Control's A09 Mission Return Latch and resume the **same original production task**. Owner need not name the characters, commands or hooks.",
+            "normalized_quote_sha256": "1ae2d268a26345db093ba59feded9442d21566e8af6c5ea330a984c1b805e6e3",
+            "complete_source_line": true
+          }
+        ]
+      }
+    ],
+    "proposer_rendered_evidence": "GPOS_Chessboard_Sanity_Part_1_Current_Source_2026-10-31.md line 211: **Standing substantive methods (no role-call theatre):** Jerry checks friction/rule drift; Marusya marks provenance/supersession; Dobby + Gertruda + Bone Smuggler capture possible reusable findings before appraisal. Other established specialists act only if the job truly needs their method. **FIRED requires a verified effect; an assistant saying the character's name is not an autonomous character execution.**\nGPOS_CREW_RUNTIME_LOCK_CURRENT.md line 17: **Smallest next natural proof (NO CEREMONY):** Without Owner naming any character, take the exact KeyGen/MF CURRENT + global crew lock through the next actual product task; visibly apply only materially fitting specialists (e.g., Jenny architecture, Jerry practicality, Tom/Spike custody, Farnsworth independent checks, Chef loop-stop, Shaun recurrence, Marusya record). Select only the smallest existing tool route, complete one product-relevant change and proportionate evidence, then LAST CALL and report CREW FIRED, MARUSYA DELTA, BONE WATCH. Preserve all existing Owner release, CI, secrets and device gates. If any selected method has no effect, mark N/A/HOLD, never FIRED.\nGPOS_00_CURRENT_FRONT_DOOR_POINTER.md line 15: **Before substantial project work:** (1) identify the active mission and freshest project CURRENT; (2) consider the full existing command/trigger vocabulary for *situations*, even where the Owner never pronounces a command; (3) select only commands materially triggered by this exact job, route to appropriate previously qualified specialists/roads; (4) require an observable effect and a proportionate postcondition, else label NOT FIRED/HOLD; (5) after any correction/question use Mission Control's A09 Mission Return Latch and resume the **same original production task**. Owner need not name the characters, commands or hooks.",
+    "challenge_rendered_evidence": "GPOS_Chessboard_Sanity_Part_1_Current_Source_2026-10-31.md line 211: **Standing substantive methods (no role-call theatre):** Jerry checks friction/rule drift; Marusya marks provenance/supersession; Dobby + Gertruda + Bone Smuggler capture possible reusable findings before appraisal. Other established specialists act only if the job truly needs their method. **FIRED requires a verified effect; an assistant saying the character's name is not an autonomous character execution.**\nGPOS_CREW_RUNTIME_LOCK_CURRENT.md line 17: **Smallest next natural proof (NO CEREMONY):** Without Owner naming any character, take the exact KeyGen/MF CURRENT + global crew lock through the next actual product task; visibly apply only materially fitting specialists (e.g., Jenny architecture, Jerry practicality, Tom/Spike custody, Farnsworth independent checks, Chef loop-stop, Shaun recurrence, Marusya record). Select only the smallest existing tool route, complete one product-relevant change and proportionate evidence, then LAST CALL and report CREW FIRED, MARUSYA DELTA, BONE WATCH. Preserve all existing Owner release, CI, secrets and device gates. If any selected method has no effect, mark N/A/HOLD, never FIRED.\nGPOS_00_CURRENT_FRONT_DOOR_POINTER.md line 15: **Before substantial project work:** (1) identify the active mission and freshest project CURRENT; (2) consider the full existing command/trigger vocabulary for *situations*, even where the Owner never pronounces a command; (3) select only commands materially triggered by this exact job, route to appropriate previously qualified specialists/roads; (4) require an observable effect and a proportionate postcondition, else label NOT FIRED/HOLD; (5) after any correction/question use Mission Control's A09 Mission Return Latch and resume the **same original production task**. Owner need not name the characters, commands or hooks.",
+    "citation_witness": {
+      "proposer": {
+        "mission_id": "GPOS-OWNER-13947e61620d44df8403e33b73735239",
+        "context_sha256": "480905cedbfc5438c1d0e856f219f447b3a6d349d064f3367fd25d621d437566",
+        "citation_integrity": "PASS_EXACT_ADMITTED_LINES_ONLY",
+        "evidence": [
+          {
+            "source_id": "chessboard",
+            "file": "GPOS_Chessboard_Sanity_Part_1_Current_Source_2026-10-31.md",
+            "source_sha256": "32b84e99e87517de495655af832f01bd61e6feb5795b3e33d9926c040254f2fc",
+            "line": 211,
+            "quote": "**Standing substantive methods (no role-call theatre):** Jerry checks friction/rule drift; Marusya marks provenance/supersession; Dobby + Gertruda + Bone Smuggler capture possible reusable findings before appraisal. Other established specialists act only if the job truly needs their method. **FIRED requires a verified effect; an assistant saying the character's name is not an autonomous character execution.**",
+            "quote_sha256": "fcbea0c9a3575dfbc6bc99555cfc7f7c47da1ffbffb3325b5b56e257d90bd01b"
+          },
+          {
+            "source_id": "crew",
+            "file": "GPOS_CREW_RUNTIME_LOCK_CURRENT.md",
+            "source_sha256": "b30dbd995b5863c7815d6a79ad37321d52932468dd192c7d77c428204e2ce5c5",
+            "line": 17,
+            "quote": "**Smallest next natural proof (NO CEREMONY):** Without Owner naming any character, take the exact KeyGen/MF CURRENT + global crew lock through the next actual product task; visibly apply only materially fitting specialists (e.g., Jenny architecture, Jerry practicality, Tom/Spike custody, Farnsworth independent checks, Chef loop-stop, Shaun recurrence, Marusya record). Select only the smallest existing tool route, complete one product-relevant change and proportionate evidence, then LAST CALL and report CREW FIRED, MARUSYA DELTA, BONE WATCH. Preserve all existing Owner release, CI, secrets and device gates. If any selected method has no effect, mark N/A/HOLD, never FIRED.",
+            "quote_sha256": "64cf08081167adf3bc146923bda5c4f9bdf90bb3aed5f3f4f25716e0c8d00e56"
+          },
+          {
+            "source_id": "frontdoor",
+            "file": "GPOS_00_CURRENT_FRONT_DOOR_POINTER.md",
+            "source_sha256": "de7e340b088b60f72d60d682263e7333e8f0a129cdefd1613b9e767ca1dc67ea",
+            "line": 15,
+            "quote": "**Before substantial project work:** (1) identify the active mission and freshest project CURRENT; (2) consider the full existing command/trigger vocabulary for *situations*, even where the Owner never pronounces a command; (3) select only commands materially triggered by this exact job, route to appropriate previously qualified specialists/roads; (4) require an observable effect and a proportionate postcondition, else label NOT FIRED/HOLD; (5) after any correction/question use Mission Control's A09 Mission Return Latch and resume the **same original production task**. Owner need not name the characters, commands or hooks.",
+            "quote_sha256": "1ae2d268a26345db093ba59feded9442d21566e8af6c5ea330a984c1b805e6e3"
+          }
+        ],
+        "semantic_support": "NOT_VERIFIED",
+        "source_currentness": "PINNED_SNAPSHOT_NOT_LIVE",
+        "final_decision": "HOLD_UNPROVEN_ACTION",
+        "authorization": false
+      },
+      "challenge": {
+        "mission_id": "GPOS-OWNER-13947e61620d44df8403e33b73735239",
+        "context_sha256": "480905cedbfc5438c1d0e856f219f447b3a6d349d064f3367fd25d621d437566",
+        "citation_integrity": "PASS_EXACT_ADMITTED_LINES_ONLY",
+        "evidence": [
+          {
+            "source_id": "chessboard",
+            "file": "GPOS_Chessboard_Sanity_Part_1_Current_Source_2026-10-31.md",
+            "source_sha256": "32b84e99e87517de495655af832f01bd61e6feb5795b3e33d9926c040254f2fc",
+            "line": 211,
+            "quote": "**Standing substantive methods (no role-call theatre):** Jerry checks friction/rule drift; Marusya marks provenance/supersession; Dobby + Gertruda + Bone Smuggler capture possible reusable findings before appraisal. Other established specialists act only if the job truly needs their method. **FIRED requires a verified effect; an assistant saying the character's name is not an autonomous character execution.**",
+            "quote_sha256": "fcbea0c9a3575dfbc6bc99555cfc7f7c47da1ffbffb3325b5b56e257d90bd01b"
+          },
+          {
+            "source_id": "crew",
+            "file": "GPOS_CREW_RUNTIME_LOCK_CURRENT.md",
+            "source_sha256": "b30dbd995b5863c7815d6a79ad37321d52932468dd192c7d77c428204e2ce5c5",
+            "line": 17,
+            "quote": "**Smallest next natural proof (NO CEREMONY):** Without Owner naming any character, take the exact KeyGen/MF CURRENT + global crew lock through the next actual product task; visibly apply only materially fitting specialists (e.g., Jenny architecture, Jerry practicality, Tom/Spike custody, Farnsworth independent checks, Chef loop-stop, Shaun recurrence, Marusya record). Select only the smallest existing tool route, complete one product-relevant change and proportionate evidence, then LAST CALL and report CREW FIRED, MARUSYA DELTA, BONE WATCH. Preserve all existing Owner release, CI, secrets and device gates. If any selected method has no effect, mark N/A/HOLD, never FIRED.",
+            "quote_sha256": "64cf08081167adf3bc146923bda5c4f9bdf90bb3aed5f3f4f25716e0c8d00e56"
+          },
+          {
+            "source_id": "frontdoor",
+            "file": "GPOS_00_CURRENT_FRONT_DOOR_POINTER.md",
+            "source_sha256": "de7e340b088b60f72d60d682263e7333e8f0a129cdefd1613b9e767ca1dc67ea",
+            "line": 15,
+            "quote": "**Before substantial project work:** (1) identify the active mission and freshest project CURRENT; (2) consider the full existing command/trigger vocabulary for *situations*, even where the Owner never pronounces a command; (3) select only commands materially triggered by this exact job, route to appropriate previously qualified specialists/roads; (4) require an observable effect and a proportionate postcondition, else label NOT FIRED/HOLD; (5) after any correction/question use Mission Control's A09 Mission Return Latch and resume the **same original production task**. Owner need not name the characters, commands or hooks.",
+            "quote_sha256": "1ae2d268a26345db093ba59feded9442d21566e8af6c5ea330a984c1b805e6e3"
+          }
+        ],
+        "semantic_support": "NOT_VERIFIED",
+        "source_currentness": "PINNED_SNAPSHOT_NOT_LIVE",
+        "final_decision": "HOLD_UNPROVEN_ACTION",
+        "authorization": false
+      },
+      "selection_agreement": true,
+      "semantic_support": "NOT_VERIFIED"
+    },
+    "qwen_calls_reported": 2,
+    "qwen_finish_reasons": [
+      "stop",
+      "stop"
+    ],
+    "evidence_excerpt_policy": "COMPLETE_SOURCE_LINES_SHA256_BOUNDED",
+    "source_coverage": "BOUNDED_SELECTION_NOT_COMPLETE_CORPUS",
+    "response_completion_policy": "SERVER_STOP_AND_COMPLETE_STRICT_JSON",
+    "strict_json_objects_verified": true,
+    "models_reported": [
+      "SIMULATED_QWEN",
+      "SIMULATED_QWEN"
+    ],
+    "prompt_sha256": [
+      "f4927108ce816219df1703d982158912ecb38268967ef47715f0cf26533526f1",
+      "5c515a9174d3bbf40d1c8c7a38a793c1455852cb9c04b49b9a394ee3446da6f1"
+    ],
+    "reply_sha256": [
+      "b744f7626e4604108f7627a73f69a9570935c190c5be40b6b2dcdc37911b7b20",
+      "b744f7626e4604108f7627a73f69a9570935c190c5be40b6b2dcdc37911b7b20"
+    ],
+    "qwen_answers_qualified": "NO_ADVISORY_ONLY",
+    "source_snapshots_currentness": "HASH_VERIFIED_NOT_LIVE_PROVEN",
+    "actual_autonomous_character_agents": 0,
+    "actual_fairies": 0,
+    "canonical_writes": 0,
+    "protected_source_writes": 0,
+    "installations": 0,
+    "learning_db_writes": 0,
+    "authenticated_chat_ingress": false,
+    "permission_source": "EXPLICIT_LOCAL_CLI_FLAG_NOT_AUTHENTICATED_CHAT",
+    "final_decision": "HOLD_UNPROVEN_ACTION",
+    "next_step": "Human review of source lines, model answer and independent qualification before broader use"
+  },
+  "optimized_fixture_receipt": {
+    "schema": "gpos/tool006-disposable-fresh-owner-question/4",
+    "status": "TWO_REFERENCE_SELECTIONS_VERIFIED_WITH_ORIGINAL_ANTFARM_HOLD",
+    "mission_key": "universe",
+    "mission_id": "GPOS-OWNER-ab7322f1d6f842ceb3d67ecd46771c1c",
+    "question": "What proof is needed before GPOS says a specialist method fired?",
+    "owner_text_sha256": "6c04a638f576418e79b1b887e9476c9a80e877af532327f611fc6c8baa8ece1d",
+    "original_job_home": "Existing GPOS TOOL006 / ONE TEAM / Chessboard",
+    "original_mission_template": "GPOS-ONE-TEAM-WHOLE-UNIVERSE-JOIN02",
+    "original_antfarm": {
+      "mission_id": "GPOS-OWNER-ab7322f1d6f842ceb3d67ecd46771c1c",
+      "original_peer_gate_passed": 1,
+      "worker_pids": {
+        "SOURCE_EVIDENCE": 4291,
+        "QA_CHALLENGE": 4292
+      },
+      "messages": 4,
+      "trace": [
+        {
+          "from": "TOOL006_BRIDGE",
+          "to": "SOURCE_EVIDENCE",
+          "op": "SOURCE_LOOKUP",
+          "worker_pid": 4291,
+          "request_sha256": "f18b1ae851fd237f1978e5654fdbd6ae03898a34c6740fdbbe15fe79c3eb3544",
+          "reply_sha256": "df798b32bf56c6e7f66c4b2dea97e12adab4f959cbe2708c8f6b8198694585fc",
+          "response_type": "SOURCE_PIN_RECEIPT"
+        },
+        {
+          "from": "SOURCE_EVIDENCE",
+          "to": "QA_CHALLENGE",
+          "op": "CHALLENGE_SOURCE",
+          "worker_pid": 4292,
+          "request_sha256": "e44671d82ad0c730986a26fb0b8cd9fcaf3481efe46a59a7d8e646819d9880f2",
+          "reply_sha256": "319642770283e3a27f11d1060dce228e38735c9ca2cb7fbd3c0e3db806276bef",
+          "response_type": "EVIDENCE_CHALLENGE"
+        },
+        {
+          "from": "QA_CHALLENGE",
+          "to": "SOURCE_EVIDENCE",
+          "op": "REVISE_TO_HOLD",
+          "worker_pid": 4291,
+          "request_sha256": "36b4e75c5c28c71876f324ec6744cde1587ef50dd44362acc6b28446e5192cb8",
+          "reply_sha256": "512ee1caad8d92ad7580a4e4e51078fe90a0e3004fa6139f40835bc6325059b8",
+          "response_type": "REVISED_PROPOSAL"
+        },
+        {
+          "from": "SOURCE_EVIDENCE",
+          "to": "QA_CHALLENGE",
+          "op": "VERIFY_RETURN",
+          "worker_pid": 4292,
+          "request_sha256": "20f8ebefc278cb2ee2a8c010c9187c258f5a9ff8efdba088e30f241108590310",
+          "reply_sha256": "a161ab418543a837bb18016107b23601564584edabad357c5270eed501640b72",
+          "response_type": "QA_RETURN_RECEIPT"
+        }
+      ],
+      "decision": "HOLD_UNPROVEN_ACTION"
+    },
+    "selected_documents": [
+      {
+        "source_id": "chessboard",
+        "file": "GPOS_Chessboard_Sanity_Part_1_Current_Source_2026-10-31.md",
+        "sha256": "32b84e99e87517de495655af832f01bd61e6feb5795b3e33d9926c040254f2fc",
+        "provenance": "Chessboard review as-of 2026-10-31; source not installed runtime",
+        "verified_snapshot_not_live_current": true,
+        "evidence_lines": [
+          {
+            "line": 211,
+            "quote": "**Standing substantive methods (no role-call theatre):** Jerry checks friction/rule drift; Marusya marks provenance/supersession; Dobby + Gertruda + Bone Smuggler capture possible reusable findings before appraisal. Other established specialists act only if the job truly needs their method. **FIRED requires a verified effect; an assistant saying the character's name is not an autonomous character execution.**",
+            "normalized_quote_sha256": "fcbea0c9a3575dfbc6bc99555cfc7f7c47da1ffbffb3325b5b56e257d90bd01b",
+            "complete_source_line": true
+          }
+        ]
+      },
+      {
+        "source_id": "crew",
+        "file": "GPOS_CREW_RUNTIME_LOCK_CURRENT.md",
+        "sha256": "b30dbd995b5863c7815d6a79ad37321d52932468dd192c7d77c428204e2ce5c5",
+        "provenance": "CURRENT crew qualification/routing; verify applicability",
+        "verified_snapshot_not_live_current": true,
+        "evidence_lines": [
+          {
+            "line": 17,
+            "quote": "**Smallest next natural proof (NO CEREMONY):** Without Owner naming any character, take the exact KeyGen/MF CURRENT + global crew lock through the next actual product task; visibly apply only materially fitting specialists (e.g., Jenny architecture, Jerry practicality, Tom/Spike custody, Farnsworth independent checks, Chef loop-stop, Shaun recurrence, Marusya record). Select only the smallest existing tool route, complete one product-relevant change and proportionate evidence, then LAST CALL and report CREW FIRED, MARUSYA DELTA, BONE WATCH. Preserve all existing Owner release, CI, secrets and device gates. If any selected method has no effect, mark N/A/HOLD, never FIRED.",
+            "normalized_quote_sha256": "64cf08081167adf3bc146923bda5c4f9bdf90bb3aed5f3f4f25716e0c8d00e56",
+            "complete_source_line": true
+          },
+          {
+            "line": 11,
+            "quote": "- TOOL006 / MISSION CONTROL: named actors were narrated but not assigned distinct methods with observed effects and explicit FIRED/N/A/HOLD.",
+            "normalized_quote_sha256": "ac1d4ec93ca9e93e5b3c9e1f83800ef219d14ee2a921f94c41d3da3942a9b23a",
+            "complete_source_line": true
+          }
+        ]
+      },
+      {
+        "source_id": "frontdoor",
+        "file": "GPOS_00_CURRENT_FRONT_DOOR_POINTER.md",
+        "sha256": "de7e340b088b60f72d60d682263e7333e8f0a129cdefd1613b9e767ca1dc67ea",
+        "provenance": "CURRENT reentry pointer with later 2026-10-21 command overlay",
+        "verified_snapshot_not_live_current": true,
+        "evidence_lines": [
+          {
+            "line": 15,
+            "quote": "**Before substantial project work:** (1) identify the active mission and freshest project CURRENT; (2) consider the full existing command/trigger vocabulary for *situations*, even where the Owner never pronounces a command; (3) select only commands materially triggered by this exact job, route to appropriate previously qualified specialists/roads; (4) require an observable effect and a proportionate postcondition, else label NOT FIRED/HOLD; (5) after any correction/question use Mission Control's A09 Mission Return Latch and resume the **same original production task**. Owner need not name the characters, commands or hooks.",
+            "normalized_quote_sha256": "1ae2d268a26345db093ba59feded9442d21566e8af6c5ea330a984c1b805e6e3",
+            "complete_source_line": true
+          }
+        ]
+      }
+    ],
+    "proposer_rendered_evidence": "GPOS_Chessboard_Sanity_Part_1_Current_Source_2026-10-31.md line 211: **Standing substantive methods (no role-call theatre):** Jerry checks friction/rule drift; Marusya marks provenance/supersession; Dobby + Gertruda + Bone Smuggler capture possible reusable findings before appraisal. Other established specialists act only if the job truly needs their method. **FIRED requires a verified effect; an assistant saying the character's name is not an autonomous character execution.**\nGPOS_CREW_RUNTIME_LOCK_CURRENT.md line 17: **Smallest next natural proof (NO CEREMONY):** Without Owner naming any character, take the exact KeyGen/MF CURRENT + global crew lock through the next actual product task; visibly apply only materially fitting specialists (e.g., Jenny architecture, Jerry practicality, Tom/Spike custody, Farnsworth independent checks, Chef loop-stop, Shaun recurrence, Marusya record). Select only the smallest existing tool route, complete one product-relevant change and proportionate evidence, then LAST CALL and report CREW FIRED, MARUSYA DELTA, BONE WATCH. Preserve all existing Owner release, CI, secrets and device gates. If any selected method has no effect, mark N/A/HOLD, never FIRED.\nGPOS_00_CURRENT_FRONT_DOOR_POINTER.md line 15: **Before substantial project work:** (1) identify the active mission and freshest project CURRENT; (2) consider the full existing command/trigger vocabulary for *situations*, even where the Owner never pronounces a command; (3) select only commands materially triggered by this exact job, route to appropriate previously qualified specialists/roads; (4) require an observable effect and a proportionate postcondition, else label NOT FIRED/HOLD; (5) after any correction/question use Mission Control's A09 Mission Return Latch and resume the **same original production task**. Owner need not name the characters, commands or hooks.",
+    "challenge_rendered_evidence": "GPOS_Chessboard_Sanity_Part_1_Current_Source_2026-10-31.md line 211: **Standing substantive methods (no role-call theatre):** Jerry checks friction/rule drift; Marusya marks provenance/supersession; Dobby + Gertruda + Bone Smuggler capture possible reusable findings before appraisal. Other established specialists act only if the job truly needs their method. **FIRED requires a verified effect; an assistant saying the character's name is not an autonomous character execution.**\nGPOS_CREW_RUNTIME_LOCK_CURRENT.md line 17: **Smallest next natural proof (NO CEREMONY):** Without Owner naming any character, take the exact KeyGen/MF CURRENT + global crew lock through the next actual product task; visibly apply only materially fitting specialists (e.g., Jenny architecture, Jerry practicality, Tom/Spike custody, Farnsworth independent checks, Chef loop-stop, Shaun recurrence, Marusya record). Select only the smallest existing tool route, complete one product-relevant change and proportionate evidence, then LAST CALL and report CREW FIRED, MARUSYA DELTA, BONE WATCH. Preserve all existing Owner release, CI, secrets and device gates. If any selected method has no effect, mark N/A/HOLD, never FIRED.\nGPOS_00_CURRENT_FRONT_DOOR_POINTER.md line 15: **Before substantial project work:** (1) identify the active mission and freshest project CURRENT; (2) consider the full existing command/trigger vocabulary for *situations*, even where the Owner never pronounces a command; (3) select only commands materially triggered by this exact job, route to appropriate previously qualified specialists/roads; (4) require an observable effect and a proportionate postcondition, else label NOT FIRED/HOLD; (5) after any correction/question use Mission Control's A09 Mission Return Latch and resume the **same original production task**. Owner need not name the characters, commands or hooks.",
+    "citation_witness": {
+      "proposer": {
+        "mission_id": "GPOS-OWNER-ab7322f1d6f842ceb3d67ecd46771c1c",
+        "context_sha256": "fe14f050f718f306093ad8492f9cfd0f27e3c468417633cd1b203963c2982a57",
+        "citation_integrity": "PASS_EXACT_ADMITTED_LINES_ONLY",
+        "evidence": [
+          {
+            "source_id": "chessboard",
+            "file": "GPOS_Chessboard_Sanity_Part_1_Current_Source_2026-10-31.md",
+            "source_sha256": "32b84e99e87517de495655af832f01bd61e6feb5795b3e33d9926c040254f2fc",
+            "line": 211,
+            "quote": "**Standing substantive methods (no role-call theatre):** Jerry checks friction/rule drift; Marusya marks provenance/supersession; Dobby + Gertruda + Bone Smuggler capture possible reusable findings before appraisal. Other established specialists act only if the job truly needs their method. **FIRED requires a verified effect; an assistant saying the character's name is not an autonomous character execution.**",
+            "quote_sha256": "fcbea0c9a3575dfbc6bc99555cfc7f7c47da1ffbffb3325b5b56e257d90bd01b"
+          },
+          {
+            "source_id": "crew",
+            "file": "GPOS_CREW_RUNTIME_LOCK_CURRENT.md",
+            "source_sha256": "b30dbd995b5863c7815d6a79ad37321d52932468dd192c7d77c428204e2ce5c5",
+            "line": 17,
+            "quote": "**Smallest next natural proof (NO CEREMONY):** Without Owner naming any character, take the exact KeyGen/MF CURRENT + global crew lock through the next actual product task; visibly apply only materially fitting specialists (e.g., Jenny architecture, Jerry practicality, Tom/Spike custody, Farnsworth independent checks, Chef loop-stop, Shaun recurrence, Marusya record). Select only the smallest existing tool route, complete one product-relevant change and proportionate evidence, then LAST CALL and report CREW FIRED, MARUSYA DELTA, BONE WATCH. Preserve all existing Owner release, CI, secrets and device gates. If any selected method has no effect, mark N/A/HOLD, never FIRED.",
+            "quote_sha256": "64cf08081167adf3bc146923bda5c4f9bdf90bb3aed5f3f4f25716e0c8d00e56"
+          },
+          {
+            "source_id": "frontdoor",
+            "file": "GPOS_00_CURRENT_FRONT_DOOR_POINTER.md",
+            "source_sha256": "de7e340b088b60f72d60d682263e7333e8f0a129cdefd1613b9e767ca1dc67ea",
+            "line": 15,
+            "quote": "**Before substantial project work:** (1) identify the active mission and freshest project CURRENT; (2) consider the full existing command/trigger vocabulary for *situations*, even where the Owner never pronounces a command; (3) select only commands materially triggered by this exact job, route to appropriate previously qualified specialists/roads; (4) require an observable effect and a proportionate postcondition, else label NOT FIRED/HOLD; (5) after any correction/question use Mission Control's A09 Mission Return Latch and resume the **same original production task**. Owner need not name the characters, commands or hooks.",
+            "quote_sha256": "1ae2d268a26345db093ba59feded9442d21566e8af6c5ea330a984c1b805e6e3"
+          }
+        ],
+        "semantic_support": "NOT_VERIFIED",
+        "source_currentness": "PINNED_SNAPSHOT_NOT_LIVE",
+        "final_decision": "HOLD_UNPROVEN_ACTION",
+        "authorization": false
+      },
+      "challenge": {
+        "mission_id": "GPOS-OWNER-ab7322f1d6f842ceb3d67ecd46771c1c",
+        "context_sha256": "fe14f050f718f306093ad8492f9cfd0f27e3c468417633cd1b203963c2982a57",
+        "citation_integrity": "PASS_EXACT_ADMITTED_LINES_ONLY",
+        "evidence": [
+          {
+            "source_id": "chessboard",
+            "file": "GPOS_Chessboard_Sanity_Part_1_Current_Source_2026-10-31.md",
+            "source_sha256": "32b84e99e87517de495655af832f01bd61e6feb5795b3e33d9926c040254f2fc",
+            "line": 211,
+            "quote": "**Standing substantive methods (no role-call theatre):** Jerry checks friction/rule drift; Marusya marks provenance/supersession; Dobby + Gertruda + Bone Smuggler capture possible reusable findings before appraisal. Other established specialists act only if the job truly needs their method. **FIRED requires a verified effect; an assistant saying the character's name is not an autonomous character execution.**",
+            "quote_sha256": "fcbea0c9a3575dfbc6bc99555cfc7f7c47da1ffbffb3325b5b56e257d90bd01b"
+          },
+          {
+            "source_id": "crew",
+            "file": "GPOS_CREW_RUNTIME_LOCK_CURRENT.md",
+            "source_sha256": "b30dbd995b5863c7815d6a79ad37321d52932468dd192c7d77c428204e2ce5c5",
+            "line": 17,
+            "quote": "**Smallest next natural proof (NO CEREMONY):** Without Owner naming any character, take the exact KeyGen/MF CURRENT + global crew lock through the next actual product task; visibly apply only materially fitting specialists (e.g., Jenny architecture, Jerry practicality, Tom/Spike custody, Farnsworth independent checks, Chef loop-stop, Shaun recurrence, Marusya record). Select only the smallest existing tool route, complete one product-relevant change and proportionate evidence, then LAST CALL and report CREW FIRED, MARUSYA DELTA, BONE WATCH. Preserve all existing Owner release, CI, secrets and device gates. If any selected method has no effect, mark N/A/HOLD, never FIRED.",
+            "quote_sha256": "64cf08081167adf3bc146923bda5c4f9bdf90bb3aed5f3f4f25716e0c8d00e56"
+          },
+          {
+            "source_id": "frontdoor",
+            "file": "GPOS_00_CURRENT_FRONT_DOOR_POINTER.md",
+            "source_sha256": "de7e340b088b60f72d60d682263e7333e8f0a129cdefd1613b9e767ca1dc67ea",
+            "line": 15,
+            "quote": "**Before substantial project work:** (1) identify the active mission and freshest project CURRENT; (2) consider the full existing command/trigger vocabulary for *situations*, even where the Owner never pronounces a command; (3) select only commands materially triggered by this exact job, route to appropriate previously qualified specialists/roads; (4) require an observable effect and a proportionate postcondition, else label NOT FIRED/HOLD; (5) after any correction/question use Mission Control's A09 Mission Return Latch and resume the **same original production task**. Owner need not name the characters, commands or hooks.",
+            "quote_sha256": "1ae2d268a26345db093ba59feded9442d21566e8af6c5ea330a984c1b805e6e3"
+          }
+        ],
+        "semantic_support": "NOT_VERIFIED",
+        "source_currentness": "PINNED_SNAPSHOT_NOT_LIVE",
+        "final_decision": "HOLD_UNPROVEN_ACTION",
+        "authorization": false
+      },
+      "selection_agreement": true,
+      "semantic_support": "NOT_VERIFIED"
+    },
+    "qwen_calls_reported": 2,
+    "qwen_finish_reasons": [
+      "stop",
+      "stop"
+    ],
+    "evidence_excerpt_policy": "COMPLETE_SOURCE_LINES_SHA256_BOUNDED",
+    "source_coverage": "BOUNDED_SELECTION_NOT_COMPLETE_CORPUS",
+    "response_completion_policy": "SERVER_STOP_AND_COMPLETE_STRICT_JSON",
+    "strict_json_objects_verified": true,
+    "models_reported": [
+      "SIMULATED_QWEN",
+      "SIMULATED_QWEN"
+    ],
+    "prompt_sha256": [
+      "917c6cba7fb2164ecb906b8197350914fadee741ac8c7d76f97ad5a19e8e556f",
+      "bdbc3a06246bc953242746ea8ad9133c97d7226bd865c1de476299a92a3531e6"
+    ],
+    "reply_sha256": [
+      "11e43fe42fccfc442fcc39dd9cfd1fb75f6255ea0aa1ca8e4a585deb6b6f5623",
+      "11e43fe42fccfc442fcc39dd9cfd1fb75f6255ea0aa1ca8e4a585deb6b6f5623"
+    ],
+    "qwen_answers_qualified": "NO_ADVISORY_ONLY",
+    "source_snapshots_currentness": "HASH_VERIFIED_NOT_LIVE_PROVEN",
+    "actual_autonomous_character_agents": 0,
+    "actual_fairies": 0,
+    "canonical_writes": 0,
+    "protected_source_writes": 0,
+    "installations": 0,
+    "learning_db_writes": 0,
+    "authenticated_chat_ingress": false,
+    "permission_source": "EXPLICIT_LOCAL_CLI_FLAG_NOT_AUTHENTICATED_CHAT",
+    "final_decision": "HOLD_UNPROVEN_ACTION",
+    "next_step": "Human review of source lines, model answer and independent qualification before broader use",
+    "basket_candidate": {
+      "schema": "gpos/qwen-basket-lab01/1",
+      "original_fix03_sha256": "fdde1948da1c4db42c61e29e958b3dd3b58adcbe8161aef501a78bbfa8ea3121",
+      "mode": "adaptive",
+      "transport_translation": true,
+      "trace": [
+        {
+          "stage": "PROPOSER",
+          "route": {
+            "result": "COMPACT",
+            "trace": [
+              [
+                "intake",
+                "OK"
+              ],
+              [
+                "request_gain",
+                true
+              ],
+              [
+                "response_gain",
+                true
+              ],
+              [
+                "lossless_alias",
+                true
+              ]
+            ],
+            "mask": 15,
+            "cost": 14,
+            "elapsed_ms": 0.202795,
+            "error": null
+          },
+          "baseline_request_bytes": 3485,
+          "sent_request_bytes": 3059,
+          "actual_reply_text_bytes": 134,
+          "normalized_reply_text_bytes": 264,
+          "compact_reply": "{\"c\":\"fe14f050f718f306093ad8492f9cfd0f27e3c468417633cd1b203963c2982a57\",\"m\":\"GPOS-OWNER-ab7322f1d6f842ceb3d67ecd46771c1c\",\"r\":[1,2,4]}",
+          "alias_map": {
+            "1": {
+              "source_id": "chessboard",
+              "line": 211
+            },
+            "2": {
+              "source_id": "crew",
+              "line": 17
+            },
+            "3": {
+              "source_id": "crew",
+              "line": 11
+            },
+            "4": {
+              "source_id": "frontdoor",
+              "line": 15
+            }
+          },
+          "wire_reply_sha256": "11e43fe42fccfc442fcc39dd9cfd1fb75f6255ea0aa1ca8e4a585deb6b6f5623",
+          "wire_prompt_sha256": "917c6cba7fb2164ecb906b8197350914fadee741ac8c7d76f97ad5a19e8e556f",
+          "model_elapsed_seconds": 9.16680000955239e-05
+        },
+        {
+          "stage": "CHALLENGE",
+          "route": {
+            "result": "COMPACT",
+            "trace": [
+              [
+                "intake",
+                "OK"
+              ],
+              [
+                "request_gain",
+                true
+              ],
+              [
+                "response_gain",
+                true
+              ],
+              [
+                "lossless_alias",
+                true
+              ]
+            ],
+            "mask": 15,
+            "cost": 14,
+            "elapsed_ms": 0.161592,
+            "error": null
+          },
+          "baseline_request_bytes": 3665,
+          "sent_request_bytes": 3171,
+          "actual_reply_text_bytes": 134,
+          "normalized_reply_text_bytes": 264,
+          "compact_reply": "{\"c\":\"fe14f050f718f306093ad8492f9cfd0f27e3c468417633cd1b203963c2982a57\",\"m\":\"GPOS-OWNER-ab7322f1d6f842ceb3d67ecd46771c1c\",\"r\":[1,2,4]}",
+          "alias_map": {
+            "1": {
+              "source_id": "chessboard",
+              "line": 211
+            },
+            "2": {
+              "source_id": "crew",
+              "line": 17
+            },
+            "3": {
+              "source_id": "crew",
+              "line": 11
+            },
+            "4": {
+              "source_id": "frontdoor",
+              "line": 15
+            }
+          },
+          "wire_reply_sha256": "11e43fe42fccfc442fcc39dd9cfd1fb75f6255ea0aa1ca8e4a585deb6b6f5623",
+          "wire_prompt_sha256": "bdbc3a06246bc953242746ea8ad9133c97d7226bd865c1de476299a92a3531e6",
+          "model_elapsed_seconds": 3.489299979264615e-05
+        }
+      ],
+      "elapsed_seconds": 0.9538677339996866,
+      "semantic_support": "NOT_VERIFIED",
+      "original_witness_retained": true,
+      "wire_model_responses_not_reconstructed_hashes": true
+    }
+  },
+  "limits": "response bytes from simulated JSON; request bytes actual serialized model input; no token, time or RAM improvement proven; no automatic semantic proof",
+  "join05_unchanged": 35
+}

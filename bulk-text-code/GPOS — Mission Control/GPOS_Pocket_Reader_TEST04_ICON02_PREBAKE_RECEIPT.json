@@ -1,0 +1,57 @@
+{
+  "status": "OWNER GO / source integrated / pre-bake only",
+  "parent_sha256": "23a5502b3acc67ea21214184912cdd2805a71c3e2586bc09212e4fcf9e047d43",
+  "launcher_source": "reader_launcher_study03/launcher-192.png",
+  "launcher_sha256": "ed5061719c6c7793666a88a278adc5f56179e2803966cc9e43356dacce45f966",
+  "launcher_dimensions": [
+    192,
+    192
+  ],
+  "unchanged_files": [
+    "src/gpos/pocketreader/MainActivity.java",
+    "src/gpos/pocketreader/ReaderGeometry.java",
+    "tools/admit_fonts.py",
+    "src/gpos/pocketreader/ReaderIconPaths.java",
+    "qa/GeometryCheck.java"
+  ],
+  "modified_files": [
+    "AndroidManifest.xml",
+    "tools/S9_bake_signed_test.sh",
+    "BAKE_SOURCE_SHA256SUMS.txt"
+  ],
+  "added_files": [
+    "res/mipmap-xxxhdpi/reader_launcher.png"
+  ],
+  "package": "gpos.pocketreader.test04icon02",
+  "zip_sha256": "2750ee1d64045e1b2b4168ce630388f01bb801f7ca654f415a0081df77f763d9",
+  "recipe_sha256": "5dc8062484e2c842128edc2ae603f8c77e235b1e77b0bc3e9885a83bdfa667c7",
+  "payload_sha256": "4702b00b7ceb3aaab8169378cf6057a2cef532dfec35e47688850042992d36da",
+  "checks": {
+    "geometry": "GEOMETRY_CASES_PASS=240",
+    "missing_oven": "GPOS_READER_T04_FROZEN_ENVELOPE_SHA_PASS\nGPOS_READER_T04_SOURCE_MEMBERS_SHA_PASS\nGPOS_READER_T04_HOLD=EXISTING_LILBAKER_NOT_FOUND",
+    "missing_shelf": "GPOS_READER_T04_FROZEN_ENVELOPE_SHA_PASS\nGPOS_READER_T04_SOURCE_MEMBERS_SHA_PASS\nGPOS_READER_T04_HOLD=EXISTING_GPOS_APK_SHELF_NOT_FOUND",
+    "collision": "GPOS_READER_T04_FROZEN_ENVELOPE_SHA_PASS\nGPOS_READER_T04_SOURCE_MEMBERS_SHA_PASS\nGPOS_READER_T04_HOLD=TEST_APK_ALREADY_EXISTS_NO_OVERWRITE",
+    "bad_payload_hash": "GPOS_READER_T04_HOLD=PASTE_CORRUPTED_SHA256"
+  },
+  "source_hashes": {
+    "AndroidManifest.xml": "4ca3bb50d6793b96c0b13b9beecdeb9d7aaa12e6389036abbbd1fff155d19538",
+    "src/gpos/pocketreader/MainActivity.java": "a7008d530a56f3dc17a37d27da7273f0da57103ae91ca9af8f23833cbd07fafe",
+    "src/gpos/pocketreader/ReaderGeometry.java": "3116fe513d4d91c88fb195bfbf6b4e101ed2733d150aa8258df3ba30b63b19be",
+    "tools/S9_bake_signed_test.sh": "23ad209c387e0c1d6a4ed01fa0987af1521de5a6f7987886c526a1f58ee3690d",
+    "tools/admit_fonts.py": "63c1f38b14fdd2ab1f2c48a8916b16d02ae64cef92afe9a328c97e1c7549e51b",
+    "src/gpos/pocketreader/ReaderIconPaths.java": "0304ea8834dcf61eb50277878ded5fa501dcb55b6b2f9afaf8bffb8e1a89e497",
+    "BAKE_SOURCE_SHA256SUMS.txt": "077164ee410947b10434d841993932fb6681d965f6a17986a29d8e574b274db4",
+    "qa/GeometryCheck.java": "22b97a603898e4b80581ffeb57a2eb749edd38605975317ab288ba1d763cd627",
+    "res/mipmap-xxxhdpi/reader_launcher.png": "ed5061719c6c7793666a88a278adc5f56179e2803966cc9e43356dacce45f966"
+  },
+  "not_run": [
+    "native aapt2 compile/link",
+    "native Java compilation",
+    "DEX/sign/install",
+    "actual Samsung launcher rendering",
+    "print/offline field tests"
+  ],
+  "output": "Internal storage/GPOS/APKs/GPOS_Pocket_Reader_TEST04_ICON02_SIGNED.apk",
+  "signing": "disposable test; isolated package; not production update",
+  "scope": "existing ICON01 toolbar paths unchanged; selected Study03 PNG baked as resource, no material engine bundled; Find intentionally disabled; TEST05 features excluded"
+}

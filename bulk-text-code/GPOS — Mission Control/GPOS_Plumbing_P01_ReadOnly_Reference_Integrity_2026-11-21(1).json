@@ -1,0 +1,39 @@
+{
+  "scope": "READ_ONLY_REFERENCED_EXISTING_FILES_NOT_A_FRESH_EXECUTION_TEST",
+  "artifacts": [
+    {
+      "path": "/mnt/data/GPOS_Reconnection_R01/out/GPOS_TOOL006_R01_Atlas_Plumbing_Reconnection_Source_And_Proof_2026-11-21.zip",
+      "exists": true,
+      "size_bytes": 5776452,
+      "sha256": "a8184826557a92dd2ca64596ddeab713cba04b1c4357b6b16f2fe4a1e3893503",
+      "zip_members": 20,
+      "zip_crc_bad": null
+    },
+    {
+      "path": "/mnt/data/GPOS_Reconnection_R01/out/GPOS_Atlas_Plumbing_Tool006_R01_Relationship_Ledger_2026-11-21.csv",
+      "exists": true,
+      "size_bytes": 3535,
+      "sha256": "74483404eb44b7413ce97c9b39ac7e8f37c85e3d7fb50327bb367d7be2a056b8"
+    },
+    {
+      "path": "/mnt/data/GPOS_Sanity_R02/out/GPOS_TOOL006_Sanity_R02_Source_Proof_2026-11-21.zip",
+      "exists": true,
+      "size_bytes": 5769018,
+      "sha256": "1cee8d497ce5ce8d2213f2f659e0e11b716cf5c9fe111471e90552f48d849571",
+      "zip_members": 41,
+      "zip_crc_bad": null
+    },
+    {
+      "path": "/mnt/data/GPOS_Sanity_R02/out/GPOS_TOOL006_Sanity_R02_Marusya_2026-11-21.md",
+      "exists": true,
+      "size_bytes": 8252,
+      "sha256": "f8a23d50c825f1eb908467e813cab0847cf2f4710582197c17fca4a9c4e36c8f"
+    },
+    {
+      "path": "/mnt/data/GPOS_Grand_Sweep_Phase2_Engineering_And_Continuity_2026-11-20.md",
+      "exists": true,
+      "size_bytes": 16091,
+      "sha256": "eb8f9b61f6197e6baff7b871fe91d8ec6fc61bf98728d9495586443fd8a6407e"
+    }
+  ]
+}

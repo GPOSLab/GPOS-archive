@@ -1,0 +1,66 @@
+{
+  "product": "Pocket Reader TEST04",
+  "parent": "TEST03 field-baked 2026-11-23; operational but distortion observed",
+  "parent_payload_sha256": "c3c5030fd1f0cdd752a4214ad40a57cdfe8e9f5bb544a9a8993686f07ff571e3",
+  "parent_apk_sha256": "9d1b6d06dd97d678ca641effd099fab5ec9806884f1db0053eb00bf028303341",
+  "recipe_sha256": "63b02ddf37af9d3a13fa92a226a84c3fc1c6413ddcd187b77c4a5ded9c042bef",
+  "payload_sha256": "ac09b473f5be70ba9f381207369d6bb002bba054ec0cff1360cec659c1b6eb51",
+  "source_hashes": {
+    "AndroidManifest.xml": "5fe6a044c80b7f50a0b1beb76026da620271367e293b2e9326f9a14bed67e9d5",
+    "src/gpos/pocketreader/MainActivity.java": "78adabe03333e0ed125046dfa124e83c45bbbf7d20e7eb33b97ea7008311108e",
+    "src/gpos/pocketreader/ReaderGeometry.java": "3116fe513d4d91c88fb195bfbf6b4e101ed2733d150aa8258df3ba30b63b19be",
+    "tools/S9_bake_signed_test.sh": "8a5c7d151ee42a86ab62508ac184555ecc27b0f41eba869e35bcc7db5f9fd126",
+    "tools/admit_fonts.py": "63c1f38b14fdd2ab1f2c48a8916b16d02ae64cef92afe9a328c97e1c7549e51b",
+    "BAKE_SOURCE_SHA256SUMS.txt": "ed47cabbf1b6f429ac9035a746479d36623dc251e2a7ab7449c80baf248eecae"
+  },
+  "zip_sha256": "536f8588c7824c86ba08d7bc84960da0dac2e61001ae8556e5a7d807522a569d",
+  "package": "gpos.pocketreader.test04",
+  "output": "Internal storage/GPOS/APKs/GPOS_Pocket_Reader_TEST04_SIGNED.apk",
+  "test_signing": "new disposable key, separate package, no in-place upgrade; permanent signer HOLD",
+  "source_checks": [
+    "parent payload and four member SHA checks",
+    "Java parse --release 8",
+    "shell syntax",
+    "Python syntax",
+    "240 pure-Java geometry checks",
+    "print adapter unchanged",
+    "payload round trip",
+    "manifest no permissions",
+    "FIT_XY absent",
+    "search disabled"
+  ],
+  "negative_tests": [
+    {
+      "case": "missing oven",
+      "exit": 69,
+      "stdout": "GPOS_READER_T04_FROZEN_ENVELOPE_SHA_PASS\nGPOS_READER_T04_SOURCE_MEMBERS_SHA_PASS\nGPOS_READER_T04_HOLD=EXISTING_LILBAKER_NOT_FOUND"
+    },
+    {
+      "case": "missing shelf",
+      "exit": 69,
+      "stdout": "GPOS_READER_T04_FROZEN_ENVELOPE_SHA_PASS\nGPOS_READER_T04_SOURCE_MEMBERS_SHA_PASS\nGPOS_READER_T04_HOLD=EXISTING_GPOS_APK_SHELF_NOT_FOUND"
+    },
+    {
+      "case": "collision",
+      "exit": 69,
+      "stdout": "GPOS_READER_T04_FROZEN_ENVELOPE_SHA_PASS\nGPOS_READER_T04_SOURCE_MEMBERS_SHA_PASS\nGPOS_READER_T04_HOLD=TEST_APK_ALREADY_EXISTS_NO_OVERWRITE"
+    },
+    {
+      "case": "altered payload",
+      "exit": 69,
+      "stdout": "GPOS_READER_T04_HOLD=PASTE_CORRUPTED_SHA256"
+    }
+  ],
+  "not_run": [
+    "Android type checking/native javac",
+    "font acquisition",
+    "aapt2/D8/zipalign/signing",
+    "installation",
+    "real portrait/landscape rendering/panning",
+    "previous document and revoked URI on device",
+    "printing"
+  ],
+  "owner_scope": "TEST04 Option D, geometry repair, fit page/width/reset, previous document. TEST05 history, reading position memory, bookmarks, full screen, thumbnails and page jump proposed; TEST06 search HOLD.",
+  "next": "Owner runs complete recipe on S9, installation separate; QA geometry before release",
+  "current_write": "NOT_WRITTEN; local handoff only"
+}

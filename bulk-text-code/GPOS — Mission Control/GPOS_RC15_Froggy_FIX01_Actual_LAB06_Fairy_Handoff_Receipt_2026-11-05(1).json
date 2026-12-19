@@ -1,0 +1,209 @@
+{
+  "schema": "gpos.rc15.existing-lab06-real-fairy-on-actual-source.v1",
+  "status": "LOCAL_FROGGY_SOURCE_HANDOFF_VERIFIED_NOT_PHONE_DELIVERY",
+  "code_origin_archive_sha256": "c375f883d5d698eebb49be98131471ac490a264a9b1f73153b5fbdd224ada0c9",
+  "compiled_lab06_runner_sha256": "eb65508a3a4d8f7187bd774183ddfd313041718be8344e66c0789e7421f51bbb",
+  "actual_go_worker_pid": 5875,
+  "worker_calls": 7,
+  "workers_executed": [
+    "delivery",
+    "evidence",
+    "source"
+  ],
+  "positive_calls": 4,
+  "negative_probes": 3,
+  "transcript": [
+    {
+      "card": {
+        "job_id": "RC15_SOURCE_1",
+        "worker": "source",
+        "supervisor": "QA",
+        "tool": "source-ferry",
+        "approved": true,
+        "inputs": [
+          "data/froggy_fix01.sh"
+        ],
+        "output": "exports_WRONG"
+      },
+      "http": 403,
+      "response": {
+        "ok": false,
+        "code": "HOLD_ASSIGNMENT",
+        "message": "WRONG_SUPERVISOR"
+      }
+    },
+    {
+      "card": {
+        "job_id": "RC15_EVIDENCE_2",
+        "worker": "evidence",
+        "supervisor": "QA",
+        "tool": "sha256",
+        "approved": true,
+        "inputs": [
+          "data/froggy_fix01.sh"
+        ],
+        "output": "receipts/froggy_recipe_sha.json",
+        "expected_sha": "9e363cfd08cc6f4520262c31ae4d5ca2877c1b8f408fa30637578e8cfc9f0d51"
+      },
+      "http": 200,
+      "response": {
+        "ok": true,
+        "code": "LAB_JOB_COMPLETED",
+        "message": "Bounded offline disposable output produced; no platform/production release qualification",
+        "data": {
+          "bytes": 153279,
+          "evidence": "observed_bytes_not_product_pass",
+          "path": "data/froggy_fix01.sh",
+          "sha256": "9e363cfd08cc6f4520262c31ae4d5ca2877c1b8f408fa30637578e8cfc9f0d51"
+        }
+      }
+    },
+    {
+      "card": {
+        "job_id": "RC15_SOURCE_3",
+        "worker": "source",
+        "supervisor": "Production",
+        "tool": "source-ferry",
+        "approved": true,
+        "inputs": [
+          "data/froggy_fix01.sh"
+        ],
+        "output": "exports_RC15"
+      },
+      "http": 200,
+      "response": {
+        "ok": true,
+        "code": "LAB_JOB_COMPLETED",
+        "message": "Bounded offline disposable output produced; no platform/production release qualification",
+        "data": {
+          "state": "ZIP_CREATED_SOURCE_UNQUALIFIED",
+          "zip_path": "/mnt/data/gpos_froggy_lab/RC15_FAIRY_DISPOSABLE/exports_RC15/GPOS_Source_Fairy_RC15_SOURCE_3_20261106T042819Z.zip",
+          "zip_sha256": "df36aef95266a35ae8b2dbad58be61b6114e362c28a8c4aa237ea4e574a15906",
+          "files": 1,
+          "bytes_source": 153279
+        }
+      }
+    },
+    {
+      "card": {
+        "job_id": "RC15_EVIDENCE_4",
+        "worker": "evidence",
+        "supervisor": "QA",
+        "tool": "sha256",
+        "approved": true,
+        "inputs": [
+          "exports_RC15/GPOS_Source_Fairy_RC15_SOURCE_3_20261106T042819Z.zip"
+        ],
+        "output": "receipts/froggy_source_zip_sha.json",
+        "expected_sha": "df36aef95266a35ae8b2dbad58be61b6114e362c28a8c4aa237ea4e574a15906"
+      },
+      "http": 200,
+      "response": {
+        "ok": true,
+        "code": "LAB_JOB_COMPLETED",
+        "message": "Bounded offline disposable output produced; no platform/production release qualification",
+        "data": {
+          "bytes": 97919,
+          "evidence": "observed_bytes_not_product_pass",
+          "path": "exports_RC15/GPOS_Source_Fairy_RC15_SOURCE_3_20261106T042819Z.zip",
+          "sha256": "df36aef95266a35ae8b2dbad58be61b6114e362c28a8c4aa237ea4e574a15906"
+        }
+      }
+    },
+    {
+      "card": {
+        "job_id": "RC15_EVIDENCE_5",
+        "worker": "evidence",
+        "supervisor": "QA",
+        "tool": "sha256",
+        "approved": true,
+        "inputs": [
+          "exports_RC15/GPOS_Source_Fairy_RC15_SOURCE_3_20261106T042819Z.zip"
+        ],
+        "output": "receipts/forbidden_wrong_hash.json",
+        "expected_sha": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      },
+      "http": 422,
+      "response": {
+        "ok": false,
+        "code": "HOLD_WORKER",
+        "message": "HASH_MISMATCH"
+      }
+    },
+    {
+      "card": {
+        "job_id": "RC15_DELIVERY_6",
+        "worker": "delivery",
+        "supervisor": "Deployment",
+        "tool": "local-courier",
+        "approved": true,
+        "inputs": [
+          "exports_RC15/GPOS_Source_Fairy_RC15_SOURCE_3_20261106T042819Z.zip"
+        ],
+        "output": "delivered/froggy_source_rc15.zip",
+        "expected_sha": "df36aef95266a35ae8b2dbad58be61b6114e362c28a8c4aa237ea4e574a15906"
+      },
+      "http": 200,
+      "response": {
+        "ok": true,
+        "code": "LAB_JOB_COMPLETED",
+        "message": "Bounded offline disposable output produced; no platform/production release qualification",
+        "data": {
+          "destination": "delivered/froggy_source_rc15.zip",
+          "overwrite": false,
+          "scope": "lab-local-only",
+          "sha256": "df36aef95266a35ae8b2dbad58be61b6114e362c28a8c4aa237ea4e574a15906",
+          "source": "exports_RC15/GPOS_Source_Fairy_RC15_SOURCE_3_20261106T042819Z.zip"
+        }
+      }
+    },
+    {
+      "card": {
+        "job_id": "RC15_DELIVERY_7",
+        "worker": "delivery",
+        "supervisor": "Deployment",
+        "tool": "local-courier",
+        "approved": true,
+        "inputs": [
+          "exports_RC15/GPOS_Source_Fairy_RC15_SOURCE_3_20261106T042819Z.zip"
+        ],
+        "output": "delivered/froggy_source_rc15.zip",
+        "expected_sha": "df36aef95266a35ae8b2dbad58be61b6114e362c28a8c4aa237ea4e574a15906"
+      },
+      "http": 422,
+      "response": {
+        "ok": false,
+        "code": "HOLD_WORKER",
+        "message": "open /mnt/data/gpos_froggy_lab/RC15_FAIRY_DISPOSABLE/delivered/froggy_source_rc15.zip: file exists"
+      }
+    }
+  ],
+  "independent_witness": {
+    "candidate_sha256_expected": "9e363cfd08cc6f4520262c31ae4d5ca2877c1b8f408fa30637578e8cfc9f0d51",
+    "candidate_sha256_actual": "9e363cfd08cc6f4520262c31ae4d5ca2877c1b8f408fa30637578e8cfc9f0d51",
+    "recipe_input_copy_sha256": "9e363cfd08cc6f4520262c31ae4d5ca2877c1b8f408fa30637578e8cfc9f0d51",
+    "internal_source_zip_sha256": "df36aef95266a35ae8b2dbad58be61b6114e362c28a8c4aa237ea4e574a15906",
+    "internal_delivered_copy_sha256": "df36aef95266a35ae8b2dbad58be61b6114e362c28a8c4aa237ea4e574a15906",
+    "source_zip_manifest_member_sha256": "9e363cfd08cc6f4520262c31ae4d5ca2877c1b8f408fa30637578e8cfc9f0d51",
+    "source_zip_content_equal_original": true,
+    "wrong_supervisor_refused": true,
+    "wrong_digest_refused": true,
+    "duplicate_delivery_refused": true,
+    "original_froggy_installed_changed": false,
+    "actual_phone_delivery": false,
+    "actual_phone_apk_build": false,
+    "cloud_deployment": false
+  },
+  "limits": [
+    "LOCAL_TEST_WORKSPACE_ONLY",
+    "NO_PHONE_DELIVERY",
+    "NO_NATIVE_APK",
+    "NO_AI_AGENTS",
+    "NO_CLOUD_DEPLOY",
+    "NO_RDC",
+    "NO_INSTALL",
+    "NO_PROTECTED_ARTIFACT_MODIFICATION"
+  ],
+  "source_worker_source_members_pin_verified": 10,
+  "verification_method": "Independent Python read original recipe bytes, produced archive bytes, manifest, and local-only copied bytes; compare SHA256 and direct equality; original LAB06 Go source hashes pinned against archive manifest."
+}
