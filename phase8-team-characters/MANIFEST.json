@@ -1,0 +1,762 @@
+[
+ {
+  "name": "00_GPOS_START_HERE_A4.pdf",
+  "size": 58961
+ },
+ {
+  "name": "01_GPOS_COMMANDS_CGW95_COMPLETE_A4.pdf",
+  "size": 112477
+ },
+ {
+  "name": "02_GPOS_CHARACTERS_PERKS_A4.pdf",
+  "size": 64108
+ },
+ {
+  "name": "04_GPOS_THREE_PRODUCTION_TABLES_A4.pdf",
+  "size": 68025
+ },
+ {
+  "name": "04_GPOS_THREE_PRODUCTION_TABLES_LANDSCAPE_A4.pdf",
+  "size": 57355
+ },
+ {
+  "name": "06_GPOS_DEPARTMENTS_MIRRORS_AND_TEAMS_A4.pdf",
+  "size": 76822
+ },
+ {
+  "name": "7GR_SYSTEM_MEMORY/TEAM_REGISTRY_UNIVERSAL.md",
+  "size": 4686
+ },
+ {
+  "name": "7GR_WORKBENCH/TEAM_REGISTRY.md",
+  "size": 3074
+ },
+ {
+  "name": "Bart_Lisa_Lamb_01.html",
+  "size": 892
+ },
+ {
+  "name": "CGW95_CHARACTER_BANK_ADDENDUM_BOOKWORM_JIM_2026-09-10.md",
+  "size": 2405
+ },
+ {
+  "name": "CGW95_DEPARTMENT_REGISTRY_v0.1.md",
+  "size": 4473
+ },
+ {
+  "name": "GPOS \u2014 Mission Control/GPOS_Angry_Jury_Simpsons_Casting_Candidate_2026-10-27.md",
+  "size": 7548
+ },
+ {
+  "name": "GPOS \u2014 Mission Control/GPOS_Art_Line_Skill_v0.1.0_Build_Receipt.json",
+  "size": 1229
+ },
+ {
+  "name": "GPOS \u2014 Mission Control/GPOS_Art_Line_Standalone_Skill_v0.1.0_CANDIDATE.zip",
+  "size": 23638
+ },
+ {
+  "name": "GPOS \u2014 Mission Control/GPOS_Bart_Megaphone_Effect_Owner_Award_2026-11-25.md",
+  "size": 1974
+ },
+ {
+  "name": "GPOS \u2014 Mission Control/GPOS_DataSteward_FIX18_Simpsons_Jury_Dirty13_Exam_2026-11-23.zip",
+  "size": 5608
+ },
+ {
+  "name": "GPOS \u2014 Mission Control/GPOS_Full_Production_Cycle_SKILL.md",
+  "size": 15235
+ },
+ {
+  "name": "GPOS \u2014 Mission Control/GPOS_GO_Crew_Marge_Mario_ReadOnly_Handoff_2026-11-02.zip",
+  "size": 10592
+ },
+ {
+  "name": "GPOS \u2014 Mission Control/GPOS_Hermes_Bureaucracy_Department_Appointment_CURRENT_2026-12-10.md",
+  "size": 3489
+ },
+ {
+  "name": "GPOS \u2014 Mission Control/GPOS_Hermes_No_Lesson_Left_Behind_Owner_Direction_2026-12-10.md",
+  "size": 5699
+ },
+ {
+  "name": "GPOS \u2014 Mission Control/GPOS_Hermes_Perk_Name_Owner_Correction_2026-12-10.md",
+  "size": 891
+ },
+ {
+  "name": "GPOS \u2014 Mission Control/GPOS_Jenny_Crew_Work_Order_and_Marusya_Checkpoint_2026-11-02.md",
+  "size": 5194
+ },
+ {
+  "name": "GPOS \u2014 Mission Control/GPOS_LAB06_Character_Lenses_Receipt.json",
+  "size": 2278
+ },
+ {
+  "name": "GPOS \u2014 Mission Control/GPOS_ONE_FACTORY_CHESSBOARD_RECONCILIATION_2026-10-30.pdf",
+  "size": 204458
+ },
+ {
+  "name": "GPOS \u2014 Mission Control/GPOS_SKG-1_Triple_Review_and_Client_Handoff_OWNER_CURRENT_2026-12-11.md",
+  "size": 4077
+ },
+ {
+  "name": "GPOS \u2014 Mission Control/GPOS_SKG_Joint_Return_2026-12-18.md",
+  "size": 8106
+ },
+ {
+  "name": "GPOS \u2014 Mission Control/GPOS_SKG_Primary_Evidence_2026-12-18.zip",
+  "size": 54539
+ },
+ {
+  "name": "GPOS \u2014 Mission Control/GPOS_Simpsons_Angry_Jury_Casting_Current_Candidate_2026-10-27.md",
+  "size": 4157
+ },
+ {
+  "name": "GPOS \u2014 Mission Control/GPOS_Universe_v0_5_Five_Skills_Character_Barrel_REVIEW_CANDIDATE.zip",
+  "size": 88699
+ },
+ {
+  "name": "GPOS \u2014 Mission Control/GPOS_Universe_v0_6_1_Six_Skills_Current_Art_Characters_Repair_REVIEW_CANDIDATE.zip",
+  "size": 126451
+ },
+ {
+  "name": "GPOS \u2014 Mission Control/MARKET_DEPLOY_JURY_REVIEW.md",
+  "size": 5356
+ },
+ {
+  "name": "GPOS \u2014 Mission Control/QA_JURY_RELEASE_GATE.md",
+  "size": 6098
+ },
+ {
+  "name": "GPOS \u2014 Mission Control/gpos_4b_antfarm_lab06_character_lenses.py",
+  "size": 8991
+ },
+ {
+  "name": "GPOS/00_CURRENT/Archive/pre_universal_2026-12-01_GPOS_Department_Work_Cards_V01_CURRENT_2026-12-01.json",
+  "size": 6541
+ },
+ {
+  "name": "GPOS/00_CURRENT/Archive/pre_universal_2026-12-01_GPOS_Department_Work_Cards_V01_CURRENT_2026-12-01.md",
+  "size": 6843
+ },
+ {
+  "name": "GPOS/00_CURRENT/GPOS_00_CURRENT_FRONT_DOOR_POINTER.md",
+  "size": 42364
+ },
+ {
+  "name": "GPOS/00_CURRENT/GPOS_Department_Work_Cards_V01_CURRENT_2026-12-01.json",
+  "size": 8027
+ },
+ {
+  "name": "GPOS/00_CURRENT/GPOS_Department_Work_Cards_V01_CURRENT_2026-12-01.md",
+  "size": 8668
+ },
+ {
+  "name": "GPOS/00_CURRENT/GPOS_Gadget_Adjustable_Wrench_Owner_Perk_CURRENT_2026-12-03.md",
+  "size": 1658
+ },
+ {
+  "name": "GPOS/00_CURRENT/GPOS_Gadget_Character_Barrel_Admission_CURRENT_2026-12-01.md",
+  "size": 4588
+ },
+ {
+  "name": "GPOS/00_CURRENT/GPOS_Gadget_Universal_Harness_Owner_Delta_2026-12-03.md",
+  "size": 9061
+ },
+ {
+  "name": "GPOS/00_CURRENT/GPOS_MLU_Crew_Routing_Current_Delta_2026-11-27.md",
+  "size": 8020
+ },
+ {
+  "name": "GPOS/00_CURRENT/GPOS_OWNER_ASSISTANT_BLOOD_PACT_OFFICIAL_2026-09-13_SOURCE.md",
+  "size": 6299
+ },
+ {
+  "name": "GPOS/00_CURRENT/GPOS_OWNER_COMMAND_HANDBOOK_CGW95_2026-10-08.md",
+  "size": 28997
+ },
+ {
+  "name": "GPOS/Big Bang Theory/00_START_HERE/GPOS_BIG_BANG_DEPARTMENT_READINESS_CURRENT_2026-09-11.md",
+  "size": 7297
+ },
+ {
+  "name": "GPOS/Big Bang Theory/00_START_HERE/GPOS_BIG_BANG_DEPARTMENT_WORK_PACKS_CURRENT_2026-09-11.md",
+  "size": 8540
+ },
+ {
+  "name": "GPOS/Donkeys_Laboratory/GPOS_2_0_Character_QA_Connection_Evidence_2026-12-03.zip",
+  "size": 232406
+ },
+ {
+  "name": "GPOS/Donkeys_Laboratory/GPOS_Character_Cartridge_Preparation_Evidence_2026-12-07.zip",
+  "size": 22272
+ },
+ {
+  "name": "GPOS/Donkeys_Laboratory/GPOS_Character_Context_LAB01_2026-12-02.zip",
+  "size": 5905
+ },
+ {
+  "name": "GPOS/Donkeys_Laboratory/GPOS_Character_Context_SKG1_MERGE_CANDIDATE_2026-12-11.zip",
+  "size": 13325
+ },
+ {
+  "name": "GPOS/Donkeys_Laboratory/GPOS_Character_Context_SKG1_REAL_SOURCE_TRIAL_2026-12-11.zip",
+  "size": 29769
+ },
+ {
+  "name": "GPOS/Donkeys_Laboratory/GPOS_ONE_TEAM_OT_P10_MAYYA_LOCAL_QA_PROOF_2026-10-30.zip",
+  "size": 7725
+ },
+ {
+  "name": "GPOS/Donkeys_Laboratory/test_fix02_karren_farnsworth_gate_2026-10-28.py",
+  "size": 4169
+ },
+ {
+  "name": "GPOS/Donkeys_Laboratory/test_independent_karren_spike_contract_2026-10-28.py",
+  "size": 4305
+ },
+ {
+  "name": "GPOS/Donkeys_Laboratory/test_karren_farnsworth_native_trial_contract_2026-10-28.py",
+  "size": 4624
+ },
+ {
+  "name": "GPOS/Idea Barrel/GPOS_Education_Blueprint_v0_1_2026-12-06.md",
+  "size": 20776
+ },
+ {
+  "name": "GPOS/Jims Library/99_ARCHIVE/GPOS_CREW_RUNTIME_LOCK_PRE_COMMAND_PAD_2026-12-15.md",
+  "size": 25022
+ },
+ {
+  "name": "GPOS/Jims Library/99_ARCHIVE/GPOS_CREW_RUNTIME_LOCK_PRE_NATURAL_LEARNING_INTEGRATION_2026-12-15.md",
+  "size": 23159
+ },
+ {
+  "name": "GPOS/Jims Library/DONKEY_LAB_CURRENT_2026-09-10.md",
+  "size": 11416
+ },
+ {
+  "name": "GPOS/Jims Library/GPOS_CASTING_OWNER_DECISION_BURNS_TONY_2026-10-30.md",
+  "size": 5017
+ },
+ {
+  "name": "GPOS/Jims Library/GPOS_CHARACTER_FIELD_QUALIFICATION_CURRENT_2026-09-11.md",
+  "size": 22215
+ },
+ {
+  "name": "GPOS/Jims Library/GPOS_CREW_RUNTIME_LOCK_CURRENT.md",
+  "size": 26087
+ },
+ {
+  "name": "GPOS/Jims Library/GPOS_CURRENT_TRUTH.md",
+  "size": 88840
+ },
+ {
+  "name": "GPOS/Jims Library/GPOS_FIELD_INSPECTION_01_MRO_NDT_KOLOBOK_RAY_VALIDATED_2026-09-11.md",
+  "size": 20684
+ },
+ {
+  "name": "GPOS/Jims Library/GPOS_FIELD_INSPECTION_02_RECORDS_RESOURCES_KARREN_PRAPOR_MARUSYA_2026-09-11.md",
+  "size": 17925
+ },
+ {
+  "name": "GPOS/Jims Library/GPOS_FOOD_DEPARTMENT_CURRENT.md",
+  "size": 8767
+ },
+ {
+  "name": "GPOS/Jims Library/GPOS_GAME_MANUAL_LIVING_CURRENT.md",
+  "size": 229652
+ },
+ {
+  "name": "GPOS/Jims Library/GPOS_R014F_Command_Hook_Activation_Recurrence_CURRENT_2026-12-07.md",
+  "size": 86145
+ },
+ {
+  "name": "GPOS/Jims Library/GPOS_R014F_OWNER_REALITY_CREW_DELIVERY_RECURRENCE_2026-11-02.md",
+  "size": 6017
+ },
+ {
+  "name": "GPOS/Jims Library/GPOS_RELIABILITY_DEPARTMENT_CURRENT.md",
+  "size": 102072
+ },
+ {
+  "name": "GPOS/Jims Library/GPOS_RPG_CURRENT_2026-09-10.md",
+  "size": 27170
+ },
+ {
+  "name": "GPOS/Jims Library/GPOS_SCAMMER_DARK_ATTIC_CURRENT.md",
+  "size": 4771
+ },
+ {
+  "name": "GPOS/Jims Library/GPOS_SECURITY_GATE_CURRENT.md",
+  "size": 15049
+ },
+ {
+  "name": "GPOS/Production Department/GPOS_BARRYMORE_FAIRY_ON_DEMAND_DISPATCH_DELTA_2026-10-10.md",
+  "size": 5564
+ },
+ {
+  "name": "GPOS/Production Department/GPOS_BARRYMORE_UNIVERSAL_PRODUCTION_WATCHKEEPING_DELTA_2026-10-10.md",
+  "size": 7673
+ },
+ {
+  "name": "GPOS/Tool Room/GPOS Fairies/GPOS_FAIRIES_DWELLING_FAMILY_CURRENT_2026-10-16.md",
+  "size": 9146
+ },
+ {
+  "name": "GPOS/Tool Room/GPOS Fairies/GPOS_Fairies_Dwelling_Standalone_Skill_v0.1.0_CANDIDATE.zip",
+  "size": 12204
+ },
+ {
+  "name": "GPOS/Tool Room/Special Tools/Cabinet A - Diagnostic Inspection/GPOS_ST_DIAG_002_FLYPAPER_JERRY_OWNER_ASSIGNMENT_2026-11-04.md",
+  "size": 5860
+ },
+ {
+  "name": "GPOS/Tool Room/TOOL-001 Protected Image Composer/GPOS_TOOL001_Marge_Stewardship_Owner_Decision_2026-11-21.md",
+  "size": 4173
+ },
+ {
+  "name": "GPOS/Tool Room/TOOL-002 Android Readiness Inspector/GPOS_TOOL002_Engineering_Stewardship_2026-11-21.md",
+  "size": 5299
+ },
+ {
+  "name": "GPOS/Tool Room/TOOL-003 Pumpkin Loop Breaker/GPOS_TOOL003_FOUR_CHARACTER_SHARED_STEWARDSHIP_2026-11-21.md",
+  "size": 4885
+ },
+ {
+  "name": "GPOS/Tool Room/TOOL-003 Pumpkin Loop Breaker/GPOS_TOOL003_OWNERSHIP_FINAL_CLARIFICATION_2026-11-21.md",
+  "size": 2859
+ },
+ {
+  "name": "GPOS/Tool Room/TOOL-004 Prototype Design Transplant Inspector/GPOS_TOOL004_DR_HIBBERT_CUSTODIAN_AND_READONLY_INSPECTION_2026-11-21.md",
+  "size": 6623
+ },
+ {
+  "name": "GPOS/Tool Room/TOOL-004 Prototype Design Transplant Inspector/GPOS_TOOL004_ZOIDBERG_HIBBERT_JOINT_CUSTODY_OWNER_APPROVED_2026-11-21.md",
+  "size": 4483
+ },
+ {
+  "name": "GPOS/Tool Room/TOOL-005 Memory Torque Wrench/GPOS_TOOL005_FOUR_CHARACTER_SHARED_STEWARDSHIP_2026-11-21.md",
+  "size": 5161
+ },
+ {
+  "name": "GPOS/Tool Room/TOOL-005 Memory Torque Wrench/GPOS_TOOL005_RAY_OWNER_FINAL_CLARIFICATION_2026-11-21.md",
+  "size": 3600
+ },
+ {
+  "name": "GPOS/Tool Room/TOOL-005 Memory Torque Wrench/GPOS_TOOL005_Ray_Role_Continuity_Clarification_2026-11-21.md",
+  "size": 3629
+ },
+ {
+  "name": "GPOS/Tool Room/TOOL-006 Mission Control/GPOS_2_0_Character_QA_Connection_CURRENT_2026-12-03.md",
+  "size": 6591
+ },
+ {
+  "name": "GPOS/Tool Room/TOOL-006 Mission Control/GPOS_Barrymore_Observation_Receiving_Evidence_2026-12-15.zip",
+  "size": 13185
+ },
+ {
+  "name": "GPOS/Tool Room/TOOL-006 Mission Control/GPOS_Barrymore_Observation_Receiving_Return_2026-12-15.md",
+  "size": 3557
+ },
+ {
+  "name": "GPOS/Tool Room/TOOL-006 Mission Control/GPOS_Barrymore_White_Glove_Owner_Approval_2026-11-24.md",
+  "size": 2858
+ },
+ {
+  "name": "GPOS/Tool Room/TOOL-006 Mission Control/GPOS_CDU_ANDROID_QA02_13_JURY_AND_DEPLOY_GATE_2026-11-03.md",
+  "size": 6773
+ },
+ {
+  "name": "GPOS/Tool Room/TOOL-006 Mission Control/GPOS_CREW_ROLLCALL_STAGE01_QA_CHECKER_OF_CHECKER_MUTATION.py",
+  "size": 2623
+ },
+ {
+  "name": "GPOS/Tool Room/TOOL-006 Mission Control/GPOS_CREW_ROLLCALL_STAGE01_QA_INDEPENDENT_ROLLCALL_ONION.py",
+  "size": 4910
+ },
+ {
+  "name": "GPOS/Tool Room/TOOL-006 Mission Control/GPOS_CREW_ROLLCALL_STAGE01_QA_MUTATION_RESULT.json",
+  "size": 309
+ },
+ {
+  "name": "GPOS/Tool Room/TOOL-006 Mission Control/GPOS_CREW_ROLLCALL_STAGE01_QA_ONION_RESULT.json",
+  "size": 1977
+ },
+ {
+  "name": "GPOS/Tool Room/TOOL-006 Mission Control/GPOS_CREW_ROLLCALL_STAGE01_gpos_tool006_crew_rollcall_readonly.py",
+  "size": 6397
+ },
+ {
+  "name": "GPOS/Tool Room/TOOL-006 Mission Control/GPOS_CREW_ROLLCALL_STAGE01_gpos_tool006_local_owner_desk_v2_rollcall_candidate.py",
+  "size": 4645
+ },
+ {
+  "name": "GPOS/Tool Room/TOOL-006 Mission Control/GPOS_CREW_ROLLCALL_STAGE01_gpos_tool006_owner_crew_readonly_entry.py",
+  "size": 3282
+ },
+ {
+  "name": "GPOS/Tool Room/TOOL-006 Mission Control/GPOS_CREW_RUNTIME_LOCK_R014F_REVISION_CANDIDATE_2026-12-09.md",
+  "size": 23733
+ },
+ {
+  "name": "GPOS/Tool Room/TOOL-006 Mission Control/GPOS_Character_Cartridge_Preparation_CURRENT_2026-12-07.md",
+  "size": 6866
+ },
+ {
+  "name": "GPOS/Tool Room/TOOL-006 Mission Control/GPOS_Character_Context_LAB01_Marusya_2026-12-02.md",
+  "size": 2876
+ },
+ {
+  "name": "GPOS/Tool Room/TOOL-006 Mission Control/GPOS_Character_Context_SKG1_Input_Repair_CANDIDATE_2026-12-15.zip",
+  "size": 18678
+ },
+ {
+  "name": "GPOS/Tool Room/TOOL-006 Mission Control/GPOS_Character_Context_SKG1_MERGE_CURRENT_2026-12-11.md",
+  "size": 3094
+ },
+ {
+  "name": "GPOS/Tool Room/TOOL-006 Mission Control/GPOS_Character_Context_SKG1_REAL_SOURCE_TRIAL_CURRENT_2026-12-11.md",
+  "size": 4124
+ },
+ {
+  "name": "GPOS/Tool Room/TOOL-006 Mission Control/GPOS_Character_Crew_Standalone_Skill_v0.1.0_CANDIDATE.zip",
+  "size": 26963
+ },
+ {
+  "name": "GPOS/Tool Room/TOOL-006 Mission Control/GPOS_Character_Crew_v0_1_1_Reconciliation_CANDIDATE.zip",
+  "size": 30013
+ },
+ {
+  "name": "GPOS/Tool Room/TOOL-006 Mission Control/GPOS_DataSteward_FIX18_Dirty13_13Jury_Burns_Legal_Inspection_2026-11-23.md",
+  "size": 10247
+ },
+ {
+  "name": "GPOS/Tool Room/TOOL-006 Mission Control/GPOS_Engine_Season_Character_Context_Repair_Return_2026-12-15.md",
+  "size": 6978
+ },
+ {
+  "name": "GPOS/Tool Room/TOOL-006 Mission Control/GPOS_Fairies_Character_Routing_Envelope_Evidence_2026-12-15.zip",
+  "size": 16385
+ },
+ {
+  "name": "GPOS/Tool Room/TOOL-006 Mission Control/GPOS_Fairies_Character_Routing_Envelope_Return_2026-12-15.md",
+  "size": 4069
+ },
+ {
+  "name": "GPOS/Tool Room/TOOL-006 Mission Control/GPOS_Fairies_and_Characters_Skills_v0.1.0_Build_Receipt.json",
+  "size": 4496
+ },
+ {
+  "name": "GPOS/Tool Room/TOOL-006 Mission Control/GPOS_HERMES_LEARNING_BOUNDARY_OWNER_CORRECTION_2026-10-31.md",
+  "size": 5784
+ },
+ {
+  "name": "GPOS/Tool Room/TOOL-006 Mission Control/GPOS_Hermes_Dual_Report_Owner_Decision_2026-11-24.md",
+  "size": 3077
+ },
+ {
+  "name": "GPOS/Tool Room/TOOL-006 Mission Control/GPOS_Hermes_Learning_Loop_Qualification01_Evidence.zip",
+  "size": 83712
+ },
+ {
+  "name": "GPOS/Tool Room/TOOL-006 Mission Control/GPOS_Hermes_Learning_Loop_Qualification01_Marusya_2026-11-25.md",
+  "size": 5803
+ },
+ {
+  "name": "GPOS/Tool Room/TOOL-006 Mission Control/GPOS_KIRILL_REAL_CHILD_VS_PERSONA_OWNER_BOUNDARY_2026-11-02.md",
+  "size": 2028
+ },
+ {
+  "name": "GPOS/Tool Room/TOOL-006 Mission Control/GPOS_Kirill_Cartridge_Vending_Owner_Insertion_Continuity_2026-11-20.md",
+  "size": 3050
+ },
+ {
+  "name": "GPOS/Tool Room/TOOL-006 Mission Control/GPOS_Memory_Workbench_Stage03_Cabinet_Fairies_Return_CURRENT_2026-12-07.md",
+  "size": 4211
+ },
+ {
+  "name": "GPOS/Tool Room/TOOL-006 Mission Control/GPOS_Memory_Workbench_Stage03_Character_Department_Atlas_Reconciliation_CURRENT_2026-12-06.md",
+  "size": 9226
+ },
+ {
+  "name": "GPOS/Tool Room/TOOL-006 Mission Control/GPOS_Memory_Workbench_Stage03_Commands_Fairy_Workers_Return_CURRENT_2026-12-07.md",
+  "size": 11993
+ },
+ {
+  "name": "GPOS/Tool Room/TOOL-006 Mission Control/GPOS_Memory_Workbench_Stage03_Departments_Approved_Learning_Return_CURRENT_2026-12-07.md",
+  "size": 13834
+ },
+ {
+  "name": "GPOS/Tool Room/TOOL-006 Mission Control/GPOS_Memory_Workbench_Stage03_Education_Outside_Office_Addendum_CURRENT_2026-12-07.md",
+  "size": 5495
+ },
+ {
+  "name": "GPOS/Tool Room/TOOL-006 Mission Control/GPOS_Memory_Workbench_Stage03_Outside_Office_Cargo_Return_CURRENT_2026-12-07.md",
+  "size": 7437
+ },
+ {
+  "name": "GPOS/Tool Room/TOOL-006 Mission Control/GPOS_Memory_Workbench_Stage03_Recent_Castings_Continuity_CURRENT_2026-12-07.md",
+  "size": 4525
+ },
+ {
+  "name": "GPOS/Tool Room/TOOL-006 Mission Control/GPOS_Mirrors_Need_First_Owner_Direction_2026-11-25.md",
+  "size": 1758
+ },
+ {
+  "name": "GPOS/Tool Room/TOOL-006 Mission Control/GPOS_Natural_Team_Routing_Qualification01_Evidence.zip",
+  "size": 17808
+ },
+ {
+  "name": "GPOS/Tool Room/TOOL-006 Mission Control/GPOS_Natural_Team_Routing_Qualification01_Marusya_2026-11-25.md",
+  "size": 4788
+ },
+ {
+  "name": "GPOS/Tool Room/TOOL-006 Mission Control/GPOS_Ned_Smithers_Breakfast_Dressing_Paradox_Owner_Perk_2026-12-07.md",
+  "size": 2709
+ },
+ {
+  "name": "GPOS/Tool Room/TOOL-006 Mission Control/GPOS_Ned_Smithers_Page_Turn_Effect_Owner_Perk_2026-12-06.md",
+  "size": 3490
+ },
+ {
+  "name": "GPOS/Tool Room/TOOL-006 Mission Control/GPOS_Ned_Smithers_Unbroken_Handoff_Owner_Perk_2026-11-24.md",
+  "size": 2675
+ },
+ {
+  "name": "GPOS/Tool Room/TOOL-006 Mission Control/GPOS_ONE_FACTORY_CHESSBOARD_RECONCILIATION_2026-10-30.md",
+  "size": 51006
+ },
+ {
+  "name": "GPOS/Tool Room/TOOL-006 Mission Control/GPOS_ONE_TEAM_CHESSBOARD_WORKCARD_2026-10-30.md",
+  "size": 26663
+ },
+ {
+  "name": "GPOS/Tool Room/TOOL-006 Mission Control/GPOS_ONE_TEAM_DISPOSABLE_TEEN_10_PERK_TEST_CARDS_2026-10-30.md",
+  "size": 11640
+ },
+ {
+  "name": "GPOS/Tool Room/TOOL-006 Mission Control/GPOS_ONE_TEAM_LIVING_ORGANISM_OWNER_DIRECTION_2026-11-10.md",
+  "size": 11554
+ },
+ {
+  "name": "GPOS/Tool Room/TOOL-006 Mission Control/GPOS_ONE_TEAM_Molecular_Connectivity_Owner_Clarification_2026-12-09.md",
+  "size": 28229
+ },
+ {
+  "name": "GPOS/Tool Room/TOOL-006 Mission Control/GPOS_ONE_TEAM_Multi_Section_Qualification_2026-12-13.zip",
+  "size": 9278
+ },
+ {
+  "name": "GPOS/Tool Room/TOOL-006 Mission Control/GPOS_ONE_TEAM_OT_P02_RAY_LOCAL_PROOF_2026-10-30.zip",
+  "size": 20147
+ },
+ {
+  "name": "GPOS/Tool Room/TOOL-006 Mission Control/GPOS_ONE_TEAM_OT_P02_RAY_REVISION_COMPASS_2026-10-30.md",
+  "size": 6746
+ },
+ {
+  "name": "GPOS/Tool Room/TOOL-006 Mission Control/GPOS_ONE_TEAM_OT_P03_DOBBY_LOCAL_PROOF_2026-10-30.zip",
+  "size": 45213
+ },
+ {
+  "name": "GPOS/Tool Room/TOOL-006 Mission Control/GPOS_ONE_TEAM_OT_P03_DOBBY_NOTHING_GETS_LOST_2026-10-30.md",
+  "size": 6181
+ },
+ {
+  "name": "GPOS/Tool Room/TOOL-006 Mission Control/GPOS_ONE_TEAM_OT_P10_MAYYA_BOUNDED_QA_2026-10-30.md",
+  "size": 4658
+ },
+ {
+  "name": "GPOS/Tool Room/TOOL-006 Mission Control/GPOS_ONE_TEAM_OWNER_CHARACTER_IDENTITY_AND_PERK_CANDIDATES_2026-10-30.md",
+  "size": 4621
+ },
+ {
+  "name": "GPOS/Tool Room/TOOL-006 Mission Control/GPOS_ONE_TEAM_SEVEN_LOCAL_TESTS_PROOF_2026-10-30.zip",
+  "size": 52736
+ },
+ {
+  "name": "GPOS/Tool Room/TOOL-006 Mission Control/GPOS_ONE_TEAM_STAGE03_JERRY_TEEN_DUTY_RECEIPT_2026-10-30.md",
+  "size": 7846
+ },
+ {
+  "name": "GPOS/Tool Room/TOOL-006 Mission Control/GPOS_ONE_TEAM_TEN_PERK_CONSOLIDATED_RESULTS_2026-10-30.md",
+  "size": 9556
+ },
+ {
+  "name": "GPOS/Tool Room/TOOL-006 Mission Control/GPOS_R014F_Lee_Marvin_Pison_eu_Command_Runtime_Examination_2026-12-09.md",
+  "size": 7298
+ },
+ {
+  "name": "GPOS/Tool Room/TOOL-006 Mission Control/GPOS_R014F_Lee_Marvin_Universe_Source_Audit_2026-12-09.md",
+  "size": 6868
+ },
+ {
+  "name": "GPOS/Tool Room/TOOL-006 Mission Control/GPOS_SKG-1_Client_Handoff_and_Mobile_Filename_Lesson_OWNER_CURRENT_2026-12-11.md",
+  "size": 2762
+ },
+ {
+  "name": "GPOS/Tool Room/TOOL-006 Mission Control/GPOS_SKG-1_Learning_Return_and_Next_Production_OWNER_CURRENT_2026-12-11.md",
+  "size": 4704
+ },
+ {
+  "name": "GPOS/Tool Room/TOOL-006 Mission Control/GPOS_SKG-1_Partner_Handoff_OWNER_CURRENT_2026-12-10.md",
+  "size": 2446
+ },
+ {
+  "name": "GPOS/Tool Room/TOOL-006 Mission Control/GPOS_SKG-1_Reciprocal_Engineering_Admission_OWNER_CURRENT_2026-12-11.md",
+  "size": 3290
+ },
+ {
+  "name": "GPOS/Tool Room/TOOL-006 Mission Control/GPOS_SKG1_Capability_Sweep_Receiving_2026-12-15.json",
+  "size": 8930
+ },
+ {
+  "name": "GPOS/Tool Room/TOOL-006 Mission Control/GPOS_TOOL006_R01_Atlas_Plumbing_Reconnection_Source_And_Proof_2026-11-21.zip",
+  "size": 5776452
+ },
+ {
+  "name": "GPOS/Tool Room/TOOL-006 Mission Control/GPOS_TOOL006_V2_CREW_ROLLCALL_READONLY_MARUSYA_2026-11-11.md",
+  "size": 5057
+ },
+ {
+  "name": "GPOS/Tool Room/TOOL-006 Mission Control/GPOS_Team_Chemistry_Pinky_Brain_Owner_Direction_2026-11-25.md",
+  "size": 6156
+ },
+ {
+  "name": "GPOS/Tool Room/TOOL-006 Mission Control/GPOS_Team_Chemistry_Qualification01_Evidence.zip",
+  "size": 2399741
+ },
+ {
+  "name": "GPOS/Tool Room/TOOL-006 Mission Control/GPOS_Team_Chemistry_Qualification01_Marusya_2026-11-25.md",
+  "size": 5606
+ },
+ {
+  "name": "GPOS/Tool Room/TOOL-006 Mission Control/GPOS_Totik_Mission002_Examiner_Exchange_CURRENT_2026-12-09.md",
+  "size": 4713
+ },
+ {
+  "name": "GPOS/Tool Room/TOOL-006 Mission Control/GPOS_Totik_Mission002_Lee_Marvin_Wasp_Provenance_CANDIDATE_2026-12-09.md",
+  "size": 2336
+ },
+ {
+  "name": "GPOS/Tool Room/TOOL-006 Mission Control/GPOS_Universe_v0_7_10_Foundation_Reconciliation_CANDIDATE.zip",
+  "size": 185388
+ },
+ {
+  "name": "GPOS/Tool Room/TOOL-006 Mission Control/GPOS_Universe_v0_7_9_R014F_Consolidation_Candidate.zip",
+  "size": 177407
+ },
+ {
+  "name": "GPOS/Tool Room/TOOL-006 Mission Control/GPOS_WORKSHOP01_Barrymore_Work_Order_Owner_Direction_2026-12-11.md",
+  "size": 4189
+ },
+ {
+  "name": "GPOS/Tool Room/TOOL-006 Mission Control/GPOS_ZOIDBERG_HIBBERT_OWNER_CASTING_2026-10-31.md",
+  "size": 2792
+ },
+ {
+  "name": "GPOS/Tool Room/TOOL-006 Mission Control/Watchkeeping_Barrymore_NS010-013_CURRENT_2026-12-11.md",
+  "size": 2434
+ },
+ {
+  "name": "GPOS/Tool Room/TOOL-007 Salvage Harvester/GPOS_TOOL007_OWNER_APPROVED_GERTRUDA_DOBBY_BONE_SMUGGLER_2026-11-21.md",
+  "size": 4179
+ },
+ {
+  "name": "GPOS/WunderKinder/GPOS_Art_Fairy_Artisans_Bridge_Owner_Perk_2026-11-24.md",
+  "size": 3848
+ },
+ {
+  "name": "GPOS/WunderKinder/GPOS_Art_Fairy_Magic_Brush_Functional_Perk_Owner_Correction_2026-11-18.md",
+  "size": 5140
+ },
+ {
+  "name": "GPOS/WunderKinder/GPOS_Art_School_Brushlings_LAB01_CURRENT_2026-12-02.md",
+  "size": 4195
+ },
+ {
+  "name": "GPOS/WunderKinder/GPOS_Art_School_Brushlings_Owner_Naming_2026-12-02.md",
+  "size": 1481
+ },
+ {
+  "name": "GPOS_Blood_Contract_2026-09-13.docx",
+  "size": 39900
+ },
+ {
+  "name": "GPOS_Blood_Contract_2026-09-13.pdf",
+  "size": 31660
+ },
+ {
+  "name": "GPOS_MAYYA_HELPER_EMERGENCY_RESILIENCE_PRODUCTION_DELTA_CURRENT_2026-10-10.md",
+  "size": 11208
+ },
+ {
+  "name": "GPOS_MEMORY_CHARACTERS_BUILDINGS_VOCAB_CLINIC_2026-09-19.md",
+  "size": 3903
+ },
+ {
+  "name": "GPOS_MIRROR_GATE_PROOF_RECEIPT_2026-09-14.md",
+  "size": 7130
+ },
+ {
+  "name": "GPOS_Mirror_Gate_v0.1_Evaluation_Copy_2026-09-13.pdf",
+  "size": 46552
+ },
+ {
+  "name": "KARREN_TRIAL_RECEIPT.json",
+  "size": 2060
+ },
+ {
+  "name": "Project_Sources/GPOS_Chessboard_Sanity_Part_1_Current_Source_2026-10-31.md",
+  "size": 44479
+ },
+ {
+  "name": "Project_Sources/GPOS_Mission_Control_Project_Sources_R4_Foundation_Reconciliation_CANDIDATE_2026-12-10.md",
+  "size": 74810
+ },
+ {
+  "name": "WIN95_CHEF_CONTRACT_v0.2.md",
+  "size": 2896
+ },
+ {
+  "name": "WIN95_JENNY_CONTRACT_v0.2.md",
+  "size": 4164
+ },
+ {
+  "name": "WIN95_JK_CONTRACT_v0.2.md",
+  "size": 4090
+ },
+ {
+  "name": "WIN95_KOSHEY_CONTRACT_v0.2.md",
+  "size": 5050
+ },
+ {
+  "name": "WIN95_MARUSYA_CONTRACT_v0.3.md",
+  "size": 4579
+ },
+ {
+  "name": "WIN95_MAYA_CONTRACT_v0.3.md",
+  "size": 5583
+ },
+ {
+  "name": "WIN95_MICHELIN_CONTRACT_v0.2.md",
+  "size": 4000
+ },
+ {
+  "name": "WIN95_RUNNER_CONTRACT_v0.3.md",
+  "size": 4317
+ },
+ {
+  "name": "WIN95_SCAMMER_CONTRACT_v0.2.md",
+  "size": 4616
+ },
+ {
+  "name": "WIN95_TOM_CONTRACT_v0.2.md",
+  "size": 3297
+ },
+ {
+  "name": "run_karren.py",
+  "size": 2733
+ }
+]

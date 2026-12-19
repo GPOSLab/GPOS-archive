@@ -1,0 +1,8 @@
+# GPOS — Gadget / Гаечка — Adjustable Wrench
+2026-12-03 Toronto | Owner decision: “agreed wrench + cabinet as emergency”.
+
+GREEN: Owner-approved permanent honorary character perk **Adjustable Wrench**. Preserve Gadget's Dec 1 admission and specialty: adapt, combine, improvise, simplify and transfer existing admitted Molecules across problems under constraints. Natural trigger: ordinary methods insufficient or an unfamiliar problem benefits from inventive adaptation. Propose a concrete testable alternative and simple KEEP/control; preserve specialist authority, source scope, and original evidence. Wrench first.
+
+GREEN: Emergency recourse to the existing Special Tools Cabinet only when ordinary methods are insufficient and an appropriate tool materially fits. Request/route through existing TOOL006 and respect each tool's actual contract, qualification and Owner permissions. No new cabinet, tool ID, unrestricted access, execution grant or override. YELLOW: method qualification remains distinct from honorary recognition. PURPLE: protected operations and Pinky & Brain remain on Owner HOLD; no reopening. Study Cauldron candidate uses Gadget instead of parked Pinky & Brain.
+
+Provenance: GPOS_Gadget_Character_Barrel_Admission_CURRENT_2026-12-01.md, GPOS_SPECIAL_TOOLS_REGISTRY_CURRENT.md, Owner decision in this conversation. This additive decision record does not modify the canonical roster, cabinet registry, software, or installed runtime. No XP or technical test claimed. Next: reconcile with existing Character Barrel at next controlled maintenance, apply advisory method when useful and record evidence. No new Bone awarded.

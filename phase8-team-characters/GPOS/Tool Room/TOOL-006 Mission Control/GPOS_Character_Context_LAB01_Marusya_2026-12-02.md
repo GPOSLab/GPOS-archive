@@ -1,0 +1,14 @@
+# Character Context LAB01 — 2026-12-02 Toronto
+Owner requested salvage and implementation after Venice/JanitorAI study. Existing Donkey Laboratory candidate, generic character-chat infrastructure only. No private conversation or third-party character data stored. No device, installed Ralphie, Artificial DNA, Basket, canonical Character Barrel, or signing changes. No external API, model inference, network or tool dispatch.
+
+## Donor references (public documentation inspected, no donor code copied)
+- https://github.com/malfoyslastname/character-card-spec-v2/blob/main/spec_v2.md — portable fields and character_book schema.
+- https://github.com/SillyTavern/SillyTavern-Docs/blob/main/Usage/worldinfo.md — keyword activation and context budget.
+- https://github.com/a-ghorbani/pocketpal-ai — MIT-licensed mobile GGUF architecture and benchmarking; no code recovered or integrated.
+Existing GPOS continuity: GPOS_Basket_Venice_Janitor_Marusya_2026-12-02.md (Library file_0000000013bc81f5bb32d8f3e4aa6c34); GPOS_Artificial_DNA_Specimen03_LAB_CHECKPOINT_2026-12-02.md (file_000000004d0481f5bdae608e08ba57b1); Ralphie R02 signed record (file_00000000ad7081f584473a8c0754a479). Their implementation remains unchanged. No claim of full current Character Barrel recovery.
+
+## Actual implementation and proof
+context.py is an independent Python standard-library function assembling structured character data, mandatory lore, recent contiguous history, and optional keyword-triggered lore under an exact serialized UTF-8 byte cap. Missing mandatory capacity raises Hold. Reports omitted history and lore IDs, no execution authority, does not mutate input. Unsupported recursive/selective/case-sensitive modes explicitly refused; no actual model tokenizer, chat template or inference. Limited subset, not a full V2 importer: ignores many optional and extension fields, does not implement card token_budget or V2 insertion position, does not persist or export cards. No security claim against prompt injection in later model rendering. No original Basket engine call or Ralphie integration; compatible optimization candidate only. History prioritized over optional lore; deliberate candidate policy, not Owner-approved doctrine. Source and tests included. Run python test_context.py (16/16 local same-author unit tests PASS, see TEST_LOG.txt). No field, independent tester or native performance proof.
+
+## Return / next
+KEEP Ralphie R02 and Artificial DNA lineage; preserve isolated experiment and no private data migration to shared GPOS. NEW generic context assembly candidate with evidence. NEXT compare against existing DNA/character retrieval and Basket policy, then integrate only a qualified copy with exact real tokenizer, reserved output budget, and measured Android performance. Separate storage/permissions, model and device gates remain HOLD. No Bones/XP awarded.

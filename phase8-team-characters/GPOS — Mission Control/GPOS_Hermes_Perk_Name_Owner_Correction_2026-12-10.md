@@ -1,0 +1,4 @@
+# Hermes — NO LEARN - NO MANWICH! | Owner naming correction
+2026-12-10 Toronto. Additive naming correction to `GPOS_Hermes_No_Lesson_Left_Behind_Owner_Direction_2026-12-10.md` (Library file_00000000596081f5baec770e176c4ab5).
+
+Owner first supplied “No learn- no manwich!” and then explicitly directed “Перек так назовём”. CURRENT name of the Owner-directed Hermes operating perk: **NO LEARN - NO MANWICH!** Previous label **No Lesson Left Behind** is superseded for naming only; retain historical record and all existing operating contracts, DAD-001 limits, TOOL006/Hermes/Bone Notebook/Learning Runtime routing and verification requirements. No new earned XP, authority, software hook, or native deployment. Character Barrel and installed skill synchronization not confirmed. R-014F remains OPEN. Return A09 to Our First Five Cards, COARSE OPEN; Medium not started.
