@@ -1,0 +1,70 @@
+{
+  "snapshot": {
+    "project": "GPOS Download Manager \u2014 owner-provided source snapshot (archived v2.0 DEV)",
+    "status": "ADMITTED_SOURCE_SNAPSHOT",
+    "provenance": {
+      "supplied_archive": "GPOS Download Manager.rar",
+      "archive_sha256": "cf3ae8968a624fb174dfb434cb2606eb3eca529ac62a24245ffb4b9aa84c56e0",
+      "currentness_proof": "Owner-uploaded original project folder, sourced directly from GPOS Download Manager.rar; source UI marks v2.0 DEV and matching dated checkpoint receipts accompany it. This qualifies archive provenance, NOT latest-revision status beyond archive.",
+      "latest_revision_beyond_archive": "UNKNOWN",
+      "originals_modified": false
+    },
+    "files": {
+      "src/Program.cs": "817f734277cc75e4d3f50f71745c083a54d6dc21feee605b0573b5cdc28df919",
+      "src/DownloadEngine.cs": "af659f5251a3438b5aef397fabc7ac0ff18ba5b11e296f178136d851638a24a1",
+      "src/DownloadHistory.cs": "90b257c96e2fce45a0ecc6a51744bbbde5d3e45c1b90b6bb4dde1ee1fa544a15",
+      "src/DownloadQueue.cs": "db12eab943da060bed18630409369a4b3d58bae5e7ae783dfae3f4cdc5710429",
+      "src/PreviewService.cs": "2a537b860b4bc3643511e2096a2d660ecad37747f3f5c2da409435cade827d4b",
+      "src/AdvancedMediaAdapter.cs": "7e57a8bab57b3262a79938d630cd3bad07555d16d88b36f6c7376e6fbe6aa7a1"
+    }
+  },
+  "source_preflight_checks": [
+    {
+      "cmd": [
+        "python",
+        "qa/test_source_preflight.py"
+      ],
+      "code": 0,
+      "stdout": "3/3 SYNTHETIC PREFLIGHT TESTS PASS; no real source or .exe tested\n",
+      "stderr": ""
+    },
+    {
+      "cmd": [
+        "python",
+        "qa/source_preflight.py",
+        "."
+      ],
+      "code": 0,
+      "stdout": "{\n  \"state\": \"SOURCE_PREFLIGHT_PASS_BUILD_NOT_PROVEN\",\n  \"issues\": [],\n  \"source_count\": 6,\n  \"compiler_tested\": false,\n  \"windows_runtime_tested\": false\n}\n",
+      "stderr": ""
+    }
+  ],
+  "source_version_string": "GPOS Download Manager v2.0 DEV",
+  "included_binary": {
+    "path": "build_v16/v17-ui.exe",
+    "size": 83968,
+    "sha256": "ff030916755f5849514ca460cd60c77b6cad8a257b9100937cc91c0e0c4fbc63",
+    "version_string": "GPOS Download Manager v2.0 DEV",
+    "status": "unqualified candidate: does not match historical v1.7 or v2.0 DEV seal hashes"
+  },
+  "historical_receipts": {
+    "v1_7_sealed": {
+      "status": "HISTORICAL PASS 56/56",
+      "expected_exe": "build_v16/GPOS Download Manager v1.7.exe",
+      "sha256": "2E2B8A67BBECBBA972A0130E54F99509504CB64C4CA54165DA105F48D873D8D8",
+      "present": false
+    },
+    "v2_0_dev_sealed": {
+      "status": "HISTORICAL PASS 60/60 \u2014 development not release",
+      "expected_exe": "build_v16/v2-dev.exe",
+      "sha256": "76916A9A4DE7EC71DAFAA7DC027F31574950C8118BFC3E3BE20B165F0A3B95F2",
+      "present": false
+    }
+  },
+  "live_csharp_compile_or_windows_runtime": "NOT RUN (compiler/runtime unavailable in this environment)",
+  "build_v2_cmd_cautions": [
+    "absolute source directory from earlier Grandpa path",
+    "System.Web.Script.Serialization dependencies; /r:System.Web.Extensions.dll missing"
+  ],
+  "ship_status": "HOLD v2.0 production release"
+}

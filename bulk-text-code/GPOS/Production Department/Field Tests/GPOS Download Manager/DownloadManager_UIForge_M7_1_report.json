@@ -1,0 +1,2849 @@
+{
+  "tool": "UI_FORGE",
+  "module": "M7_ADAPTIVE_RUNTIME_GATE",
+  "version": "M7.1",
+  "generated_utc": "2026-10-04T12:37:33.194Z",
+  "reference": {
+    "file": "GPOS_DOWNLOAD_MANAGER_UI_PROTOTYPE_02.html",
+    "sha256": null,
+    "canonical_frozen": false,
+    "source_modified": false,
+    "canvas_px": {
+      "width": 360,
+      "height": 800
+    }
+  },
+  "summary": {
+    "regions": 17,
+    "enabled_actions": 12
+  },
+  "route_audit": {
+    "enabled_routes": 12,
+    "day_routes": 0,
+    "non_day_routes": 12,
+    "problems": []
+  },
+  "profiles": [
+    {
+      "name": "REFERENCE_941x1672",
+      "status": "GREEN",
+      "transform": {
+        "mode": "contain",
+        "scale_x": 2.09,
+        "scale_y": 2.09,
+        "offset_x": 94.3,
+        "offset_y": 0,
+        "anisotropy_pct": 0
+      },
+      "regions": [
+        {
+          "name": "TOP_IDENTITY",
+          "type": "STATIC_ART",
+          "x": 18,
+          "y": 22,
+          "width": 324,
+          "height": 38,
+          "z_order": 1,
+          "action": null,
+          "target": null,
+          "enabled": false,
+          "source": "MANUAL",
+          "live": {
+            "x": 131.92,
+            "y": 45.98,
+            "width": 677.16,
+            "height": 79.42
+          },
+          "policy": {
+            "render_mode": "FROZEN_ART",
+            "touch_policy": "NONE"
+          },
+          "interaction_rect": {
+            "x": 131.92,
+            "y": 45.98,
+            "width": 677.16,
+            "height": 79.42
+          },
+          "touch_repair": {
+            "status": "NOT_NEEDED",
+            "rect": {
+              "x": 131.92,
+              "y": 45.98,
+              "width": 677.16,
+              "height": 79.42
+            },
+            "max_overlap": 0,
+            "conflicts": []
+          }
+        },
+        {
+          "name": "ANALYZE",
+          "type": "CLICKABLE",
+          "x": 254,
+          "y": 80,
+          "width": 78,
+          "height": 48,
+          "z_order": 3,
+          "action": "ANALYZE",
+          "target": "URL_INPUT",
+          "enabled": true,
+          "source": "MANUAL",
+          "live": {
+            "x": 625.16,
+            "y": 167.2,
+            "width": 163.02,
+            "height": 100.32
+          },
+          "policy": {
+            "render_mode": "TRANSPARENT_HITBOX",
+            "touch_policy": "STANDARD"
+          },
+          "interaction_rect": {
+            "x": 625.16,
+            "y": 167.2,
+            "width": 163.02,
+            "height": 100.32
+          },
+          "touch_repair": {
+            "status": "NOT_NEEDED",
+            "rect": {
+              "x": 625.16,
+              "y": 167.2,
+              "width": 163.02,
+              "height": 100.32
+            },
+            "max_overlap": 0,
+            "conflicts": []
+          }
+        },
+        {
+          "name": "OPEN_PAGE",
+          "type": "CLICKABLE",
+          "x": 260,
+          "y": 138,
+          "width": 82,
+          "height": 48,
+          "z_order": 3,
+          "action": "OPEN_PAGE",
+          "target": "BROWSER_SESSION",
+          "enabled": true,
+          "source": "MANUAL",
+          "live": {
+            "x": 637.7,
+            "y": 288.42,
+            "width": 171.38,
+            "height": 100.32
+          },
+          "policy": {
+            "render_mode": "TRANSPARENT_HITBOX",
+            "touch_policy": "STANDARD"
+          },
+          "interaction_rect": {
+            "x": 637.7,
+            "y": 288.42,
+            "width": 171.38,
+            "height": 100.32
+          },
+          "touch_repair": {
+            "status": "NOT_NEEDED",
+            "rect": {
+              "x": 637.7,
+              "y": 288.42,
+              "width": 171.38,
+              "height": 100.32
+            },
+            "max_overlap": 0,
+            "conflicts": []
+          }
+        },
+        {
+          "name": "FILTER_ALL",
+          "type": "CLICKABLE",
+          "x": 18,
+          "y": 197,
+          "width": 43,
+          "height": 48,
+          "z_order": 3,
+          "action": "FILTER",
+          "target": "ALL",
+          "enabled": true,
+          "source": "MANUAL",
+          "live": {
+            "x": 131.92,
+            "y": 411.73,
+            "width": 89.87,
+            "height": 100.32
+          },
+          "policy": {
+            "render_mode": "TRANSPARENT_HITBOX",
+            "touch_policy": "STANDARD"
+          },
+          "interaction_rect": {
+            "x": 131.92,
+            "y": 411.73,
+            "width": 89.87,
+            "height": 100.32
+          },
+          "touch_repair": {
+            "status": "NOT_NEEDED",
+            "rect": {
+              "x": 131.92,
+              "y": 411.73,
+              "width": 89.87,
+              "height": 100.32
+            },
+            "max_overlap": 0,
+            "conflicts": []
+          }
+        },
+        {
+          "name": "FILTER_PHOTOS",
+          "type": "CLICKABLE",
+          "x": 64,
+          "y": 197,
+          "width": 65,
+          "height": 48,
+          "z_order": 3,
+          "action": "FILTER",
+          "target": "PHOTOS",
+          "enabled": true,
+          "source": "MANUAL",
+          "live": {
+            "x": 228.06,
+            "y": 411.73,
+            "width": 135.85,
+            "height": 100.32
+          },
+          "policy": {
+            "render_mode": "TRANSPARENT_HITBOX",
+            "touch_policy": "STANDARD"
+          },
+          "interaction_rect": {
+            "x": 228.06,
+            "y": 411.73,
+            "width": 135.85,
+            "height": 100.32
+          },
+          "touch_repair": {
+            "status": "NOT_NEEDED",
+            "rect": {
+              "x": 228.06,
+              "y": 411.73,
+              "width": 135.85,
+              "height": 100.32
+            },
+            "max_overlap": 0,
+            "conflicts": []
+          }
+        },
+        {
+          "name": "FILTER_VIDEO",
+          "type": "CLICKABLE",
+          "x": 134,
+          "y": 197,
+          "width": 54,
+          "height": 48,
+          "z_order": 3,
+          "action": "FILTER",
+          "target": "VIDEO",
+          "enabled": true,
+          "source": "MANUAL",
+          "live": {
+            "x": 374.36,
+            "y": 411.73,
+            "width": 112.86,
+            "height": 100.32
+          },
+          "policy": {
+            "render_mode": "TRANSPARENT_HITBOX",
+            "touch_policy": "STANDARD"
+          },
+          "interaction_rect": {
+            "x": 374.36,
+            "y": 411.73,
+            "width": 112.86,
+            "height": 100.32
+          },
+          "touch_repair": {
+            "status": "NOT_NEEDED",
+            "rect": {
+              "x": 374.36,
+              "y": 411.73,
+              "width": 112.86,
+              "height": 100.32
+            },
+            "max_overlap": 0,
+            "conflicts": []
+          }
+        },
+        {
+          "name": "FILTER_AUDIO",
+          "type": "CLICKABLE",
+          "x": 193,
+          "y": 197,
+          "width": 55,
+          "height": 48,
+          "z_order": 3,
+          "action": "FILTER",
+          "target": "AUDIO",
+          "enabled": true,
+          "source": "MANUAL",
+          "live": {
+            "x": 497.67,
+            "y": 411.73,
+            "width": 114.95,
+            "height": 100.32
+          },
+          "policy": {
+            "render_mode": "TRANSPARENT_HITBOX",
+            "touch_policy": "STANDARD"
+          },
+          "interaction_rect": {
+            "x": 497.67,
+            "y": 411.73,
+            "width": 114.95,
+            "height": 100.32
+          },
+          "touch_repair": {
+            "status": "NOT_NEEDED",
+            "rect": {
+              "x": 497.67,
+              "y": 411.73,
+              "width": 114.95,
+              "height": 100.32
+            },
+            "max_overlap": 0,
+            "conflicts": []
+          }
+        },
+        {
+          "name": "DOWNLOAD_CARD",
+          "type": "DYNAMIC_CONTAINER",
+          "x": 18,
+          "y": 253,
+          "width": 324,
+          "height": 268,
+          "z_order": 2,
+          "action": null,
+          "target": null,
+          "enabled": false,
+          "source": "MANUAL",
+          "live": {
+            "x": 131.92,
+            "y": 528.77,
+            "width": 677.16,
+            "height": 560.12
+          },
+          "policy": {
+            "render_mode": "LIVE_CONTAINER",
+            "touch_policy": "NONE"
+          },
+          "interaction_rect": {
+            "x": 131.92,
+            "y": 528.77,
+            "width": 677.16,
+            "height": 560.12
+          },
+          "touch_repair": {
+            "status": "NOT_NEEDED",
+            "rect": {
+              "x": 131.92,
+              "y": 528.77,
+              "width": 677.16,
+              "height": 560.12
+            },
+            "max_overlap": 0,
+            "conflicts": []
+          }
+        },
+        {
+          "name": "PROGRESS_STATUS",
+          "type": "DYNAMIC_CONTENT",
+          "x": 34,
+          "y": 343,
+          "width": 292,
+          "height": 96,
+          "z_order": 3,
+          "action": null,
+          "target": null,
+          "enabled": false,
+          "source": "MANUAL",
+          "live": {
+            "x": 165.36,
+            "y": 716.87,
+            "width": 610.28,
+            "height": 200.64
+          },
+          "policy": {
+            "render_mode": "LIVE_OVERLAY",
+            "touch_policy": "NONE"
+          },
+          "interaction_rect": {
+            "x": 165.36,
+            "y": 716.87,
+            "width": 610.28,
+            "height": 200.64
+          },
+          "touch_repair": {
+            "status": "NOT_NEEDED",
+            "rect": {
+              "x": 165.36,
+              "y": 716.87,
+              "width": 610.28,
+              "height": 200.64
+            },
+            "max_overlap": 0,
+            "conflicts": []
+          }
+        },
+        {
+          "name": "PAUSE",
+          "type": "CLICKABLE",
+          "x": 34,
+          "y": 444,
+          "width": 141,
+          "height": 48,
+          "z_order": 4,
+          "action": "PAUSE_RESUME",
+          "target": "ACTIVE_DOWNLOAD",
+          "enabled": true,
+          "source": "MANUAL",
+          "live": {
+            "x": 165.36,
+            "y": 927.96,
+            "width": 294.69,
+            "height": 100.32
+          },
+          "policy": {
+            "render_mode": "TRANSPARENT_HITBOX",
+            "touch_policy": "STANDARD"
+          },
+          "interaction_rect": {
+            "x": 165.36,
+            "y": 927.96,
+            "width": 294.69,
+            "height": 100.32
+          },
+          "touch_repair": {
+            "status": "NOT_NEEDED",
+            "rect": {
+              "x": 165.36,
+              "y": 927.96,
+              "width": 294.69,
+              "height": 100.32
+            },
+            "max_overlap": 0,
+            "conflicts": []
+          }
+        },
+        {
+          "name": "OPEN_FOLDER",
+          "type": "CLICKABLE",
+          "x": 184,
+          "y": 444,
+          "width": 142,
+          "height": 48,
+          "z_order": 4,
+          "action": "OPEN_FOLDER",
+          "target": "ACTIVE_DOWNLOAD",
+          "enabled": true,
+          "source": "MANUAL",
+          "live": {
+            "x": 478.86,
+            "y": 927.96,
+            "width": 296.78,
+            "height": 100.32
+          },
+          "policy": {
+            "render_mode": "TRANSPARENT_HITBOX",
+            "touch_policy": "STANDARD"
+          },
+          "interaction_rect": {
+            "x": 478.86,
+            "y": 927.96,
+            "width": 296.78,
+            "height": 100.32
+          },
+          "touch_repair": {
+            "status": "NOT_NEEDED",
+            "rect": {
+              "x": 478.86,
+              "y": 927.96,
+              "width": 296.78,
+              "height": 100.32
+            },
+            "max_overlap": 0,
+            "conflicts": []
+          }
+        },
+        {
+          "name": "PREVIEW",
+          "type": "CLICKABLE",
+          "x": 30,
+          "y": 488,
+          "width": 58,
+          "height": 48,
+          "z_order": 4,
+          "action": "PREVIEW",
+          "target": "ACTIVE_DOWNLOAD",
+          "enabled": true,
+          "source": "MANUAL",
+          "live": {
+            "x": 157,
+            "y": 1019.92,
+            "width": 121.22,
+            "height": 100.32
+          },
+          "policy": {
+            "render_mode": "TRANSPARENT_HITBOX",
+            "touch_policy": "STANDARD"
+          },
+          "interaction_rect": {
+            "x": 157,
+            "y": 1019.92,
+            "width": 121.22,
+            "height": 100.32
+          },
+          "touch_repair": {
+            "status": "NOT_NEEDED",
+            "rect": {
+              "x": 157,
+              "y": 1019.92,
+              "width": 121.22,
+              "height": 100.32
+            },
+            "max_overlap": 0,
+            "conflicts": []
+          }
+        },
+        {
+          "name": "OPEN_FILE",
+          "type": "CLICKABLE",
+          "x": 91,
+          "y": 488,
+          "width": 70,
+          "height": 48,
+          "z_order": 4,
+          "action": "OPEN_FILE",
+          "target": "ACTIVE_DOWNLOAD",
+          "enabled": true,
+          "source": "MANUAL",
+          "live": {
+            "x": 284.49,
+            "y": 1019.92,
+            "width": 146.3,
+            "height": 100.32
+          },
+          "policy": {
+            "render_mode": "TRANSPARENT_HITBOX",
+            "touch_policy": "STANDARD"
+          },
+          "interaction_rect": {
+            "x": 284.49,
+            "y": 1019.92,
+            "width": 146.3,
+            "height": 100.32
+          },
+          "touch_repair": {
+            "status": "NOT_NEEDED",
+            "rect": {
+              "x": 284.49,
+              "y": 1019.92,
+              "width": 146.3,
+              "height": 100.32
+            },
+            "max_overlap": 0,
+            "conflicts": []
+          }
+        },
+        {
+          "name": "CANCEL",
+          "type": "CLICKABLE",
+          "x": 165,
+          "y": 488,
+          "width": 58,
+          "height": 48,
+          "z_order": 4,
+          "action": "CANCEL",
+          "target": "ACTIVE_DOWNLOAD",
+          "enabled": true,
+          "source": "MANUAL",
+          "live": {
+            "x": 439.15,
+            "y": 1019.92,
+            "width": 121.22,
+            "height": 100.32
+          },
+          "policy": {
+            "render_mode": "TRANSPARENT_HITBOX",
+            "touch_policy": "STANDARD"
+          },
+          "interaction_rect": {
+            "x": 439.15,
+            "y": 1019.92,
+            "width": 121.22,
+            "height": 100.32
+          },
+          "touch_repair": {
+            "status": "NOT_NEEDED",
+            "rect": {
+              "x": 439.15,
+              "y": 1019.92,
+              "width": 121.22,
+              "height": 100.32
+            },
+            "max_overlap": 0,
+            "conflicts": []
+          }
+        },
+        {
+          "name": "QUEUE_STRIP",
+          "type": "DYNAMIC_CONTENT",
+          "x": 18,
+          "y": 540,
+          "width": 324,
+          "height": 66,
+          "z_order": 2,
+          "action": null,
+          "target": null,
+          "enabled": false,
+          "source": "MANUAL",
+          "live": {
+            "x": 131.92,
+            "y": 1128.6,
+            "width": 677.16,
+            "height": 137.94
+          },
+          "policy": {
+            "render_mode": "LIVE_OVERLAY",
+            "touch_policy": "NONE"
+          },
+          "interaction_rect": {
+            "x": 131.92,
+            "y": 1128.6,
+            "width": 677.16,
+            "height": 137.94
+          },
+          "touch_repair": {
+            "status": "NOT_NEEDED",
+            "rect": {
+              "x": 131.92,
+              "y": 1128.6,
+              "width": 677.16,
+              "height": 137.94
+            },
+            "max_overlap": 0,
+            "conflicts": []
+          }
+        },
+        {
+          "name": "RESUME_QUEUE",
+          "type": "CLICKABLE",
+          "x": 236,
+          "y": 549,
+          "width": 98,
+          "height": 48,
+          "z_order": 4,
+          "action": "RESUME_QUEUE",
+          "target": "DOWNLOAD_QUEUE",
+          "enabled": true,
+          "source": "MANUAL",
+          "live": {
+            "x": 587.54,
+            "y": 1147.41,
+            "width": 204.82,
+            "height": 100.32
+          },
+          "policy": {
+            "render_mode": "TRANSPARENT_HITBOX",
+            "touch_policy": "STANDARD"
+          },
+          "interaction_rect": {
+            "x": 587.54,
+            "y": 1147.41,
+            "width": 204.82,
+            "height": 100.32
+          },
+          "touch_repair": {
+            "status": "NOT_NEEDED",
+            "rect": {
+              "x": 587.54,
+              "y": 1147.41,
+              "width": 204.82,
+              "height": 100.32
+            },
+            "max_overlap": 0,
+            "conflicts": []
+          }
+        },
+        {
+          "name": "SYSTEM_STATUS",
+          "type": "DYNAMIC_CONTENT",
+          "x": 18,
+          "y": 700,
+          "width": 324,
+          "height": 45,
+          "z_order": 2,
+          "action": null,
+          "target": null,
+          "enabled": false,
+          "source": "MANUAL",
+          "live": {
+            "x": 131.92,
+            "y": 1463,
+            "width": 677.16,
+            "height": 94.05
+          },
+          "policy": {
+            "render_mode": "LIVE_OVERLAY",
+            "touch_policy": "NONE"
+          },
+          "interaction_rect": {
+            "x": 131.92,
+            "y": 1463,
+            "width": 677.16,
+            "height": 94.05
+          },
+          "touch_repair": {
+            "status": "NOT_NEEDED",
+            "rect": {
+              "x": 131.92,
+              "y": 1463,
+              "width": 677.16,
+              "height": 94.05
+            },
+            "max_overlap": 0,
+            "conflicts": []
+          }
+        }
+      ],
+      "problems": []
+    },
+    {
+      "name": "S20FE_LOGICAL_360x800",
+      "status": "GREEN",
+      "transform": {
+        "mode": "contain",
+        "scale_x": 0.94,
+        "scale_y": 0.94,
+        "offset_x": 10.8,
+        "offset_y": 24,
+        "anisotropy_pct": 0
+      },
+      "regions": [
+        {
+          "name": "TOP_IDENTITY",
+          "type": "STATIC_ART",
+          "x": 18,
+          "y": 22,
+          "width": 324,
+          "height": 38,
+          "z_order": 1,
+          "action": null,
+          "target": null,
+          "enabled": false,
+          "source": "MANUAL",
+          "live": {
+            "x": 27.72,
+            "y": 44.68,
+            "width": 304.56,
+            "height": 35.72
+          },
+          "policy": {
+            "render_mode": "FROZEN_ART",
+            "touch_policy": "NONE"
+          },
+          "interaction_rect": {
+            "x": 27.72,
+            "y": 44.68,
+            "width": 304.56,
+            "height": 35.72
+          },
+          "touch_repair": {
+            "status": "NOT_NEEDED",
+            "rect": {
+              "x": 27.72,
+              "y": 44.68,
+              "width": 304.56,
+              "height": 35.72
+            },
+            "max_overlap": 0,
+            "conflicts": []
+          }
+        },
+        {
+          "name": "ANALYZE",
+          "type": "CLICKABLE",
+          "x": 254,
+          "y": 80,
+          "width": 78,
+          "height": 48,
+          "z_order": 3,
+          "action": "ANALYZE",
+          "target": "URL_INPUT",
+          "enabled": true,
+          "source": "MANUAL",
+          "live": {
+            "x": 249.56,
+            "y": 99.2,
+            "width": 73.32,
+            "height": 45.12
+          },
+          "policy": {
+            "render_mode": "TRANSPARENT_HITBOX",
+            "touch_policy": "STANDARD"
+          },
+          "interaction_rect": {
+            "x": 249.56,
+            "y": 99.2,
+            "width": 73.32,
+            "height": 48
+          },
+          "touch_repair": {
+            "score": 0,
+            "status": "GREEN_AUTO_SAFE",
+            "rect": {
+              "x": 249.56,
+              "y": 99.2,
+              "width": 73.32,
+              "height": 48
+            },
+            "max_overlap": 0,
+            "conflicts": []
+          }
+        },
+        {
+          "name": "OPEN_PAGE",
+          "type": "CLICKABLE",
+          "x": 260,
+          "y": 138,
+          "width": 82,
+          "height": 48,
+          "z_order": 3,
+          "action": "OPEN_PAGE",
+          "target": "BROWSER_SESSION",
+          "enabled": true,
+          "source": "MANUAL",
+          "live": {
+            "x": 255.2,
+            "y": 153.72,
+            "width": 77.08,
+            "height": 45.12
+          },
+          "policy": {
+            "render_mode": "TRANSPARENT_HITBOX",
+            "touch_policy": "STANDARD"
+          },
+          "interaction_rect": {
+            "x": 255.2,
+            "y": 153.72,
+            "width": 77.08,
+            "height": 48
+          },
+          "touch_repair": {
+            "score": 0,
+            "status": "GREEN_AUTO_SAFE",
+            "rect": {
+              "x": 255.2,
+              "y": 153.72,
+              "width": 77.08,
+              "height": 48
+            },
+            "max_overlap": 0,
+            "conflicts": []
+          }
+        },
+        {
+          "name": "FILTER_ALL",
+          "type": "CLICKABLE",
+          "x": 18,
+          "y": 197,
+          "width": 43,
+          "height": 48,
+          "z_order": 3,
+          "action": "FILTER",
+          "target": "ALL",
+          "enabled": true,
+          "source": "MANUAL",
+          "live": {
+            "x": 27.72,
+            "y": 209.18,
+            "width": 40.42,
+            "height": 45.12
+          },
+          "policy": {
+            "render_mode": "TRANSPARENT_HITBOX",
+            "touch_policy": "STANDARD"
+          },
+          "interaction_rect": {
+            "x": 20.14,
+            "y": 209.18,
+            "width": 48,
+            "height": 48
+          },
+          "touch_repair": {
+            "score": 0.007579999999999998,
+            "status": "GREEN_AUTO_SAFE",
+            "rect": {
+              "x": 20.14,
+              "y": 209.18,
+              "width": 48,
+              "height": 48
+            },
+            "max_overlap": 0,
+            "conflicts": []
+          }
+        },
+        {
+          "name": "FILTER_PHOTOS",
+          "type": "CLICKABLE",
+          "x": 64,
+          "y": 197,
+          "width": 65,
+          "height": 48,
+          "z_order": 3,
+          "action": "FILTER",
+          "target": "PHOTOS",
+          "enabled": true,
+          "source": "MANUAL",
+          "live": {
+            "x": 70.96,
+            "y": 209.18,
+            "width": 61.1,
+            "height": 45.12
+          },
+          "policy": {
+            "render_mode": "TRANSPARENT_HITBOX",
+            "touch_policy": "STANDARD"
+          },
+          "interaction_rect": {
+            "x": 70.96,
+            "y": 209.18,
+            "width": 61.1,
+            "height": 48
+          },
+          "touch_repair": {
+            "score": 0,
+            "status": "GREEN_AUTO_SAFE",
+            "rect": {
+              "x": 70.96,
+              "y": 209.18,
+              "width": 61.1,
+              "height": 48
+            },
+            "max_overlap": 0,
+            "conflicts": []
+          }
+        },
+        {
+          "name": "FILTER_VIDEO",
+          "type": "CLICKABLE",
+          "x": 134,
+          "y": 197,
+          "width": 54,
+          "height": 48,
+          "z_order": 3,
+          "action": "FILTER",
+          "target": "VIDEO",
+          "enabled": true,
+          "source": "MANUAL",
+          "live": {
+            "x": 136.76,
+            "y": 209.18,
+            "width": 50.76,
+            "height": 45.12
+          },
+          "policy": {
+            "render_mode": "TRANSPARENT_HITBOX",
+            "touch_policy": "STANDARD"
+          },
+          "interaction_rect": {
+            "x": 136.76,
+            "y": 209.18,
+            "width": 50.76,
+            "height": 48
+          },
+          "touch_repair": {
+            "score": 0,
+            "status": "GREEN_AUTO_SAFE",
+            "rect": {
+              "x": 136.76,
+              "y": 209.18,
+              "width": 50.76,
+              "height": 48
+            },
+            "max_overlap": 0,
+            "conflicts": []
+          }
+        },
+        {
+          "name": "FILTER_AUDIO",
+          "type": "CLICKABLE",
+          "x": 193,
+          "y": 197,
+          "width": 55,
+          "height": 48,
+          "z_order": 3,
+          "action": "FILTER",
+          "target": "AUDIO",
+          "enabled": true,
+          "source": "MANUAL",
+          "live": {
+            "x": 192.22,
+            "y": 209.18,
+            "width": 51.7,
+            "height": 45.12
+          },
+          "policy": {
+            "render_mode": "TRANSPARENT_HITBOX",
+            "touch_policy": "STANDARD"
+          },
+          "interaction_rect": {
+            "x": 192.22,
+            "y": 209.18,
+            "width": 51.7,
+            "height": 48
+          },
+          "touch_repair": {
+            "score": 0,
+            "status": "GREEN_AUTO_SAFE",
+            "rect": {
+              "x": 192.22,
+              "y": 209.18,
+              "width": 51.7,
+              "height": 48
+            },
+            "max_overlap": 0,
+            "conflicts": []
+          }
+        },
+        {
+          "name": "DOWNLOAD_CARD",
+          "type": "DYNAMIC_CONTAINER",
+          "x": 18,
+          "y": 253,
+          "width": 324,
+          "height": 268,
+          "z_order": 2,
+          "action": null,
+          "target": null,
+          "enabled": false,
+          "source": "MANUAL",
+          "live": {
+            "x": 27.72,
+            "y": 261.82,
+            "width": 304.56,
+            "height": 251.92
+          },
+          "policy": {
+            "render_mode": "LIVE_CONTAINER",
+            "touch_policy": "NONE"
+          },
+          "interaction_rect": {
+            "x": 27.72,
+            "y": 261.82,
+            "width": 304.56,
+            "height": 251.92
+          },
+          "touch_repair": {
+            "status": "NOT_NEEDED",
+            "rect": {
+              "x": 27.72,
+              "y": 261.82,
+              "width": 304.56,
+              "height": 251.92
+            },
+            "max_overlap": 0,
+            "conflicts": []
+          }
+        },
+        {
+          "name": "PROGRESS_STATUS",
+          "type": "DYNAMIC_CONTENT",
+          "x": 34,
+          "y": 343,
+          "width": 292,
+          "height": 96,
+          "z_order": 3,
+          "action": null,
+          "target": null,
+          "enabled": false,
+          "source": "MANUAL",
+          "live": {
+            "x": 42.76,
+            "y": 346.42,
+            "width": 274.48,
+            "height": 90.24
+          },
+          "policy": {
+            "render_mode": "LIVE_OVERLAY",
+            "touch_policy": "NONE"
+          },
+          "interaction_rect": {
+            "x": 42.76,
+            "y": 346.42,
+            "width": 274.48,
+            "height": 90.24
+          },
+          "touch_repair": {
+            "status": "NOT_NEEDED",
+            "rect": {
+              "x": 42.76,
+              "y": 346.42,
+              "width": 274.48,
+              "height": 90.24
+            },
+            "max_overlap": 0,
+            "conflicts": []
+          }
+        },
+        {
+          "name": "PAUSE",
+          "type": "CLICKABLE",
+          "x": 34,
+          "y": 444,
+          "width": 141,
+          "height": 48,
+          "z_order": 4,
+          "action": "PAUSE_RESUME",
+          "target": "ACTIVE_DOWNLOAD",
+          "enabled": true,
+          "source": "MANUAL",
+          "live": {
+            "x": 42.76,
+            "y": 441.36,
+            "width": 132.54,
+            "height": 45.12
+          },
+          "policy": {
+            "render_mode": "TRANSPARENT_HITBOX",
+            "touch_policy": "STANDARD"
+          },
+          "interaction_rect": {
+            "x": 42.76,
+            "y": 438.48,
+            "width": 132.54,
+            "height": 48
+          },
+          "touch_repair": {
+            "score": 10.089086896551699,
+            "status": "GREEN_AUTO_SAFE",
+            "rect": {
+              "x": 42.76,
+              "y": 438.48,
+              "width": 132.54,
+              "height": 48
+            },
+            "max_overlap": 0.083,
+            "conflicts": []
+          }
+        },
+        {
+          "name": "OPEN_FOLDER",
+          "type": "CLICKABLE",
+          "x": 184,
+          "y": 444,
+          "width": 142,
+          "height": 48,
+          "z_order": 4,
+          "action": "OPEN_FOLDER",
+          "target": "ACTIVE_DOWNLOAD",
+          "enabled": true,
+          "source": "MANUAL",
+          "live": {
+            "x": 183.76,
+            "y": 441.36,
+            "width": 133.48,
+            "height": 45.12
+          },
+          "policy": {
+            "render_mode": "TRANSPARENT_HITBOX",
+            "touch_policy": "STANDARD"
+          },
+          "interaction_rect": {
+            "x": 183.76,
+            "y": 438.48,
+            "width": 133.48,
+            "height": 48
+          },
+          "touch_repair": {
+            "score": 6.166673103448265,
+            "status": "GREEN_AUTO_SAFE",
+            "rect": {
+              "x": 183.76,
+              "y": 438.48,
+              "width": 133.48,
+              "height": 48
+            },
+            "max_overlap": 0.056,
+            "conflicts": []
+          }
+        },
+        {
+          "name": "PREVIEW",
+          "type": "CLICKABLE",
+          "x": 30,
+          "y": 488,
+          "width": 58,
+          "height": 48,
+          "z_order": 4,
+          "action": "PREVIEW",
+          "target": "ACTIVE_DOWNLOAD",
+          "enabled": true,
+          "source": "MANUAL",
+          "live": {
+            "x": 39,
+            "y": 482.72,
+            "width": 54.52,
+            "height": 45.12
+          },
+          "policy": {
+            "render_mode": "TRANSPARENT_HITBOX",
+            "touch_policy": "STANDARD"
+          },
+          "interaction_rect": {
+            "x": 39,
+            "y": 482.72,
+            "width": 54.52,
+            "height": 48
+          },
+          "touch_repair": {
+            "score": 8.02241379310343,
+            "status": "GREEN_AUTO_SAFE",
+            "rect": {
+              "x": 39,
+              "y": 482.72,
+              "width": 54.52,
+              "height": 48
+            },
+            "max_overlap": 0.073,
+            "conflicts": []
+          }
+        },
+        {
+          "name": "OPEN_FILE",
+          "type": "CLICKABLE",
+          "x": 91,
+          "y": 488,
+          "width": 70,
+          "height": 48,
+          "z_order": 4,
+          "action": "OPEN_FILE",
+          "target": "ACTIVE_DOWNLOAD",
+          "enabled": true,
+          "source": "MANUAL",
+          "live": {
+            "x": 96.34,
+            "y": 482.72,
+            "width": 65.8,
+            "height": 45.12
+          },
+          "policy": {
+            "render_mode": "TRANSPARENT_HITBOX",
+            "touch_policy": "STANDARD"
+          },
+          "interaction_rect": {
+            "x": 96.34,
+            "y": 482.72,
+            "width": 65.8,
+            "height": 48
+          },
+          "touch_repair": {
+            "score": 8.616666666666644,
+            "status": "GREEN_AUTO_SAFE",
+            "rect": {
+              "x": 96.34,
+              "y": 482.72,
+              "width": 65.8,
+              "height": 48
+            },
+            "max_overlap": 0.078,
+            "conflicts": []
+          }
+        },
+        {
+          "name": "CANCEL",
+          "type": "CLICKABLE",
+          "x": 165,
+          "y": 488,
+          "width": 58,
+          "height": 48,
+          "z_order": 4,
+          "action": "CANCEL",
+          "target": "ACTIVE_DOWNLOAD",
+          "enabled": true,
+          "source": "MANUAL",
+          "live": {
+            "x": 165.9,
+            "y": 482.72,
+            "width": 54.52,
+            "height": 45.12
+          },
+          "policy": {
+            "render_mode": "TRANSPARENT_HITBOX",
+            "touch_policy": "STANDARD"
+          },
+          "interaction_rect": {
+            "x": 165.9,
+            "y": 482.72,
+            "width": 54.52,
+            "height": 48
+          },
+          "touch_repair": {
+            "score": 5.9290229885057375,
+            "status": "GREEN_AUTO_SAFE",
+            "rect": {
+              "x": 165.9,
+              "y": 482.72,
+              "width": 54.52,
+              "height": 48
+            },
+            "max_overlap": 0.053,
+            "conflicts": []
+          }
+        },
+        {
+          "name": "QUEUE_STRIP",
+          "type": "DYNAMIC_CONTENT",
+          "x": 18,
+          "y": 540,
+          "width": 324,
+          "height": 66,
+          "z_order": 2,
+          "action": null,
+          "target": null,
+          "enabled": false,
+          "source": "MANUAL",
+          "live": {
+            "x": 27.72,
+            "y": 531.6,
+            "width": 304.56,
+            "height": 62.04
+          },
+          "policy": {
+            "render_mode": "LIVE_OVERLAY",
+            "touch_policy": "NONE"
+          },
+          "interaction_rect": {
+            "x": 27.72,
+            "y": 531.6,
+            "width": 304.56,
+            "height": 62.04
+          },
+          "touch_repair": {
+            "status": "NOT_NEEDED",
+            "rect": {
+              "x": 27.72,
+              "y": 531.6,
+              "width": 304.56,
+              "height": 62.04
+            },
+            "max_overlap": 0,
+            "conflicts": []
+          }
+        },
+        {
+          "name": "RESUME_QUEUE",
+          "type": "CLICKABLE",
+          "x": 236,
+          "y": 549,
+          "width": 98,
+          "height": 48,
+          "z_order": 4,
+          "action": "RESUME_QUEUE",
+          "target": "DOWNLOAD_QUEUE",
+          "enabled": true,
+          "source": "MANUAL",
+          "live": {
+            "x": 232.64,
+            "y": 540.06,
+            "width": 92.12,
+            "height": 45.12
+          },
+          "policy": {
+            "render_mode": "TRANSPARENT_HITBOX",
+            "touch_policy": "STANDARD"
+          },
+          "interaction_rect": {
+            "x": 232.64,
+            "y": 540.06,
+            "width": 92.12,
+            "height": 48
+          },
+          "touch_repair": {
+            "score": 0,
+            "status": "GREEN_AUTO_SAFE",
+            "rect": {
+              "x": 232.64,
+              "y": 540.06,
+              "width": 92.12,
+              "height": 48
+            },
+            "max_overlap": 0,
+            "conflicts": []
+          }
+        },
+        {
+          "name": "SYSTEM_STATUS",
+          "type": "DYNAMIC_CONTENT",
+          "x": 18,
+          "y": 700,
+          "width": 324,
+          "height": 45,
+          "z_order": 2,
+          "action": null,
+          "target": null,
+          "enabled": false,
+          "source": "MANUAL",
+          "live": {
+            "x": 27.72,
+            "y": 682,
+            "width": 304.56,
+            "height": 42.3
+          },
+          "policy": {
+            "render_mode": "LIVE_OVERLAY",
+            "touch_policy": "NONE"
+          },
+          "interaction_rect": {
+            "x": 27.72,
+            "y": 682,
+            "width": 304.56,
+            "height": 42.3
+          },
+          "touch_repair": {
+            "status": "NOT_NEEDED",
+            "rect": {
+              "x": 27.72,
+              "y": 682,
+              "width": 304.56,
+              "height": 42.3
+            },
+            "max_overlap": 0,
+            "conflicts": []
+          }
+        }
+      ],
+      "problems": []
+    },
+    {
+      "name": "COMPACT_390x844",
+      "status": "GREEN",
+      "transform": {
+        "mode": "contain",
+        "scale_x": 0.995,
+        "scale_y": 0.995,
+        "offset_x": 15.9,
+        "offset_y": 24,
+        "anisotropy_pct": 0
+      },
+      "regions": [
+        {
+          "name": "TOP_IDENTITY",
+          "type": "STATIC_ART",
+          "x": 18,
+          "y": 22,
+          "width": 324,
+          "height": 38,
+          "z_order": 1,
+          "action": null,
+          "target": null,
+          "enabled": false,
+          "source": "MANUAL",
+          "live": {
+            "x": 33.81,
+            "y": 45.89,
+            "width": 322.38,
+            "height": 37.81
+          },
+          "policy": {
+            "render_mode": "FROZEN_ART",
+            "touch_policy": "NONE"
+          },
+          "interaction_rect": {
+            "x": 33.81,
+            "y": 45.89,
+            "width": 322.38,
+            "height": 37.81
+          },
+          "touch_repair": {
+            "status": "NOT_NEEDED",
+            "rect": {
+              "x": 33.81,
+              "y": 45.89,
+              "width": 322.38,
+              "height": 37.81
+            },
+            "max_overlap": 0,
+            "conflicts": []
+          }
+        },
+        {
+          "name": "ANALYZE",
+          "type": "CLICKABLE",
+          "x": 254,
+          "y": 80,
+          "width": 78,
+          "height": 48,
+          "z_order": 3,
+          "action": "ANALYZE",
+          "target": "URL_INPUT",
+          "enabled": true,
+          "source": "MANUAL",
+          "live": {
+            "x": 268.63,
+            "y": 103.6,
+            "width": 77.61,
+            "height": 47.76
+          },
+          "policy": {
+            "render_mode": "TRANSPARENT_HITBOX",
+            "touch_policy": "STANDARD"
+          },
+          "interaction_rect": {
+            "x": 268.63,
+            "y": 103.6,
+            "width": 77.61,
+            "height": 48
+          },
+          "touch_repair": {
+            "score": 0,
+            "status": "GREEN_AUTO_SAFE",
+            "rect": {
+              "x": 268.63,
+              "y": 103.6,
+              "width": 77.61,
+              "height": 48
+            },
+            "max_overlap": 0,
+            "conflicts": []
+          }
+        },
+        {
+          "name": "OPEN_PAGE",
+          "type": "CLICKABLE",
+          "x": 260,
+          "y": 138,
+          "width": 82,
+          "height": 48,
+          "z_order": 3,
+          "action": "OPEN_PAGE",
+          "target": "BROWSER_SESSION",
+          "enabled": true,
+          "source": "MANUAL",
+          "live": {
+            "x": 274.6,
+            "y": 161.31,
+            "width": 81.59,
+            "height": 47.76
+          },
+          "policy": {
+            "render_mode": "TRANSPARENT_HITBOX",
+            "touch_policy": "STANDARD"
+          },
+          "interaction_rect": {
+            "x": 274.6,
+            "y": 161.31,
+            "width": 81.59,
+            "height": 48
+          },
+          "touch_repair": {
+            "score": 0,
+            "status": "GREEN_AUTO_SAFE",
+            "rect": {
+              "x": 274.6,
+              "y": 161.31,
+              "width": 81.59,
+              "height": 48
+            },
+            "max_overlap": 0,
+            "conflicts": []
+          }
+        },
+        {
+          "name": "FILTER_ALL",
+          "type": "CLICKABLE",
+          "x": 18,
+          "y": 197,
+          "width": 43,
+          "height": 48,
+          "z_order": 3,
+          "action": "FILTER",
+          "target": "ALL",
+          "enabled": true,
+          "source": "MANUAL",
+          "live": {
+            "x": 33.81,
+            "y": 220.015,
+            "width": 42.785,
+            "height": 47.76
+          },
+          "policy": {
+            "render_mode": "TRANSPARENT_HITBOX",
+            "touch_policy": "STANDARD"
+          },
+          "interaction_rect": {
+            "x": 31.203,
+            "y": 220.015,
+            "width": 48,
+            "height": 48
+          },
+          "touch_repair": {
+            "score": 0.002607000000000003,
+            "status": "GREEN_AUTO_SAFE",
+            "rect": {
+              "x": 31.203,
+              "y": 220.015,
+              "width": 48,
+              "height": 48
+            },
+            "max_overlap": 0,
+            "conflicts": []
+          }
+        },
+        {
+          "name": "FILTER_PHOTOS",
+          "type": "CLICKABLE",
+          "x": 64,
+          "y": 197,
+          "width": 65,
+          "height": 48,
+          "z_order": 3,
+          "action": "FILTER",
+          "target": "PHOTOS",
+          "enabled": true,
+          "source": "MANUAL",
+          "live": {
+            "x": 79.58,
+            "y": 220.015,
+            "width": 64.675,
+            "height": 47.76
+          },
+          "policy": {
+            "render_mode": "TRANSPARENT_HITBOX",
+            "touch_policy": "STANDARD"
+          },
+          "interaction_rect": {
+            "x": 79.58,
+            "y": 220.015,
+            "width": 64.675,
+            "height": 48
+          },
+          "touch_repair": {
+            "score": 0,
+            "status": "GREEN_AUTO_SAFE",
+            "rect": {
+              "x": 79.58,
+              "y": 220.015,
+              "width": 64.675,
+              "height": 48
+            },
+            "max_overlap": 0,
+            "conflicts": []
+          }
+        },
+        {
+          "name": "FILTER_VIDEO",
+          "type": "CLICKABLE",
+          "x": 134,
+          "y": 197,
+          "width": 54,
+          "height": 48,
+          "z_order": 3,
+          "action": "FILTER",
+          "target": "VIDEO",
+          "enabled": true,
+          "source": "MANUAL",
+          "live": {
+            "x": 149.23,
+            "y": 220.015,
+            "width": 53.73,
+            "height": 47.76
+          },
+          "policy": {
+            "render_mode": "TRANSPARENT_HITBOX",
+            "touch_policy": "STANDARD"
+          },
+          "interaction_rect": {
+            "x": 149.23,
+            "y": 220.015,
+            "width": 53.73,
+            "height": 48
+          },
+          "touch_repair": {
+            "score": 0,
+            "status": "GREEN_AUTO_SAFE",
+            "rect": {
+              "x": 149.23,
+              "y": 220.015,
+              "width": 53.73,
+              "height": 48
+            },
+            "max_overlap": 0,
+            "conflicts": []
+          }
+        },
+        {
+          "name": "FILTER_AUDIO",
+          "type": "CLICKABLE",
+          "x": 193,
+          "y": 197,
+          "width": 55,
+          "height": 48,
+          "z_order": 3,
+          "action": "FILTER",
+          "target": "AUDIO",
+          "enabled": true,
+          "source": "MANUAL",
+          "live": {
+            "x": 207.935,
+            "y": 220.015,
+            "width": 54.725,
+            "height": 47.76
+          },
+          "policy": {
+            "render_mode": "TRANSPARENT_HITBOX",
+            "touch_policy": "STANDARD"
+          },
+          "interaction_rect": {
+            "x": 207.935,
+            "y": 220.015,
+            "width": 54.725,
+            "height": 48
+          },
+          "touch_repair": {
+            "score": 0,
+            "status": "GREEN_AUTO_SAFE",
+            "rect": {
+              "x": 207.935,
+              "y": 220.015,
+              "width": 54.725,
+              "height": 48
+            },
+            "max_overlap": 0,
+            "conflicts": []
+          }
+        },
+        {
+          "name": "DOWNLOAD_CARD",
+          "type": "DYNAMIC_CONTAINER",
+          "x": 18,
+          "y": 253,
+          "width": 324,
+          "height": 268,
+          "z_order": 2,
+          "action": null,
+          "target": null,
+          "enabled": false,
+          "source": "MANUAL",
+          "live": {
+            "x": 33.81,
+            "y": 275.735,
+            "width": 322.38,
+            "height": 266.66
+          },
+          "policy": {
+            "render_mode": "LIVE_CONTAINER",
+            "touch_policy": "NONE"
+          },
+          "interaction_rect": {
+            "x": 33.81,
+            "y": 275.735,
+            "width": 322.38,
+            "height": 266.66
+          },
+          "touch_repair": {
+            "status": "NOT_NEEDED",
+            "rect": {
+              "x": 33.81,
+              "y": 275.735,
+              "width": 322.38,
+              "height": 266.66
+            },
+            "max_overlap": 0,
+            "conflicts": []
+          }
+        },
+        {
+          "name": "PROGRESS_STATUS",
+          "type": "DYNAMIC_CONTENT",
+          "x": 34,
+          "y": 343,
+          "width": 292,
+          "height": 96,
+          "z_order": 3,
+          "action": null,
+          "target": null,
+          "enabled": false,
+          "source": "MANUAL",
+          "live": {
+            "x": 49.73,
+            "y": 365.285,
+            "width": 290.54,
+            "height": 95.52
+          },
+          "policy": {
+            "render_mode": "LIVE_OVERLAY",
+            "touch_policy": "NONE"
+          },
+          "interaction_rect": {
+            "x": 49.73,
+            "y": 365.285,
+            "width": 290.54,
+            "height": 95.52
+          },
+          "touch_repair": {
+            "status": "NOT_NEEDED",
+            "rect": {
+              "x": 49.73,
+              "y": 365.285,
+              "width": 290.54,
+              "height": 95.52
+            },
+            "max_overlap": 0,
+            "conflicts": []
+          }
+        },
+        {
+          "name": "PAUSE",
+          "type": "CLICKABLE",
+          "x": 34,
+          "y": 444,
+          "width": 141,
+          "height": 48,
+          "z_order": 4,
+          "action": "PAUSE_RESUME",
+          "target": "ACTIVE_DOWNLOAD",
+          "enabled": true,
+          "source": "MANUAL",
+          "live": {
+            "x": 49.73,
+            "y": 465.78,
+            "width": 140.295,
+            "height": 47.76
+          },
+          "policy": {
+            "render_mode": "TRANSPARENT_HITBOX",
+            "touch_policy": "STANDARD"
+          },
+          "interaction_rect": {
+            "x": 49.73,
+            "y": 465.54,
+            "width": 140.295,
+            "height": 48
+          },
+          "touch_repair": {
+            "score": 10.086446896551626,
+            "status": "GREEN_AUTO_SAFE",
+            "rect": {
+              "x": 49.73,
+              "y": 465.54,
+              "width": 140.295,
+              "height": 48
+            },
+            "max_overlap": 0.083,
+            "conflicts": []
+          }
+        },
+        {
+          "name": "OPEN_FOLDER",
+          "type": "CLICKABLE",
+          "x": 184,
+          "y": 444,
+          "width": 142,
+          "height": 48,
+          "z_order": 4,
+          "action": "OPEN_FOLDER",
+          "target": "ACTIVE_DOWNLOAD",
+          "enabled": true,
+          "source": "MANUAL",
+          "live": {
+            "x": 198.98,
+            "y": 465.78,
+            "width": 141.29,
+            "height": 47.76
+          },
+          "policy": {
+            "render_mode": "TRANSPARENT_HITBOX",
+            "touch_policy": "STANDARD"
+          },
+          "interaction_rect": {
+            "x": 198.98,
+            "y": 465.54,
+            "width": 141.29,
+            "height": 48
+          },
+          "touch_repair": {
+            "score": 6.164033103448217,
+            "status": "GREEN_AUTO_SAFE",
+            "rect": {
+              "x": 198.98,
+              "y": 465.54,
+              "width": 141.29,
+              "height": 48
+            },
+            "max_overlap": 0.056,
+            "conflicts": []
+          }
+        },
+        {
+          "name": "PREVIEW",
+          "type": "CLICKABLE",
+          "x": 30,
+          "y": 488,
+          "width": 58,
+          "height": 48,
+          "z_order": 4,
+          "action": "PREVIEW",
+          "target": "ACTIVE_DOWNLOAD",
+          "enabled": true,
+          "source": "MANUAL",
+          "live": {
+            "x": 45.75,
+            "y": 509.56,
+            "width": 57.71,
+            "height": 47.76
+          },
+          "policy": {
+            "render_mode": "TRANSPARENT_HITBOX",
+            "touch_policy": "STANDARD"
+          },
+          "interaction_rect": {
+            "x": 45.75,
+            "y": 509.56,
+            "width": 57.71,
+            "height": 48
+          },
+          "touch_repair": {
+            "score": 8.491810344827506,
+            "status": "GREEN_AUTO_SAFE",
+            "rect": {
+              "x": 45.75,
+              "y": 509.56,
+              "width": 57.71,
+              "height": 48
+            },
+            "max_overlap": 0.077,
+            "conflicts": []
+          }
+        },
+        {
+          "name": "OPEN_FILE",
+          "type": "CLICKABLE",
+          "x": 91,
+          "y": 488,
+          "width": 70,
+          "height": 48,
+          "z_order": 4,
+          "action": "OPEN_FILE",
+          "target": "ACTIVE_DOWNLOAD",
+          "enabled": true,
+          "source": "MANUAL",
+          "live": {
+            "x": 106.445,
+            "y": 509.56,
+            "width": 69.65,
+            "height": 47.76
+          },
+          "policy": {
+            "render_mode": "TRANSPARENT_HITBOX",
+            "touch_policy": "STANDARD"
+          },
+          "interaction_rect": {
+            "x": 106.445,
+            "y": 509.56,
+            "width": 69.65,
+            "height": 48
+          },
+          "touch_repair": {
+            "score": 9.120833333333245,
+            "status": "GREEN_AUTO_SAFE",
+            "rect": {
+              "x": 106.445,
+              "y": 509.56,
+              "width": 69.65,
+              "height": 48
+            },
+            "max_overlap": 0.083,
+            "conflicts": []
+          }
+        },
+        {
+          "name": "CANCEL",
+          "type": "CLICKABLE",
+          "x": 165,
+          "y": 488,
+          "width": 58,
+          "height": 48,
+          "z_order": 4,
+          "action": "CANCEL",
+          "target": "ACTIVE_DOWNLOAD",
+          "enabled": true,
+          "source": "MANUAL",
+          "live": {
+            "x": 180.075,
+            "y": 509.56,
+            "width": 57.71,
+            "height": 47.76
+          },
+          "policy": {
+            "render_mode": "TRANSPARENT_HITBOX",
+            "touch_policy": "STANDARD"
+          },
+          "interaction_rect": {
+            "x": 180.075,
+            "y": 509.56,
+            "width": 57.71,
+            "height": 48
+          },
+          "touch_repair": {
+            "score": 6.275933908045917,
+            "status": "GREEN_AUTO_SAFE",
+            "rect": {
+              "x": 180.075,
+              "y": 509.56,
+              "width": 57.71,
+              "height": 48
+            },
+            "max_overlap": 0.056,
+            "conflicts": []
+          }
+        },
+        {
+          "name": "QUEUE_STRIP",
+          "type": "DYNAMIC_CONTENT",
+          "x": 18,
+          "y": 540,
+          "width": 324,
+          "height": 66,
+          "z_order": 2,
+          "action": null,
+          "target": null,
+          "enabled": false,
+          "source": "MANUAL",
+          "live": {
+            "x": 33.81,
+            "y": 561.3,
+            "width": 322.38,
+            "height": 65.67
+          },
+          "policy": {
+            "render_mode": "LIVE_OVERLAY",
+            "touch_policy": "NONE"
+          },
+          "interaction_rect": {
+            "x": 33.81,
+            "y": 561.3,
+            "width": 322.38,
+            "height": 65.67
+          },
+          "touch_repair": {
+            "status": "NOT_NEEDED",
+            "rect": {
+              "x": 33.81,
+              "y": 561.3,
+              "width": 322.38,
+              "height": 65.67
+            },
+            "max_overlap": 0,
+            "conflicts": []
+          }
+        },
+        {
+          "name": "RESUME_QUEUE",
+          "type": "CLICKABLE",
+          "x": 236,
+          "y": 549,
+          "width": 98,
+          "height": 48,
+          "z_order": 4,
+          "action": "RESUME_QUEUE",
+          "target": "DOWNLOAD_QUEUE",
+          "enabled": true,
+          "source": "MANUAL",
+          "live": {
+            "x": 250.72,
+            "y": 570.255,
+            "width": 97.51,
+            "height": 47.76
+          },
+          "policy": {
+            "render_mode": "TRANSPARENT_HITBOX",
+            "touch_policy": "STANDARD"
+          },
+          "interaction_rect": {
+            "x": 250.72,
+            "y": 570.255,
+            "width": 97.51,
+            "height": 48
+          },
+          "touch_repair": {
+            "score": 0,
+            "status": "GREEN_AUTO_SAFE",
+            "rect": {
+              "x": 250.72,
+              "y": 570.255,
+              "width": 97.51,
+              "height": 48
+            },
+            "max_overlap": 0,
+            "conflicts": []
+          }
+        },
+        {
+          "name": "SYSTEM_STATUS",
+          "type": "DYNAMIC_CONTENT",
+          "x": 18,
+          "y": 700,
+          "width": 324,
+          "height": 45,
+          "z_order": 2,
+          "action": null,
+          "target": null,
+          "enabled": false,
+          "source": "MANUAL",
+          "live": {
+            "x": 33.81,
+            "y": 720.5,
+            "width": 322.38,
+            "height": 44.775
+          },
+          "policy": {
+            "render_mode": "LIVE_OVERLAY",
+            "touch_policy": "NONE"
+          },
+          "interaction_rect": {
+            "x": 33.81,
+            "y": 720.5,
+            "width": 322.38,
+            "height": 44.775
+          },
+          "touch_repair": {
+            "status": "NOT_NEEDED",
+            "rect": {
+              "x": 33.81,
+              "y": 720.5,
+              "width": 322.38,
+              "height": 44.775
+            },
+            "max_overlap": 0,
+            "conflicts": []
+          }
+        }
+      ],
+      "problems": []
+    },
+    {
+      "name": "LARGE_412x915",
+      "status": "GREEN",
+      "transform": {
+        "mode": "contain",
+        "scale_x": 1.08375,
+        "scale_y": 1.08375,
+        "offset_x": 10.925,
+        "offset_y": 24,
+        "anisotropy_pct": 0
+      },
+      "regions": [
+        {
+          "name": "TOP_IDENTITY",
+          "type": "STATIC_ART",
+          "x": 18,
+          "y": 22,
+          "width": 324,
+          "height": 38,
+          "z_order": 1,
+          "action": null,
+          "target": null,
+          "enabled": false,
+          "source": "MANUAL",
+          "live": {
+            "x": 30.433,
+            "y": 47.843,
+            "width": 351.135,
+            "height": 41.183
+          },
+          "policy": {
+            "render_mode": "FROZEN_ART",
+            "touch_policy": "NONE"
+          },
+          "interaction_rect": {
+            "x": 30.433,
+            "y": 47.843,
+            "width": 351.135,
+            "height": 41.183
+          },
+          "touch_repair": {
+            "status": "NOT_NEEDED",
+            "rect": {
+              "x": 30.433,
+              "y": 47.843,
+              "width": 351.135,
+              "height": 41.183
+            },
+            "max_overlap": 0,
+            "conflicts": []
+          }
+        },
+        {
+          "name": "ANALYZE",
+          "type": "CLICKABLE",
+          "x": 254,
+          "y": 80,
+          "width": 78,
+          "height": 48,
+          "z_order": 3,
+          "action": "ANALYZE",
+          "target": "URL_INPUT",
+          "enabled": true,
+          "source": "MANUAL",
+          "live": {
+            "x": 286.198,
+            "y": 110.7,
+            "width": 84.533,
+            "height": 52.02
+          },
+          "policy": {
+            "render_mode": "TRANSPARENT_HITBOX",
+            "touch_policy": "STANDARD"
+          },
+          "interaction_rect": {
+            "x": 286.198,
+            "y": 110.7,
+            "width": 84.533,
+            "height": 52.02
+          },
+          "touch_repair": {
+            "status": "NOT_NEEDED",
+            "rect": {
+              "x": 286.198,
+              "y": 110.7,
+              "width": 84.533,
+              "height": 52.02
+            },
+            "max_overlap": 0,
+            "conflicts": []
+          }
+        },
+        {
+          "name": "OPEN_PAGE",
+          "type": "CLICKABLE",
+          "x": 260,
+          "y": 138,
+          "width": 82,
+          "height": 48,
+          "z_order": 3,
+          "action": "OPEN_PAGE",
+          "target": "BROWSER_SESSION",
+          "enabled": true,
+          "source": "MANUAL",
+          "live": {
+            "x": 292.7,
+            "y": 173.558,
+            "width": 88.867,
+            "height": 52.02
+          },
+          "policy": {
+            "render_mode": "TRANSPARENT_HITBOX",
+            "touch_policy": "STANDARD"
+          },
+          "interaction_rect": {
+            "x": 292.7,
+            "y": 173.558,
+            "width": 88.867,
+            "height": 52.02
+          },
+          "touch_repair": {
+            "status": "NOT_NEEDED",
+            "rect": {
+              "x": 292.7,
+              "y": 173.558,
+              "width": 88.867,
+              "height": 52.02
+            },
+            "max_overlap": 0,
+            "conflicts": []
+          }
+        },
+        {
+          "name": "FILTER_ALL",
+          "type": "CLICKABLE",
+          "x": 18,
+          "y": 197,
+          "width": 43,
+          "height": 48,
+          "z_order": 3,
+          "action": "FILTER",
+          "target": "ALL",
+          "enabled": true,
+          "source": "MANUAL",
+          "live": {
+            "x": 30.433,
+            "y": 237.499,
+            "width": 46.601,
+            "height": 52.02
+          },
+          "policy": {
+            "render_mode": "TRANSPARENT_HITBOX",
+            "touch_policy": "STANDARD"
+          },
+          "interaction_rect": {
+            "x": 30.433,
+            "y": 237.499,
+            "width": 48,
+            "height": 52.02
+          },
+          "touch_repair": {
+            "score": 0,
+            "status": "GREEN_AUTO_SAFE",
+            "rect": {
+              "x": 30.433,
+              "y": 237.499,
+              "width": 48,
+              "height": 52.02
+            },
+            "max_overlap": 0,
+            "conflicts": []
+          }
+        },
+        {
+          "name": "FILTER_PHOTOS",
+          "type": "CLICKABLE",
+          "x": 64,
+          "y": 197,
+          "width": 65,
+          "height": 48,
+          "z_order": 3,
+          "action": "FILTER",
+          "target": "PHOTOS",
+          "enabled": true,
+          "source": "MANUAL",
+          "live": {
+            "x": 80.285,
+            "y": 237.499,
+            "width": 70.444,
+            "height": 52.02
+          },
+          "policy": {
+            "render_mode": "TRANSPARENT_HITBOX",
+            "touch_policy": "STANDARD"
+          },
+          "interaction_rect": {
+            "x": 80.285,
+            "y": 237.499,
+            "width": 70.444,
+            "height": 52.02
+          },
+          "touch_repair": {
+            "status": "NOT_NEEDED",
+            "rect": {
+              "x": 80.285,
+              "y": 237.499,
+              "width": 70.444,
+              "height": 52.02
+            },
+            "max_overlap": 0,
+            "conflicts": []
+          }
+        },
+        {
+          "name": "FILTER_VIDEO",
+          "type": "CLICKABLE",
+          "x": 134,
+          "y": 197,
+          "width": 54,
+          "height": 48,
+          "z_order": 3,
+          "action": "FILTER",
+          "target": "VIDEO",
+          "enabled": true,
+          "source": "MANUAL",
+          "live": {
+            "x": 156.148,
+            "y": 237.499,
+            "width": 58.523,
+            "height": 52.02
+          },
+          "policy": {
+            "render_mode": "TRANSPARENT_HITBOX",
+            "touch_policy": "STANDARD"
+          },
+          "interaction_rect": {
+            "x": 156.148,
+            "y": 237.499,
+            "width": 58.523,
+            "height": 52.02
+          },
+          "touch_repair": {
+            "status": "NOT_NEEDED",
+            "rect": {
+              "x": 156.148,
+              "y": 237.499,
+              "width": 58.523,
+              "height": 52.02
+            },
+            "max_overlap": 0,
+            "conflicts": []
+          }
+        },
+        {
+          "name": "FILTER_AUDIO",
+          "type": "CLICKABLE",
+          "x": 193,
+          "y": 197,
+          "width": 55,
+          "height": 48,
+          "z_order": 3,
+          "action": "FILTER",
+          "target": "AUDIO",
+          "enabled": true,
+          "source": "MANUAL",
+          "live": {
+            "x": 220.089,
+            "y": 237.499,
+            "width": 59.606,
+            "height": 52.02
+          },
+          "policy": {
+            "render_mode": "TRANSPARENT_HITBOX",
+            "touch_policy": "STANDARD"
+          },
+          "interaction_rect": {
+            "x": 220.089,
+            "y": 237.499,
+            "width": 59.606,
+            "height": 52.02
+          },
+          "touch_repair": {
+            "status": "NOT_NEEDED",
+            "rect": {
+              "x": 220.089,
+              "y": 237.499,
+              "width": 59.606,
+              "height": 52.02
+            },
+            "max_overlap": 0,
+            "conflicts": []
+          }
+        },
+        {
+          "name": "DOWNLOAD_CARD",
+          "type": "DYNAMIC_CONTAINER",
+          "x": 18,
+          "y": 253,
+          "width": 324,
+          "height": 268,
+          "z_order": 2,
+          "action": null,
+          "target": null,
+          "enabled": false,
+          "source": "MANUAL",
+          "live": {
+            "x": 30.433,
+            "y": 298.189,
+            "width": 351.135,
+            "height": 290.445
+          },
+          "policy": {
+            "render_mode": "LIVE_CONTAINER",
+            "touch_policy": "NONE"
+          },
+          "interaction_rect": {
+            "x": 30.433,
+            "y": 298.189,
+            "width": 351.135,
+            "height": 290.445
+          },
+          "touch_repair": {
+            "status": "NOT_NEEDED",
+            "rect": {
+              "x": 30.433,
+              "y": 298.189,
+              "width": 351.135,
+              "height": 290.445
+            },
+            "max_overlap": 0,
+            "conflicts": []
+          }
+        },
+        {
+          "name": "PROGRESS_STATUS",
+          "type": "DYNAMIC_CONTENT",
+          "x": 34,
+          "y": 343,
+          "width": 292,
+          "height": 96,
+          "z_order": 3,
+          "action": null,
+          "target": null,
+          "enabled": false,
+          "source": "MANUAL",
+          "live": {
+            "x": 47.773,
+            "y": 395.726,
+            "width": 316.455,
+            "height": 104.04
+          },
+          "policy": {
+            "render_mode": "LIVE_OVERLAY",
+            "touch_policy": "NONE"
+          },
+          "interaction_rect": {
+            "x": 47.773,
+            "y": 395.726,
+            "width": 316.455,
+            "height": 104.04
+          },
+          "touch_repair": {
+            "status": "NOT_NEEDED",
+            "rect": {
+              "x": 47.773,
+              "y": 395.726,
+              "width": 316.455,
+              "height": 104.04
+            },
+            "max_overlap": 0,
+            "conflicts": []
+          }
+        },
+        {
+          "name": "PAUSE",
+          "type": "CLICKABLE",
+          "x": 34,
+          "y": 444,
+          "width": 141,
+          "height": 48,
+          "z_order": 4,
+          "action": "PAUSE_RESUME",
+          "target": "ACTIVE_DOWNLOAD",
+          "enabled": true,
+          "source": "MANUAL",
+          "live": {
+            "x": 47.773,
+            "y": 505.185,
+            "width": 152.809,
+            "height": 52.02
+          },
+          "policy": {
+            "render_mode": "TRANSPARENT_HITBOX",
+            "touch_policy": "STANDARD"
+          },
+          "interaction_rect": {
+            "x": 47.773,
+            "y": 505.185,
+            "width": 152.809,
+            "height": 52.02
+          },
+          "touch_repair": {
+            "status": "NOT_NEEDED",
+            "rect": {
+              "x": 47.773,
+              "y": 505.185,
+              "width": 152.809,
+              "height": 52.02
+            },
+            "max_overlap": 0,
+            "conflicts": []
+          }
+        },
+        {
+          "name": "OPEN_FOLDER",
+          "type": "CLICKABLE",
+          "x": 184,
+          "y": 444,
+          "width": 142,
+          "height": 48,
+          "z_order": 4,
+          "action": "OPEN_FOLDER",
+          "target": "ACTIVE_DOWNLOAD",
+          "enabled": true,
+          "source": "MANUAL",
+          "live": {
+            "x": 210.335,
+            "y": 505.185,
+            "width": 153.893,
+            "height": 52.02
+          },
+          "policy": {
+            "render_mode": "TRANSPARENT_HITBOX",
+            "touch_policy": "STANDARD"
+          },
+          "interaction_rect": {
+            "x": 210.335,
+            "y": 505.185,
+            "width": 153.893,
+            "height": 52.02
+          },
+          "touch_repair": {
+            "status": "NOT_NEEDED",
+            "rect": {
+              "x": 210.335,
+              "y": 505.185,
+              "width": 153.893,
+              "height": 52.02
+            },
+            "max_overlap": 0,
+            "conflicts": []
+          }
+        },
+        {
+          "name": "PREVIEW",
+          "type": "CLICKABLE",
+          "x": 30,
+          "y": 488,
+          "width": 58,
+          "height": 48,
+          "z_order": 4,
+          "action": "PREVIEW",
+          "target": "ACTIVE_DOWNLOAD",
+          "enabled": true,
+          "source": "MANUAL",
+          "live": {
+            "x": 43.438,
+            "y": 552.87,
+            "width": 62.858,
+            "height": 52.02
+          },
+          "policy": {
+            "render_mode": "TRANSPARENT_HITBOX",
+            "touch_policy": "STANDARD"
+          },
+          "interaction_rect": {
+            "x": 43.438,
+            "y": 552.87,
+            "width": 62.858,
+            "height": 52.02
+          },
+          "touch_repair": {
+            "status": "NOT_NEEDED",
+            "rect": {
+              "x": 43.438,
+              "y": 552.87,
+              "width": 62.858,
+              "height": 52.02
+            },
+            "max_overlap": 0,
+            "conflicts": []
+          }
+        },
+        {
+          "name": "OPEN_FILE",
+          "type": "CLICKABLE",
+          "x": 91,
+          "y": 488,
+          "width": 70,
+          "height": 48,
+          "z_order": 4,
+          "action": "OPEN_FILE",
+          "target": "ACTIVE_DOWNLOAD",
+          "enabled": true,
+          "source": "MANUAL",
+          "live": {
+            "x": 109.546,
+            "y": 552.87,
+            "width": 75.863,
+            "height": 52.02
+          },
+          "policy": {
+            "render_mode": "TRANSPARENT_HITBOX",
+            "touch_policy": "STANDARD"
+          },
+          "interaction_rect": {
+            "x": 109.546,
+            "y": 552.87,
+            "width": 75.863,
+            "height": 52.02
+          },
+          "touch_repair": {
+            "status": "NOT_NEEDED",
+            "rect": {
+              "x": 109.546,
+              "y": 552.87,
+              "width": 75.863,
+              "height": 52.02
+            },
+            "max_overlap": 0,
+            "conflicts": []
+          }
+        },
+        {
+          "name": "CANCEL",
+          "type": "CLICKABLE",
+          "x": 165,
+          "y": 488,
+          "width": 58,
+          "height": 48,
+          "z_order": 4,
+          "action": "CANCEL",
+          "target": "ACTIVE_DOWNLOAD",
+          "enabled": true,
+          "source": "MANUAL",
+          "live": {
+            "x": 189.744,
+            "y": 552.87,
+            "width": 62.858,
+            "height": 52.02
+          },
+          "policy": {
+            "render_mode": "TRANSPARENT_HITBOX",
+            "touch_policy": "STANDARD"
+          },
+          "interaction_rect": {
+            "x": 189.744,
+            "y": 552.87,
+            "width": 62.858,
+            "height": 52.02
+          },
+          "touch_repair": {
+            "status": "NOT_NEEDED",
+            "rect": {
+              "x": 189.744,
+              "y": 552.87,
+              "width": 62.858,
+              "height": 52.02
+            },
+            "max_overlap": 0,
+            "conflicts": []
+          }
+        },
+        {
+          "name": "QUEUE_STRIP",
+          "type": "DYNAMIC_CONTENT",
+          "x": 18,
+          "y": 540,
+          "width": 324,
+          "height": 66,
+          "z_order": 2,
+          "action": null,
+          "target": null,
+          "enabled": false,
+          "source": "MANUAL",
+          "live": {
+            "x": 30.433,
+            "y": 609.225,
+            "width": 351.135,
+            "height": 71.528
+          },
+          "policy": {
+            "render_mode": "LIVE_OVERLAY",
+            "touch_policy": "NONE"
+          },
+          "interaction_rect": {
+            "x": 30.433,
+            "y": 609.225,
+            "width": 351.135,
+            "height": 71.528
+          },
+          "touch_repair": {
+            "status": "NOT_NEEDED",
+            "rect": {
+              "x": 30.433,
+              "y": 609.225,
+              "width": 351.135,
+              "height": 71.528
+            },
+            "max_overlap": 0,
+            "conflicts": []
+          }
+        },
+        {
+          "name": "RESUME_QUEUE",
+          "type": "CLICKABLE",
+          "x": 236,
+          "y": 549,
+          "width": 98,
+          "height": 48,
+          "z_order": 4,
+          "action": "RESUME_QUEUE",
+          "target": "DOWNLOAD_QUEUE",
+          "enabled": true,
+          "source": "MANUAL",
+          "live": {
+            "x": 266.69,
+            "y": 618.979,
+            "width": 106.208,
+            "height": 52.02
+          },
+          "policy": {
+            "render_mode": "TRANSPARENT_HITBOX",
+            "touch_policy": "STANDARD"
+          },
+          "interaction_rect": {
+            "x": 266.69,
+            "y": 618.979,
+            "width": 106.208,
+            "height": 52.02
+          },
+          "touch_repair": {
+            "status": "NOT_NEEDED",
+            "rect": {
+              "x": 266.69,
+              "y": 618.979,
+              "width": 106.208,
+              "height": 52.02
+            },
+            "max_overlap": 0,
+            "conflicts": []
+          }
+        },
+        {
+          "name": "SYSTEM_STATUS",
+          "type": "DYNAMIC_CONTENT",
+          "x": 18,
+          "y": 700,
+          "width": 324,
+          "height": 45,
+          "z_order": 2,
+          "action": null,
+          "target": null,
+          "enabled": false,
+          "source": "MANUAL",
+          "live": {
+            "x": 30.433,
+            "y": 782.625,
+            "width": 351.135,
+            "height": 48.769
+          },
+          "policy": {
+            "render_mode": "LIVE_OVERLAY",
+            "touch_policy": "NONE"
+          },
+          "interaction_rect": {
+            "x": 30.433,
+            "y": 782.625,
+            "width": 351.135,
+            "height": 48.769
+          },
+          "touch_repair": {
+            "status": "NOT_NEEDED",
+            "rect": {
+              "x": 30.433,
+              "y": 782.625,
+              "width": 351.135,
+              "height": 48.769
+            },
+            "max_overlap": 0,
+            "conflicts": []
+          }
+        }
+      ],
+      "problems": []
+    }
+  ],
+  "global_problems": [],
+  "result": "GREEN",
+  "capabilities": {
+    "frozen_source_contract": true,
+    "semantic_region_contract": true,
+    "portable_uniform_scale": true,
+    "safe_area_transform": true,
+    "multi_profile_qualification": true,
+    "route_audit": true,
+    "touch_target_gate": true,
+    "dense_grid_policy": true,
+    "safe_transparent_hitbox_repair": true,
+    "overlap_gate": true,
+    "dynamic_render_policy": true,
+    "deterministic_json_report": true
+  }
+}
