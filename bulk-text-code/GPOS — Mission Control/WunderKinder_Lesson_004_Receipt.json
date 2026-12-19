@@ -1,0 +1,243 @@
+{
+  "product": "WünderKinder",
+  "lesson": "004 — One Camomile",
+  "qualification": "LOCAL SOURCE-ONLY PASS; no device installation, customer testing or neural training",
+  "seed": 20261104,
+  "source": "WunderKinder_Lesson_004.py",
+  "source_sha256": "50993e39e981400ea69eddce3858edab93bbddc29d588c3f2127dc27f2237d66",
+  "reused_read_only": [
+    "WunderKinder_Lesson_002.py",
+    "WunderKinder_Lesson_001.py"
+  ],
+  "canvas": [
+    512,
+    512
+  ],
+  "subject": "one camomile",
+  "metadata": {
+    "seed": 20261104,
+    "canvas": [
+      512,
+      512
+    ],
+    "subject": "one camomile",
+    "petal_count": 12,
+    "petals": [
+      {
+        "index": 1,
+        "center": [
+          254.622,
+          89.821
+        ],
+        "angle_degrees": -90.997,
+        "long_radius": 52.562,
+        "short_radius": 17.333
+      },
+      {
+        "index": 2,
+        "center": [
+          299.172,
+          100.987
+        ],
+        "angle_degrees": -57.594,
+        "long_radius": 57.226,
+        "short_radius": 19.358
+      },
+      {
+        "index": 3,
+        "center": [
+          324.29,
+          126.99
+        ],
+        "angle_degrees": -31.598,
+        "long_radius": 54.038,
+        "short_radius": 18.682
+      },
+      {
+        "index": 4,
+        "center": [
+          336.122,
+          172.291
+        ],
+        "angle_degrees": 2.352,
+        "long_radius": 56.676,
+        "short_radius": 18.184
+      },
+      {
+        "index": 5,
+        "center": [
+          325.292,
+          203.507
+        ],
+        "angle_degrees": 26.473,
+        "long_radius": 59.679,
+        "short_radius": 20.957
+      },
+      {
+        "index": 6,
+        "center": [
+          295.524,
+          239.592
+        ],
+        "angle_degrees": 60.756,
+        "long_radius": 58.638,
+        "short_radius": 19.641
+      },
+      {
+        "index": 7,
+        "center": [
+          255.252,
+          246.796
+        ],
+        "angle_degrees": 90.551,
+        "long_radius": 62.059,
+        "short_radius": 18.259
+      },
+      {
+        "index": 8,
+        "center": [
+          211.476,
+          236.243
+        ],
+        "angle_degrees": 123.51,
+        "long_radius": 58.878,
+        "short_radius": 19.948
+      },
+      {
+        "index": 9,
+        "center": [
+          191.426,
+          208.859
+        ],
+        "angle_degrees": 148.315,
+        "long_radius": 56.048,
+        "short_radius": 19.024
+      },
+      {
+        "index": 10,
+        "center": [
+          177.17,
+          170.118
+        ],
+        "angle_degrees": 179.187,
+        "long_radius": 58.811,
+        "short_radius": 20.588
+      },
+      {
+        "index": 11,
+        "center": [
+          188.655,
+          132.066
+        ],
+        "angle_degrees": 208.742,
+        "long_radius": 58.484,
+        "short_radius": 17.528
+      },
+      {
+        "index": 12,
+        "center": [
+          219.768,
+          101.591
+        ],
+        "angle_degrees": 241.742,
+        "long_radius": 55.142,
+        "short_radius": 17.925
+      }
+    ],
+    "leaf_count": 2,
+    "leaves": [
+      {
+        "anchor": [
+          257.0,
+          345.0
+        ],
+        "center": [
+          210.0,
+          334.0
+        ],
+        "major": 55.0,
+        "minor": 17.0,
+        "angle_deg": -166.8274465766731
+      },
+      {
+        "anchor": [
+          265.0,
+          393.0
+        ],
+        "center": [
+          312.0,
+          379.0
+        ],
+        "major": 52.0,
+        "minor": 18.0,
+        "angle_deg": -16.587338556927413
+      }
+    ],
+    "stem_start": [
+      250.0,
+      209.0
+    ],
+    "stem_end": [
+      265.0,
+      446.0
+    ],
+    "flower_centre": [
+      256.0,
+      169.0
+    ],
+    "disc_radius_px": 35.3,
+    "seed_flecks": 11,
+    "layer_order": [
+      "leaves",
+      "stem",
+      "leaf veins",
+      "petal borders",
+      "petal fills",
+      "yellow rim",
+      "yellow centre",
+      "highlight",
+      "centre flecks"
+    ],
+    "ink_masks": 10,
+    "external_generator": false,
+    "neural_network_trained": false
+  },
+  "checks": {
+    "source_001_002_003_preserved": true,
+    "camomile_not_just_wordmark": true,
+    "petal_count_10_to_14": true,
+    "exactly_two_leaves": true,
+    "stem_reaches_lower_half": true,
+    "yellow_disc_above_petals": true,
+    "petals_above_stem": true,
+    "distinct_subtle_petals": true,
+    "repeat_png_identical": true,
+    "repeat_svg_and_metadata_identical": true,
+    "different_seed_changes_art": true,
+    "png_decodes_512_rgba": true,
+    "transparent_background_real": true,
+    "solid_preview_background": true,
+    "disc_is_yellow": true,
+    "stem_visible_near_base": true,
+    "svg_petal_count_matches": true,
+    "svg_no_external_images_or_font": true
+  },
+  "check_count": 18,
+  "passed": 18,
+  "files": {
+    "transparent_png": "WunderKinder_Lesson_004_Camomile_Transparent.png",
+    "preview_png": "WunderKinder_Lesson_004_Camomile_Preview.png",
+    "svg": "WunderKinder_Lesson_004_Camomile.svg"
+  },
+  "sha256": {
+    "WunderKinder_Lesson_004_Camomile_Transparent.png": "1bf68d0e94ac345a6aa45830d5b8643d9cba1921dc326e2cb4b62b982e89a425",
+    "WunderKinder_Lesson_004_Camomile_Preview.png": "1e2b23881a8e8cda717342061a4bcc1ba6eb893600f990cb63ec8b144b7faa23",
+    "WunderKinder_Lesson_004_Camomile.svg": "6be469b323e3d8745d491d71b5833acd7884e7a07fdfc9a2a5a6148a04fed6f6"
+  },
+  "protected_source_count": 35,
+  "protected_sources_unchanged": true,
+  "external_image_generator": false,
+  "pretrained_model": false,
+  "next_lesson_recommendation": "005 — Two Camomiles: scale, layering, visual balance",
+  "owner_gate": "Product/logo integration and release remain HOLD"
+}

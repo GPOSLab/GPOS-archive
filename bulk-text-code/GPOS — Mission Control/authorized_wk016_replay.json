@@ -1,0 +1,11 @@
+{
+  "job_id": "GPOS-WK016-VALIDATION-REPLAY",
+  "project": "GPOS/WunderKinder",
+  "operation": "render",
+  "engine": "WunderKinder_original_procedural",
+  "tool": "container.exec",
+  "renderer_source": "/mnt/data/WunderKinder_Lesson_016_Visible_Nose_Twin_Wings.py",
+  "source_sha256": "51ad2b6a5a57f09d524e471fdf18221aada381625255d9eb793aab70a02784b8",
+  "external_image_model": false,
+  "seed": 20261116
+}

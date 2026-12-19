@@ -1,0 +1,78 @@
+{
+  "scope": "read-only donor inspection; disposable geometry and signal probes; no Qwen call, no product implementation",
+  "archive_sha256": {
+    "GPOS_Abominations_Technical_Transfer_PASS04_2026-11-26.zip": "12e45b96f0a0bdacdfcc23b0e3f9be295c4230f552d2db1de7c35be0af8390db",
+    "GPOS_WunderKinder_033_Artificial_Eye_2026-11-25.zip": "072383d7191379a5090d89c8358f9af25b80ebd6ab582aa034bb55f2b2fd9824",
+    "GPOS_Invention_002_Pressure_Soundtrack_2026-11-26.zip": "e9bb22490ba081b3c15a31c3b862aba74d47f2e19343b9eddf990de28b5e79af",
+    "GPOS_TOOL006_OWNER_QUESTION_DISPOSABLE_FIX03_2026-11-27.py": "fdde1948da1c4db42c61e29e958b3dd3b58adcbe8161aef501a78bbfa8ea3121",
+    "GPOS_WunderKinder_042_Forest_School.zip": "ebf087307eb7d4f938ebb87365220a0b110ae2ba1906d2d7bbf11ffba79cc69a"
+  },
+  "eye_source_sha256": "81d3a4f8d6dff71e8aaecc513acff046729a4bab379ff6cc2f36c129cd71e5f6",
+  "eye_results": {
+    "square": {
+      "area_pixels": 400,
+      "bounds_xywh": [
+        10,
+        10,
+        20,
+        20
+      ],
+      "perimeter_px": 76.0,
+      "polygon_iou": 1.0
+    },
+    "rectangle": {
+      "area_pixels": 400,
+      "bounds_xywh": [
+        10,
+        10,
+        40,
+        10
+      ],
+      "perimeter_px": 96.0,
+      "polygon_iou": 1.0
+    },
+    "translated_square": {
+      "area_pixels": 400,
+      "bounds_xywh": [
+        30,
+        30,
+        20,
+        20
+      ],
+      "perimeter_px": 76.0,
+      "polygon_iou": 1.0
+    }
+  },
+  "eye_hole_refusal": "Unexpected hole or additional contour",
+  "pressure_donor_member_sha256": "49c26d35be2c4cfa2030585b302ecedea178626a5c93a309a69b89eac045b205",
+  "historical_pressure_frequencies_hz": [
+    600,
+    600,
+    596,
+    604,
+    600,
+    660,
+    532,
+    600,
+    604,
+    600
+  ],
+  "recreated_decoded_frequencies_hz": [
+    600,
+    600,
+    596,
+    604,
+    600,
+    660,
+    532,
+    600,
+    604,
+    600
+  ],
+  "hypothetical_area_only_encoding_hz": [
+    600,
+    600,
+    600
+  ],
+  "observation": "Equal area does not establish equal geometry or position. Numerical encoding can collapse distinct features. The historical pressure frequencies are not evidence of shape or meaning."
+}

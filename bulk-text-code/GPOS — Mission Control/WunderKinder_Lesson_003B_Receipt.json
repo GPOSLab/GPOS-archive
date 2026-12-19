@@ -1,0 +1,273 @@
+{
+  "project": "WünderKinder",
+  "lesson": "003B — Rainbow Alphabet; individually coloured letters and dots",
+  "qualification": "LOCAL SOURCE-ONLY PASS; not an installed/real device test",
+  "mode": "Original procedural geometry using earlier WünderKinder sources, no external image creation or neural model",
+  "seed": 20261102,
+  "checks": {
+    "twelve_original_glyphs": true,
+    "different_crayon_for_every_letter": true,
+    "both_umlaut_dots_individual": true,
+    "i_dot_individual": true,
+    "both_smiley_dots_individual": true,
+    "five_dot_colours_unique": true,
+    "all_dots_and_letters_separate": true,
+    "transparent_png_valid": true,
+    "cream_preview_png_valid": true,
+    "artwork_visible_and_unclipped": true,
+    "name_and_face_centered": true,
+    "no_installed_fonts_or_svg_text": true,
+    "five_vector_circle_dots": true,
+    "same_seed_byte_for_byte_reproducible": true,
+    "different_seed_changes_colour_choices": true,
+    "protected_sources_unchanged": true
+  },
+  "passed": 16,
+  "total": 16,
+  "artwork": {
+    "seed": 20261102,
+    "text": "WünderKinder",
+    "letters": [
+      {
+        "index": 1,
+        "character": "W",
+        "color_name": "Indigo",
+        "rgb": [
+          93,
+          92,
+          177
+        ]
+      },
+      {
+        "index": 2,
+        "character": "ü",
+        "color_name": "Lilac",
+        "rgb": [
+          150,
+          93,
+          190
+        ]
+      },
+      {
+        "index": 3,
+        "character": "n",
+        "color_name": "Berry",
+        "rgb": [
+          167,
+          68,
+          129
+        ]
+      },
+      {
+        "index": 4,
+        "character": "d",
+        "color_name": "Pumpkin",
+        "rgb": [
+          201,
+          111,
+          55
+        ]
+      },
+      {
+        "index": 5,
+        "character": "e",
+        "color_name": "Olive",
+        "rgb": [
+          114,
+          135,
+          61
+        ]
+      },
+      {
+        "index": 6,
+        "character": "r",
+        "color_name": "Cocoa",
+        "rgb": [
+          141,
+          102,
+          75
+        ]
+      },
+      {
+        "index": 7,
+        "character": "K",
+        "color_name": "Plum",
+        "rgb": [
+          113,
+          77,
+          163
+        ]
+      },
+      {
+        "index": 8,
+        "character": "i",
+        "color_name": "Coral",
+        "rgb": [
+          204,
+          102,
+          91
+        ]
+      },
+      {
+        "index": 9,
+        "character": "n",
+        "color_name": "Raspberry",
+        "rgb": [
+          209,
+          82,
+          119
+        ]
+      },
+      {
+        "index": 10,
+        "character": "d",
+        "color_name": "Ocean",
+        "rgb": [
+          50,
+          126,
+          180
+        ]
+      },
+      {
+        "index": 11,
+        "character": "e",
+        "color_name": "Leaf",
+        "rgb": [
+          50,
+          148,
+          116
+        ]
+      },
+      {
+        "index": 12,
+        "character": "r",
+        "color_name": "Lagoon",
+        "rgb": [
+          30,
+          153,
+          160
+        ]
+      }
+    ],
+    "round_dots": [
+      {
+        "kind": "umlaut",
+        "color_name": "Sky",
+        "rgb": [
+          49,
+          155,
+          204
+        ],
+        "center": [
+          282.5,
+          151.5
+        ],
+        "radius": 4.050000000000001
+      },
+      {
+        "kind": "umlaut",
+        "color_name": "Tangerine",
+        "rgb": [
+          227,
+          119,
+          56
+        ],
+        "center": [
+          318.5,
+          151.5
+        ],
+        "radius": 4.050000000000001
+      },
+      {
+        "kind": "i-dot",
+        "color_name": "Pink",
+        "rgb": [
+          233,
+          109,
+          160
+        ],
+        "center": [
+          798.5,
+          151.5
+        ],
+        "radius": 4.5
+      },
+      {
+        "kind": "smiley-eye",
+        "color_name": "Mint",
+        "rgb": [
+          29,
+          170,
+          127
+        ],
+        "center": [
+          1229.5,
+          150.0
+        ],
+        "radius": 11.4
+      },
+      {
+        "kind": "smiley-eye",
+        "color_name": "Lemon",
+        "rgb": [
+          193,
+          147,
+          31
+        ],
+        "center": [
+          1289.5,
+          150.0
+        ],
+        "radius": 11.4
+      }
+    ],
+    "letter_colors_unique": true,
+    "dot_colors_unique": true,
+    "name_face_center_delta_px": 0.5,
+    "word_right_x": 1148.5,
+    "face_left_x": 1182.5,
+    "ink_masks": 19,
+    "size": [
+      1500,
+      430
+    ]
+  },
+  "output_sha256": {
+    "WunderKinder_Lesson_003B_Rainbow_Preview.png": "8343f379526a633caf6988de956c1c0ab4b6266799d698654cd154a02bf5e27b",
+    "WunderKinder_Lesson_003B_Rainbow_Transparent.png": "28a00f940954f89075881d3275bd9dbf604260ff33f624ed61fa983f608065dd",
+    "WunderKinder_Lesson_003B_Rainbow.svg": "7c2e825a15f5b6c13a77c366332ba6e4e5c5932967698c35f094b60e5cb673a9"
+  },
+  "source_sha256": "8ff35229073ea285b5dc1d44dfcc3893d2672b405d3268a10e2a9d2e66b8f18e",
+  "protected_sha256": {
+    "WunderKinder_Lesson_001.py": "f694135596719da5940847ac0bad9b04b7152fb865a5e77fd09527d96817ac16",
+    "WunderKinder_Lesson_001_Receipt.json": "89bb371feac8572a6da7a30d98e6213db08cba1f8e0c663514c8bd7a0f879f6e",
+    "WunderKinder_Lesson_002.py": "9fdf60bd8096e218c894ea4c1e988956e1073a2eeb54187ccd42a8819cbc8ce5",
+    "WunderKinder_Lesson_002_Handoff.md": "1e53b77fbcb7907e75c6513f18efe967238a68a3aa2241da69b4e56e88dd0d0e",
+    "WunderKinder_Lesson_002_Preview.png": "a51e5f22a5f10786c1a536317e62c14d268a5f5b54c4a128b781681042931782",
+    "WunderKinder_Lesson_002_Receipt.json": "4615104f8997ec80b064c7cab1a2f7e1bd49f262fcfc568f8f39a2428ed89545",
+    "WunderKinder_Lesson_002_Wordmark.png": "a471fef5e3cad7a642ec7916063cc234573271787979d7967da23ec71714f053",
+    "WunderKinder_Lesson_002_Wordmark.svg": "a93f1aec751d030726ddf121a1410eec91fbbaefc7a874613239b0344c3bf8e6",
+    "WunderKinder_Lesson_003_Crayon_Box.png": "dfac3b5bb4b4878906f05f0c3204880c6e416ed442be0f013cd44125d2e229ef",
+    "WunderKinder_Lesson_003_Handoff.md": "a6a75afcfd08e0a1aa3e39219d03db3277a77664f579bda304048e6e8bc952fd",
+    "WunderKinder_Lesson_003_Receipt.json": "3b4472d3fc6f3a526b7aabf3162d2d71fbb1a1985c63793bb82f7847abbe4978",
+    "WunderKinder_Lesson_003_Variation_01.png": "e24f45783415bba2b69d98c3f7aa0745b8852e5ee82932692d67220f32e28e8a",
+    "WunderKinder_Lesson_003_Variation_01.svg": "0ae74acff69751c63372e2a69cf67561249c1d06eadcb6c5b0779a1c4556a6f9",
+    "WunderKinder_Lesson_003_Variation_02.png": "847c488472bc14b8e309fe14fe73a3e00d60f13ad96fe349e35e38b2ff833724",
+    "WunderKinder_Lesson_003_Variation_02.svg": "004568ad881d1198f004392a414cab1349ab9d8a3c5b0b73796d9049a4742543",
+    "WunderKinder_Lesson_003_Variation_03.png": "b020dc0d593cdb3ad48b25767eaf36e83dfaac56bf0009c29cb7b6f962746dd7",
+    "WunderKinder_Lesson_003_Variation_03.svg": "83623f6bbe21ecad4163b395a8bb2b67eb8a15283a830a962148280d37975da9",
+    "WunderKinder_Lesson_003_Variation_04.png": "617162a06b8b968cb30552da03726a4b2d4e768d610a05d26de1492eb54ea2b2",
+    "WunderKinder_Lesson_003_Variation_04.svg": "b2ebf270e6c2a5afd9626e738f5c9c1f55ae281562ba297f05aa8a88874904e2",
+    "WunderKinder_Lesson_003_Variation_05.png": "13a6498189fa792db3dcc4069e53a6269d06194e877cd61b8b7dad9ef7aa4813",
+    "WunderKinder_Lesson_003_Variation_05.svg": "a8ba5413f2b26806469815b17d60eea8f3e893a2945470b86e159cc9fe8464cc",
+    "WunderKinder_Logo_Concept.png": "3c5299fb35d416ec88295c014399ab72280f812ff3792b669fd114e0b1526a3b",
+    "WunderKinder_Logo_Concept.svg": "62e4e82e66e2ba587364c946672e79f08f71591ba3f057a78de7c25528331cdd",
+    "WunderKinder_App_Icon_Concept.png": "de6e9622d60f0348e5e2a1d72d974aa2046aa0df5d36c516629335faaba916fc",
+    "WunderKinder_App_Icon_Concept.svg": "da87a8db1d7ef35ee6bf9aa91ad7a5ced9d1a9b83cc47b051e6ba58d1a59c64e",
+    "WunderKinder_First_Smiley.png": "2fbb1ba4942f53e34ca09e38c170e262610a729bf34781fb2384b30d1e88a292",
+    "WunderKinder_First_Smiley.svg": "fa5bbe3dab1ab82d24fe93a68a186038675935cefe54b7fe2cab444aed98edec",
+    "WunderKinder_First_Smiley_Preview.png": "33c57f85483c8f4aafce8e07acdc763943a9e71a2088e7992146380acb865eac"
+  },
+  "gate": "Owner HOLD: master logo, app integration, releases, naming clearance",
+  "next": "004 — First Flower: new recognizable subject, petals, centre, stem, leaves, overlapping shapes"
+}

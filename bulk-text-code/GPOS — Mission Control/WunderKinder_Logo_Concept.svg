@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="555" viewBox="0 0 1500 555">
+<defs>
+<linearGradient id="paint" x1="0" x2="1" y1="1" y2="0">
+ <stop offset="0" stop-color="#FF8B89"/><stop offset=".5" stop-color="#F8B583"/><stop offset="1" stop-color="#FFE7A0"/>
+</linearGradient>
+<linearGradient id="orchid" x1="0" x2="1" y1="1" y2="0">
+ <stop offset="0" stop-color="#8874E9"/><stop offset="1" stop-color="#D3A3EC"/>
+</linearGradient>
+<linearGradient id="iconbg" x1="0" x2="1" y1="0" y2="1">
+ <stop offset="0" stop-color="#FEA8A4"/><stop offset="1" stop-color="#F4D7A0"/>
+</linearGradient>
+<filter id="ds" x="-30%" y="-30%" width="160%" height="170%">
+ <feDropShadow dx="0" dy="13" stdDeviation="16" flood-color="#BFAEB1" flood-opacity=".23"/>
+</filter>
+</defs>
+<rect width="1500" height="555" rx="35" fill="#FFFAF5"/>
+<circle cx="1380" cy="105" r="110" fill="#F6DAE7" opacity=".5"/>
+<circle cx="94" cy="471" r="121" fill="#FFE9D5" opacity=".65"/>
+<rect x="41" y="40" rx="31" width="1418" height="473" fill="#FFFFFF" filter="url(#ds)"/>
+<circle cx="139" cy="262" r="73" fill="#F9E9F5"/>
+<circle cx="139" cy="262" r="58" fill="#FFF4DE"/>
+<g transform="translate(139 274) rotate(-27)">
+  <rect x="-15" y="-47" rx="9" width="30" height="104" fill="#31405E"/>
+  <rect x="-15" y="-29" width="30" height="15" fill="#F2D18D"/>
+  <path d="M-15 -47 Q-13 -66 0 -88 Q13 -66 15 -47Z" fill="url(#paint)" />
+  <path d="M-7 -45 Q-6 -63 0 -72 Q6 -63 7 -45Z" fill="#FFECE3" opacity=".85" />
+  <rect x="-15" y="-22" rx="3" width="30" height="11" fill="#FFF9F1"/>
+  <rect x="-10" y="43" rx="4" width="20" height="18" fill="#52617C"/>
+</g>
+<circle cx="96" cy="177" r="9" fill="#FF9C99"/><circle cx="188" cy="192" r="7" fill="#A98EEA"/>
+<path d="M188 149 Q190.34 159.66 201 162 Q190.34 164.34 188 175 Q185.66 164.34 175 162 Q185.66 159.66 188 149Z" fill="#F6B65F"/>
+<text x="243" y="319" font-family="Comfortaa, DejaVu Sans, sans-serif" font-size="104" font-weight="bold" fill="#303650">Wünder</text>
+<text x="659.390625" y="319" font-family="Comfortaa, DejaVu Sans, sans-serif" font-size="104" font-weight="bold" fill="#9275C8">Kinder</text>
+<path d="M269 350 C495 383 717 369 955 347" stroke="url(#paint)" stroke-width="13" fill="none" stroke-linecap="round" opacity=".9"/>
+<text x="280" y="411" font-family="Comfortaa, DejaVu Sans, sans-serif" font-size="23" fill="#6C7189" letter-spacing="1">little artist · big imagination</text>
+<rect x="1110" y="202" width="166" height="155" rx="56" fill="#F5EFFD"/>
+<g transform="translate(1193 255) rotate(90)">
+ <text x="0" y="0" font-family="DejaVu Sans Mono, monospace" font-size="65" font-weight="bold" letter-spacing="-5" fill="#7455C7">:-)</text>
+</g>
+<circle cx="1294" cy="210" r="8" fill="#FFB978"/>
+<path d="M1322 324 Q1325.42 339.58 1341 343 Q1325.42 346.42 1322 362 Q1318.58 346.42 1303 343 Q1318.58 339.58 1322 324Z" fill="#FBB3A8"/>
+<circle cx="1337" cy="386" r="7" fill="#A68EEB"/>
+</svg>

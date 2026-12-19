@@ -1,0 +1,142 @@
+{
+  "project": "WünderKinder",
+  "lesson": "003 — The Crayon Box: palette, seeded selection, size and spacing",
+  "qualification": "LOCAL SOURCE-ONLY PASS; Grandpa/Grandma native device and product QA NOT RUN",
+  "seed": 20261103,
+  "choices": [
+    {
+      "number": 1,
+      "crayon": "Ocean",
+      "scale": 1.026,
+      "gap": 42.1
+    },
+    {
+      "number": 2,
+      "crayon": "Meadow",
+      "scale": 1.039,
+      "gap": 46.4
+    },
+    {
+      "number": 3,
+      "crayon": "Sunbeam",
+      "scale": 0.976,
+      "gap": 30.3
+    },
+    {
+      "number": 4,
+      "crayon": "Grape",
+      "scale": 1.038,
+      "gap": 31.1
+    },
+    {
+      "number": 5,
+      "crayon": "Berry",
+      "scale": 0.979,
+      "gap": 40.1
+    }
+  ],
+  "procedural_not_learned_ai": true,
+  "external_image_creator": false,
+  "fonts_used_in_wordmark": false,
+  "montage_tool": "Pillow (layout of self-rendered PNGs and separate caption text only)",
+  "test_results": {
+    "five_distinct_crayon_choices": true,
+    "five_distinct_visual_files": true,
+    "same_seed_reproducible_png_and_svg": true,
+    "different_seed_changes_plan": true,
+    "choice_size_and_spacing_vary": true,
+    "all_rendered_images_valid": true,
+    "all_rendered_art_visible": true,
+    "all_art_unclipped": true,
+    "all_svg_self_drawn": true,
+    "all_faces_vertically_centred": true,
+    "all_two_round_eyes": true,
+    "all_gaps_positive": true,
+    "earlier_sources_and_art_unchanged": true,
+    "contact_sheet_png_valid": true
+  },
+  "checks_passed": 14,
+  "checks_total": 14,
+  "per_image_pixel_checks": [
+    {
+      "valid_rgba": true,
+      "visible_ink": true,
+      "ink_inside_canvas": true,
+      "native_svg": true,
+      "face_centered": true,
+      "round_dot_eyes": true,
+      "positive_gap": true
+    },
+    {
+      "valid_rgba": true,
+      "visible_ink": true,
+      "ink_inside_canvas": true,
+      "native_svg": true,
+      "face_centered": true,
+      "round_dot_eyes": true,
+      "positive_gap": true
+    },
+    {
+      "valid_rgba": true,
+      "visible_ink": true,
+      "ink_inside_canvas": true,
+      "native_svg": true,
+      "face_centered": true,
+      "round_dot_eyes": true,
+      "positive_gap": true
+    },
+    {
+      "valid_rgba": true,
+      "visible_ink": true,
+      "ink_inside_canvas": true,
+      "native_svg": true,
+      "face_centered": true,
+      "round_dot_eyes": true,
+      "positive_gap": true
+    },
+    {
+      "valid_rgba": true,
+      "visible_ink": true,
+      "ink_inside_canvas": true,
+      "native_svg": true,
+      "face_centered": true,
+      "round_dot_eyes": true,
+      "positive_gap": true
+    }
+  ],
+  "output_sha256": {
+    "WunderKinder_Lesson_003_Variation_01.png": "e24f45783415bba2b69d98c3f7aa0745b8852e5ee82932692d67220f32e28e8a",
+    "WunderKinder_Lesson_003_Variation_01.svg": "0ae74acff69751c63372e2a69cf67561249c1d06eadcb6c5b0779a1c4556a6f9",
+    "WunderKinder_Lesson_003_Variation_02.png": "847c488472bc14b8e309fe14fe73a3e00d60f13ad96fe349e35e38b2ff833724",
+    "WunderKinder_Lesson_003_Variation_02.svg": "004568ad881d1198f004392a414cab1349ab9d8a3c5b0b73796d9049a4742543",
+    "WunderKinder_Lesson_003_Variation_03.png": "b020dc0d593cdb3ad48b25767eaf36e83dfaac56bf0009c29cb7b6f962746dd7",
+    "WunderKinder_Lesson_003_Variation_03.svg": "83623f6bbe21ecad4163b395a8bb2b67eb8a15283a830a962148280d37975da9",
+    "WunderKinder_Lesson_003_Variation_04.png": "617162a06b8b968cb30552da03726a4b2d4e768d610a05d26de1492eb54ea2b2",
+    "WunderKinder_Lesson_003_Variation_04.svg": "b2ebf270e6c2a5afd9626e738f5c9c1f55ae281562ba297f05aa8a88874904e2",
+    "WunderKinder_Lesson_003_Variation_05.png": "13a6498189fa792db3dcc4069e53a6269d06194e877cd61b8b7dad9ef7aa4813",
+    "WunderKinder_Lesson_003_Variation_05.svg": "a8ba5413f2b26806469815b17d60eea8f3e893a2945470b86e159cc9fe8464cc",
+    "WunderKinder_Lesson_003_Crayon_Box.png": "dfac3b5bb4b4878906f05f0c3204880c6e416ed442be0f013cd44125d2e229ef"
+  },
+  "protected_sha256": {
+    "WunderKinder_Lesson_001.py": "f694135596719da5940847ac0bad9b04b7152fb865a5e77fd09527d96817ac16",
+    "WunderKinder_Lesson_001_Receipt.json": "89bb371feac8572a6da7a30d98e6213db08cba1f8e0c663514c8bd7a0f879f6e",
+    "WunderKinder_First_Smiley.png": "2fbb1ba4942f53e34ca09e38c170e262610a729bf34781fb2384b30d1e88a292",
+    "WunderKinder_First_Smiley.svg": "fa5bbe3dab1ab82d24fe93a68a186038675935cefe54b7fe2cab444aed98edec",
+    "WunderKinder_First_Smiley_Preview.png": "33c57f85483c8f4aafce8e07acdc763943a9e71a2088e7992146380acb865eac",
+    "WunderKinder_Lesson_002.py": "9fdf60bd8096e218c894ea4c1e988956e1073a2eeb54187ccd42a8819cbc8ce5",
+    "WunderKinder_Lesson_002_Receipt.json": "4615104f8997ec80b064c7cab1a2f7e1bd49f262fcfc568f8f39a2428ed89545",
+    "WunderKinder_Lesson_002_Preview.png": "a51e5f22a5f10786c1a536317e62c14d268a5f5b54c4a128b781681042931782",
+    "WunderKinder_Lesson_002_Wordmark.png": "a471fef5e3cad7a642ec7916063cc234573271787979d7967da23ec71714f053",
+    "WunderKinder_Lesson_002_Wordmark.svg": "a93f1aec751d030726ddf121a1410eec91fbbaefc7a874613239b0344c3bf8e6",
+    "WunderKinder_Lesson_002_Handoff.md": "1e53b77fbcb7907e75c6513f18efe967238a68a3aa2241da69b4e56e88dd0d0e",
+    "WunderKinder_Logo_Concept.png": "3c5299fb35d416ec88295c014399ab72280f812ff3792b669fd114e0b1526a3b",
+    "WunderKinder_Logo_Concept.svg": "62e4e82e66e2ba587364c946672e79f08f71591ba3f057a78de7c25528331cdd",
+    "WunderKinder_App_Icon_Concept.png": "de6e9622d60f0348e5e2a1d72d974aa2046aa0df5d36c516629335faaba916fc",
+    "WunderKinder_App_Icon_Concept.svg": "da87a8db1d7ef35ee6bf9aa91ad7a5ced9d1a9b83cc47b051e6ba58d1a59c64e"
+  },
+  "source_lesson_001_sha256": "f694135596719da5940847ac0bad9b04b7152fb865a5e77fd09527d96817ac16",
+  "source_lesson_002_sha256": "9fdf60bd8096e218c894ea4c1e988956e1073a2eeb54187ccd42a8819cbc8ce5",
+  "lesson_003_source_sha256": "c7820fe8606ace27852e67d31af42e964a2939277a49b567a7fafa7c59d8e5f6",
+  "gate": "Owner HOLD: no rename lock, app integration, installations or release",
+  "next_lesson_proposal": "004 — learn a new shape (a flower or a simple butterfly), controlling arrangement with seeded colours"
+}

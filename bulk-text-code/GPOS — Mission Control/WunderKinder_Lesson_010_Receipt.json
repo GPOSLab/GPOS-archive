@@ -1,0 +1,38 @@
+{
+  "project": "GPOS / WünderKinder / Lil Dalí",
+  "lesson": "010 — Grandma Orange Glider in Sky",
+  "qualified_scope": "Local original procedural picture, Grandma display pending Owner verification; NOT Android local execution",
+  "owner_reference": "20261102_232758.jpg",
+  "seed": 20261110,
+  "source": "WunderKinder_Lesson_010_Grandma_Glider_Sky.py",
+  "source_sha256": "07eafe3b38412c40faa464189a579e574bcf3e136c6beef978eef403584984bc",
+  "reused": "Existing WünderKinder Canvas, cubic Bézier and custom polygon fill; existing modules imported read-only",
+  "render_engine": "Own Python procedural raster + own SVG geometry; no external AI generator",
+  "size": [
+    640,
+    440
+  ],
+  "output_sha256": {
+    "Lil_Dali_Grandma_Orange_Glider_Sky.png": "157d68994812c8d1dd92de817e91cf0c9ec3dfbf50a066cc0b6e3e4da0ade348",
+    "Lil_Dali_Grandma_Orange_Glider_Sky.svg": "5767c8190ff12d8786c99d77a6f97b4814b14311ceb22ec78fe53086c0b6f254"
+  },
+  "tests": {
+    "PNG signature": true,
+    "SVG parses": true,
+    "No embedded image elements": true,
+    "No kitchen/hand photograph pixels": true,
+    "Four cloud clusters": true,
+    "Black nose and green flecks": true,
+    "One coherent original glider": true,
+    "WK signature": true,
+    "Repeat render identical": true,
+    "Protected source and photo unchanged": true
+  },
+  "passed": 10,
+  "total": 10,
+  "limits": [
+    "A child-style re-drawing, not exact removal/inpainting of original photograph",
+    "Clouds are artistic, not real weather",
+    "Image generated in ChatGPT tool runtime, not natively on Grandma"
+  ]
+}

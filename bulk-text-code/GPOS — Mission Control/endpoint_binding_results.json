@@ -1,0 +1,54 @@
+{
+  "test_kind": "ISOLATED_ENDPOINT_BINDING_FIXTURE_NOT_FULL_LIVE_SOURCE",
+  "tested_on": "2026-10-28",
+  "checks": 10,
+  "pass": 10,
+  "fail": 0,
+  "results": [
+    {
+      "name": "EXECUTED lifecycle authentic RPC -> 200 and one Pulse event",
+      "status": "PASS"
+    },
+    {
+      "name": "queue finish OK -> independent completed job/receipt -> historical timestamp",
+      "status": "PASS"
+    },
+    {
+      "name": "STARTED lifecycle does not append success",
+      "status": "PASS"
+    },
+    {
+      "name": "TERMINAL_NOOP lifecycle cannot claim fresh success",
+      "status": "PASS"
+    },
+    {
+      "name": "repeated finish NOOP after emission is idempotent",
+      "status": "PASS"
+    },
+    {
+      "name": "FAILED /finish cannot emit successful Pulse",
+      "status": "PASS"
+    },
+    {
+      "name": "failed lifecycle Pulse -> later finish recovery",
+      "status": "PASS"
+    },
+    {
+      "name": "lifecycle RPC failure remains HTTP 409 without Pulse",
+      "status": "PASS"
+    },
+    {
+      "name": "wrong receipt worker returns HOLD without success",
+      "status": "PASS"
+    },
+    {
+      "name": "no extra endpoint inserted by patch",
+      "status": "PASS"
+    }
+  ],
+  "limitations": [
+    "Only source-accurate two existing handlers are included; full 347-line deployed Edge Function is not compiled or run",
+    "Mock database and RPC; no real auth signing, live Postgres or Deno runtime",
+    "Historical source anchor fixture used; exact full-source three-hunk apply checked separately in live Supabase tool"
+  ]
+}

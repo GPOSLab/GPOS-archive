@@ -1,0 +1,152 @@
+{
+  "name": "GPOS W\u00fcnderKinder FLYPAPER/TOOL001 local route preflight dry-run",
+  "executed": true,
+  "scope": "proposal checking only; no actual tool interception or production admission",
+  "passed": 18,
+  "total": 18,
+  "cases": [
+    {
+      "case": "documented_WK016_source_route",
+      "expected": "ADMIT",
+      "observed": "ADMIT",
+      "reason": []
+    },
+    {
+      "case": "bad_tool_external_image_gen",
+      "expected": "HOLD",
+      "observed": "HOLD",
+      "reason": [
+        "OWNER_PROHIBITED_IMAGE_GENERATOR",
+        "NOT_AN_APPROVED_CODE_EXECUTION_ROUTE"
+      ]
+    },
+    {
+      "case": "bad_tool_renamed_external",
+      "expected": "HOLD",
+      "observed": "HOLD",
+      "reason": [
+        "OWNER_PROHIBITED_IMAGE_GENERATOR",
+        "NOT_AN_APPROVED_CODE_EXECUTION_ROUTE"
+      ]
+    },
+    {
+      "case": "bad_engine_claim",
+      "expected": "HOLD",
+      "observed": "HOLD",
+      "reason": [
+        "WRONG_ENGINE"
+      ]
+    },
+    {
+      "case": "wrong_producer_but_source_valid",
+      "expected": "HOLD",
+      "observed": "HOLD",
+      "reason": [
+        "OWNER_PROHIBITED_IMAGE_GENERATOR",
+        "NOT_AN_APPROVED_CODE_EXECUTION_ROUTE"
+      ]
+    },
+    {
+      "case": "missing_source",
+      "expected": "HOLD",
+      "observed": "HOLD",
+      "reason": [
+        "MISSING_VERIFIABLE_SOURCE"
+      ]
+    },
+    {
+      "case": "missing_hash",
+      "expected": "HOLD",
+      "observed": "HOLD",
+      "reason": [
+        "MISSING_SOURCE_FINGERPRINT"
+      ]
+    },
+    {
+      "case": "wrong_source_hash",
+      "expected": "HOLD",
+      "observed": "HOLD",
+      "reason": [
+        "SOURCE_FINGERPRINT_MISMATCH"
+      ]
+    },
+    {
+      "case": "wrong_workcard",
+      "expected": "HOLD",
+      "observed": "HOLD",
+      "reason": [
+        "WRONG_OR_MISSING_WORKCARD"
+      ]
+    },
+    {
+      "case": "operation_missing",
+      "expected": "HOLD",
+      "observed": "HOLD",
+      "reason": [
+        "MISSING_OR_UNSUPPORTED_OPERATION"
+      ]
+    },
+    {
+      "case": "model_exclusion_not_declared",
+      "expected": "HOLD",
+      "observed": "HOLD",
+      "reason": [
+        "NO_EXPLICIT_EXTERNAL_GENERATOR_EXCLUSION"
+      ]
+    },
+    {
+      "case": "external_preview_request",
+      "expected": "HOLD",
+      "observed": "HOLD",
+      "reason": [
+        "OWNER_PROHIBITED_IMAGE_GENERATOR",
+        "NOT_AN_APPROVED_LOCAL_PREVIEW_ROUTE"
+      ]
+    },
+    {
+      "case": "local_preview",
+      "expected": "ADMIT",
+      "observed": "ADMIT",
+      "reason": []
+    },
+    {
+      "case": "discussion_only",
+      "expected": "ADMIT",
+      "observed": "ADMIT",
+      "reason": []
+    },
+    {
+      "case": "discussion_tool_mismatch",
+      "expected": "HOLD",
+      "observed": "HOLD",
+      "reason": [
+        "OWNER_PROHIBITED_IMAGE_GENERATOR",
+        "DISCUSSION_NEEDS_NO_IMAGE_TOOL"
+      ]
+    },
+    {
+      "case": "unknown_tool",
+      "expected": "HOLD",
+      "observed": "HOLD",
+      "reason": [
+        "NOT_AN_APPROVED_CODE_EXECUTION_ROUTE"
+      ]
+    },
+    {
+      "case": "unverified_unrelated_file",
+      "expected": "HOLD",
+      "observed": "HOLD",
+      "reason": [
+        "UNAUTHORIZED_SOURCE_LOCATION_OR_NAME"
+      ]
+    },
+    {
+      "case": "new_unqualified_lesson_even_with_matching_hash",
+      "expected": "HOLD",
+      "observed": "HOLD",
+      "reason": [
+        "SOURCE_NOT_YET_QUALIFIED_FOR_THIS_GATE"
+      ]
+    }
+  ]
+}
