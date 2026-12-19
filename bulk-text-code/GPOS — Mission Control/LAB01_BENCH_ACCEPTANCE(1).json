@@ -1,0 +1,29 @@
+{
+  "schema": "gpos.disposable_teen.local_bench_acceptance/1",
+  "platform": "Linux x86-64",
+  "tests": {
+    "local_health": true,
+    "no_auth_refused": true,
+    "unknown_profile_refused": true,
+    "arbitrary_command_field_refused": true,
+    "path_refused": true,
+    "real_child_12_pass": true,
+    "receipt_lookup": true,
+    "receipt_log_hash": true,
+    "log_actual_12_pass": true,
+    "duplicate_refused": true,
+    "protected_original_unchanged": true,
+    "receipt_only_one_job": true
+  },
+  "pass_count": 12,
+  "total_checks": 12,
+  "job_id": "teen_c0c7e11ec65c30733a428308",
+  "child_tests": 12,
+  "child_result": "PASS",
+  "child_receipt": "/mnt/data/GPOS_Disposable_Teen_Own_Bench_LAB01_2026-10-29/receipts/teen_c0c7e11ec65c30733a428308.json",
+  "no_github": true,
+  "no_grandpa": true,
+  "no_phone": true,
+  "no_cloud_deployment": true,
+  "bench_binary_sha256": "cfe6e1515b91449550cbaa46b6619113dd13f525164e17676d29b14bf844cbaa"
+}

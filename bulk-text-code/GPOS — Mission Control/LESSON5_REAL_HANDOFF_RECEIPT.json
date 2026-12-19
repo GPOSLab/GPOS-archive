@@ -1,0 +1,19 @@
+{
+  "lesson": "Surprise Expedition #5 — Bacterial contracts",
+  "scope": "Existing GPOS KeyGen LAB06 SOURCE QA -> Production seam (disposable only)",
+  "result": "PASS_SOURCE_HANDOFF_ONLY",
+  "next_gate": "HOLD_NATIVE_APK_AND_ANDROID9_REAL_UI",
+  "permanent_signer": "OWNER_HOLD",
+  "files_sha256": {
+    "lab06_shared_form_patch.py": "21c69a9699caf5f86292c03f8e02dc536ec76177247f791f7fdeac4368f7886b",
+    "test_lab06_shared_form.py": "1e3f536b7fc9522eebcea86901259a02ea089b7244e4c6de8f4c975604412383",
+    "run_lab06_java_child.py": "5840f80bfd074abbaad1e3024667a2c0dc9b79a0359b73b8236b2887178e5f51"
+  },
+  "executed": {
+    "source_suite": "18/18 ACTUALLY RERUN",
+    "java_stub_suite": "16/16 ACTUALLY COMPILED_AND_RUN",
+    "android_native": "NOT_RUN",
+    "s8_phone": "NOT_RUN"
+  },
+  "promotion": "NOT_AUTOMATIC; NOT_INSTALLED_AS_GLOBAL_GPOS_GATE"
+}

@@ -1,0 +1,50 @@
+{
+  "title": "GPOS KeyGen LAB05 Disposable Child \u2014 source contract / TASTE THE BATCH audit",
+  "environment": "Isolated local Python source audit; no Android emulator, APK execution, or phone access",
+  "builder_sha256": "558ec2fe6510d7686e02192ecece74ac48dacabc0db66221a307fa00d32876b6",
+  "compact_patch_sha256": "80480d1aab0ee1c2bfed2ac00ff46f5eda99672a3c77f7e7151a8d9941f29123",
+  "checks": [
+    {
+      "criterion": "LAB05 original compact patch present",
+      "result": "PASS"
+    },
+    {
+      "criterion": "T01 horizontal Temporary/Permanent radio selection",
+      "result": "PASS"
+    },
+    {
+      "criterion": "T02 transparent password reveal controls",
+      "result": "PASS"
+    },
+    {
+      "criterion": "T03 upper-right gear opens Settings",
+      "result": "PASS"
+    },
+    {
+      "criterion": "T04 update control relocated into Settings",
+      "result": "PASS"
+    },
+    {
+      "criterion": "T05 switch radio selection to shared creation form",
+      "result": "FAIL"
+    },
+    {
+      "criterion": "T06 same creation button changes Temporary/Permanent mode",
+      "result": "FAIL"
+    },
+    {
+      "criterion": "T07 separate permanent creation section merged/removed",
+      "result": "FAIL"
+    }
+  ],
+  "summary": {
+    "passed": 5,
+    "failed": 3
+  },
+  "interpretation": "Source contract does not implement required shared temporary/permanent creation mode. Field evidence supplied by Owner independently reports radio selection does not change form. Static successes are not Android runtime QA.",
+  "caveats": [
+    "Checking absence in this compact delta is not proof of all base-app behaviors; the Owner phone observations establish actual switch behavior.",
+    "Password-visibility click behavior and Settings manual-update behavior were Owner-reported; not executed in this local environment.",
+    "No source/APK/device/install/credential mutations performed."
+  ]
+}

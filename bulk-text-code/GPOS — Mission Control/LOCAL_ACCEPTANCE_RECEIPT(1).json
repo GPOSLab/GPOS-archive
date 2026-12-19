@@ -1,0 +1,76 @@
+{
+  "schema": "gpos.disposable_teen.mission_control.rgy.local_acceptance/1",
+  "scope": "CHAT_ORCHESTRATED_LOCAL_GO_BENCH_NOT_CONNECTED_REMOTE_MCP",
+  "profile": "gpos-mission-control-rgy-lab01-unittest",
+  "test_case": "MISSION_CONTROL_RGY_FAKE_COLOUR_AND_QUICK_RECHECK_TESTS",
+  "test_count": 32,
+  "test_detail": "MISSION_CONTROL_RGY_32_UNIT_TESTS_LOCAL_ONLY_NO_GLOBAL_ROUTING_PROOF",
+  "checks": [
+    {
+      "name": "local health response",
+      "pass": true,
+      "http": 200,
+      "expected_http": 200
+    },
+    {
+      "name": "unauthorized denied",
+      "pass": true,
+      "http": 401,
+      "expected_http": 401
+    },
+    {
+      "name": "not allowlisted denied",
+      "pass": true,
+      "http": 403,
+      "expected_http": 403
+    },
+    {
+      "name": "arbitrary command rejected",
+      "pass": true,
+      "http": 400,
+      "expected_http": 400
+    },
+    {
+      "name": "pinned Mission Control suite genuine child",
+      "pass": true,
+      "http": 200,
+      "expected_http": 200
+    },
+    {
+      "name": "dedupe blocks repeat",
+      "pass": true,
+      "http": 409,
+      "expected_http": 409
+    },
+    {
+      "name": "readback same job",
+      "pass": true,
+      "http": 200,
+      "expected_http": 200
+    },
+    {
+      "name": "hash and count actual stdout",
+      "pass": true
+    },
+    {
+      "name": "immutable receipt roundtrip",
+      "pass": true
+    }
+  ],
+  "checks_passed": 9,
+  "checks_total": 9,
+  "job_id": "teen_d97e76fb4f357518ee2af3ce",
+  "log_sha256": "d96c6e85a315661038753ea9d88fd657af5d5505fc37e9ae0a3873e47b58367f",
+  "receipt_sha256": "db90a0fb575b923308d5840f653b3149df39f0c77f39a91302d8f7fc73498ee7",
+  "source_hashes": {
+    "GPOS_Teen_Mission_Control_RGY_LAB01/mission_control_rgy.py": "aba4daf78c3b38dcb7c01c46462bacdb0be3368122e1f119d30cb9522db7c358",
+    "GPOS_Teen_Mission_Control_RGY_LAB01/tests/test_rgy.py": "7e67ccec80bab8539568eb483927483735c5b656b38b7c703a23720e18be7355"
+  },
+  "real_gpos_workers_executed": false,
+  "remote_teen_dispatch": false,
+  "original_bench_12_suite_regression": "NOT_RERUN_MISSING_4_PINNED_FIXTURES",
+  "owner_systems_changed": false,
+  "signing_or_install": false,
+  "connection_proven": "LOCAL_NATIVE_PROFILE_ONLY",
+  "proof_not_granted": "AUTOMATIC_LIVE_MISSION_CONTROL_ROUTING"
+}

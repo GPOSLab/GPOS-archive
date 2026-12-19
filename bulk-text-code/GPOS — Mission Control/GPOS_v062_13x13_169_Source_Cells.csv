@@ -1,0 +1,170 @@
+domain,gate,required_source_anchor,checked_archive_member,source_present,evidence_tier
+01_Main_admission,G01,ONE TEAM,skills/gpos-universe-main/SKILL.md,True,STATIC_TEXT_ONLY
+01_Main_admission,G02,TALK,skills/gpos-universe-main/SKILL.md,True,STATIC_TEXT_ONLY
+01_Main_admission,G03,CURRENT BEFORE CONFIDENCE,skills/gpos-universe-main/SKILL.md,True,STATIC_TEXT_ONLY
+01_Main_admission,G04,RIGHT MEMORY,skills/gpos-universe-main/SKILL.md,True,STATIC_TEXT_ONLY
+01_Main_admission,G05,AUSWEISE,skills/gpos-universe-main/SKILL.md,True,STATIC_TEXT_ONLY
+01_Main_admission,G06,one eligible GPOS character pool,skills/gpos-universe-main/SKILL.md,True,STATIC_TEXT_ONLY
+01_Main_admission,G07,2026-11-10,skills/gpos-universe-main/SKILL.md,True,STATIC_TEXT_ONLY
+01_Main_admission,G08,Art Fairy,skills/gpos-universe-main/SKILL.md,True,STATIC_TEXT_ONLY
+01_Main_admission,G09,PRODUCT ITSELF NEEDS MODULARITY,skills/gpos-universe-main/SKILL.md,True,STATIC_TEXT_ONLY
+01_Main_admission,G10,2026-10-13,skills/gpos-universe-main/SKILL.md,True,STATIC_TEXT_ONLY
+01_Main_admission,G11,AntiSKID,skills/gpos-universe-main/SKILL.md,True,STATIC_TEXT_ONLY
+01_Main_admission,G12,Marusya,skills/gpos-universe-main/SKILL.md,True,STATIC_TEXT_ONLY
+01_Main_admission,G13,R-014F,skills/gpos-universe-main/SKILL.md,True,STATIC_TEXT_ONLY
+02_Mission_Control,G01,ONE-TEAM,skills/gpos-mission-control-antfarm/SKILL.md,True,STATIC_TEXT_ONLY
+02_Mission_Control,G02,CURRENT,skills/gpos-mission-control-antfarm/SKILL.md,True,STATIC_TEXT_ONLY
+02_Mission_Control,G03,existing one-factory route,skills/gpos-mission-control-antfarm/SKILL.md,True,STATIC_TEXT_ONLY
+02_Mission_Control,G04,independent worker,skills/gpos-mission-control-antfarm/SKILL.md,True,STATIC_TEXT_ONLY
+02_Mission_Control,G05,2026-11-10,skills/gpos-mission-control-antfarm/SKILL.md,True,STATIC_TEXT_ONLY
+02_Mission_Control,G06,Art Line,skills/gpos-mission-control-antfarm/SKILL.md,True,STATIC_TEXT_ONLY
+02_Mission_Control,G07,WünderKinder,skills/gpos-mission-control-antfarm/SKILL.md,True,STATIC_TEXT_ONLY
+02_Mission_Control,G08,Material Factory,skills/gpos-mission-control-antfarm/SKILL.md,True,STATIC_TEXT_ONLY
+02_Mission_Control,G09,PRODUCT-LEVEL MODULARITY,skills/gpos-mission-control-antfarm/SKILL.md,True,STATIC_TEXT_ONLY
+02_Mission_Control,G10,Upgrade,skills/gpos-mission-control-antfarm/SKILL.md,True,STATIC_TEXT_ONLY
+02_Mission_Control,G11,PORTABLE FUNCTION,skills/gpos-mission-control-antfarm/SKILL.md,True,STATIC_TEXT_ONLY
+02_Mission_Control,G12,Marusya,skills/gpos-mission-control-antfarm/SKILL.md,True,STATIC_TEXT_ONLY
+02_Mission_Control,G13,R-014F,skills/gpos-mission-control-antfarm/SKILL.md,True,STATIC_TEXT_ONLY
+03_Commands,G01,GULCHATAY,skills/gpos-commands-hooks/SKILL.md,True,STATIC_TEXT_ONLY
+03_Commands,G02,PAWS OFF,skills/gpos-commands-hooks/SKILL.md,True,STATIC_TEXT_ONLY
+03_Commands,G03,DIRTY FINGERS OFF,skills/gpos-commands-hooks/SKILL.md,True,STATIC_TEXT_ONLY
+03_Commands,G04,AUSWEISE,skills/gpos-commands-hooks/SKILL.md,True,STATIC_TEXT_ONLY
+03_Commands,G05,CELLAR,skills/gpos-commands-hooks/SKILL.md,True,STATIC_TEXT_ONLY
+03_Commands,G06,FREEZE,skills/gpos-commands-hooks/SKILL.md,True,STATIC_TEXT_ONLY
+03_Commands,G07,Tom,skills/gpos-commands-hooks/SKILL.md,True,STATIC_TEXT_ONLY
+03_Commands,G08,Dobby,skills/gpos-commands-hooks/SKILL.md,True,STATIC_TEXT_ONLY
+03_Commands,G09,FLYPAPER,skills/gpos-commands-hooks/SKILL.md,True,STATIC_TEXT_ONLY
+03_Commands,G10,Marusya,skills/gpos-commands-hooks/SKILL.md,True,STATIC_TEXT_ONLY
+03_Commands,G11,Owner,skills/gpos-commands-hooks/SKILL.md,True,STATIC_TEXT_ONLY
+03_Commands,G12,HOLD,skills/gpos-commands-hooks/SKILL.md,True,STATIC_TEXT_ONLY
+03_Commands,G13,proof,skills/gpos-commands-hooks/SKILL.md,True,STATIC_TEXT_ONLY
+04_Characters,G01,one eligible pool,skills/gpos-character-barrel/SKILL.md,True,STATIC_TEXT_ONLY
+04_Characters,G02,Primary/Secondary,skills/gpos-character-barrel/SKILL.md,True,STATIC_TEXT_ONLY
+04_Characters,G03,2026-11-10,skills/gpos-character-barrel/SKILL.md,True,STATIC_TEXT_ONLY
+04_Characters,G04,mirrors,skills/gpos-character-barrel/SKILL.md,True,STATIC_TEXT_ONLY
+04_Characters,G05,qualification,skills/gpos-character-barrel/SKILL.md,True,STATIC_TEXT_ONLY
+04_Characters,G06,Owner,skills/gpos-character-barrel/SKILL.md,True,STATIC_TEXT_ONLY
+04_Characters,G07,FIRED,skills/gpos-character-barrel/SKILL.md,True,STATIC_TEXT_ONLY
+04_Characters,G08,Marge,skills/gpos-character-barrel/SKILL.md,True,STATIC_TEXT_ONLY
+04_Characters,G09,Jenny,skills/gpos-character-barrel/SKILL.md,True,STATIC_TEXT_ONLY
+04_Characters,G10,Tom,skills/gpos-character-barrel/SKILL.md,True,STATIC_TEXT_ONLY
+04_Characters,G11,Jerry,skills/gpos-character-barrel/SKILL.md,True,STATIC_TEXT_ONLY
+04_Characters,G12,Marusya,skills/gpos-character-barrel/SKILL.md,True,STATIC_TEXT_ONLY
+04_Characters,G13,Bone,skills/gpos-character-barrel/SKILL.md,True,STATIC_TEXT_ONLY
+05_AntiSKID,G01,PASS,skills/gpos-antiskid-qa/SKILL.md,True,STATIC_TEXT_ONLY
+05_AntiSKID,G02,HOLD,skills/gpos-antiskid-qa/SKILL.md,True,STATIC_TEXT_ONLY
+05_AntiSKID,G03,SOURCE,skills/gpos-antiskid-qa/SKILL.md,True,STATIC_TEXT_ONLY
+05_AntiSKID,G04,FIELD,skills/gpos-antiskid-qa/SKILL.md,True,STATIC_TEXT_ONLY
+05_AntiSKID,G05,install,skills/gpos-antiskid-qa/SKILL.md,True,STATIC_TEXT_ONLY
+05_AntiSKID,G06,QA,skills/gpos-antiskid-qa/SKILL.md,True,STATIC_TEXT_ONLY
+05_AntiSKID,G07,postcondition,skills/gpos-antiskid-qa/SKILL.md,True,STATIC_TEXT_ONLY
+05_AntiSKID,G08,negative,skills/gpos-antiskid-qa/SKILL.md,True,STATIC_TEXT_ONLY
+05_AntiSKID,G09,worker,skills/gpos-antiskid-qa/SKILL.md,True,STATIC_TEXT_ONLY
+05_AntiSKID,G10,Owner,skills/gpos-antiskid-qa/SKILL.md,True,STATIC_TEXT_ONLY
+05_AntiSKID,G11,receipt,skills/gpos-antiskid-qa/SKILL.md,True,STATIC_TEXT_ONLY
+05_AntiSKID,G12,Farnsworth,skills/gpos-antiskid-qa/SKILL.md,True,STATIC_TEXT_ONLY
+05_AntiSKID,G13,Marusya,skills/gpos-antiskid-qa/SKILL.md,True,STATIC_TEXT_ONLY
+06_Production_Cycle,G01,Owner,skills/gpos-full-production-cycle/SKILL.md,True,STATIC_TEXT_ONLY
+06_Production_Cycle,G02,P0,skills/gpos-full-production-cycle/SKILL.md,True,STATIC_TEXT_ONLY
+06_Production_Cycle,G03,smallest,skills/gpos-full-production-cycle/SKILL.md,True,STATIC_TEXT_ONLY
+06_Production_Cycle,G04,MARGE,skills/gpos-full-production-cycle/SKILL.md,True,STATIC_TEXT_ONLY
+06_Production_Cycle,G05,JENNY,skills/gpos-full-production-cycle/SKILL.md,True,STATIC_TEXT_ONLY
+06_Production_Cycle,G06,ART LINE,skills/gpos-full-production-cycle/SKILL.md,True,STATIC_TEXT_ONLY
+06_Production_Cycle,G07,APPLICATION MODULARITY,skills/gpos-full-production-cycle/SKILL.md,True,STATIC_TEXT_ONLY
+06_Production_Cycle,G08,FUTURE USER-FACING APP UPDATE CONTROL,skills/gpos-full-production-cycle/SKILL.md,True,STATIC_TEXT_ONLY
+06_Production_Cycle,G09,SELECTIVE PORTABLE,skills/gpos-full-production-cycle/SKILL.md,True,STATIC_TEXT_ONLY
+06_Production_Cycle,G10,PRE-BAKE,skills/gpos-full-production-cycle/SKILL.md,True,STATIC_TEXT_ONLY
+06_Production_Cycle,G11,RUN ONLY,skills/gpos-full-production-cycle/SKILL.md,True,STATIC_TEXT_ONLY
+06_Production_Cycle,G12,R-014F,skills/gpos-full-production-cycle/SKILL.md,True,STATIC_TEXT_ONLY
+06_Production_Cycle,G13,Marusya,skills/gpos-full-production-cycle/SKILL.md,True,STATIC_TEXT_ONLY
+07_Art_and_material,G01,Marge,skills/gpos-full-production-cycle/references/art-production-handoff-and-qualification.md,True,STATIC_TEXT_ONLY
+07_Art_and_material,G02,Jenny,skills/gpos-full-production-cycle/references/art-production-handoff-and-qualification.md,True,STATIC_TEXT_ONLY
+07_Art_and_material,G03,Art Fairy,skills/gpos-full-production-cycle/references/art-production-handoff-and-qualification.md,True,STATIC_TEXT_ONLY
+07_Art_and_material,G04,WünderKinder,skills/gpos-full-production-cycle/references/art-production-handoff-and-qualification.md,True,STATIC_TEXT_ONLY
+07_Art_and_material,G05,Gecko,skills/gpos-full-production-cycle/references/art-production-handoff-and-qualification.md,True,STATIC_TEXT_ONLY
+07_Art_and_material,G06,Chameleon,skills/gpos-full-production-cycle/references/art-production-handoff-and-qualification.md,True,STATIC_TEXT_ONLY
+07_Art_and_material,G07,UI Forge,skills/gpos-full-production-cycle/references/art-production-handoff-and-qualification.md,True,STATIC_TEXT_ONLY
+07_Art_and_material,G08,Blue Dragon,skills/gpos-full-production-cycle/references/art-production-handoff-and-qualification.md,True,STATIC_TEXT_ONLY
+07_Art_and_material,G09,source,skills/gpos-full-production-cycle/references/art-production-handoff-and-qualification.md,True,STATIC_TEXT_ONLY
+07_Art_and_material,G10,hash,skills/gpos-full-production-cycle/references/art-production-handoff-and-qualification.md,True,STATIC_TEXT_ONLY
+07_Art_and_material,G11,preview,skills/gpos-full-production-cycle/references/art-production-handoff-and-qualification.md,True,STATIC_TEXT_ONLY
+07_Art_and_material,G12,native,skills/gpos-full-production-cycle/references/art-production-handoff-and-qualification.md,True,STATIC_TEXT_ONLY
+07_Art_and_material,G13,No automatic update/signing/install,skills/gpos-full-production-cycle/references/art-production-handoff-and-qualification.md,True,STATIC_TEXT_ONLY
+08_Product_modules,G01,MODULAR FACTORY,skills/gpos-full-production-cycle/references/product-module-upgrade-portability-contract.md,True,STATIC_TEXT_ONLY
+08_Product_modules,G02,MODULAR APPLICATION,skills/gpos-full-production-cycle/references/product-module-upgrade-portability-contract.md,True,STATIC_TEXT_ONLY
+08_Product_modules,G03,PRODUCT_ONLY,skills/gpos-full-production-cycle/references/product-module-upgrade-portability-contract.md,True,STATIC_TEXT_ONLY
+08_Product_modules,G04,SHARED_CONTRACT,skills/gpos-full-production-cycle/references/product-module-upgrade-portability-contract.md,True,STATIC_TEXT_ONLY
+08_Product_modules,G05,PLATFORM_ADAPTER,skills/gpos-full-production-cycle/references/product-module-upgrade-portability-contract.md,True,STATIC_TEXT_ONLY
+08_Product_modules,G06,QUALIFIED_PORTABLE_FUNCTION,skills/gpos-full-production-cycle/references/product-module-upgrade-portability-contract.md,True,STATIC_TEXT_ONLY
+08_Product_modules,G07,EXTERNAL_DEPENDENCY,skills/gpos-full-production-cycle/references/product-module-upgrade-portability-contract.md,True,STATIC_TEXT_ONLY
+08_Product_modules,G08,version,skills/gpos-full-production-cycle/references/product-module-upgrade-portability-contract.md,True,STATIC_TEXT_ONLY
+08_Product_modules,G09,interface,skills/gpos-full-production-cycle/references/product-module-upgrade-portability-contract.md,True,STATIC_TEXT_ONLY
+08_Product_modules,G10,independent,skills/gpos-full-production-cycle/references/product-module-upgrade-portability-contract.md,True,STATIC_TEXT_ONLY
+08_Product_modules,G11,tiny apps,skills/gpos-full-production-cycle/references/product-module-upgrade-portability-contract.md,True,STATIC_TEXT_ONLY
+08_Product_modules,G12,LKG,skills/gpos-full-production-cycle/references/product-module-upgrade-portability-contract.md,True,STATIC_TEXT_ONLY
+08_Product_modules,G13,permission,skills/gpos-full-production-cycle/references/product-module-upgrade-portability-contract.md,True,STATIC_TEXT_ONLY
+09_Upgrade_control,G01,2026-10-13,skills/gpos-full-production-cycle/references/product-module-upgrade-portability-contract.md,True,STATIC_TEXT_ONLY
+09_Upgrade_control,G02,UPGRADE / CHECK FOR UPDATES,skills/gpos-full-production-cycle/references/product-module-upgrade-portability-contract.md,True,STATIC_TEXT_ONLY
+09_Upgrade_control,G03,installed version,skills/gpos-full-production-cycle/references/product-module-upgrade-portability-contract.md,True,STATIC_TEXT_ONLY
+09_Upgrade_control,G04,publisher,skills/gpos-full-production-cycle/references/product-module-upgrade-portability-contract.md,True,STATIC_TEXT_ONLY
+09_Upgrade_control,G05,product/applicationId,skills/gpos-full-production-cycle/references/product-module-upgrade-portability-contract.md,True,STATIC_TEXT_ONLY
+09_Upgrade_control,G06,strictly newer,skills/gpos-full-production-cycle/references/product-module-upgrade-portability-contract.md,True,STATIC_TEXT_ONLY
+09_Upgrade_control,G07,staged,skills/gpos-full-production-cycle/references/product-module-upgrade-portability-contract.md,True,STATIC_TEXT_ONLY
+09_Upgrade_control,G08,rollback,skills/gpos-full-production-cycle/references/product-module-upgrade-portability-contract.md,True,STATIC_TEXT_ONLY
+09_Upgrade_control,G09,cancel,skills/gpos-full-production-cycle/references/product-module-upgrade-portability-contract.md,True,STATIC_TEXT_ONLY
+09_Upgrade_control,G10,Android,skills/gpos-full-production-cycle/references/product-module-upgrade-portability-contract.md,True,STATIC_TEXT_ONLY
+09_Upgrade_control,G11,Windows,skills/gpos-full-production-cycle/references/product-module-upgrade-portability-contract.md,True,STATIC_TEXT_ONLY
+09_Upgrade_control,G12,UPGRADE_HOLD,skills/gpos-full-production-cycle/references/product-module-upgrade-portability-contract.md,True,STATIC_TEXT_ONLY
+09_Upgrade_control,G13,Owner,skills/gpos-full-production-cycle/references/product-module-upgrade-portability-contract.md,True,STATIC_TEXT_ONLY
+10_Portable_functions,G01,2026-11-13,skills/gpos-full-production-cycle/references/product-module-upgrade-portability-contract.md,True,STATIC_TEXT_ONLY
+10_Portable_functions,G02,self-contained,skills/gpos-full-production-cycle/references/product-module-upgrade-portability-contract.md,True,STATIC_TEXT_ONLY
+10_Portable_functions,G03,NOT_APPLICABLE,skills/gpos-full-production-cycle/references/product-module-upgrade-portability-contract.md,True,STATIC_TEXT_ONLY
+10_Portable_functions,G04,Fairy,skills/gpos-full-production-cycle/references/product-module-upgrade-portability-contract.md,True,STATIC_TEXT_ONLY
+10_Portable_functions,G05,autonomous,skills/gpos-full-production-cycle/references/product-module-upgrade-portability-contract.md,True,STATIC_TEXT_ONLY
+10_Portable_functions,G06,telemetry,skills/gpos-full-production-cycle/references/product-module-upgrade-portability-contract.md,True,STATIC_TEXT_ONLY
+10_Portable_functions,G07,qualified,skills/gpos-full-production-cycle/references/product-module-upgrade-portability-contract.md,True,STATIC_TEXT_ONLY
+10_Portable_functions,G08,permission,skills/gpos-full-production-cycle/references/product-module-upgrade-portability-contract.md,True,STATIC_TEXT_ONLY
+10_Portable_functions,G09,source,skills/gpos-full-production-cycle/references/product-module-upgrade-portability-contract.md,True,STATIC_TEXT_ONLY
+10_Portable_functions,G10,tests,skills/gpos-full-production-cycle/references/product-module-upgrade-portability-contract.md,True,STATIC_TEXT_ONLY
+10_Portable_functions,G11,external,skills/gpos-full-production-cycle/references/product-module-upgrade-portability-contract.md,True,STATIC_TEXT_ONLY
+10_Portable_functions,G12,factory,skills/gpos-full-production-cycle/references/product-module-upgrade-portability-contract.md,True,STATIC_TEXT_ONLY
+10_Portable_functions,G13,Owner,skills/gpos-full-production-cycle/references/product-module-upgrade-portability-contract.md,True,STATIC_TEXT_ONLY
+11_Android_bakery,G01,S9,skills/gpos-full-production-cycle/SKILL.md,True,STATIC_TEXT_ONLY
+11_Android_bakery,G02,Android 10,skills/gpos-full-production-cycle/SKILL.md,True,STATIC_TEXT_ONLY
+11_Android_bakery,G03,Java,skills/gpos-full-production-cycle/SKILL.md,True,STATIC_TEXT_ONLY
+11_Android_bakery,G04,aapt2,skills/gpos-full-production-cycle/SKILL.md,True,STATIC_TEXT_ONLY
+11_Android_bakery,G05,D8,skills/gpos-full-production-cycle/SKILL.md,True,STATIC_TEXT_ONLY
+11_Android_bakery,G06,zipalign,skills/gpos-full-production-cycle/SKILL.md,True,STATIC_TEXT_ONLY
+11_Android_bakery,G07,apksigner,skills/gpos-full-production-cycle/SKILL.md,True,STATIC_TEXT_ONLY
+11_Android_bakery,G08,package ID,skills/gpos-full-production-cycle/SKILL.md,True,STATIC_TEXT_ONLY
+11_Android_bakery,G09,certificate,skills/gpos-full-production-cycle/SKILL.md,True,STATIC_TEXT_ONLY
+11_Android_bakery,G10,keystore,skills/gpos-full-production-cycle/SKILL.md,True,STATIC_TEXT_ONLY
+11_Android_bakery,G11,LKG,skills/gpos-full-production-cycle/SKILL.md,True,STATIC_TEXT_ONLY
+11_Android_bakery,G12,PREBAKE_HOLD,skills/gpos-full-production-cycle/SKILL.md,True,STATIC_TEXT_ONLY
+11_Android_bakery,G13,SIGNER_IDENTITY_HOLD,skills/gpos-full-production-cycle/SKILL.md,True,STATIC_TEXT_ONLY
+12_Natural_use_acceptance,G01,one eligible character pool,skills/gpos-full-production-cycle/references/v0-6-1-natural-routing-acceptance.md,True,STATIC_TEXT_ONLY
+12_Natural_use_acceptance,G02,Art Fairy,skills/gpos-full-production-cycle/references/v0-6-1-natural-routing-acceptance.md,True,STATIC_TEXT_ONLY
+12_Natural_use_acceptance,G03,Gecko,skills/gpos-full-production-cycle/references/v0-6-1-natural-routing-acceptance.md,True,STATIC_TEXT_ONLY
+12_Natural_use_acceptance,G04,Android,skills/gpos-full-production-cycle/references/v0-6-1-natural-routing-acceptance.md,True,STATIC_TEXT_ONLY
+12_Natural_use_acceptance,G05,PAWS OFF,skills/gpos-full-production-cycle/references/v0-6-1-natural-routing-acceptance.md,True,STATIC_TEXT_ONLY
+12_Natural_use_acceptance,G06,signed,skills/gpos-full-production-cycle/references/v0-6-1-natural-routing-acceptance.md,True,STATIC_TEXT_ONLY
+12_Natural_use_acceptance,G07,Marusya,skills/gpos-full-production-cycle/references/v0-6-1-natural-routing-acceptance.md,True,STATIC_TEXT_ONLY
+12_Natural_use_acceptance,G08,calculator,skills/gpos-full-production-cycle/references/v0-6-1-natural-routing-acceptance.md,True,STATIC_TEXT_ONLY
+12_Natural_use_acceptance,G09,UPGRADE_HOLD,skills/gpos-full-production-cycle/references/v0-6-1-natural-routing-acceptance.md,True,STATIC_TEXT_ONLY
+12_Natural_use_acceptance,G10,shared,skills/gpos-full-production-cycle/references/v0-6-1-natural-routing-acceptance.md,True,STATIC_TEXT_ONLY
+12_Natural_use_acceptance,G11,local,skills/gpos-full-production-cycle/references/v0-6-1-natural-routing-acceptance.md,True,STATIC_TEXT_ONLY
+12_Natural_use_acceptance,G12,source,skills/gpos-full-production-cycle/references/v0-6-1-natural-routing-acceptance.md,True,STATIC_TEXT_ONLY
+12_Natural_use_acceptance,G13,NOT executed,skills/gpos-full-production-cycle/references/v0-6-1-natural-routing-acceptance.md,True,STATIC_TEXT_ONLY
+13_Continuity_and_release,G01,Marusya,skills/gpos-universe-main/SKILL.md,True,STATIC_TEXT_ONLY
+13_Continuity_and_release,G02,actively writes,skills/gpos-universe-main/SKILL.md,True,STATIC_TEXT_ONLY
+13_Continuity_and_release,G03,reads it back,skills/gpos-universe-main/SKILL.md,True,STATIC_TEXT_ONLY
+13_Continuity_and_release,G04,NOT_WRITTEN,skills/gpos-universe-main/SKILL.md,True,STATIC_TEXT_ONLY
+13_Continuity_and_release,G05,Owner,skills/gpos-universe-main/SKILL.md,True,STATIC_TEXT_ONLY
+13_Continuity_and_release,G06,RELEASE,skills/gpos-universe-main/SKILL.md,True,STATIC_TEXT_ONLY
+13_Continuity_and_release,G07,CURRENT,skills/gpos-universe-main/SKILL.md,True,STATIC_TEXT_ONLY
+13_Continuity_and_release,G08,protected,skills/gpos-universe-main/SKILL.md,True,STATIC_TEXT_ONLY
+13_Continuity_and_release,G09,source,skills/gpos-universe-main/SKILL.md,True,STATIC_TEXT_ONLY
+13_Continuity_and_release,G10,test,skills/gpos-universe-main/SKILL.md,True,STATIC_TEXT_ONLY
+13_Continuity_and_release,G11,AntiSKID,skills/gpos-universe-main/SKILL.md,True,STATIC_TEXT_ONLY
+13_Continuity_and_release,G12,R-014F,skills/gpos-universe-main/SKILL.md,True,STATIC_TEXT_ONLY
+13_Continuity_and_release,G13,Bone,skills/gpos-universe-main/SKILL.md,True,STATIC_TEXT_ONLY

@@ -1,0 +1,66 @@
+{
+  "project": "WünderKinder Art School",
+  "lesson": "015 — Repair glider after Owner critique",
+  "qualification": "New local procedural experiment; Owner visual acceptance pending, no Grandma native installation",
+  "source": "WunderKinder_Lesson_015_Glider_Geometry_Repair.py",
+  "source_sha256": "c538210df11d01271ba639602ef189c8f95954674867c8462011e4fb542ebcc8",
+  "source_photo_sha256": "f488b2d4b249defe3f073320e48d2d0884a1ffc5df5ce22ea5fe964741af8f7f",
+  "reused_source_sha256": {
+    "WunderKinder_Lessons_011_to_014_Glider_Evolution.py": "6c28b7eb5eaea8c21d38dd9a93fedf8dcd60f7e2769203e48bf0b5d0df42244f",
+    "WunderKinder_Lesson_010_Grandma_Glider_Sky.py": "07eafe3b38412c40faa464189a579e574bcf3e136c6beef978eef403584984bc",
+    "WunderKinder_Lesson_009_ArtSchool_Butterfly.py": "469e09894a804b7ddc849c6ef4fd660001680acb8e0b54ff8f8d8386b59a8d1e",
+    "WunderKinder_Lesson_002.py": "9fdf60bd8096e218c894ea4c1e988956e1073a2eeb54187ccd42a8819cbc8ce5",
+    "20261102_232758.jpg": "f488b2d4b249defe3f073320e48d2d0884a1ffc5df5ce22ea5fe964741af8f7f"
+  },
+  "seed": 20261115,
+  "outputs": {
+    "Lil_Dali_Lesson_015_Connected_Glider.png": "24b3b1dd4647f00cbe1e1ca71334b360df3843f4514adc015542758ee3cefea0",
+    "Lil_Dali_Lesson_015_Connected_Glider.svg": "dcf6922a8e0c2c02aa7836d16adb0790d21ed64486b526ac2ea370a5f180815e",
+    "Lil_Dali_Lesson_014_vs_015_Comparison.png": "667d9e2c3558c01a0f8e2ca26e51f40e9a97309578a5f82c1f1c120a1d70f496"
+  },
+  "measurements": {
+    "nose_cover_width_px": 83,
+    "tail_hub": [
+      528,
+      204
+    ],
+    "tail_fin_count": 2,
+    "wing_halves": 2,
+    "green_flecks_on_wings": 31,
+    "signature_bounds_px": [
+      602,
+      419,
+      632,
+      431
+    ],
+    "signature_width_px": 30,
+    "signature_height_px": 12
+  },
+  "checks": {
+    "PNG readable": true,
+    "Valid self-owned vector SVG": true,
+    "No raster photo embedded": true,
+    "New nose cover <= 85 pixels": true,
+    "New nose starts flush with fuselage": true,
+    "Two wing halves share root": true,
+    "Both tail fins share hub": true,
+    "Visible bridge over tail hub": true,
+    "Both fins traced": true,
+    "Short cockpit/nose separate primitive": true,
+    "All 31 green flecks generated": true,
+    "Tiny WK signature": true,
+    "Same seed repeat identical": true,
+    "Different seed changes visible artwork": true,
+    "Previous source/photo untouched": true,
+    "Prior final image untouched": true,
+    "Comparable 640px pictures preserved": true,
+    "Comparison sheet generated": true
+  },
+  "passed": 18,
+  "total": 18,
+  "notes": [
+    "Reference geometry is manually authored, not automatically extracted from photo.",
+    "Static top-down stylization of a foam hand glider, not a physical 3D reconstruction.",
+    "WünderKinder code executed in this workspace; not on Grandma or Grandpa."
+  ]
+}

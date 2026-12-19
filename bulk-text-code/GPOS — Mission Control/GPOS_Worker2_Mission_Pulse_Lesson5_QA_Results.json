@@ -1,0 +1,137 @@
+{
+  "tests": 26,
+  "pass": 26,
+  "fail": 0,
+  "results": [
+    {
+      "name": "confirmed real-contract specimen (synthetic fresh clock)",
+      "status": "PASS",
+      "result": "EMITTED"
+    },
+    {
+      "name": "STARTED cannot report completion",
+      "status": "PASS",
+      "result": "SKIPPED_NOT_EXECUTED"
+    },
+    {
+      "name": "ACTIVE cannot report completion",
+      "status": "PASS",
+      "result": "SKIPPED_NOT_EXECUTED"
+    },
+    {
+      "name": "HOLD cannot falsely report done",
+      "status": "PASS",
+      "result": "SKIPPED_NOT_EXECUTED"
+    },
+    {
+      "name": "FAILED cannot falsely report done",
+      "status": "PASS",
+      "result": "SKIPPED_NOT_EXECUTED"
+    },
+    {
+      "name": "queue /finish string OK is insufficient",
+      "status": "PASS",
+      "result": "SKIPPED_UNCONFIRMED_TRANSITION"
+    },
+    {
+      "name": "lifecycle TERMINAL_NOOP insufficient",
+      "status": "PASS",
+      "result": "SKIPPED_UNCONFIRMED_TRANSITION"
+    },
+    {
+      "name": "lifecycle mismatched job id rejected",
+      "status": "PASS",
+      "result": "SKIPPED_UNCONFIRMED_TRANSITION"
+    },
+    {
+      "name": "lifecycle running is not done",
+      "status": "PASS",
+      "result": "SKIPPED_UNCONFIRMED_TRANSITION"
+    },
+    {
+      "name": "job still running rejected",
+      "status": "PASS",
+      "result": "HOLD_JOB_READBACK"
+    },
+    {
+      "name": "job worker wrong rejected",
+      "status": "PASS",
+      "result": "HOLD_JOB_READBACK"
+    },
+    {
+      "name": "receipt failed rejected",
+      "status": "PASS",
+      "result": "HOLD_RECEIPT_CONTRACT"
+    },
+    {
+      "name": "receipt worker wrong rejected",
+      "status": "PASS",
+      "result": "HOLD_RECEIPT_CONTRACT"
+    },
+    {
+      "name": "receipt command mismatch rejected",
+      "status": "PASS",
+      "result": "HOLD_RECEIPT_CONTRACT"
+    },
+    {
+      "name": "receipt event mismatch rejected",
+      "status": "PASS",
+      "result": "HOLD_RECEIPT_CONTRACT"
+    },
+    {
+      "name": "receipt job mismatch rejected",
+      "status": "PASS",
+      "result": "HOLD_RECEIPT_CONTRACT"
+    },
+    {
+      "name": "historical replay refused",
+      "status": "PASS",
+      "result": "HOLD_STALE_OR_CONTRADICTORY_TIME"
+    },
+    {
+      "name": "receipt clock contradiction refused",
+      "status": "PASS",
+      "result": "HOLD_STALE_OR_CONTRADICTORY_TIME"
+    },
+    {
+      "name": "unknown completion time refused",
+      "status": "PASS",
+      "result": "HOLD_STALE_OR_CONTRADICTORY_TIME"
+    },
+    {
+      "name": "job metadata unknown refused",
+      "status": "PASS",
+      "result": "HOLD_JOB_METADATA"
+    },
+    {
+      "name": "missing request identity refused",
+      "status": "PASS",
+      "result": "HOLD_UNTRUSTED_IDENTITY"
+    },
+    {
+      "name": "database insert failure surfaced without changing job",
+      "status": "PASS",
+      "result": "HOLD_PULSE_INSERT_FAILED"
+    },
+    {
+      "name": "database read exception contained",
+      "status": "PASS",
+      "result": "HOLD_PULSE_TRANSPORT_EXCEPTION"
+    },
+    {
+      "name": "existing different event same UUID refused",
+      "status": "PASS",
+      "result": "HOLD_EVENT_ID_COLLISION"
+    },
+    {
+      "name": "valid duplicate event is idempotent",
+      "status": "PASS",
+      "result": "ALREADY_EMITTED"
+    },
+    {
+      "name": "8 concurrent attempts yield 1 event via deterministic receipt PK",
+      "status": "PASS",
+      "result": "1 EMITTED / 7 ALREADY_EMITTED"
+    }
+  ]
+}

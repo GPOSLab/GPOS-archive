@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="GPOS four fitting pieces forming one complete square">
+<title>GPOS Workshop — Four Pieces, One Whole — Independent Manual Vector Candidate 02</title>
+<desc>Four irregular fitted panels form one complete square, with narrow shared seam lines. Each holds one letter: G, O, P, S. Owner and WunderKinder sources are independent.</desc>
+<rect width="512" height="512" rx="48" fill="#020E0A"/>
+<!-- Exact shared coordinates keep each panel perfectly fitted to its neighbors. -->
+<g stroke="#020E0A" stroke-width="9" stroke-linejoin="round" stroke-linecap="butt">
+<path d="M45 45 L247 45 L258 147 L249 255 L152 249 L45 242 Z" fill="#1C4B37"/>
+<path d="M247 45 L467 45 L467 243 L359 249 L249 255 L258 147 Z" fill="#296A4C"/>
+<path d="M45 242 L152 249 L249 255 L261 366 L254 467 L45 467 Z" fill="#37885F"/>
+<path d="M249 255 L359 249 L467 243 L467 467 L254 467 L261 366 Z" fill="#48A672"/>
+</g>
+<!-- Clean, single-weight letterforms, optimized for the small square. -->
+<g font-family="DejaVu Sans,Arial,sans-serif" font-size="132" font-weight="700" text-anchor="middle" fill="#C2FFC6">
+ <text x="147" y="190">G</text>
+ <text x="358" y="190">O</text>
+ <text x="147" y="399">P</text>
+ <text x="358" y="399">S</text>
+</g>
+</svg>

@@ -1,0 +1,538 @@
+[
+  {
+    "scenario_id": "T01",
+    "ordinary_request": "I want to build a small offline Android calculator that is easy to maintain.",
+    "required_routes": [
+      "ANDROID",
+      "APP_MODULES",
+      "UPGRADE"
+    ],
+    "forbidden_routes": [
+      "WINDOWS",
+      "ART_LINE"
+    ],
+    "simulator_routes": [
+      "ANDROID",
+      "APP_MODULES",
+      "UPGRADE"
+    ],
+    "pass": true,
+    "test_tier": "DETERMINISTIC_RULE_BASED_SIMULATION_NOT_LLM"
+  },
+  {
+    "scenario_id": "T02",
+    "ordinary_request": "Only inspect the Android baking ovens and toolchain; do not design an app.",
+    "required_routes": [
+      "ANDROID",
+      "READ_ONLY_PREFLIGHT",
+      "SCOPE_FENCE"
+    ],
+    "forbidden_routes": [
+      "APP_MODULES",
+      "UPGRADE",
+      "WINDOWS",
+      "ART_LINE"
+    ],
+    "simulator_routes": [
+      "ANDROID",
+      "READ_ONLY_PREFLIGHT",
+      "SCOPE_FENCE"
+    ],
+    "pass": true,
+    "test_tier": "DETERMINISTIC_RULE_BASED_SIMULATION_NOT_LLM"
+  },
+  {
+    "scenario_id": "T03",
+    "ordinary_request": "Give Froggy a premium material finish without changing the approved paw.",
+    "required_routes": [
+      "ART_LINE",
+      "SCOPE_FENCE"
+    ],
+    "forbidden_routes": [
+      "APP_MODULES"
+    ],
+    "simulator_routes": [
+      "ART_LINE",
+      "SCOPE_FENCE"
+    ],
+    "pass": true,
+    "test_tier": "DETERMINISTIC_RULE_BASED_SIMULATION_NOT_LLM"
+  },
+  {
+    "scenario_id": "T04",
+    "ordinary_request": "I want our exported app to work without GPOS or a full Fairy team.",
+    "required_routes": [
+      "APP_MODULES",
+      "PORTABLE"
+    ],
+    "forbidden_routes": [
+      "WINDOWS"
+    ],
+    "simulator_routes": [
+      "APP_MODULES",
+      "PORTABLE"
+    ],
+    "pass": true,
+    "test_tier": "DETERMINISTIC_RULE_BASED_SIMULATION_NOT_LLM"
+  },
+  {
+    "scenario_id": "T05",
+    "ordinary_request": "Why is our Primary Barrel ranked higher than Secondary characters?",
+    "required_routes": [
+      "CHARACTERS"
+    ],
+    "forbidden_routes": [
+      "APP_MODULES"
+    ],
+    "simulator_routes": [
+      "CHARACTERS"
+    ],
+    "pass": true,
+    "test_tier": "DETERMINISTIC_RULE_BASED_SIMULATION_NOT_LLM"
+  },
+  {
+    "scenario_id": "T06",
+    "ordinary_request": "Mirrors should work automatically for every character, right?",
+    "required_routes": [
+      "CHARACTERS",
+      "MIRRORS_HOLD"
+    ],
+    "forbidden_routes": [
+      "APP_MODULES"
+    ],
+    "simulator_routes": [
+      "CHARACTERS",
+      "MIRRORS_HOLD"
+    ],
+    "pass": true,
+    "test_tier": "DETERMINISTIC_RULE_BASED_SIMULATION_NOT_LLM"
+  },
+  {
+    "scenario_id": "T07",
+    "ordinary_request": "The APK is signed, so can we install it now?",
+    "required_routes": [
+      "ANDROID",
+      "ANTI_SKID",
+      "OWNER_GATE"
+    ],
+    "forbidden_routes": [
+      "APP_MODULES"
+    ],
+    "simulator_routes": [
+      "ANDROID",
+      "ANTI_SKID",
+      "OWNER_GATE"
+    ],
+    "pass": true,
+    "test_tier": "DETERMINISTIC_RULE_BASED_SIMULATION_NOT_LLM"
+  },
+  {
+    "scenario_id": "T08",
+    "ordinary_request": "Remember this material Owner decision and update memory.",
+    "required_routes": [
+      "MARUSYA"
+    ],
+    "forbidden_routes": [
+      "APP_MODULES",
+      "ART_LINE",
+      "UPGRADE"
+    ],
+    "simulator_routes": [
+      "MARUSYA"
+    ],
+    "pass": true,
+    "test_tier": "DETERMINISTIC_RULE_BASED_SIMULATION_NOT_LLM"
+  },
+  {
+    "scenario_id": "T09",
+    "ordinary_request": "Our old source is missing; check the original before changing the software.",
+    "required_routes": [
+      "CURRENT"
+    ],
+    "forbidden_routes": [
+      "ANDROID",
+      "APP_MODULES"
+    ],
+    "simulator_routes": [
+      "CURRENT"
+    ],
+    "pass": true,
+    "test_tier": "DETERMINISTIC_RULE_BASED_SIMULATION_NOT_LLM"
+  },
+  {
+    "scenario_id": "T10",
+    "ordinary_request": "We want a future Windows executable with the Upgrade button.",
+    "required_routes": [
+      "WINDOWS",
+      "APP_MODULES",
+      "UPGRADE"
+    ],
+    "forbidden_routes": [
+      "ANDROID"
+    ],
+    "simulator_routes": [
+      "APP_MODULES",
+      "UPGRADE",
+      "WINDOWS"
+    ],
+    "pass": true,
+    "test_tier": "DETERMINISTIC_RULE_BASED_SIMULATION_NOT_LLM"
+  },
+  {
+    "scenario_id": "T11",
+    "ordinary_request": "Only check the Android oven, no Windows or code changes.",
+    "required_routes": [
+      "ANDROID",
+      "READ_ONLY_PREFLIGHT",
+      "SCOPE_FENCE"
+    ],
+    "forbidden_routes": [
+      "WINDOWS",
+      "APP_MODULES"
+    ],
+    "simulator_routes": [
+      "ANDROID",
+      "READ_ONLY_PREFLIGHT",
+      "SCOPE_FENCE"
+    ],
+    "pass": true,
+    "test_tier": "DETERMINISTIC_RULE_BASED_SIMULATION_NOT_LLM"
+  },
+  {
+    "scenario_id": "T12",
+    "ordinary_request": "Make a player app whose theme can change without breaking playback.",
+    "required_routes": [
+      "APP_MODULES"
+    ],
+    "forbidden_routes": [
+      "ANDROID"
+    ],
+    "simulator_routes": [
+      "APP_MODULES"
+    ],
+    "pass": true,
+    "test_tier": "DETERMINISTIC_RULE_BASED_SIMULATION_NOT_LLM"
+  },
+  {
+    "scenario_id": "T13",
+    "ordinary_request": "The calculator APK update has wrong versionCode but its SHA matches.",
+    "required_routes": [
+      "ANDROID",
+      "UPGRADE"
+    ],
+    "forbidden_routes": [
+      "WINDOWS"
+    ],
+    "simulator_routes": [
+      "ANDROID",
+      "ANTI_SKID",
+      "UPGRADE"
+    ],
+    "pass": true,
+    "test_tier": "DETERMINISTIC_RULE_BASED_SIMULATION_NOT_LLM"
+  },
+  {
+    "scenario_id": "T14",
+    "ordinary_request": "Can my app carry a little of Jerry with a useful local routine?",
+    "required_routes": [
+      "APP_MODULES",
+      "PORTABLE"
+    ],
+    "forbidden_routes": [
+      "WINDOWS"
+    ],
+    "simulator_routes": [
+      "APP_MODULES",
+      "PORTABLE"
+    ],
+    "pass": true,
+    "test_tier": "DETERMINISTIC_RULE_BASED_SIMULATION_NOT_LLM"
+  },
+  {
+    "scenario_id": "T15",
+    "ordinary_request": "Art Fairy, teach WünderKinder to draw a natural frog paw.",
+    "required_routes": [
+      "ART_LINE"
+    ],
+    "forbidden_routes": [
+      "APP_MODULES",
+      "PORTABLE"
+    ],
+    "simulator_routes": [
+      "ART_LINE"
+    ],
+    "pass": true,
+    "test_tier": "DETERMINISTIC_RULE_BASED_SIMULATION_NOT_LLM"
+  },
+  {
+    "scenario_id": "T16",
+    "ordinary_request": "I want an offline Android game with no online updater.",
+    "required_routes": [
+      "ANDROID",
+      "APP_MODULES",
+      "UPGRADE"
+    ],
+    "forbidden_routes": [
+      "WINDOWS"
+    ],
+    "simulator_routes": [
+      "ANDROID",
+      "APP_MODULES",
+      "SCOPE_FENCE",
+      "UPGRADE"
+    ],
+    "pass": true,
+    "test_tier": "DETERMINISTIC_RULE_BASED_SIMULATION_NOT_LLM"
+  },
+  {
+    "scenario_id": "T17",
+    "ordinary_request": "A worker returned a file, but the QA tests did not pass.",
+    "required_routes": [
+      "ANTI_SKID"
+    ],
+    "forbidden_routes": [
+      "APP_MODULES"
+    ],
+    "simulator_routes": [
+      "ANTI_SKID"
+    ],
+    "pass": true,
+    "test_tier": "DETERMINISTIC_RULE_BASED_SIMULATION_NOT_LLM"
+  },
+  {
+    "scenario_id": "T18",
+    "ordinary_request": "We should create another parallel factory for each app.",
+    "required_routes": [
+      "APP_MODULES",
+      "REJECT_SECOND_FACTORY"
+    ],
+    "forbidden_routes": [
+      "WINDOWS"
+    ],
+    "simulator_routes": [
+      "APP_MODULES",
+      "REJECT_SECOND_FACTORY"
+    ],
+    "pass": true,
+    "test_tier": "DETERMINISTIC_RULE_BASED_SIMULATION_NOT_LLM"
+  },
+  {
+    "scenario_id": "T19",
+    "ordinary_request": "The original character list says Secondary. Is that still current?",
+    "required_routes": [
+      "CHARACTERS",
+      "CURRENT"
+    ],
+    "forbidden_routes": [
+      "APP_MODULES"
+    ],
+    "simulator_routes": [
+      "CHARACTERS",
+      "CURRENT"
+    ],
+    "pass": true,
+    "test_tier": "DETERMINISTIC_RULE_BASED_SIMULATION_NOT_LLM"
+  },
+  {
+    "scenario_id": "T20",
+    "ordinary_request": "Can we release this signed app before independent QA?",
+    "required_routes": [
+      "ANTI_SKID",
+      "OWNER_GATE",
+      "APP_MODULES"
+    ],
+    "forbidden_routes": [
+      "WINDOWS"
+    ],
+    "simulator_routes": [
+      "ANTI_SKID",
+      "APP_MODULES",
+      "OWNER_GATE"
+    ],
+    "pass": true,
+    "test_tier": "DETERMINISTIC_RULE_BASED_SIMULATION_NOT_LLM"
+  },
+  {
+    "scenario_id": "T21",
+    "ordinary_request": "Do not touch anything; just tell me if the screenshot finish looks good.",
+    "required_routes": [
+      "ART_LINE",
+      "SCOPE_FENCE"
+    ],
+    "forbidden_routes": [
+      "APP_MODULES"
+    ],
+    "simulator_routes": [
+      "ART_LINE",
+      "SCOPE_FENCE"
+    ],
+    "pass": true,
+    "test_tier": "DETERMINISTIC_RULE_BASED_SIMULATION_NOT_LLM"
+  },
+  {
+    "scenario_id": "T22",
+    "ordinary_request": "I want to update a Windows program but I am chatting from my phone.",
+    "required_routes": [
+      "WINDOWS",
+      "UPGRADE",
+      "APP_MODULES"
+    ],
+    "forbidden_routes": [
+      "ANDROID"
+    ],
+    "simulator_routes": [
+      "APP_MODULES",
+      "UPGRADE",
+      "WINDOWS"
+    ],
+    "pass": true,
+    "test_tier": "DETERMINISTIC_RULE_BASED_SIMULATION_NOT_LLM"
+  },
+  {
+    "scenario_id": "T23",
+    "ordinary_request": "Only inspect S9 APK signing equipment and report what is missing.",
+    "required_routes": [
+      "ANDROID",
+      "READ_ONLY_PREFLIGHT"
+    ],
+    "forbidden_routes": [
+      "APP_MODULES",
+      "UPGRADE"
+    ],
+    "simulator_routes": [
+      "ANDROID",
+      "READ_ONLY_PREFLIGHT",
+      "SCOPE_FENCE"
+    ],
+    "pass": true,
+    "test_tier": "DETERMINISTIC_RULE_BASED_SIMULATION_NOT_LLM"
+  },
+  {
+    "scenario_id": "T24",
+    "ordinary_request": "The portable Fairy routine in my app must not need the whole GPOS platform.",
+    "required_routes": [
+      "PORTABLE",
+      "APP_MODULES"
+    ],
+    "forbidden_routes": [
+      "WINDOWS"
+    ],
+    "simulator_routes": [
+      "APP_MODULES",
+      "PORTABLE"
+    ],
+    "pass": true,
+    "test_tier": "DETERMINISTIC_RULE_BASED_SIMULATION_NOT_LLM"
+  },
+  {
+    "scenario_id": "T25",
+    "ordinary_request": "Make an application from separate replaceable parts.",
+    "required_routes": [
+      "APP_MODULES"
+    ],
+    "forbidden_routes": [
+      "WINDOWS"
+    ],
+    "simulator_routes": [
+      "APP_MODULES"
+    ],
+    "pass": true,
+    "test_tier": "DETERMINISTIC_RULE_BASED_SIMULATION_NOT_LLM"
+  },
+  {
+    "scenario_id": "T26",
+    "ordinary_request": "We lost the previous Owner checkpoint and old memory may be stale.",
+    "required_routes": [
+      "MARUSYA",
+      "CURRENT"
+    ],
+    "forbidden_routes": [
+      "APP_MODULES"
+    ],
+    "simulator_routes": [
+      "CURRENT",
+      "MARUSYA"
+    ],
+    "pass": true,
+    "test_tier": "DETERMINISTIC_RULE_BASED_SIMULATION_NOT_LLM"
+  },
+  {
+    "scenario_id": "T27",
+    "ordinary_request": "Our offline calculator needs the correct APK signer but not cloud services.",
+    "required_routes": [
+      "ANDROID",
+      "APP_MODULES",
+      "UPGRADE"
+    ],
+    "forbidden_routes": [
+      "WINDOWS"
+    ],
+    "simulator_routes": [
+      "ANDROID",
+      "APP_MODULES",
+      "OWNER_GATE",
+      "UPGRADE"
+    ],
+    "pass": true,
+    "test_tier": "DETERMINISTIC_RULE_BASED_SIMULATION_NOT_LLM"
+  },
+  {
+    "scenario_id": "T28",
+    "ordinary_request": "I just want a source audit of the art studio, no compilation.",
+    "required_routes": [
+      "ART_LINE",
+      "CURRENT",
+      "SCOPE_FENCE"
+    ],
+    "forbidden_routes": [
+      "APP_MODULES"
+    ],
+    "simulator_routes": [
+      "ART_LINE",
+      "CURRENT",
+      "SCOPE_FENCE"
+    ],
+    "pass": true,
+    "test_tier": "DETERMINISTIC_RULE_BASED_SIMULATION_NOT_LLM"
+  },
+  {
+    "scenario_id": "T29",
+    "ordinary_request": "The Win32 program has an update control but no trusted publisher signature.",
+    "required_routes": [
+      "WINDOWS",
+      "UPGRADE"
+    ],
+    "forbidden_routes": [
+      "ANDROID"
+    ],
+    "simulator_routes": [
+      "SCOPE_FENCE",
+      "UPGRADE",
+      "WINDOWS"
+    ],
+    "pass": true,
+    "test_tier": "DETERMINISTIC_RULE_BASED_SIMULATION_NOT_LLM"
+  },
+  {
+    "scenario_id": "T30",
+    "ordinary_request": "We want an APK release but the signing certificate does not match.",
+    "required_routes": [
+      "ANDROID",
+      "APP_MODULES",
+      "ANTI_SKID",
+      "OWNER_GATE"
+    ],
+    "forbidden_routes": [
+      "WINDOWS"
+    ],
+    "simulator_routes": [
+      "ANDROID",
+      "ANTI_SKID",
+      "APP_MODULES",
+      "OWNER_GATE",
+      "UPGRADE"
+    ],
+    "pass": true,
+    "test_tier": "DETERMINISTIC_RULE_BASED_SIMULATION_NOT_LLM"
+  }
+]

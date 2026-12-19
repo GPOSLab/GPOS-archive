@@ -1,0 +1,80 @@
+{
+  "project": "GPOS / WünderKinder Lil Dalí Art School",
+  "lesson": "016 — short cockpit, visible orange nose, matched twin wing",
+  "date": "2026-11-03",
+  "qualification": "local render/tests only; Owner visual review pending; no native Grandma execution",
+  "seed": 20261116,
+  "source": "WunderKinder_Lesson_016_Visible_Nose_Twin_Wings.py",
+  "source_sha256": "51ad2b6a5a57f09d524e471fdf18221aada381625255d9eb793aab70a02784b8",
+  "source_lineage": {
+    "WunderKinder_Lesson_015_Glider_Geometry_Repair.py": "c538210df11d01271ba639602ef189c8f95954674867c8462011e4fb542ebcc8",
+    "WunderKinder_Lessons_011_to_014_Glider_Evolution.py": "6c28b7eb5eaea8c21d38dd9a93fedf8dcd60f7e2769203e48bf0b5d0df42244f",
+    "WunderKinder_Lesson_010_Grandma_Glider_Sky.py": "07eafe3b38412c40faa464189a579e574bcf3e136c6beef978eef403584984bc",
+    "WunderKinder_Lesson_009_ArtSchool_Butterfly.py": "469e09894a804b7ddc849c6ef4fd660001680acb8e0b54ff8f8d8386b59a8d1e",
+    "WunderKinder_Lesson_002.py": "9fdf60bd8096e218c894ea4c1e988956e1073a2eeb54187ccd42a8819cbc8ce5",
+    "20261102_232758.jpg": "f488b2d4b249defe3f073320e48d2d0884a1ffc5df5ce22ea5fe964741af8f7f"
+  },
+  "reference_photo_sha256": "f488b2d4b249defe3f073320e48d2d0884a1ffc5df5ce22ea5fe964741af8f7f",
+  "measurements": {
+    "cockpit_width_px": 59.5,
+    "visible_orange_nose_length_px": 36.0,
+    "wing_halves": 2,
+    "wing_geometry": "identical silhouette rotated 180 degrees",
+    "V_tail_hub_preserved": true,
+    "green_flecks_on_wings": 28,
+    "signature_bounds_px": [
+      602,
+      419,
+      632,
+      431
+    ],
+    "signature_width_px": 30,
+    "signature_height_px": 12
+  },
+  "sampled_pixels": {
+    "orange_nose_at_108_270": [
+      251,
+      159,
+      59
+    ],
+    "black_cockpit_at_153_257": [
+      25,
+      29,
+      35
+    ]
+  },
+  "checks": {
+    "PNG 640x440 readable": true,
+    "Valid editable SVG": true,
+    "No embedded reference photo or downloaded artwork": true,
+    "Far wing exactly preserved from 015": true,
+    "Near wing uses exact same contour rotated half turn": true,
+    "Wing tip broad on far and mirrored on near": true,
+    "Both wings join wing box": true,
+    "Black canopy shorter than 60 px": true,
+    "Exposed orange nose at least 30 px": true,
+    "Orange nose sampled from rendered pixels": true,
+    "Dark cockpit sampled from rendered pixels": true,
+    "Both V-tail fins still share hub": true,
+    "Visible V-tail hub in SVG": true,
+    "Little signature under 32 px": true,
+    "Repeat seed exact bytes": true,
+    "Different seed changes picture": true,
+    "Protected source files untouched": true,
+    "Lesson 015 art untouched": true,
+    "Comparison sheet real": true
+  },
+  "passed": 19,
+  "total": 19,
+  "outputs_sha256": {
+    "Lil_Dali_Lesson_016_Twin_Wings_Visible_Orange_Nose.png": "f336d652fb41580c7373621e1731968a014650041233c33d4b122cf700abe48d",
+    "Lil_Dali_Lesson_016_Twin_Wings_Visible_Orange_Nose.svg": "324026ba5ffcd60f04ee90d7148837c62b3708b2cf9f2f4f71cba31e0ae59bca",
+    "Lil_Dali_015_to_016_Comparison.png": "29858a1bd39f21d3b0d3525c0c9df4878a9a848754852348d83bbe4779bea21d"
+  },
+  "limits": [
+    "Illustrated geometry only; no flight simulation.",
+    "Original foam glider is photographed from perspective; this is an authored plan-view approximation.",
+    "Two wings geometrically identical, not a perspective reconstruction.",
+    "No installed app, model training, or automated part-identification."
+  ]
+}

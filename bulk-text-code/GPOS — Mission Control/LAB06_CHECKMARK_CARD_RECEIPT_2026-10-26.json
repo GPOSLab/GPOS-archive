@@ -1,0 +1,34 @@
+{
+  "date": "2026-10-26",
+  "status": "YELLOW",
+  "scope": "source and Java stub child only",
+  "python_source_checks_pass": 18,
+  "java_stub_event_checks_pass": 16,
+  "native_android_compile": "NOT_RUN",
+  "native_android_runtime": "NOT_RUN",
+  "physical_s8_test": "NOT_RUN",
+  "permanent_owner_gate": "HOLD",
+  "source_original_preserved": true,
+  "files": {
+    "lab06_shared_form_patch.py": {
+      "sha256": "21c69a9699caf5f86292c03f8e02dc536ec76177247f791f7fdeac4368f7886b",
+      "bytes": 9922
+    },
+    "test_lab06_shared_form.py": {
+      "sha256": "1e3f536b7fc9522eebcea86901259a02ea089b7244e4c6de8f4c975604412383",
+      "bytes": 7033
+    },
+    "run_lab06_java_child.py": {
+      "sha256": "5840f80bfd074abbaad1e3024667a2c0dc9b79a0359b73b8236b2887178e5f51",
+      "bytes": 6115
+    },
+    "LAB06_JAVA_CHILD_VERIFICATION.json": {
+      "sha256": "d329d30ab0fb8c3d62ea9a6de4304d7be97cd1554cf6984d8b14f6b4d4ce02a7",
+      "bytes": 244
+    },
+    "GPOS_KEYGEN_LAB06_DISPOSABLE_CARD_2026-10-26.md": {
+      "sha256": "85f6ccf1b7956fc56d750650583ce1b5d509ac778f561f672610a929cf070322",
+      "bytes": 3940
+    }
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "schema": "gpos.keygen.m02.real-archive-audit/1",
+  "scope": "three preserved Library KeyGen build-packet archives, offline temporary copies; no APK native build/phone execution/keys",
+  "records": [
+    {
+      "archive": "GPOS_KeyGen_LAB04_Existing_Bakery_OwnerPatch_2026-10-25.zip",
+      "bytes": 7259714,
+      "sha256": "b95e159d6e34d310aa446a4d3422837ee92a8605912f456291056f73abdd044e",
+      "count": 34,
+      "crc_pass": true,
+      "names_safe": true,
+      "manifest_present": true,
+      "original_icon_sha256": "ba5561c4983430c27323d9f5d7a242631943fb9eee10eac6f9a70e1fe5aa806a",
+      "overlay_icon_sha256": "ba5561c4983430c27323d9f5d7a242631943fb9eee10eac6f9a70e1fe5aa806a",
+      "overlay_matches_approved": true,
+      "builder_legacy_sdk_string_guard": true,
+      "builder_v2_only_guard": true,
+      "builder_approved_icon_guard": true,
+      "patch_approved_icon_guard": false,
+      "builder_has_zipalign_p_flag": false,
+      "builder_has_legacy_zipalign_args": true,
+      "self_manifest_test": {
+        "returncode": 69,
+        "last_line": "PACKET_HOLD: checksum mismatch __pycache__/build_keygen_lab04.cpython-313.pyc"
+      },
+      "tamper_rejected": true
+    },
+    {
+      "archive": "GPOS_KeyGen_LAB04_Original_UI_Permanent_Update_Bakery_2026-10-25.zip",
+      "bytes": 7231796,
+      "sha256": "f90e5b4c8b980925e48040b1104fcb22e0f1d2a1ed8a9e42e81026645d29a01c",
+      "count": 37,
+      "crc_pass": true,
+      "names_safe": true,
+      "manifest_present": true,
+      "original_icon_sha256": "ba5561c4983430c27323d9f5d7a242631943fb9eee10eac6f9a70e1fe5aa806a",
+      "overlay_icon_sha256": "ba5561c4983430c27323d9f5d7a242631943fb9eee10eac6f9a70e1fe5aa806a",
+      "overlay_matches_approved": true,
+      "builder_legacy_sdk_string_guard": true,
+      "builder_v2_only_guard": true,
+      "builder_approved_icon_guard": true,
+      "patch_approved_icon_guard": true,
+      "builder_has_zipalign_p_flag": false,
+      "builder_has_legacy_zipalign_args": true,
+      "self_manifest_test": {
+        "returncode": 0,
+        "last_line": "PACKET_SHA256_PASS 36 files"
+      },
+      "tamper_rejected": true
+    },
+    {
+      "archive": "GPOS_KeyGen_LAB04_SourceHandoff_v03_2026-10-24.zip",
+      "bytes": 7253410,
+      "sha256": "afca3fdce581d99d22c7f6b62ad245c6c5098c13abaf4787a454a43df33a0ecf",
+      "count": 30,
+      "crc_pass": true,
+      "names_safe": true,
+      "manifest_present": true,
+      "original_icon_sha256": "ba5561c4983430c27323d9f5d7a242631943fb9eee10eac6f9a70e1fe5aa806a",
+      "overlay_icon_sha256": "4314b070b836449ceb4ed3ce0694d1b6f662c4bb44a80c2a5e99f1c9901777ae",
+      "overlay_matches_approved": false,
+      "builder_legacy_sdk_string_guard": true,
+      "builder_v2_only_guard": true,
+      "builder_approved_icon_guard": false,
+      "patch_approved_icon_guard": false,
+      "builder_has_zipalign_p_flag": false,
+      "builder_has_legacy_zipalign_args": true,
+      "self_manifest_test": {
+        "returncode": 0,
+        "last_line": "PACKET_SHA256_PASS 29 files"
+      },
+      "tamper_rejected": true
+    }
+  ]
+}

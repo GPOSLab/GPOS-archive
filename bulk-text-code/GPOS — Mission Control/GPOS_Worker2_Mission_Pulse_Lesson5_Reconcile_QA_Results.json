@@ -1,0 +1,247 @@
+{
+  "tests": 48,
+  "pass": 48,
+  "fail": 0,
+  "results": [
+    {
+      "name": "confirmed real-contract specimen (synthetic fresh clock)",
+      "status": "PASS",
+      "result": "EMITTED"
+    },
+    {
+      "name": "STARTED cannot report completion",
+      "status": "PASS",
+      "result": "SKIPPED_NOT_EXECUTED"
+    },
+    {
+      "name": "ACTIVE cannot report completion",
+      "status": "PASS",
+      "result": "SKIPPED_NOT_EXECUTED"
+    },
+    {
+      "name": "HOLD cannot falsely report done",
+      "status": "PASS",
+      "result": "SKIPPED_NOT_EXECUTED"
+    },
+    {
+      "name": "FAILED cannot falsely report done",
+      "status": "PASS",
+      "result": "SKIPPED_NOT_EXECUTED"
+    },
+    {
+      "name": "queue /finish string OK is insufficient",
+      "status": "PASS",
+      "result": "SKIPPED_UNCONFIRMED_TRANSITION"
+    },
+    {
+      "name": "lifecycle TERMINAL_NOOP insufficient",
+      "status": "PASS",
+      "result": "SKIPPED_UNCONFIRMED_TRANSITION"
+    },
+    {
+      "name": "lifecycle mismatched job id rejected",
+      "status": "PASS",
+      "result": "SKIPPED_UNCONFIRMED_TRANSITION"
+    },
+    {
+      "name": "lifecycle running is not done",
+      "status": "PASS",
+      "result": "SKIPPED_UNCONFIRMED_TRANSITION"
+    },
+    {
+      "name": "job still running rejected",
+      "status": "PASS",
+      "result": "HOLD_JOB_READBACK"
+    },
+    {
+      "name": "job worker wrong rejected",
+      "status": "PASS",
+      "result": "HOLD_JOB_READBACK"
+    },
+    {
+      "name": "receipt failed rejected",
+      "status": "PASS",
+      "result": "HOLD_RECEIPT_CONTRACT"
+    },
+    {
+      "name": "receipt worker wrong rejected",
+      "status": "PASS",
+      "result": "HOLD_RECEIPT_CONTRACT"
+    },
+    {
+      "name": "receipt command mismatch rejected",
+      "status": "PASS",
+      "result": "HOLD_RECEIPT_CONTRACT"
+    },
+    {
+      "name": "receipt event mismatch rejected",
+      "status": "PASS",
+      "result": "HOLD_RECEIPT_CONTRACT"
+    },
+    {
+      "name": "receipt job mismatch rejected",
+      "status": "PASS",
+      "result": "HOLD_RECEIPT_CONTRACT"
+    },
+    {
+      "name": "historical replay refused",
+      "status": "PASS",
+      "result": "HOLD_STALE_OR_CONTRADICTORY_TIME"
+    },
+    {
+      "name": "receipt clock contradiction refused",
+      "status": "PASS",
+      "result": "HOLD_STALE_OR_CONTRADICTORY_TIME"
+    },
+    {
+      "name": "unknown completion time refused",
+      "status": "PASS",
+      "result": "HOLD_STALE_OR_CONTRADICTORY_TIME"
+    },
+    {
+      "name": "job metadata unknown refused",
+      "status": "PASS",
+      "result": "HOLD_JOB_METADATA"
+    },
+    {
+      "name": "missing request identity refused",
+      "status": "PASS",
+      "result": "HOLD_UNTRUSTED_IDENTITY"
+    },
+    {
+      "name": "database insert failure surfaced without changing job",
+      "status": "PASS",
+      "result": "HOLD_PULSE_INSERT_FAILED"
+    },
+    {
+      "name": "database read exception contained",
+      "status": "PASS",
+      "result": "HOLD_PULSE_TRANSPORT_EXCEPTION"
+    },
+    {
+      "name": "existing different event same UUID refused",
+      "status": "PASS",
+      "result": "HOLD_EVENT_ID_COLLISION"
+    },
+    {
+      "name": "valid duplicate event is idempotent",
+      "status": "PASS",
+      "result": "ALREADY_EMITTED"
+    },
+    {
+      "name": "8 concurrent attempts yield 1 event via deterministic receipt PK",
+      "status": "PASS",
+      "result": "1 EMITTED / 7 ALREADY_EMITTED"
+    },
+    {
+      "name": "reconcile after queue finish OK with trusted job+receipt",
+      "status": "PASS",
+      "result": "EMITTED"
+    },
+    {
+      "name": "finish OK + receipt + done reconstitutes event at original completion time",
+      "status": "PASS",
+      "result": "EMITTED"
+    },
+    {
+      "name": "finish NOOP replay recovers ONLY via independent completed job and receipt",
+      "status": "PASS",
+      "result": "EMITTED"
+    },
+    {
+      "name": "two-hour recovered completion retains old timestamp, never new heartbeat",
+      "status": "PASS",
+      "result": "EMITTED"
+    },
+    {
+      "name": "bounded recovery within six hours succeeds",
+      "status": "PASS",
+      "result": "EMITTED"
+    },
+    {
+      "name": "recovery beyond six-hour cutoff refuses old job",
+      "status": "PASS",
+      "result": "HOLD_STALE_OR_CONTRADICTORY_TIME"
+    },
+    {
+      "name": "actual October 7 specimen never re-emitted as October 28 work",
+      "status": "PASS",
+      "result": "HOLD_STALE_OR_CONTRADICTORY_TIME"
+    },
+    {
+      "name": "invalid finish acknowledgment \"BAD\" refused",
+      "status": "PASS",
+      "result": "SKIPPED_QUEUE_NOT_CLOSED"
+    },
+    {
+      "name": "invalid finish acknowledgment \"CLAIMED\" refused",
+      "status": "PASS",
+      "result": "SKIPPED_QUEUE_NOT_CLOSED"
+    },
+    {
+      "name": "invalid finish acknowledgment \"FAILED\" refused",
+      "status": "PASS",
+      "result": "SKIPPED_QUEUE_NOT_CLOSED"
+    },
+    {
+      "name": "invalid finish acknowledgment \"\" refused",
+      "status": "PASS",
+      "result": "SKIPPED_QUEUE_NOT_CLOSED"
+    },
+    {
+      "name": "finish ACK cannot bypass receipt command correlation",
+      "status": "PASS",
+      "result": "HOLD_RECEIPT_CONTRACT"
+    },
+    {
+      "name": "finish ACK cannot make failed receipt green",
+      "status": "PASS",
+      "result": "HOLD_RECEIPT_CONTRACT"
+    },
+    {
+      "name": "finish ACK cannot override failed job",
+      "status": "PASS",
+      "result": "HOLD_JOB_READBACK"
+    },
+    {
+      "name": "FAILED finish cannot trigger success recovery",
+      "status": "PASS",
+      "result": "SKIPPED_NOT_EXECUTED"
+    },
+    {
+      "name": "TERMINAL_NOOP cannot itself prove success but finish receipt recovery can",
+      "status": "PASS",
+      "result": "EMITTED"
+    },
+    {
+      "name": "lifecycle transport fail then finish/replay recovers at-most-one event",
+      "status": "PASS",
+      "result": "HOLD → EMITTED → ALREADY_EMITTED"
+    },
+    {
+      "name": "persistent Pulse outage cannot overwrite confirmed job or fabricate event",
+      "status": "PASS",
+      "result": "HOLD / no event"
+    },
+    {
+      "name": "8 concurrent recovery retries converge to 1 receipt UUID",
+      "status": "PASS",
+      "result": "1 EMITTED / 7 ALREADY_EMITTED"
+    },
+    {
+      "name": "future-dated receipt refused",
+      "status": "PASS",
+      "result": "HOLD_STALE_OR_CONTRADICTORY_TIME"
+    },
+    {
+      "name": "invalid proof mode refuses event",
+      "status": "PASS",
+      "result": "HOLD_INVALID_PROOF_MODE"
+    },
+    {
+      "name": "patch preserves existing lifecycle and finish gates; no new endpoint",
+      "status": "PASS",
+      "result": "PASS"
+    }
+  ]
+}

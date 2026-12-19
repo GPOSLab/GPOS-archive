@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="GPOS Workshop Shards, manually constructed logo candidate">
+  <title>GPOS Workshop Shards — independent manual vector concept 01</title>
+  <desc>Four offset geometric fragments assemble into a square. One phosphor GPOS letter sits in each fragment. Owner and WünderKinder artwork remain separate.</desc>
+  <defs>
+    <linearGradient id="panelG" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#286549"/><stop offset="1" stop-color="#1C4B37"/></linearGradient>
+    <linearGradient id="panelO" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#37845F"/><stop offset="1" stop-color="#296A4C"/></linearGradient>
+    <linearGradient id="panelP" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#469B6E"/><stop offset="1" stop-color="#37885F"/></linearGradient>
+    <linearGradient id="panelS" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#5FBE87"/><stop offset="1" stop-color="#48A672"/></linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="64" fill="#020E0A"/>
+  <!-- Four deliberately non-identical fragments, made directly as editable vector paths -->
+  <path d="M68 72 L230 72 L243 174 L214 247 L75 221 Z" fill="url(#panelG)" stroke="#081A13" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M250 76 L439 69 L439 219 L322 242 L256 190 Z" fill="url(#panelO)" stroke="#081A13" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M75 238 L207 261 L247 326 L218 440 L70 440 Z" fill="url(#panelP)" stroke="#081A13" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M258 272 L325 259 L439 234 L443 440 L235 440 L263 331 Z" fill="url(#panelS)" stroke="#081A13" stroke-width="7" stroke-linejoin="round"/>
+  <!-- Gentle machining highlights: separate marks, not a generator effect -->
+  <path d="M80 88 L216 88 M269 92 L425 86 M86 257 L196 278 M335 277 L424 258" fill="none" stroke="#B5EBC1" stroke-width="3" opacity=".22" stroke-linecap="round"/>
+  <g font-family="DejaVu Sans,Arial,sans-serif" font-weight="800" font-size="115" fill="#C2FFC6" text-anchor="middle" paint-order="stroke fill" stroke="#134A32" stroke-width="1">
+    <text x="151" y="192">G</text>
+    <text x="345" y="194">O</text>
+    <text x="150" y="386">P</text>
+    <text x="346" y="386">S</text>
+  </g>
+</svg>

@@ -1,0 +1,212 @@
+{
+  "project": "GPOS / WünderKinder / Lil Dalí",
+  "mission": "Original incremental glider lessons 011–014",
+  "qualification": "Local authored procedural artwork only, no Grandma native rendering, Owner artistic acceptance pending",
+  "source": "WunderKinder_Lessons_011_to_014_Glider_Evolution.py",
+  "source_sha256": "6c28b7eb5eaea8c21d38dd9a93fedf8dcd60f7e2769203e48bf0b5d0df42244f",
+  "reference_image": "20261102_232758.jpg",
+  "protected_original_hashes": {
+    "WunderKinder_Lesson_010_Grandma_Glider_Sky.py": "07eafe3b38412c40faa464189a579e574bcf3e136c6beef978eef403584984bc",
+    "WunderKinder_Lesson_009_ArtSchool_Butterfly.py": "469e09894a804b7ddc849c6ef4fd660001680acb8e0b54ff8f8d8386b59a8d1e",
+    "WunderKinder_Lesson_002.py": "9fdf60bd8096e218c894ea4c1e988956e1073a2eeb54187ccd42a8819cbc8ce5",
+    "20261102_232758.jpg": "f488b2d4b249defe3f073320e48d2d0884a1ffc5df5ce22ea5fe964741af8f7f"
+  },
+  "note": "Python and NumPy used as execution/compositing infrastructure, not external model or artwork; drawing primitives are authored WünderKinder geometry.",
+  "lessons": {
+    "11": {
+      "title": "Balanced Wings",
+      "png": "Lil_Dali_Lesson_11_Balanced_Wings.png",
+      "svg": "Lil_Dali_Lesson_11_Balanced_Wings.svg",
+      "png_bytes": 25938,
+      "sha256_png": "41bade5fd6e86c3317706b31fd6008dd6af145cf3285f992fb26878e1090b721",
+      "sha256_svg": "371d9dc2515861fb12103032d5402fc4987d6235963bcea5ca50aae7cbd15b51",
+      "meta": {
+        "lesson": 11,
+        "title": "Balanced Wings",
+        "size": [
+          640,
+          440
+        ],
+        "seed": 20261111,
+        "procedural_engine": "original WK Canvas/Pen/Bezier/polygon with numpy vectorized compositing",
+        "no_external_generator": true,
+        "source_reference": "Owner orange foam glider photo",
+        "no_photo_pixels": true,
+        "layers": 111,
+        "vector_primitives": 111,
+        "green_wing_flecks": 30,
+        "wing_components": 2,
+        "tail_components": 2,
+        "nose": true,
+        "full_airplane_transform_degrees": 0.0,
+        "signature_bounds_px": [
+          602,
+          419,
+          632,
+          431
+        ],
+        "signature_width_px": 30,
+        "signature_height_px": 12
+      }
+    },
+    "12": {
+      "title": "Bank and Glide",
+      "png": "Lil_Dali_Lesson_12_Bank_and_Glide.png",
+      "svg": "Lil_Dali_Lesson_12_Bank_and_Glide.svg",
+      "png_bytes": 27813,
+      "sha256_png": "171acbbcc1cac91a47426e3d38b314803c35415b1f6e6ba4432d0675e0ec8c9e",
+      "sha256_svg": "4935088c1f28f66046296563e306bfbf85c6898a7a10e38f89a31b7fef2db5bf",
+      "meta": {
+        "lesson": 12,
+        "title": "Bank and Glide",
+        "size": [
+          640,
+          440
+        ],
+        "seed": 20261111,
+        "procedural_engine": "original WK Canvas/Pen/Bezier/polygon with numpy vectorized compositing",
+        "no_external_generator": true,
+        "source_reference": "Owner orange foam glider photo",
+        "no_photo_pixels": true,
+        "layers": 115,
+        "vector_primitives": 115,
+        "green_wing_flecks": 30,
+        "wing_components": 2,
+        "tail_components": 2,
+        "nose": true,
+        "full_airplane_transform_degrees": -6.5,
+        "signature_bounds_px": [
+          602,
+          419,
+          632,
+          431
+        ],
+        "signature_width_px": 30,
+        "signature_height_px": 12
+      }
+    },
+    "13": {
+      "title": "Air and Clouds",
+      "png": "Lil_Dali_Lesson_13_Air_and_Clouds.png",
+      "svg": "Lil_Dali_Lesson_13_Air_and_Clouds.svg",
+      "png_bytes": 32466,
+      "sha256_png": "0fbeef94b731a03f620d21393761e34fa8a4e85c0bc91aa78a3f75182d0c3e69",
+      "sha256_svg": "0b710270cebde614f1939279b58d9426e969ed6860ca42b2d5ff54c9ac89ac28",
+      "meta": {
+        "lesson": 13,
+        "title": "Air and Clouds",
+        "size": [
+          640,
+          440
+        ],
+        "seed": 20261111,
+        "procedural_engine": "original WK Canvas/Pen/Bezier/polygon with numpy vectorized compositing",
+        "no_external_generator": true,
+        "source_reference": "Owner orange foam glider photo",
+        "no_photo_pixels": true,
+        "layers": 157,
+        "vector_primitives": 157,
+        "green_wing_flecks": 30,
+        "wing_components": 2,
+        "tail_components": 2,
+        "nose": true,
+        "full_airplane_transform_degrees": -6.5,
+        "signature_bounds_px": [
+          602,
+          419,
+          632,
+          431
+        ],
+        "signature_width_px": 30,
+        "signature_height_px": 12
+      }
+    },
+    "14": {
+      "title": "The Orange Glider Adventure",
+      "png": "Lil_Dali_Lesson_14_The_Orange_Glider_Adventure.png",
+      "svg": "Lil_Dali_Lesson_14_The_Orange_Glider_Adventure.svg",
+      "png_bytes": 34462,
+      "sha256_png": "208423be73a7ea64403a6f37972eb3b04f73dc55a9a8feffc4dc27f6cad0304e",
+      "sha256_svg": "47149e7a659ab393a72ff60e9d837ac2eb3550c53b45e411d1cb65b368b8d6b2",
+      "meta": {
+        "lesson": 14,
+        "title": "The Orange Glider Adventure",
+        "size": [
+          640,
+          440
+        ],
+        "seed": 20261111,
+        "procedural_engine": "original WK Canvas/Pen/Bezier/polygon with numpy vectorized compositing",
+        "no_external_generator": true,
+        "source_reference": "Owner orange foam glider photo",
+        "no_photo_pixels": true,
+        "layers": 177,
+        "vector_primitives": 177,
+        "green_wing_flecks": 30,
+        "wing_components": 2,
+        "tail_components": 2,
+        "nose": true,
+        "full_airplane_transform_degrees": -8.5,
+        "signature_bounds_px": [
+          602,
+          419,
+          632,
+          431
+        ],
+        "signature_width_px": 30,
+        "signature_height_px": 12
+      }
+    }
+  },
+  "checks": {
+    "11": {
+      "PNG bytes": true,
+      "SVG validates": true,
+      "Own vector geometry no embedded images": true,
+      "Nose on wing-body-tails": true,
+      "30 green wing flecks": true,
+      "Tiny signature": true,
+      "Photo untouched": true,
+      "Motion transform lesson progression": true,
+      "Cloud sophistication progress": true
+    },
+    "12": {
+      "PNG bytes": true,
+      "SVG validates": true,
+      "Own vector geometry no embedded images": true,
+      "Nose on wing-body-tails": true,
+      "30 green wing flecks": true,
+      "Tiny signature": true,
+      "Photo untouched": true,
+      "Motion transform lesson progression": true,
+      "Cloud sophistication progress": true
+    },
+    "13": {
+      "PNG bytes": true,
+      "SVG validates": true,
+      "Own vector geometry no embedded images": true,
+      "Nose on wing-body-tails": true,
+      "30 green wing flecks": true,
+      "Tiny signature": true,
+      "Photo untouched": true,
+      "Motion transform lesson progression": true,
+      "Cloud sophistication progress": true
+    },
+    "14": {
+      "PNG bytes": true,
+      "SVG validates": true,
+      "Own vector geometry no embedded images": true,
+      "Nose on wing-body-tails": true,
+      "30 green wing flecks": true,
+      "Tiny signature": true,
+      "Photo untouched": true,
+      "Motion transform lesson progression": true,
+      "Cloud sophistication progress": true,
+      "Same-seed repeat render identical": true
+    },
+    "protected originals unchanged": true
+  },
+  "passed": 38,
+  "total": 38,
+  "owner_gate": "No install, APK, phone deployment or production replacement; review images first."
+}
