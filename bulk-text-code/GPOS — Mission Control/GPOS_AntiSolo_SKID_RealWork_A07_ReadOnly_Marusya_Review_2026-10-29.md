@@ -1,0 +1,54 @@
+# GPOS — Anti-Solo SKID / TOOL006 A07 real-work evidence review
+
+**Date:** 2026-10-29 America/Toronto  
+**Destination/home:** `/GPOS/Donkeys_Laboratory/` (additive Marusya checkpoint only).  
+**Owner request:** Recover latest Anti-Solo SKID records and TOOL006 A07 from connected GPOS Library and Dropbox; select smallest material crew; classify actual readiness and missing wiring; use Disposable Teen only if a newly material test is required; preserve result.  
+**Mode / Owner fences:** read-only source and ZIP inspection. No production, GitHub, device, purchase, protected change, deployment, native runner, Fairy execution, or new test campaign.
+
+## 🍺 Practical result
+**GREEN** — existing A07 repaired disposable integrated package was found in its proper TOOL006 Tool Room Library home and independently re-read as raw bytes, with all 62 manifest-pinned files matching sizes and SHA-256, good ZIP CRC and 65 unique members. **YELLOW** — qualification is bounded to offline Python admission and the previously demonstrated explicit LAB06 Go worker pipeline; neither the new package nor this review represents a production activation or fresh full-chain run. **ORANGE** — authenticated incoming ChatGPT Project/message identity → automatic TOOL006 native execution remains **NOT PROVEN / NO QUALIFIED ROAD EXPOSED**; Shaun R-014F OPEN. **PURPLE HOLD** — host activation, all-chat ingress, production, protected originals and external writes remain human-authorized gates.
+
+## Live source retrieval and exact A07 bytes
+- Canonical A07 pointer: `/GPOS/Tool Room/TOOL-006 Mission Control/TOOL006_A07_LATEST_DISPOSABLE_CANDIDATE_SHELF_POINTER_2026-10-29.md` (`file_00000000281081f5b22d20cdb5e25860`; modified 2026-10-29 23:12 UTC). This is a **shelf pointer, not governing CURRENT**.
+- Latest integrated candidate: `/GPOS/Tool Room/TOOL-006 Mission Control/GPOS_AntiSolo_SKID_A07_Integrated_Disposable_Batch_2026-10-29.zip` (`file_00000000ac6481f5b1c85b2a9a64a7fb`). Materialized raw source for **read-only integrity inspection only**. Bytes **5,285,652**; SHA-256 **`2dfe4caef2b90954869abfeab1f65747d934d46010b3a9d0cb5ea5b4983d48cc`**; **65 unique ZIP entries**; `ZipFile.testzip()` returned no bad member; **62/62** manifest-pinned assembly entries resolved uniquely and matched size + SHA-256. No program in the ZIP was executed.
+- Embedded A07: `TOOL006_LOCAL_DISPOSABLE/gpos_tool006_link_slice01.py`; SHA-256 **`93a14f1c66afa159a7014850b84716665cf2666c5d0bfb3db982a391bda03b72`**; verified exact guard `need(card['job_id'] not in predecessors, 'HOLD_DUPLICATE_JOB_ID')` is present. This is the previously tested, isolated two-line candidate, not a protected source edit.
+- Embedded scope `TOOL006_LOCAL_DISPOSABLE/SCOPED_CURRENT/ANTISKID_SCOPE_CARD_LOCAL.json` declares `native_chat_message_hook=false`, `workstream_chat_owner_proven=false`, `offline_authority=OFFLINE_DISPOSABLE_LAB_ONLY`, `approved_production_intents=[]`, and `--workstream` is caller-declared. Frozen CURRENT inside the ZIP is **not** verified live currentness. The embedded batch manifest says `R_014F=OPEN_UNPROMPTED_NATURAL_JOB_NOT_PROVEN`.
+- Independent earlier witness: `/GPOS/Donkeys_Laboratory/GPOS_AntiSolo_SKID_A07_Integration_Witness_2026-10-29.json` (`file_000000008c1881f5a9aa1939b2515731`). Its reported ZIP hash, bytes and candidate source hash matched the new read-back. Its test outcomes were **read**, not rerun.
+
+## Existing qualification — preserve exact scope
+- `/GPOS/Donkeys_Laboratory/GPOS_AntiSolo_SKID_DisposableTeen_JobID_Repair_Marusya_2026-10-29.md`: original duplicate-ID admission flaw reproduced against protected original without invoking a worker; candidate repaired in isolated source; **8/8 gate checks**, **14/14 source/receipt assertions**, **one** four-worker native LAB06 Go chain on an extracted disposable copy. Earlier first checker failed due to a receipt schema mix-up; checker corrected without rerunning LAB06. These are not 22 independent application tests.
+- `/GPOS/Donkeys_Laboratory/GPOS_AntiSolo_SKID_A07_OnePass_Integration_Marusya_2026-10-29.md`: rebuilt integrated A07 package and one **two-case** new-ID/duplicate-ID admission smoke PASSED; **zero** fresh LAB06 and Evidence Fairy invocations at this packaging step. Prior four-worker evidence reused, original sources preserved. The initial ZIP-assembler shared ZipInfo mistake was documented and corrected in the resulting candidate; not an A07 functional failure.
+- Existing LAB06 source/evidence/archive/local-delivery, Evidence Fairy prior receipts and TOOL006/Sanity local chain: **explicit disposable Linux route qualified within recorded scope**. No autonomous per-message dispatch, no independent human/Fairy process implied by character names.
+- No new material change to test and no changed dependency requiring a new execution was found in this mission. **Disposable Teen considered, NOT FIRED; new test count 0.** The action this turn was read-only byte inspection, not another acceptance campaign.
+
+## Current governance and identity checks
+- `/GPOS/Jims Library/GPOS_CREW_RUNTIME_LOCK_CURRENT.md` (Library `file_00000000858c81f5a090f760e04e6c29`): CURRENT → consider whole qualified pool → smallest material crew → exact observable method effect; named-only is not FIRED. Marusya and Bone Watch at substantive closeout. This mission's Owner prompt explicitly requests specialist selection, so successful selection here **does not** qualify as unprompted first-pass R-014F closure.
+- `/GPOS/Jims Library/GPOS_RELIABILITY_DEPARTMENT_CURRENT.md` (Library `file_000000004bc881f5aa6f2c34e7b282ab`): Shaun R-014F must remain OPEN/APPLIED-NOT-PROVEN until materially different natural jobs demonstrate expected crew routing without Owner reminders. Avoid introducing another reliability family.
+- `/GPOS/Donkeys_Laboratory/GPOS_AntiSolo_SKID_Host_Ingress_Decision_2026-10-29.md`: no exposed authenticated ChatGPT message→TOOL006 native ingress; explicit local CLI and model instruction adherence are different from automated execution.
+- `/GPOS/Donkeys_Laboratory/GPOS_AntiSolo_SKID_R014F_RealWork_Observation_2026-10-29.md`: previously observed Owner-caught Material Factory role miss, reported KeyGen product test without automatic crew proof, and internally caught wrong-chat near miss. All remain historical observations, not a fresh natural PASS.
+- `/GPOS/Donkeys_Laboratory/GPOS_Disposable_Teen_Default_Routing_Owner_Direction_2026-10-29.md`: consider Disposable Teen first **when** an isolated meaningful test is needed and qualified; no rerun for unchanged source, no simulated-FIRED claims.
+
+## Dropbox compared, not used as CURRENT
+Connected Dropbox root listing had `/GPOS Doomsday`, `/GPOS Signing Vault` and unrelated entries; searches `AntiSKID`, `A07`, `Anti-Solo` found no matching current files. `/GPOS Doomsday/` listing showed **October 13 critical-core snapshot**, its hash/report and September 27 save point, not October 29 A07. The October 13 report explicitly says `CLOUD STATUS: NOT UPLOADED` and notes that archive's scope excludes selected files/folders; metadata now shows an archive in Dropbox. This is an **historical report/backup state conflict**, not proof the source machine or today's Library is synchronized. Do not equate Dropbox backup with current live A07, enter Signing Vault, overwrite archive, or claim all backups verified.
+
+## CREW FIRED — concrete analytical methods in this turn, NOT autonomous agents
+- **Gertruda + Dobby + Ray / RIGHT MEMORY & CELLAR BEFORE BUILD:** followed exact canonical Library homes instead of older Dropbox backup; materialized latest A07 artifact and checked reported SHA vs actual bytes; original protected files untouched.
+- **Mario / TOOL006 NERVES:** compared embedded entrypoint scope contract to required chat-ingress route; identified caller-declared identity and absent verified native hook.
+- **Jerry / FLYPAPER:** separated candidate-packaging PASS, prior native lab workers, current live host status, and unresolved all-chat dispatch; rejected treating this prompted review as a natural PASS.
+- **Shaun / NAIL IT DOWN:** expected automatic relevant-crew behavior vs actual unproven native ingress and recorded Owner-caught recurrences; retained R-014F OPEN.
+- **Farnsworth / Donkey claim challenge:** examined original witness vs newly recovered ZIP bytes; 62/62 sizes/hashes/CRC checked without claiming new functional tests. No independent second human or autonomous QA agent was dispatched.
+- **Chef / LAST CALL:** stopped before redundant Disposable Teen tests and before deployment/production gates.
+- **Marusya:** this separate additive Library handoff; no authority replacement or original overwritten.
+- **Bone Smuggler:** reusable proof-seam finding marked candidate only; no appraisal/promoted Bone/XP.
+
+## Next useful action and hold conditions
+**GPOS STAGE:** On the next **ordinary, different** authorized substantive GPOS job, invoke the existing global Crew Runtime Lock conversationally on the **first pass**, recover that job's exact CURRENT, choose the smallest qualified crew and actually use available relevant tools; record which methods had observable effects versus NOT FIRED/HOLD. Capture whether the Owner had to remind GPOS of crew/currentness. Preserve the genuine natural outcome in that job's established home and update **existing** Shaun R-014F watch evidence only when material. Do not construct a synthetic Anti-Solo-only drill or rerun A07.
+
+**Engineering road still missing:** an independently authenticated incoming ChatGPT message/project identity and an authorized native adapter that actually dispatches to TOOL006; this is **NOT QUALIFIED**, cannot be inferred from a local CLI `--workstream`, a ChatGPT instruction, a cloud endpoint, or a ZIP receipt. If a supported host ingress later becomes available, first inspect it and request exact Owner authorization before any protected activation.
+
+**OWNER STAGE:** None for this read-only finding. No downloads/manual source ferry, payments, device tests, GitHub, deployments or new infrastructure required.
+
+**GPOS OPINION — GREEN** for read-only recovered source identity, static integrity, and correct bounded test reuse; **ORANGE** for all-chat automatic crew ignition; **PURPLE** for live activation. **Independent DM OPINION — YELLOW/ORANGE:** the component is credible as an offline integrated candidate, not a working native cross-chat protection mechanism.
+
+## BONE WATCH / MINING FINDINGS
+Existing doctrine sharpened, not promoted: **manifest/ZIP integrity ≠ currentness/authority ≠ live execution ≠ autonomous crew routing**. Use proven last-known-good and real-work natural observations; no new Bone, case, character XP or test credited. This note is an additive record, not a replacement `CURRENT` or a retroactive test receipt.

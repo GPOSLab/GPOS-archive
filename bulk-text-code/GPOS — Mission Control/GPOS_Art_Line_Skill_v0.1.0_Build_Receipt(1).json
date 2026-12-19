@@ -1,0 +1,34 @@
+{
+  "package": "GPOS Art Line standalone Skill v0.1.0",
+  "type": "single-skill installable candidate / instructions + references, not executable engines",
+  "source_date": "2026-11-20",
+  "file": "GPOS_Art_Line_Standalone_Skill_v0.1.0_CANDIDATE.zip",
+  "package_size_bytes": 23638,
+  "package_sha256": "5e2332b464c521867398128eb8b5ff75469a61f6023180bf9ebc93d871a3f4f8",
+  "members": 11,
+  "source_contract_tests": {
+    "passed": 33,
+    "total": 33
+  },
+  "fresh_zip_extraction_contract_tests": {
+    "passed": 33,
+    "total": 33
+  },
+  "zip_crc": "PASS",
+  "sha256_manifest": "PASS: all source members checked",
+  "distinct_workshops": 11,
+  "documentation_references": 5,
+  "native_engine_binaries_included": false,
+  "separate_skill_installed": false,
+  "automatic_chat_ingress_proven": false,
+  "actual_original_art_engines_executed_in_this_package_build": false,
+  "existing_gpos_universe_changed": false,
+  "existing_art_school_changed": false,
+  "existing_tool006_changed": false,
+  "notes": [
+    "No native/Grandpa/Grandma deployment",
+    "No original artwork or images generated in this packaging job",
+    "No Owner release/signing/installation bypass",
+    "Source QA is not native Skill picker acceptance"
+  ]
+}

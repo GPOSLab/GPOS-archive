@@ -1,0 +1,411 @@
+{
+  "actual_independent_model_calls": 0,
+  "date": "2026-11-05 America/Toronto",
+  "decision": "DO_NOT_INSTALL_OR_CALL_AI_YET",
+  "host_verdict": "YELLOW_CANDIDATE_ORANGE_EXECUTION",
+  "host_writes": 0,
+  "installs": 0,
+  "kind": "DISPOSABLE_LAB04_METHOD_EXTENSION_NOT_PRODUCTION_CARTRIDGE",
+  "messages": 8,
+  "model_downloads": 0,
+  "next": "Identify a permitted non-RDC path to Grandpa and attest its current state, then request the appropriate Owner gate for a small offline local model install and bounded invocation",
+  "original_ant_farm_zip_sha256": "182b7239fef730265e113e2a89c9d97d93252e0474dc8cc90a6a4b8b67ed1dc9",
+  "outside_inference_services_called": 0,
+  "peer_tool_calls": 2,
+  "phone_actions": 0,
+  "pids": {
+    "HOST_QA": 1861,
+    "HOST_RESEARCH": 1860
+  },
+  "processes": 2,
+  "protected_changes": 0,
+  "qa": {
+    "accepted": true,
+    "actual_independent_model_calls": 0,
+    "next_actor": "TOOL006 Host Integration / Mario+Luigi; Mayya challenges connection proof",
+    "owner_gate": "PURPLE_BEFORE_LOCAL_INSTALL_OR_NEW_HOST_CONNECTION",
+    "type": "QA_ACCEPTANCE",
+    "worker_pid": 1861,
+    "worker_role": "HOST_QA"
+  },
+  "rdc_calls": 0,
+  "receipt": [
+    {
+      "recipient": "HOST_RESEARCH",
+      "reply": {
+        "tools": [
+          "describe_candidate",
+          "check_local_runtime"
+        ],
+        "type": "CAPABILITIES",
+        "worker_pid": 1860,
+        "worker_role": "HOST_RESEARCH"
+      },
+      "reply_sha256": "3b04256a07ccb85ddc68c8368fab44143e7b792ba7d870693ce52e19a1bcdb2e",
+      "request": {
+        "op": "CAPABILITIES"
+      },
+      "request_sha256": "744249900945413e3693534f2c46942f31a3e5d98040c447f449df66bc2c33d2",
+      "sender": "TOOL006",
+      "seq": 1
+    },
+    {
+      "recipient": "HOST_QA",
+      "reply": {
+        "tools": [
+          "challenge_candidate"
+        ],
+        "type": "CAPABILITIES",
+        "worker_pid": 1861,
+        "worker_role": "HOST_QA"
+      },
+      "reply_sha256": "15b7addd573ab1f0d1233d2043609002815b17f631928cf05b8e925c7bbe0fcd",
+      "request": {
+        "op": "CAPABILITIES"
+      },
+      "request_sha256": "744249900945413e3693534f2c46942f31a3e5d98040c447f449df66bc2c33d2",
+      "sender": "TOOL006",
+      "seq": 2
+    },
+    {
+      "recipient": "HOST_RESEARCH",
+      "reply": {
+        "from": "HOST_RESEARCH",
+        "payload": {
+          "hardware": {
+            "cpu": "i7-8665U 4-core/8-thread",
+            "current_host_live_benchmark": false,
+            "current_machine_reachable_proven": false,
+            "host": "Grandpa / Dell Latitude 5300",
+            "model_server_installed_proven": false,
+            "model_weights_installed_proven": false,
+            "os": "Windows 10 Pro 22H2 x64",
+            "ram_mib": 8192,
+            "source": "GPOS Grandpa 2.0 October 28 Owner hardware snapshot (Project Pasted text.txt)",
+            "source_date": "2026-10-28"
+          },
+          "model_reference": {
+            "installed_locally": false,
+            "model_speed_qualified": false,
+            "name": "Qwen3-1.7B GGUF Q4_K_M",
+            "offline_inference_possible_in_principle": true,
+            "verified_docs": "ggml-org/Qwen3-1.7B-GGUF and ggml-org/llama.cpp/tools/server/README.md",
+            "weight_bytes_published_approx": 1280000000
+          }
+        },
+        "question": "Is the existing Grandpa device ready for separate local model calls without RDC or a new service?",
+        "to": "HOST_QA",
+        "tool": "challenge_candidate",
+        "type": "PEER_REQUEST",
+        "worker_pid": 1860,
+        "worker_role": "HOST_RESEARCH"
+      },
+      "reply_sha256": "27af0941f3472680d734f9d5b66da4a1626d4059b748ec6ea37e085ed813c70d",
+      "request": {
+        "op": "START"
+      },
+      "request_sha256": "05088549bcab1d9100fa0416703149efedc57b94d528fddb46ad39d87b636431",
+      "sender": "TOOL006",
+      "seq": 3
+    },
+    {
+      "recipient": "HOST_QA",
+      "reply": {
+        "from": "HOST_QA",
+        "payload": {
+          "scope": "READ_ONLY_CONTAINER_INVENTORY"
+        },
+        "question": "Before claiming an independent AI host, show actual local runners/weights and whether the owned PC is reachable",
+        "to": "HOST_RESEARCH",
+        "tool": "check_local_runtime",
+        "type": "PEER_REQUEST",
+        "worker_pid": 1861,
+        "worker_role": "HOST_QA"
+      },
+      "reply_sha256": "33aa2dbaf0c8ea31e0322c2131bd399f804e68f36d794aa80af5e0ac1a0367eb",
+      "request": {
+        "op": "EXEC_TOOL",
+        "payload": {
+          "hardware": {
+            "cpu": "i7-8665U 4-core/8-thread",
+            "current_host_live_benchmark": false,
+            "current_machine_reachable_proven": false,
+            "host": "Grandpa / Dell Latitude 5300",
+            "model_server_installed_proven": false,
+            "model_weights_installed_proven": false,
+            "os": "Windows 10 Pro 22H2 x64",
+            "ram_mib": 8192,
+            "source": "GPOS Grandpa 2.0 October 28 Owner hardware snapshot (Project Pasted text.txt)",
+            "source_date": "2026-10-28"
+          },
+          "model_reference": {
+            "installed_locally": false,
+            "model_speed_qualified": false,
+            "name": "Qwen3-1.7B GGUF Q4_K_M",
+            "offline_inference_possible_in_principle": true,
+            "verified_docs": "ggml-org/Qwen3-1.7B-GGUF and ggml-org/llama.cpp/tools/server/README.md",
+            "weight_bytes_published_approx": 1280000000
+          }
+        },
+        "tool": "challenge_candidate"
+      },
+      "request_sha256": "cbe8a5b44aaa6587befe497469dc9e9eca06406cf9e05db23bc7f70e8722a363",
+      "sender": "HOST_RESEARCH",
+      "seq": 4
+    },
+    {
+      "recipient": "HOST_RESEARCH",
+      "reply": {
+        "facts": {
+          "checked_root_count": 3,
+          "container": "temporary ChatGPT Linux, NOT Grandpa",
+          "model_weights_found_in_checked_locations": false,
+          "reachable_owned_host_proven": false,
+          "runner_found": {
+            "llama-cli": false,
+            "llama-run": false,
+            "llama-server": false,
+            "llamafile": false,
+            "ollama": false,
+            "vllm": false
+          }
+        },
+        "tool": "check_local_runtime",
+        "type": "TOOL_RESULT",
+        "worker_pid": 1860,
+        "worker_role": "HOST_RESEARCH"
+      },
+      "reply_sha256": "5ba58afc14b9543d1c4d14f3d95a23d94fbb142dbddb2e7f5864be45e0d659d3",
+      "request": {
+        "op": "EXEC_TOOL",
+        "tool": "check_local_runtime"
+      },
+      "request_sha256": "dd382abd8438b4832128757efff4821e3feb1e7ad4281821ab966396a9fc79bf",
+      "sender": "HOST_QA",
+      "seq": 5
+    },
+    {
+      "recipient": "HOST_QA",
+      "reply": {
+        "chat_container_runtime": {
+          "checked_root_count": 3,
+          "container": "temporary ChatGPT Linux, NOT Grandpa",
+          "model_weights_found_in_checked_locations": false,
+          "reachable_owned_host_proven": false,
+          "runner_found": {
+            "llama-cli": false,
+            "llama-run": false,
+            "llama-server": false,
+            "llamafile": false,
+            "ollama": false,
+            "vllm": false
+          }
+        },
+        "constraints": [
+          "NO_RDC",
+          "NO_OUTSIDE_INFERENCE_SERVICE",
+          "NO_UNAPPROVED_INSTALL",
+          "NO_PRETEND_AGENTS"
+        ],
+        "grandpa_current_status": "UNVERIFIED",
+        "hardware_plausible": true,
+        "limitation": "No inference calls; documented hardware does not prove live reachable host",
+        "model_file_not_present": true,
+        "type": "HOST_AUDIT",
+        "verdict": "HOLD_NOT_REACHABLE_OR_NOT_INSTALLED",
+        "worker_pid": 1861,
+        "worker_role": "HOST_QA"
+      },
+      "reply_sha256": "800205c51cb512215f23f16b18952c1788b537de0fec12f7ccc30d811604205a",
+      "request": {
+        "inventory": {
+          "facts": {
+            "checked_root_count": 3,
+            "container": "temporary ChatGPT Linux, NOT Grandpa",
+            "model_weights_found_in_checked_locations": false,
+            "reachable_owned_host_proven": false,
+            "runner_found": {
+              "llama-cli": false,
+              "llama-run": false,
+              "llama-server": false,
+              "llamafile": false,
+              "ollama": false,
+              "vllm": false
+            }
+          },
+          "tool": "check_local_runtime",
+          "type": "TOOL_RESULT",
+          "worker_pid": 1860,
+          "worker_role": "HOST_RESEARCH"
+        },
+        "op": "INTEGRATE_INVENTORY"
+      },
+      "request_sha256": "80ece3c28815a7a8ed1428862770a2ea31754f91ca1577909650a39853a54463",
+      "sender": "HOST_RESEARCH",
+      "seq": 6
+    },
+    {
+      "recipient": "HOST_RESEARCH",
+      "reply": {
+        "candidate": "Grandpa",
+        "decision": "DO_NOT_INSTALL_OR_CALL_AI_YET",
+        "evidence": {
+          "chat_container_runtime": {
+            "checked_root_count": 3,
+            "container": "temporary ChatGPT Linux, NOT Grandpa",
+            "model_weights_found_in_checked_locations": false,
+            "reachable_owned_host_proven": false,
+            "runner_found": {
+              "llama-cli": false,
+              "llama-run": false,
+              "llama-server": false,
+              "llamafile": false,
+              "ollama": false,
+              "vllm": false
+            }
+          },
+          "constraints": [
+            "NO_RDC",
+            "NO_OUTSIDE_INFERENCE_SERVICE",
+            "NO_UNAPPROVED_INSTALL",
+            "NO_PRETEND_AGENTS"
+          ],
+          "grandpa_current_status": "UNVERIFIED",
+          "hardware_plausible": true,
+          "limitation": "No inference calls; documented hardware does not prove live reachable host",
+          "model_file_not_present": true,
+          "type": "HOST_AUDIT",
+          "verdict": "HOLD_NOT_REACHABLE_OR_NOT_INSTALLED",
+          "worker_pid": 1861,
+          "worker_role": "HOST_QA"
+        },
+        "next": "Identify a permitted non-RDC path to Grandpa and attest its current state, then request the appropriate Owner gate for a small offline local model install and bounded invocation",
+        "return_home": "Existing GPOS TOOL006 Ant Farm / support Froggy v0.2",
+        "type": "REVISED_PLAN",
+        "verdict": "YELLOW_CANDIDATE_ORANGE_EXECUTION",
+        "worker_pid": 1860,
+        "worker_role": "HOST_RESEARCH",
+        "workflow_improvement": "One local model resident; two separate serial, role-scoped inference calls via existing Ant Farm broker, with isolated histories, hashes, actual responses and Mayya challenge"
+      },
+      "reply_sha256": "356bbacaa9024b2f1b4966e0c7907ac6135a68655d659b5e3c8a39e02b3b75a6",
+      "request": {
+        "audit": {
+          "chat_container_runtime": {
+            "checked_root_count": 3,
+            "container": "temporary ChatGPT Linux, NOT Grandpa",
+            "model_weights_found_in_checked_locations": false,
+            "reachable_owned_host_proven": false,
+            "runner_found": {
+              "llama-cli": false,
+              "llama-run": false,
+              "llama-server": false,
+              "llamafile": false,
+              "ollama": false,
+              "vllm": false
+            }
+          },
+          "constraints": [
+            "NO_RDC",
+            "NO_OUTSIDE_INFERENCE_SERVICE",
+            "NO_UNAPPROVED_INSTALL",
+            "NO_PRETEND_AGENTS"
+          ],
+          "grandpa_current_status": "UNVERIFIED",
+          "hardware_plausible": true,
+          "limitation": "No inference calls; documented hardware does not prove live reachable host",
+          "model_file_not_present": true,
+          "type": "HOST_AUDIT",
+          "verdict": "HOLD_NOT_REACHABLE_OR_NOT_INSTALLED",
+          "worker_pid": 1861,
+          "worker_role": "HOST_QA"
+        },
+        "op": "INTEGRATE_QA"
+      },
+      "request_sha256": "d4c1328386fe31ab1e9633e12a4c164fb72da800d7e6510f6eee64fabceff4e6",
+      "sender": "HOST_QA",
+      "seq": 7
+    },
+    {
+      "recipient": "HOST_QA",
+      "reply": {
+        "accepted": true,
+        "actual_independent_model_calls": 0,
+        "next_actor": "TOOL006 Host Integration / Mario+Luigi; Mayya challenges connection proof",
+        "owner_gate": "PURPLE_BEFORE_LOCAL_INSTALL_OR_NEW_HOST_CONNECTION",
+        "type": "QA_ACCEPTANCE",
+        "worker_pid": 1861,
+        "worker_role": "HOST_QA"
+      },
+      "reply_sha256": "e28fb52ef33ed75282038e1b12362da130545f160b6578a4b7c9de671154a82c",
+      "request": {
+        "op": "REVIEW_PLAN",
+        "plan": {
+          "candidate": "Grandpa",
+          "decision": "DO_NOT_INSTALL_OR_CALL_AI_YET",
+          "evidence": {
+            "chat_container_runtime": {
+              "checked_root_count": 3,
+              "container": "temporary ChatGPT Linux, NOT Grandpa",
+              "model_weights_found_in_checked_locations": false,
+              "reachable_owned_host_proven": false,
+              "runner_found": {
+                "llama-cli": false,
+                "llama-run": false,
+                "llama-server": false,
+                "llamafile": false,
+                "ollama": false,
+                "vllm": false
+              }
+            },
+            "constraints": [
+              "NO_RDC",
+              "NO_OUTSIDE_INFERENCE_SERVICE",
+              "NO_UNAPPROVED_INSTALL",
+              "NO_PRETEND_AGENTS"
+            ],
+            "grandpa_current_status": "UNVERIFIED",
+            "hardware_plausible": true,
+            "limitation": "No inference calls; documented hardware does not prove live reachable host",
+            "model_file_not_present": true,
+            "type": "HOST_AUDIT",
+            "verdict": "HOLD_NOT_REACHABLE_OR_NOT_INSTALLED",
+            "worker_pid": 1861,
+            "worker_role": "HOST_QA"
+          },
+          "next": "Identify a permitted non-RDC path to Grandpa and attest its current state, then request the appropriate Owner gate for a small offline local model install and bounded invocation",
+          "return_home": "Existing GPOS TOOL006 Ant Farm / support Froggy v0.2",
+          "type": "REVISED_PLAN",
+          "verdict": "YELLOW_CANDIDATE_ORANGE_EXECUTION",
+          "worker_pid": 1860,
+          "worker_role": "HOST_RESEARCH",
+          "workflow_improvement": "One local model resident; two separate serial, role-scoped inference calls via existing Ant Farm broker, with isolated histories, hashes, actual responses and Mayya challenge"
+        }
+      },
+      "request_sha256": "1ca9430ef49a11f8f5a82726cdf48b0dda639505dcf69130781c781b1cbb5b86",
+      "sender": "HOST_RESEARCH",
+      "seq": 8
+    }
+  ],
+  "schema": "gpos.tool006.antfarm.additive-owned-host-peer-check/1",
+  "source_reference": {
+    "installed_locally": false,
+    "model_speed_qualified": false,
+    "name": "Qwen3-1.7B GGUF Q4_K_M",
+    "offline_inference_possible_in_principle": true,
+    "verified_docs": "ggml-org/Qwen3-1.7B-GGUF and ggml-org/llama.cpp/tools/server/README.md",
+    "weight_bytes_published_approx": 1280000000
+  },
+  "supported_hardware": {
+    "cpu": "i7-8665U 4-core/8-thread",
+    "current_host_live_benchmark": false,
+    "current_machine_reachable_proven": false,
+    "host": "Grandpa / Dell Latitude 5300",
+    "model_server_installed_proven": false,
+    "model_weights_installed_proven": false,
+    "os": "Windows 10 Pro 22H2 x64",
+    "ram_mib": 8192,
+    "source": "GPOS Grandpa 2.0 October 28 Owner hardware snapshot (Project Pasted text.txt)",
+    "source_date": "2026-10-28"
+  },
+  "workflow_improvement": "One local model resident; two separate serial, role-scoped inference calls via existing Ant Farm broker, with isolated histories, hashes, actual responses and Mayya challenge"
+}

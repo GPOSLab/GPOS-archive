@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark"><title>GPOS: After Dark — Interactive Concept</title>
+<style>
+:root{font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif;color:#f6eef5;background:#0b0c16}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% 0%,#39223e 0%,#100f1d 48%,#080b13 100%);min-height:100vh}.layout{min-height:100vh;display:flex;align-items:flex-start;justify-content:center;gap:32px;padding:20px 12px 44px}.phone{width:min(100%,410px);border:1px solid #70556b;border-radius:28px;background:#17111f;box-shadow:0 18px 60px #0008;overflow:hidden;flex:none}.top{display:flex;align-items:center;justify-content:space-between;background:#120e1a;padding:15px 17px 13px}.eyebrow{font-size:9px;letter-spacing:2px;font-weight:800;color:#c6a2b4}.brand{font-family:Georgia,serif;font-size:25px;font-weight:600;letter-spacing:2px;line-height:1;color:#ffe5dd;margin-top:3px}.topright{display:flex;align-items:center;gap:8px}.smallpill{border:1px solid #62445e;border-radius:99px;padding:6px 8px;font-size:10px;color:#edb9cc;font-weight:800}.reset{border:1px solid #65465e;color:#d7b6c5;background:transparent;padding:6px 9px;border-radius:8px;font-size:11px;cursor:pointer}.scene{height:337px;position:relative;overflow:hidden;background:#23172b}.scene svg{width:100%;height:100%;display:block}.scene[data-world="rooftop"] .interior{opacity:0}.scene[data-world="rooftop"] .rooftop{opacity:1}.scene[data-world="gallery"] .interior{opacity:0}.scene[data-world="gallery"] .gallery{opacity:1}.scene[data-world="rooftop"] .character{transform:translate(6px,0)}.scene[data-world="gallery"] .character{transform:translate(-5px,0)}.rooftop,.gallery{opacity:0}.character,.interior,.rooftop,.gallery{transition:opacity .4s,transform .4s}.scene:after{content:"";position:absolute;inset:auto 0 0;height:76px;background:linear-gradient(transparent,#18101f)}.location{position:absolute;top:12px;left:13px;border-radius:6px;background:#0e0d1bbb;backdrop-filter:blur(3px);border:1px solid #6e586873;font-size:9px;font-weight:750;letter-spacing:1.5px;padding:8px 9px;color:#f5deeb}.chapter{position:absolute;right:12px;top:14px;font-size:10px;letter-spacing:1px;color:#e4c5c9;text-shadow:0 1px 5px #180e1a}.bottom{padding:14px 17px 18px;background:linear-gradient(165deg,#231725,#110f1d 75%)}.namebar{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}.name{font-size:12px;font-weight:900;letter-spacing:1.8px;color:#ffc9bf}.age{font-weight:500;color:#b49da8;letter-spacing:0}.vibe{font-size:10px;color:#e3a8c4}.dialogue{font-family:Georgia,serif;font-size:18px;line-height:1.36;color:#fff3f0;margin:0 0 13px;min-height:78px}.choicebox{display:grid;gap:8px}.choice,.continue{display:block;width:100%;text-align:left;cursor:pointer;border:1px solid #63445f;background:#312139;color:#fff1f8;font:600 12px/1.35 Inter,system-ui,sans-serif;border-radius:10px;padding:12px 13px;min-height:42px;transition:border-color .15s,background .15s}.choice:active,.choice:hover{background:#53314f;border-color:#bb749c}.choice.recommended{border-color:#d3ac67;box-shadow:inset 2px 0 0 #e0af60}.choice.recommended:after{content:'  ✧';color:#e0ad6d}.choice:focus-visible,.continue:focus-visible,.reset:focus-visible,.tool:focus-visible{outline:2px solid #ffe1ad;outline-offset:2px}.continue{background:#8c4368;border-color:#cf87a9;text-align:center;font-weight:900}.status{margin-top:13px;display:grid;grid-template-columns:1fr 1fr;gap:11px}.stathead{display:flex;align-items:center;justify-content:space-between;font-size:10px;color:#d8c2d4;margin-bottom:5px}.stathead strong{color:#fff;font-variant-numeric:tabular-nums}.bar{height:5px;background:#493248;border-radius:10px;overflow:hidden}.fill{height:100%;width:0;transition:width .25s}.fill.heart{background:linear-gradient(90deg,#bb466f,#ffb6a7)}.fill.trust{background:linear-gradient(90deg,#745ca8,#d0adf9)}.toolbar{margin-top:13px;display:flex;gap:7px}.tool{flex:1;border:1px solid #55475f;border-radius:8px;padding:9px 6px;background:#211b2e;color:#e5d5ed;font:750 10px/1.2 system-ui;cursor:pointer}.tool.active{background:#43304c;border-color:#cc8eb0}.tool em{color:#bba7c8;font-style:normal;font-weight:500}.panel{margin-top:10px;border-radius:10px;padding:11px;background:#272137;border:1px solid #5b4763;font-size:11px;line-height:1.5;color:#e1d2e8;min-height:57px}.panel strong{display:block;letter-spacing:.5px;color:#e8b4ed;font-size:10px;margin-bottom:4px}.panel small{display:block;color:#a79bb6;margin-top:5px;font-size:10px}.end{padding:13px;text-align:center;border:1px solid #9d6c81;background:linear-gradient(155deg,#51324b,#211929);border-radius:12px}.end h3{font:normal 23px Georgia,serif;color:#ffdccb;margin:2px 0 9px}.end p{font-size:12px;line-height:1.5;color:#ebd8e4}.end button{margin-top:8px}.outside{width:min(350px,100%);padding:23px 0;line-height:1.55}.outside h2{font-family:Georgia,serif;font-size:31px;line-height:1.15;color:#f6d4d5;font-weight:normal}.outside h2 span{color:#f6b8d3}.outside p{color:#c2b4c6;font-size:14px}.outside .tag{display:inline-block;border:1px solid #634761;border-radius:30px;color:#ffd8e1;padding:6px 10px;font-size:11px;margin-bottom:9px}.outside .feature{display:flex;gap:11px;border-top:1px solid #51405a;padding:15px 0;font-size:13px;color:#ddd1e2}.outside .num{color:#f3aec7;font-weight:bold}.disclaimer{font-size:11px!important;color:#a99aae!important}.endcard{display:none}.endcard.active{display:block}.scene[data-world="gallery"]{background:#2e2040}@media(max-width:720px){.layout{display:block;padding:0;background:#120f1c}.phone{border-radius:0;margin:0 auto;width:min(100%,440px);border-left:0;border-right:0}.outside{padding:21px 20px 30px;margin:auto;max-width:440px}.outside h2{font-size:23px}.outside .feature{padding:10px 0}}@media(max-width:360px){.scene{height:300px}.brand{font-size:22px}.dialogue{font-size:17px}}
+</style></head>
+<body>
+<div class="layout">
+ <main class="phone" id="game" aria-label="Playable romance visual novel prototype">
+  <header class="top"><div><div class="eyebrow">GPOS PRESENTS · INTERACTIVE CONCEPT</div><div class="brand">AFTER DARK <span style="color:#df91ac">✦</span></div></div><div class="topright"><span class="smallpill">18+ ROMANCE</span><button class="reset" id="reset" aria-label="Restart game">↻</button></div></header>
+  <div class="scene" id="scene" data-world="lounge">
+   <svg viewBox="0 0 390 337" role="img" aria-label="Original vector illustration of Mara, an adult woman in an evening dress, in a neon city lounge" preserveAspectRatio="xMidYMid slice">
+    <defs>
+     <linearGradient id="night" x2="1" y2="1"><stop stop-color="#100c27"/><stop offset=".5" stop-color="#472442"/><stop offset="1" stop-color="#bb5d75"/></linearGradient>
+     <radialGradient id="moon"><stop stop-color="#f69fa7" stop-opacity=".75"/><stop offset="1" stop-color="#e26b9f" stop-opacity="0"/></radialGradient>
+     <linearGradient id="skin" x1=".15" y1="0" x2="1" y2="1"><stop stop-color="#ffd6b3"/><stop offset=".55" stop-color="#e5a187"/><stop offset="1" stop-color="#a96670"/></linearGradient>
+     <linearGradient id="hair" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#6c4259"/><stop offset=".4" stop-color="#221829"/><stop offset="1" stop-color="#0b0b17"/></linearGradient>
+     <linearGradient id="dress" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#854d67"/><stop offset=".36" stop-color="#47233d"/><stop offset="1" stop-color="#181121"/></linearGradient>
+     <linearGradient id="glass" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#d9a4d1" stop-opacity=".05"/><stop offset=".5" stop-color="#c795e5" stop-opacity=".25"/><stop offset="1" stop-color="#ffa9af" stop-opacity=".07"/></linearGradient>
+     <pattern id="windows" width="17" height="25" patternUnits="userSpaceOnUse"><rect x="5" y="5" width="4" height="9" rx="1" fill="#e6b3ca" opacity=".42"/><rect x="12" y="6" width="2" height="8" fill="#ffd8bd" opacity=".43"/></pattern>
+     <filter id="blur"><feGaussianBlur stdDeviation="15"/></filter>
+     <filter id="glow"><feGaussianBlur stdDeviation="3" result="a"/><feMerge><feMergeNode in="a"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    </defs>
+    <rect width="390" height="337" fill="url(#night)"/>
+    <circle cx="61" cy="75" r="105" fill="url(#moon)"/><circle cx="333" cy="110" r="130" fill="url(#moon)"/>
+    <path d="M0 215V126H32V176H62V90H101V196H123V125H155V207H182V67H220V190H243V143H275V97H316V208H345V155H390V337H0Z" fill="#171528"/>
+    <path d="M0 215V126H32V176H62V90H101V196H123V125H155V207H182V67H220V190H243V143H275V97H316V208H345V155H390V337H0Z" fill="url(#windows)"/>
+    <g class="interior"><path d="M0 0h15v235H0M375 0h15v235h-15" fill="#251a2d"/><path d="M15 0v222h360V0" stroke="#a3698c" stroke-opacity=".35" fill="none" stroke-width="3"/><path d="M15 223h360" stroke="#ed9cba" stroke-opacity=".65" stroke-width="3" filter="url(#glow)"/><path d="M0 235Q200 210 390 240V337H0Z" fill="#221324"/><path d="M0 272Q170 249 390 271" stroke="#c67d9e" stroke-opacity=".25" stroke-width="2" fill="none"/><ellipse cx="43" cy="275" rx="45" ry="20" fill="#e971ad" opacity=".09" filter="url(#blur)"/></g>
+    <g class="rooftop"><circle cx="311" cy="75" r="34" fill="#e8c2cb" opacity=".4" filter="url(#glow)"/><path d="M0 242h390" stroke="#e29db8" stroke-width="3"/><path d="M0 258h390" stroke="#a9688b" stroke-width="2"/><path d="M30 241v95M170 242v95M344 242v95" stroke="#795570" stroke-width="5"/><path d="M0 292H390V337H0" fill="#241927"/></g>
+    <g class="gallery"><rect x="0" y="0" width="390" height="337" fill="#38223e" opacity=".8"/><rect x="29" y="34" width="105" height="166" rx="2" fill="#b88a77"/><rect x="36" y="41" width="91" height="152" fill="#1a263a"/><circle cx="83" cy="109" r="43" fill="#b25f80" opacity=".5"/><path d="M47 155Q86 80 120 139" fill="none" stroke="#f8b6bd" stroke-width="4"/><rect x="258" y="43" width="98" height="142" fill="#b88a77"/><rect x="265" y="50" width="84" height="128" fill="#172840"/><circle cx="308" cy="108" r="29" fill="#d4a6a0" opacity=".65"/><path d="M270 157l39-76 32 76" fill="#543c79"/><path d="M0 275H390V337H0" fill="#211624"/></g>
+    <g opacity=".72"><circle cx="27" cy="47" r="1.7" fill="#fff5e5"/><circle cx="128" cy="37" r="1.2" fill="#fff"/><circle cx="354" cy="54" r="1.6" fill="#fff"/></g>
+    <g class="character">
+     <ellipse cx="206" cy="290" rx="112" ry="75" fill="#10101c" opacity=".5" filter="url(#blur)"/>
+     <path d="M142 136C127 79 148 42 196 41c44-1 71 32 65 99-7 65 14 124 38 197H87c38-98 60-156 55-201Z" fill="url(#hair)"/>
+     <path d="M157 232C101 235 75 273 65 337h264c-17-66-48-99-99-105Z" fill="url(#dress)"/>
+     <path d="M165 198l-3 44 34 33 29-34-5-45" fill="url(#skin)"/>
+     <path d="M162 243L190 272l-24 39-33-63M225 242l-31 30 20 41 44-66" fill="#8d4b65"/>
+     <path d="M117 246c-23 13-34 45-41 91h30c9-36 18-57 32-77Z" fill="url(#skin)"/>
+     <path d="M269 249c23 16 32 45 40 88h-31c-9-35-17-55-32-73Z" fill="url(#skin)"/>
+     <path d="M152 102c4-29 22-44 52-43 31 0 49 20 47 54l-4 57c-3 37-26 64-48 65-25-2-48-29-51-65Z" fill="url(#skin)"/>
+     <path d="M148 131c-14-38-2-73 22-82 47-22 84 6 90 53-11-4-24-14-38-27-27 23-44 27-74 56Z" fill="url(#hair)"/>
+     <path d="M148 110c-12 21-13 71-21 121l-13 66 35-28c-1-50 4-91 14-135Z" fill="#251827"/>
+     <path d="M241 96c23 32 14 82 21 134l17 63-35-29-11-126Z" fill="#211724"/>
+     <path d="M163 147q13-7 27-1M210 146q13-6 26 1" fill="none" stroke="#6f3f49" stroke-width="3" stroke-linecap="round"/>
+     <path d="M164 160q12-8 25 0M210 160q12-8 25 0" fill="none" stroke="#372632" stroke-width="2.4" stroke-linecap="round"/>
+     <ellipse cx="178" cy="159" rx="2.3" ry="3" fill="#18212a"/><ellipse cx="224" cy="159" rx="2.3" ry="3" fill="#18212a"/>
+     <path d="M198 162l-5 24 8 3" fill="none" stroke="#b66f67" stroke-width="1.8"/>
+     <path d="M185 201q13-9 28-1-15 17-28 1Z" fill="#a04463"/><path d="M185 201q14 3 28-1" fill="none" stroke="#ffbcb4" stroke-width="1"/>
+     <path d="M165 178q-2 10 3 15M238 176q3 9-2 15" stroke="#b56f74" stroke-width="1" opacity=".4" fill="none"/>
+     <circle cx="150" cy="173" r="4" fill="#f9d49d"/><path d="M150 177l-3 15 3 6 3-6Z" fill="#eebc80"/>
+     <circle cx="249" cy="173" r="4" fill="#f9d49d"/><path d="M249 177l-3 15 3 6 3-6Z" fill="#eebc80"/>
+     <path d="M189 277l8 11 8-11" fill="none" stroke="#d8a270" stroke-width="2"/>
+     <path d="M162 94q-11 10-14 32" fill="none" stroke="#ad7489" stroke-width="3" opacity=".45"/>
+    </g>
+   </svg>
+   <div class="location" id="location">● THE VELVET ROOM · 11:47 PM</div><div class="chapter" id="chapter">SCENE 01 / 04</div>
+  </div>
+  <section class="bottom">
+   <div class="namebar"><span class="name">MARA <span class="age">· 32</span></span><span class="vibe" id="mood">Curious · Watching you</span></div>
+   <p class="dialogue" id="dialogue" aria-live="polite"></p>
+   <div class="choicebox" id="choices"></div>
+   <div class="status"><div><div class="stathead"><span>♥ CHEMISTRY</span><strong id="chemtext">38</strong></div><div class="bar"><div class="fill heart" id="chemfill"></div></div></div><div><div class="stathead"><span>✧ TRUST</span><strong id="trusttext">45</strong></div><div class="bar"><div class="fill trust" id="trustfill"></div></div></div></div>
+   <div class="toolbar"><button class="tool" id="gposbtn">✦ ASK GPOS</button><button class="tool" id="logbtn">▤ DECISION LOG <em id="logcount">(0)</em></button></div>
+   <div class="panel" id="panel"><strong>✦ GPOS CO-PILOT · SIMULATED</strong><span id="panelbody">Tap ASK GPOS for a tactical suggestion. Its advice uses a simple rule, not a live AI model.</span><small id="panelnote">No network or persistent learning in this demonstration.</small></div>
+  </section>
+ </main>
+ <aside class="outside"><div class="tag">A PLAYABLE PHONE-SCREEN PROOF OF CONCEPT</div><h2>A little romance.<br><span>A little strategy.</span><br>A GPOS companion.</h2><p>Make choices, see Mara react, watch trust and chemistry change, ask a simulated GPOS companion for guidance, and review the decisions you made.</p><div class="feature"><span class="num">01</span><span>Original hand-drawn vector scenery and character — no image generator or external images.</span></div><div class="feature"><span class="num">02</span><span>Four branching moments, different reactions, and endings based on your decisions.</span></div><div class="feature"><span class="num">03</span><span>A simple companion strategy and in-session decision log. Not live ChatGPT integration.</span></div><p class="disclaimer">Illustrated browser concept only. Not an Android APK, released product, adult-content engine, or demonstrated persistent AI training.</p></aside>
+</div>
+<script>
+(function(){'use strict';
+const $=id=>document.getElementById(id);
+const stages=[
+ {world:'lounge',place:'● THE VELVET ROOM · 11:47 PM',mood:'Curious · Watching you',line:'“You’re late. Should I be offended… or intrigued?”',choices:[
+  {label:'♥ “I was hoping you’d notice.”',chem:14,trust:-2,reply:'Mara smiles over the rim of her glass. “That was dangerously smooth.”',mood:'Amused · Flirting'},
+  {label:'✧ “I’m sorry. I should have called.”',chem:3,trust:14,reply:'Her expression softens. “I appreciate someone who actually means that.”',mood:'Warm · Relaxing'},
+  {label:'◇ “Depends. Which answer gets me a drink?”',chem:8,trust:3,reply:'She laughs. “You’re trouble. Fortunately, I’m not bored.”',mood:'Playful · Teasing'}]},
+ {world:'rooftop',place:'● ROOFTOP TERRACE · 12:06 AM',mood:'Thoughtful · Listening',line:'“Out here, nobody can hear us. Tell me… why did you really come?”',choices:[
+  {label:'✧ “Because I wanted to know you.”',chem:8,trust:15,reply:'“Then ask me something real.” She turns toward you instead of the skyline.',mood:'Open · Interested'},
+  {label:'♥ “I couldn’t get you out of my head.”',chem:15,trust:0,reply:'“That sounds like a problem,” she whispers, not moving away.',mood:'Flattered · Intrigued'},
+  {label:'◇ “Perhaps I like keeping a secret.”',chem:5,trust:-9,reply:'Mara raises an eyebrow. “Secrets are usually expensive.”',mood:'Guarded · Curious'}]},
+ {world:'gallery',place:'● PRIVATE GALLERY · 12:31 AM',mood:'Uncertain · Waiting',line:'Her phone lights up. She turns it over. “There’s something complicated about tonight.”',choices:[
+  {label:'✧ “We can talk when you’re ready.”',chem:4,trust:17,reply:'“Thank you.” She takes a breath. “I don’t hear that very often.”',mood:'Relieved · Trusting'},
+  {label:'◇ “Then tell me everything right now.”',chem:-3,trust:-13,reply:'“You’re not entitled to every answer.” The room becomes quieter.',mood:'Distant · Wary'},
+  {label:'♥ “No pressure. I’m here with you.”',chem:12,trust:7,reply:'Mara meets your eyes. “You make complicated things feel a little easier.”',mood:'Close · Reassured'}]},
+ {world:'rooftop',place:'● ROOFTOP · BEFORE SUNRISE',mood:'Hopeful · Searching',line:'The city is almost silent. “So… where do we go from here?”',choices:[
+  {label:'♥ “Somewhere we can watch the sunrise.”',chem:15,trust:4,reply:'She offers her hand. “I was hoping you’d say that.”',mood:'Smiling · Close'},
+  {label:'✧ “Where would you like to go?”',chem:5,trust:14,reply:'“No one’s asked me that tonight.” She steps closer.',mood:'Seen · Grateful'},
+  {label:'◇ “We don’t have to decide tonight.”',chem:2,trust:9,reply:'“Maybe not.” She smiles. “But I’d like another night.”',mood:'Relaxed · Optimistic'}]}
+];
+let stage=0,chem=38,trust=45,log=[],chosen=false,ended=false,panelMode='intro',recommended=-1;
+const clamp=x=>Math.max(0,Math.min(100,x));
+function recommend(){const ss=stages[stage];if(!ss)return -1;let best=-Infinity,ix=0;ss.choices.forEach((c,i)=>{let score=(trust<60?1.5:.9)*c.trust+(chem<58?1.25:.8)*c.chem;if(score>best){best=score;ix=i;}});return ix;}
+function stats(){ $('chemtext').textContent=chem+' / 100';$('trusttext').textContent=trust+' / 100';$('chemfill').style.width=chem+'%';$('trustfill').style.width=trust+'%';$('logcount').textContent='('+log.length+')';}
+function panel(mode){panelMode=mode;const g=$('gposbtn'),l=$('logbtn');g.classList.toggle('active',mode==='gpos');l.classList.toggle('active',mode==='log');let heading='✦ GPOS CO-PILOT · SIMULATED',body='',note='Rules-based recommendation; not a live AI conversation.';
+ if(mode==='gpos'){
+  if(ended){body='Session finished. A real learning system would compare these choices with other outcomes before adopting any strategy.';}
+  else if(chosen){body='That choice is recorded for this session. Watch whether your decisions build trust, chemistry, or both.';}
+  else{recommended=recommend();const c=stages[stage].choices[recommended];body='Suggested move: '+c.label.replace(/[♥✧◇]/g,'').trim()+' I am prioritizing '+(trust<60?'trust and respectful communication':chem<58?'connection while preserving trust':'a balanced outcome')+'.';}
+ }else if(mode==='log'){
+  if(log.length){body=log.map((item,i)=>(i+1)+'. '+item.label+' → ♥ '+item.chem+' / ✧ '+item.trust).join('<br>');note='In-session only. Reloading this page clears this demonstration.';}else{body='No choices yet. Play a scene and your decisions will appear here.';}
+ }else{body='Play the story, then ask GPOS for a suggestion or inspect your decision log.';note='No live AI connection. No persistent learning.';}
+ $('panel').querySelector('strong').textContent=heading;$('panelbody').innerHTML=body;$('panelnote').textContent=note;
+ const buttons=document.querySelectorAll('.choice');buttons.forEach((b,i)=>b.classList.toggle('recommended',mode==='gpos'&&!chosen&&i===recommended));
+}
+function draw(){chosen=false;ended=false;const s=stages[stage];$('scene').dataset.world=s.world;$('location').textContent=s.place;$('chapter').textContent='SCENE 0'+(stage+1)+' / 04';$('mood').textContent=s.mood;$('dialogue').textContent=s.line;const box=$('choices');box.innerHTML='';s.choices.forEach((c,i)=>{const b=document.createElement('button');b.className='choice';b.textContent=c.label;b.addEventListener('click',()=>choose(i));box.appendChild(b);});stats();panel('intro');}
+function choose(index){if(chosen||ended)return;chosen=true;const c=stages[stage].choices[index];chem=clamp(chem+c.chem);trust=clamp(trust+c.trust);log.push({label:c.label,chem,trust});$('mood').textContent=c.mood;$('dialogue').textContent=c.reply;const box=$('choices');box.innerHTML='';const b=document.createElement('button');b.className='continue';b.textContent=stage===3?'✦ REVEAL YOUR ENDING':'CONTINUE THE NIGHT →';b.addEventListener('click',()=>{if(stage===3)finish();else{stage++;draw();}});box.appendChild(b);stats();panel('gpos');}
+function finish(){ended=true;$('chapter').textContent='EPILOGUE';$('location').textContent='● DAWN · THE CITY IS QUIET';$('mood').textContent='A story shaped by your choices';$('dialogue').textContent='';const box=$('choices');box.innerHTML='';const e=document.createElement('div');e.className='end';let title,story;if(chem>=75&&trust>=75){title='Something real ✦';story='There was chemistry, but also trust. Mara chooses to stay, and the night ends with a promise of another beginning.';}else if(chem>=72){title='A spark in the dark ♥';story='The attraction is undeniable. Whether it lasts depends on what you build together next.';}else if(trust>=75){title='The beginning of trust ✧';story='The night grows into a quieter connection. Mara knows she can be honest with you.';}else{title='An intriguing night ◇';story='Some questions remain unanswered. Mara leaves the door open to a second meeting.';}
+ const h=document.createElement('h3');h.textContent=title;const p=document.createElement('p');p.textContent=story;const p2=document.createElement('p');p2.textContent='Final result: Chemistry '+chem+'/100 · Trust '+trust+'/100';const b=document.createElement('button');b.className='continue';b.textContent='↻ PLAY AGAIN · TRY A DIFFERENT STRATEGY';b.addEventListener('click',reset);e.append(h,p,p2,b);box.appendChild(e);panel('gpos');}
+function reset(){stage=0;chem=38;trust=45;log=[];draw();}
+$('gposbtn').addEventListener('click',()=>panel(panelMode==='gpos'?'intro':'gpos'));
+$('logbtn').addEventListener('click',()=>panel(panelMode==='log'?'intro':'log'));
+$('reset').addEventListener('click',reset);draw();
+})();
+</script>
+</body></html>

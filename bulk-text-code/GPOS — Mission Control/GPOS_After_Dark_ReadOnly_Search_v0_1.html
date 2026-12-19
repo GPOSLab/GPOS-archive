@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<title>GPOS After Dark • Read-only search experiment</title>
+<style>
+:root{color-scheme:dark;font-family:system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;background:#0e111b;color:#f1f3f8}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:linear-gradient(155deg,#18152e 0%,#0e111b 45%);padding:0 0 64px}main{max-width:800px;margin:auto;padding:18px}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:22px}h1{font-size:23px;margin:0;font-weight:750;letter-spacing:-.5px}h2{font-size:17px;margin:0 0 12px}p{line-height:1.45;margin:8px 0}
+.muted{color:#b7bed0;font-size:13px}.tiny{color:#aeb7c8;font-size:11px}.tag{font-size:11px;font-weight:bold;letter-spacing:.6px;background:#30374c;border:1px solid #536078;padding:6px 8px;border-radius:9px;white-space:nowrap}.logo{display:flex;gap:10px;align-items:center}.moon{display:grid;place-items:center;background:#514489;width:40px;height:40px;border-radius:12px;font-size:21px}
+.bubble{border:1px solid #41465b;background:#21263a;border-radius:16px;padding:14px;margin-bottom:13px}.bubble.user{background:#292a49;margin-left:10%}.bubble.system{margin-right:5%}.bubble h2{margin-bottom:5px}
+textarea{width:100%;font:inherit;background:#151927;color:#fff;border:1px solid #737b95;border-radius:12px;padding:12px;min-height:76px;resize:vertical;line-height:1.45}textarea:focus,button:focus-visible,a:focus-visible{outline:3px solid #b5a1ff;outline-offset:2px}button{font:inherit;border:0;border-radius:11px;padding:12px 15px;min-height:44px;cursor:pointer;background:#a28af4;color:#1a1337;font-weight:750}button[disabled]{opacity:.55;cursor:wait}.secondary{background:#30364b;color:#e5e7f7}button:hover{filter:brightness(1.09)}.actions{display:flex;gap:8px;margin-top:9px;flex-wrap:wrap}.chip{padding:9px 10px;font-size:12px;min-height:38px;background:#2d3047;color:#eee}
+#message{min-height:27px;margin-top:15px}a{color:#bcaaff;word-break:break-word}.results{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px;margin-top:15px}.result{border:1px solid #474e64;background:#1a1e2e;border-radius:12px;overflow:hidden;min-width:0}.preview{background:#252a3b;height:190px;display:flex;align-items:center;justify-content:center;position:relative;color:#bdc4d4}.preview img{width:100%;height:100%;object-fit:contain;display:block}.preview-empty{font-size:42px;opacity:.55}.item{padding:11px}.name{font-size:13px;font-weight:650;overflow-wrap:anywhere;line-height:1.35;min-height:36px}.meta{font-size:11px;color:#bfc8d8;margin-top:5px;overflow-wrap:anywhere}.source{display:inline-block;margin-top:9px;font-size:13px}.note{padding:11px;border-radius:10px;background:#22253a;border:1px solid #454563;font-size:12px;color:#d0d6e5;line-height:1.5}.warning{background:#302a20;border-color:#615139;color:#f6dca7}.status{font-size:12px;line-height:1.45;color:#c9d2e2}.footer{margin-top:20px;color:#a6afc0;font-size:12px;line-height:1.5}
+@media(min-width:640px){.results{grid-template-columns:repeat(3,minmax(0,1fr))}.preview{height:210px}}@media(max-width:365px){main{padding:12px}.preview{height:145px}h1{font-size:20px}}
+</style>
+</head>
+<body><main>
+<header><div class="logo"><div class="moon" aria-hidden="true">☾</div><div><h1>GPOS After Dark</h1><div class="muted">Grandma • Private search concept v0.1</div></div></div><span class="tag">18+ • READ ONLY</span></header>
+<div class="bubble system"><strong>Search assistant</strong><p>Ask me to find published artistic nude photography of adult models. I use Wikimedia Commons as one free public source and return thumbnails, image-page links and available credits. This is keyword search, <strong>not a trained AI chat model</strong>.</p></div>
+<div class="bubble user"><label for="ask"><strong>Your request</strong></label><textarea id="ask" autocomplete="off" spellcheck="true">Find professional nude photography of adult models</textarea><div class="actions"><button id="searchBtn" type="button">Search free gallery</button><button id="clearBtn" class="secondary" type="button">Clear results</button></div><div class="actions" aria-label="Example searches"><button class="chip" type="button" data-prompt="Fine art nude photography of adult models">Fine-art photography</button><button class="chip" type="button" data-prompt="Black and white studio nude photography of adults">Black-and-white</button><button class="chip" type="button" data-prompt="Nude portrait photography adult models">Portraits</button></div></div>
+<div class="note warning"><strong>Important:</strong> Commons licenses and public listing are not proof that every person depicted was 18+ or consented to this publication. Results are <strong>unverified</strong>; do not treat this prototype as an age/consent certification system. Avoid leaked/private/nonconsensual content. No automatic saving or redistribution.</div>
+<div id="message" class="status" role="status" aria-live="polite">Ready. Nothing is searched until you tap Search.</div><div id="results" class="results" aria-label="Image search results"></div>
+<div class="footer"><p><strong>Privacy:</strong> This HTML has no account, cookies, analytics, upload or server of its own. On Search, your keywords are sent to Wikimedia Commons. Your browser also requests each thumbnail you view from Wikimedia infrastructure. Your ISP/network can see destination domains. Search terms are not fully offline or secret from the source.</p><p><strong>Permissions:</strong> This experiment only requests a public catalogue and small thumbnails. Always inspect each linked file page for attribution, licensing and provenance before further use. Some images may be unavailable, mislabeled or unsuitable. No real source was pre-approved for unrestricted adult display.</p><p><strong>GPOS:</strong> A disposable demonstration file. It does not touch KeyGen, Lil Baker, signing, existing GPOS games or any device configuration. No service is installed.</p><p><a href="https://commons.wikimedia.org/wiki/Category:Photographs_of_nude_adult_humans" rel="noopener noreferrer" target="_blank">Explore Wikimedia's adult nude photography category directly</a></p></div>
+</main>
+<script>
+(function(){'use strict';
+var q=document.getElementById('ask'), btn=document.getElementById('searchBtn'), clear=document.getElementById('clearBtn'), out=document.getElementById('results'), message=document.getElementById('message');
+function say(t){message.textContent=t;}
+function clean(s){return String(s||'').replace(/^file:/i,'').replace(/_/g,' ').trim();}
+function plain(s){return String(s||'').replace(/<[^>]*>/g,' ').replace(/&(?:nbsp|amp|quot|lt|gt);/g,' ').replace(/\s+/g,' ').trim();}
+function safeWiki(url){try {var x=new URL(url);return x.protocol==='https:' && (x.hostname==='commons.wikimedia.org'||x.hostname.endsWith('.wikimedia.org')||x.hostname==='upload.wikimedia.org');}catch(e){return false;}}
+function queryFromRequest(s){s=s.toLowerCase();if(/\b(child|children|minor|underage|under 18|teen(?:ager)?|leaked|stolen|hidden camera|revenge|without consent)\b/i.test(s))return null;
+// Narrow a casual natural language request to searchable concepts. This is rules, not an LLM.
+var words=s.replace(/\b(find|show|give|please|me|some|images|pictures|photos|of|the|from|i|want|looking|for|can|you|professional)\b/gi,' ').replace(/[^a-z\s-]/g,' ').split(/\s+/).filter(Boolean).slice(0,8);
+if(!words.some(function(w){return /^(nude|nudity|naked|artistic|portrait|photography)$/.test(w)}))words.push('photography');
+if(!words.some(function(w){return /^adult(s)?$/.test(w)}))words.push('adult');
+return words.join(' ').trim();}
+function makeLink(url,label){var a=document.createElement('a');a.textContent=label;a.href=url;a.target='_blank';a.rel='noopener noreferrer nofollow';a.className='source';return a;}
+function show(pages){out.textContent="";var count=0;
+(pages||[]).forEach(function(p){var info=p.imageinfo&&p.imageinfo[0];if(!info||!info.descriptionurl||!safeWiki(info.descriptionurl))return;
+var card=document.createElement('article');card.className='result';var holder=document.createElement('div');holder.className='preview';
+if(info.thumburl&&safeWiki(info.thumburl)){var img=document.createElement('img');img.src=info.thumburl;img.alt='Unverified source preview: '+clean(p.title);img.loading='lazy';img.referrerPolicy='no-referrer';img.onerror=function(){holder.textContent='Preview unavailable';};holder.appendChild(img);}else{var fallback=document.createElement('div');fallback.className='preview-empty';fallback.textContent='▧';holder.appendChild(fallback);}
+var body=document.createElement('div');body.className='item';var name=document.createElement('div');name.className='name';name.textContent=clean(p.title);body.appendChild(name);
+var md=info.extmetadata||{};var license=plain(md.LicenseShortName&&md.LicenseShortName.value), artist=plain(md.Artist&&md.Artist.value);var meta=document.createElement('div');meta.className='meta';meta.textContent=(artist?'Credit: '+artist.slice(0,90)+' · ':'')+'License: '+(license||'Check source')+' · Age/consent unverified';body.appendChild(meta);body.appendChild(makeLink(info.descriptionurl,'Open original file page'));card.appendChild(holder);card.appendChild(body);out.appendChild(card);count++;});return count;}
+var controller=null;
+btn.addEventListener('click',async function(){var raw=q.value.trim();if(!raw){say('Please enter a search request.');q.focus();return;}var terms=queryFromRequest(raw);if(!terms){say('Search held: requests involving minors or nonconsensual/private content are not supported.');out.textContent="";return;}
+if(controller)controller.abort();controller=new AbortController();var myController=controller;btn.disabled=true;out.textContent="";say('Searching public Wikimedia catalogue for: '+terms+' …');
+var p=new URLSearchParams({action:'query',format:'json',formatversion:'2',generator:'search',gsrsearch:terms,gsrnamespace:'6',gsrlimit:'12',prop:'imageinfo',iiprop:'url|extmetadata',iiurlwidth:'360',origin:'*'});
+var timeout=setTimeout(function(){myController.abort();},18000);
+try{var res=await fetch('https://commons.wikimedia.org/w/api.php?'+p.toString(),{method:'GET',mode:'cors',credentials:'omit',cache:'no-store',signal:myController.signal});if(!res.ok)throw Error('Source returned HTTP '+res.status);var data=await res.json();if(data.error)throw Error(data.error.info||'API error');var n=show(data.query&&data.query.pages||[]);say(n?('Found '+n+' catalogue records with available source pages. All previews are unverified for subject age/consent and publication eligibility.'):'No matching image records with source pages. Try a different phrase or open the source category below.');}
+catch(e){say('Live search unavailable on this browser/network ('+(e.name==='AbortError'?'timed out':String(e.message||e))+'). The interface is intact, but no live results were verified. Try opening the Commons category link below.');}
+finally{clearTimeout(timeout);btn.disabled=false;if(controller===myController)controller=null;}});
+clear.addEventListener('click',function(){if(controller)controller.abort();out.textContent="";say('Results cleared from this page. No files were saved by the app.');});
+document.querySelectorAll('[data-prompt]').forEach(function(b){b.addEventListener('click',function(){q.value=b.getAttribute('data-prompt');q.focus();});});
+})();
+</script></body></html>

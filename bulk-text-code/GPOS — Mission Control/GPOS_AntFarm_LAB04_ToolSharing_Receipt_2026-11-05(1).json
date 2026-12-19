@@ -1,0 +1,223 @@
+{
+  "actual_independent_ai_agents": 0,
+  "cloud_deployments": 0,
+  "external_services": 0,
+  "fairy_worker_calls": 0,
+  "final_plan": "HOLD__OBTAIN_FRESH_AUTHENTICATED_DELIVERY_PROOF",
+  "messages": [
+    {
+      "from": "TOOL006",
+      "reply": {
+        "pid": 1498,
+        "role": "SOURCE_CHECK",
+        "tools": [
+          "source_report"
+        ],
+        "type": "CAPABILITIES"
+      },
+      "reply_sha256": "0d023b1d42f58e995998b10e194814dfb2bf0a12c0b6bae0f5187d99940a335c",
+      "reply_type": "CAPABILITIES",
+      "request_op": "CAPABILITIES",
+      "request_sha256": "744249900945413e3693534f2c46942f31a3e5d98040c447f449df66bc2c33d2",
+      "seq": 1,
+      "to": "SOURCE_CHECK",
+      "worker_pid": 1498
+    },
+    {
+      "from": "TOOL006",
+      "reply": {
+        "pid": 1499,
+        "role": "QA_CHALLENGE",
+        "tools": [
+          "audit_delivery"
+        ],
+        "type": "CAPABILITIES"
+      },
+      "reply_sha256": "65874f39507daa9be4b277ab3d1cf4eb3f192a9ccfe082a8386cbb9aecaac0aa",
+      "reply_type": "CAPABILITIES",
+      "request_op": "CAPABILITIES",
+      "request_sha256": "744249900945413e3693534f2c46942f31a3e5d98040c447f449df66bc2c33d2",
+      "seq": 2,
+      "to": "QA_CHALLENGE",
+      "worker_pid": 1499
+    },
+    {
+      "from": "TOOL006",
+      "reply": {
+        "from": "SOURCE_CHECK",
+        "payload": {
+          "facts": {
+            "native_apk_created": false,
+            "package": "com.gpos.mediaplayer.cdu",
+            "qa_checks": 31,
+            "qa_sha256": "c9dd13fb742d1f51d108a1d731a1ce37b59e5e9516ef68de73e0e514d05288bc",
+            "scope": "SOURCE_ONLY_VERIFIED",
+            "source_sha256": "0101e348024524bc003b225fc035c4072589a629e1cba37d42dc261d73f6ea56",
+            "version_code": 2
+          }
+        },
+        "pid": 1498,
+        "question": "Is the authenticated v0.2 payload actually delivered with fresh evidence?",
+        "role": "SOURCE_CHECK",
+        "to": "QA_CHALLENGE",
+        "tool": "audit_delivery",
+        "type": "PEER_TOOL_REQUEST"
+      },
+      "reply_sha256": "8c5dcdace20314371a3f554b0962d88ea311e1a1e8e15f2abde3c01d0691e565",
+      "reply_type": "PEER_TOOL_REQUEST",
+      "request_op": "START",
+      "request_sha256": "05088549bcab1d9100fa0416703149efedc57b94d528fddb46ad39d87b636431",
+      "seq": 3,
+      "to": "SOURCE_CHECK",
+      "worker_pid": 1498
+    },
+    {
+      "from": "SOURCE_CHECK",
+      "reply": {
+        "from": "QA_CHALLENGE",
+        "payload": {
+          "expected_source_sha256": "0101e348024524bc003b225fc035c4072589a629e1cba37d42dc261d73f6ea56"
+        },
+        "pid": 1499,
+        "question": "Can Source independently re-run exact zip/manifest/feature verification?",
+        "role": "QA_CHALLENGE",
+        "to": "SOURCE_CHECK",
+        "tool": "source_report",
+        "type": "PEER_TOOL_REQUEST"
+      },
+      "reply_sha256": "820942cc48d92fcb55ed84f3cd425ec364127b74dced271ca8b2efbf810bb61c",
+      "reply_type": "PEER_TOOL_REQUEST",
+      "request_op": "EXEC_TOOL",
+      "request_sha256": "1255d7b2ecdda5dee079a39fd026f03f05e697dc3c3fb6b903e19f807075fedc",
+      "seq": 4,
+      "to": "QA_CHALLENGE",
+      "worker_pid": 1499
+    },
+    {
+      "from": "QA_CHALLENGE",
+      "reply": {
+        "facts": {
+          "native_apk_created": false,
+          "package": "com.gpos.mediaplayer.cdu",
+          "qa_checks": 31,
+          "qa_sha256": "c9dd13fb742d1f51d108a1d731a1ce37b59e5e9516ef68de73e0e514d05288bc",
+          "scope": "SOURCE_ONLY_VERIFIED",
+          "source_sha256": "0101e348024524bc003b225fc035c4072589a629e1cba37d42dc261d73f6ea56",
+          "version_code": 2
+        },
+        "from": "SOURCE_CHECK",
+        "pid": 1498,
+        "role": "SOURCE_CHECK",
+        "tool": "source_report",
+        "type": "TOOL_RESULT"
+      },
+      "reply_sha256": "4001612c9645157992594beba761f3868dcdfc03f057b63a118dab69b7f984fe",
+      "reply_type": "TOOL_RESULT",
+      "request_op": "EXEC_TOOL",
+      "request_sha256": "e65194abde3474964c1d126eebf54d7bfbb5cd0988628047f427b49c61ec5e42",
+      "seq": 5,
+      "to": "SOURCE_CHECK",
+      "worker_pid": 1498
+    },
+    {
+      "from": "SOURCE_CHECK",
+      "reply": {
+        "delivered_version_code": 1,
+        "evidence_age": "2026-11-04 RC15 historic observation; no fresh live readback",
+        "fresh_delivery_proof": false,
+        "from": "QA_CHALLENGE",
+        "native_apk_receipt": null,
+        "objection": "Historical relay observations cannot qualify today's source delivery",
+        "pid": 1499,
+        "role": "QA_CHALLENGE",
+        "source_sha256": "0101e348024524bc003b225fc035c4072589a629e1cba37d42dc261d73f6ea56",
+        "tool": "audit_delivery",
+        "type": "TOOL_RESULT"
+      },
+      "reply_sha256": "f405bb2887a6e0e97a3f208e8f69e948a6905a4ead17101dd8954bf7660a3faa",
+      "reply_type": "TOOL_RESULT",
+      "request_op": "INTEGRATE_SOURCE_PROOF",
+      "request_sha256": "6712dac9f940159ed5159243f0a462d592f9981e31f23ea3cf66351386da31d9",
+      "seq": 6,
+      "to": "QA_CHALLENGE",
+      "worker_pid": 1499
+    },
+    {
+      "from": "QA_CHALLENGE",
+      "reply": {
+        "action": "HOLD__OBTAIN_FRESH_AUTHENTICATED_DELIVERY_PROOF",
+        "audit": {
+          "delivered_version_code": 1,
+          "evidence_age": "2026-11-04 RC15 historic observation; no fresh live readback",
+          "fresh_delivery_proof": false,
+          "from": "QA_CHALLENGE",
+          "native_apk_receipt": null,
+          "objection": "Historical relay observations cannot qualify today's source delivery",
+          "pid": 1499,
+          "role": "QA_CHALLENGE",
+          "source_sha256": "0101e348024524bc003b225fc035c4072589a629e1cba37d42dc261d73f6ea56",
+          "tool": "audit_delivery",
+          "type": "TOOL_RESULT"
+        },
+        "facts": {
+          "native_apk_created": false,
+          "package": "com.gpos.mediaplayer.cdu",
+          "qa_checks": 31,
+          "qa_sha256": "c9dd13fb742d1f51d108a1d731a1ce37b59e5e9516ef68de73e0e514d05288bc",
+          "scope": "SOURCE_ONLY_VERIFIED",
+          "source_sha256": "0101e348024524bc003b225fc035c4072589a629e1cba37d42dc261d73f6ea56",
+          "version_code": 2
+        },
+        "from": "SOURCE_CHECK",
+        "pid": 1498,
+        "reason": "Peer tool evidence gates actions; source-only PASS is not native build PASS",
+        "return_home": "Existing Froggy v0.2 TEST / RC15 authenticated source delivery hold",
+        "role": "SOURCE_CHECK",
+        "type": "REVISED_PLAN"
+      },
+      "reply_sha256": "484ab1f73502a8488737cd6a4a2bd0a2aedba37085f0a59b7c9aa23d4eb9f884",
+      "reply_type": "REVISED_PLAN",
+      "request_op": "INTEGRATE_AUDIT",
+      "request_sha256": "b5834bce7a3c3bc65a01ae8dde2e08807b9f7206cb0617d29141f008979ea586",
+      "seq": 7,
+      "to": "SOURCE_CHECK",
+      "worker_pid": 1498
+    },
+    {
+      "from": "SOURCE_CHECK",
+      "reply": {
+        "action": "HOLD__OBTAIN_FRESH_AUTHENTICATED_DELIVERY_PROOF",
+        "actual_AI_agents": 0,
+        "actual_Fairy_workers": 0,
+        "from": "QA_CHALLENGE",
+        "original_job_home": "Existing Froggy v0.2 TEST / RC15 authenticated source delivery hold",
+        "pid": 1499,
+        "role": "QA_CHALLENGE",
+        "status": "ACCEPTED",
+        "type": "QA_DECISION"
+      },
+      "reply_sha256": "8ff0ff94fcf4df462416cf4e0865132c4de66d9c59cdaf0b16897b7fbef2f3a0",
+      "reply_type": "QA_DECISION",
+      "request_op": "REVIEW_PLAN",
+      "request_sha256": "fd4580036a26f0a13e22ecd767f16b8ff5bc15d4289cff898f09cf21a4014d49",
+      "seq": 8,
+      "to": "QA_CHALLENGE",
+      "worker_pid": 1499
+    }
+  ],
+  "peer_tool_calls": 2,
+  "phone_builds": 0,
+  "process_ids": {
+    "QA_CHALLENGE": 1499,
+    "SOURCE_CHECK": 1498
+  },
+  "rdc_calls": 0,
+  "real_os_processes": 2,
+  "return_home": "Existing Froggy v0.2 TEST / RC15 authenticated source delivery hold",
+  "schema": "gpos/tool006/antfarm-additive-local-tool-link-proof/1",
+  "scope": "DISPOSABLE_LOCAL_NOT_ACTIVE_CARTRIDGE",
+  "source_sha256": "0101e348024524bc003b225fc035c4072589a629e1cba37d42dc261d73f6ea56",
+  "two_way_peer_requests": true,
+  "unverified_delivery": true,
+  "worker_messages": 8
+}

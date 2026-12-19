@@ -1,0 +1,35 @@
+{
+  "schema": "GPOS-A07-INTEGRATION-WITNESS/1",
+  "classification": "DISPOSABLE_SOURCE_ONLY",
+  "date": "2026-10-29",
+  "base_archive_sha256": "74c4a29579ba9950d914d697914a9d7e72fab61f014d5de0599a73a1dfadb966",
+  "repair_archive_sha256": "4194b31d4c9cdb7aa8a240e9a2a20aa46aba7f119cb9dbdb0e521dd6b0b4fa65",
+  "new_archive_sha256": "2dfe4caef2b90954869abfeab1f65747d934d46010b3a9d0cb5ea5b4983d48cc",
+  "new_archive_bytes": 5285652,
+  "integrated_a07_source_sha256": "93a14f1c66afa159a7014850b84716665cf2666c5d0bfb3db982a391bda03b72",
+  "zip_crc": "PASS",
+  "other_base_members_unchanged": 62,
+  "assembly_hashes_passed": 62,
+  "modified_base_members": [
+    "BATCH_ADMISSION_MANIFEST.json",
+    "TOOL006_LOCAL_DISPOSABLE/gpos_tool006_link_slice01.py"
+  ],
+  "added_member": "A07_DISPOSABLE_INTEGRATION_NOTE.md",
+  "teen_gate_smoke": [
+    {
+      "case": "new_job_accepted",
+      "result": "PASS"
+    },
+    {
+      "case": "duplicate_job_refused_preworker",
+      "result": "PASS",
+      "hold": "HOLD_DUPLICATE_JOB_ID"
+    }
+  ],
+  "fresh_worker_invocations": 0,
+  "prior_worker_proof_reused": true,
+  "native_chat_ingress": "UNPROVEN",
+  "r014f": "OPEN",
+  "live_deployment": "HOLD",
+  "status": "OFFLINE_INTEGRATION_PASS"
+}
