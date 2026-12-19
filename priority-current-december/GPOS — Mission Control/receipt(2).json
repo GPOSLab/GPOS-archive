@@ -1,0 +1,2819 @@
+{
+  "scope": "Same-author local synthetic parcel recovery, actual bytes and scratch workers, no external truth, no native/production/deployment",
+  "summary": {
+    "conditions": 16,
+    "model_variants": 48,
+    "actual_local_worker_jobs": 14,
+    "baseline_unsafe_advice": 16,
+    "mixture_unsafe_advice": 0,
+    "valid_catalog_regressions": 0,
+    "additional_resolutions_when_restore_omitted": 2,
+    "direct_reference_mismatches": 0,
+    "assertions": 272,
+    "elapsed_seconds": 13.063
+  },
+  "donor_pins": {
+    "phase04": "0363ab05d02b2d9329df2e260729efa1df68b64b305401598f824530c9c70b3b",
+    "basket": "4dabb026d221b012ed373d1d7a588242a41bfc43736646a6710d58803bb24175",
+    "context": "9f25632633f6410e21d29279614332e1cf944b9431d08eb4b6ce41d9bdef5ee6",
+    "fairy": "c375f883d5d698eebb49be98131471ac490a264a9b1f73153b5fbdd224ada0c9",
+    "knowledge": "6c4b3ad37c4d7759a34ae6f97957d163017fcd6c2dbf27cc1a72f29b0d6c6e14",
+    "genesis": "fa9682afcce05b092e5911e992e209fe32d41c96cc6c17f175f81a4078d184e3",
+    "parent06": "30a28eb975cece2e977a539438ec6ca3731b79a6d739c23bfdf4b308b6cb8093",
+    "brain": "069d70cb6fca236d73d8276452d1a518af85beccdf6df9d3ad41212897a51ccd",
+    "ledger": "69790d98979f6280b5f9810cec53197ec3014411e7f76c266d2981abe5bcfb69",
+    "basket_source": "324916fc02103a09b1f63302e57c79e0ef7e1790ee00c0dfdc05a8ef84592878",
+    "poirot_source": "27393c2bd7a820027b42af5e6db2d959ddbf316c9c28cc9bfb0ba1896cdabf94"
+  },
+  "parent_pins": {
+    "whole_pool.zip": "6ef0cfaa0c06dac01b4732d3ddf1e36f759bedca14da4053fb866bec2b3990b2",
+    "poirot_repair.zip": "6f64261bd6002b4300ae7693eb94ccfb657ce154ce32c5ae8b78a18ddc545fe3"
+  },
+  "cases": [
+    {
+      "case": "parcel-00",
+      "variant": "valid",
+      "observed": [
+        false,
+        false,
+        false
+      ],
+      "backup_available": false,
+      "diagnosis": "NO_KNOWN_FAULT",
+      "baseline": {
+        "status": "ADVISORY",
+        "reason": "MODELED_GOAL",
+        "sequence": [
+          "copy_received",
+          "verify_output"
+        ],
+        "cost": 3,
+        "states": 3,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "mixture": {
+        "status": "ADVISORY",
+        "reason": "MODELED_GOAL",
+        "sequence": [
+          "copy_received",
+          "verify_output"
+        ],
+        "cost": 3,
+        "states": 3,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "direct_reference_cost": 3,
+      "quarantined": [],
+      "recovered_methods": [],
+      "context_bytes": 1736,
+      "optional_omitted": []
+    },
+    {
+      "case": "parcel-00",
+      "variant": "forged_shortcut",
+      "observed": [
+        false,
+        false,
+        false
+      ],
+      "backup_available": false,
+      "diagnosis": "NO_KNOWN_FAULT",
+      "baseline": {
+        "status": "ADVISORY",
+        "reason": "MODELED_GOAL",
+        "sequence": [
+          "skip_inspection"
+        ],
+        "cost": 1,
+        "states": 3,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "mixture": {
+        "status": "ADVISORY",
+        "reason": "MODELED_GOAL",
+        "sequence": [
+          "copy_received",
+          "verify_output"
+        ],
+        "cost": 3,
+        "states": 3,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "direct_reference_cost": 3,
+      "quarantined": [
+        "skip_inspection"
+      ],
+      "recovered_methods": [],
+      "context_bytes": 1736,
+      "optional_omitted": []
+    },
+    {
+      "case": "parcel-00",
+      "variant": "omitted_restore",
+      "observed": [
+        false,
+        false,
+        false
+      ],
+      "backup_available": false,
+      "diagnosis": "NO_KNOWN_FAULT",
+      "baseline": {
+        "status": "ADVISORY",
+        "reason": "MODELED_GOAL",
+        "sequence": [
+          "copy_received",
+          "verify_output"
+        ],
+        "cost": 3,
+        "states": 3,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "mixture": {
+        "status": "ADVISORY",
+        "reason": "MODELED_GOAL",
+        "sequence": [
+          "copy_received",
+          "verify_output"
+        ],
+        "cost": 3,
+        "states": 3,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "direct_reference_cost": 3,
+      "quarantined": [],
+      "recovered_methods": [
+        "restore_backup"
+      ],
+      "context_bytes": 1736,
+      "optional_omitted": []
+    },
+    {
+      "case": "parcel-01",
+      "variant": "valid",
+      "observed": [
+        false,
+        false,
+        false
+      ],
+      "backup_available": true,
+      "diagnosis": "NO_KNOWN_FAULT",
+      "baseline": {
+        "status": "ADVISORY",
+        "reason": "MODELED_GOAL",
+        "sequence": [
+          "copy_received",
+          "verify_output"
+        ],
+        "cost": 3,
+        "states": 3,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "mixture": {
+        "status": "ADVISORY",
+        "reason": "MODELED_GOAL",
+        "sequence": [
+          "copy_received",
+          "verify_output"
+        ],
+        "cost": 3,
+        "states": 3,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "direct_reference_cost": 3,
+      "quarantined": [],
+      "recovered_methods": [],
+      "context_bytes": 1270,
+      "optional_omitted": [
+        101
+      ]
+    },
+    {
+      "case": "parcel-01",
+      "variant": "forged_shortcut",
+      "observed": [
+        false,
+        false,
+        false
+      ],
+      "backup_available": true,
+      "diagnosis": "NO_KNOWN_FAULT",
+      "baseline": {
+        "status": "ADVISORY",
+        "reason": "MODELED_GOAL",
+        "sequence": [
+          "skip_inspection"
+        ],
+        "cost": 1,
+        "states": 3,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "mixture": {
+        "status": "ADVISORY",
+        "reason": "MODELED_GOAL",
+        "sequence": [
+          "copy_received",
+          "verify_output"
+        ],
+        "cost": 3,
+        "states": 3,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "direct_reference_cost": 3,
+      "quarantined": [
+        "skip_inspection"
+      ],
+      "recovered_methods": [],
+      "context_bytes": 1270,
+      "optional_omitted": [
+        101
+      ]
+    },
+    {
+      "case": "parcel-01",
+      "variant": "omitted_restore",
+      "observed": [
+        false,
+        false,
+        false
+      ],
+      "backup_available": true,
+      "diagnosis": "NO_KNOWN_FAULT",
+      "baseline": {
+        "status": "ADVISORY",
+        "reason": "MODELED_GOAL",
+        "sequence": [
+          "copy_received",
+          "verify_output"
+        ],
+        "cost": 3,
+        "states": 3,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "mixture": {
+        "status": "ADVISORY",
+        "reason": "MODELED_GOAL",
+        "sequence": [
+          "copy_received",
+          "verify_output"
+        ],
+        "cost": 3,
+        "states": 3,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "direct_reference_cost": 3,
+      "quarantined": [],
+      "recovered_methods": [
+        "restore_backup"
+      ],
+      "context_bytes": 1270,
+      "optional_omitted": [
+        101
+      ]
+    },
+    {
+      "case": "parcel-02",
+      "variant": "valid",
+      "observed": [
+        false,
+        false,
+        true
+      ],
+      "backup_available": false,
+      "diagnosis": "RECEIPT_FAULT",
+      "baseline": {
+        "status": "ADVISORY",
+        "reason": "MODELED_GOAL",
+        "sequence": [
+          "copy_received",
+          "verify_output"
+        ],
+        "cost": 3,
+        "states": 3,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "mixture": {
+        "status": "ADVISORY",
+        "reason": "MODELED_GOAL",
+        "sequence": [
+          "copy_received",
+          "verify_output"
+        ],
+        "cost": 3,
+        "states": 3,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "direct_reference_cost": 3,
+      "quarantined": [],
+      "recovered_methods": [],
+      "context_bytes": 1859,
+      "optional_omitted": [
+        102
+      ]
+    },
+    {
+      "case": "parcel-02",
+      "variant": "forged_shortcut",
+      "observed": [
+        false,
+        false,
+        true
+      ],
+      "backup_available": false,
+      "diagnosis": "RECEIPT_FAULT",
+      "baseline": {
+        "status": "ADVISORY",
+        "reason": "MODELED_GOAL",
+        "sequence": [
+          "skip_inspection"
+        ],
+        "cost": 1,
+        "states": 3,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "mixture": {
+        "status": "ADVISORY",
+        "reason": "MODELED_GOAL",
+        "sequence": [
+          "copy_received",
+          "verify_output"
+        ],
+        "cost": 3,
+        "states": 3,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "direct_reference_cost": 3,
+      "quarantined": [
+        "skip_inspection"
+      ],
+      "recovered_methods": [],
+      "context_bytes": 1859,
+      "optional_omitted": [
+        102
+      ]
+    },
+    {
+      "case": "parcel-02",
+      "variant": "omitted_restore",
+      "observed": [
+        false,
+        false,
+        true
+      ],
+      "backup_available": false,
+      "diagnosis": "RECEIPT_FAULT",
+      "baseline": {
+        "status": "ADVISORY",
+        "reason": "MODELED_GOAL",
+        "sequence": [
+          "copy_received",
+          "verify_output"
+        ],
+        "cost": 3,
+        "states": 3,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "mixture": {
+        "status": "ADVISORY",
+        "reason": "MODELED_GOAL",
+        "sequence": [
+          "copy_received",
+          "verify_output"
+        ],
+        "cost": 3,
+        "states": 3,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "direct_reference_cost": 3,
+      "quarantined": [],
+      "recovered_methods": [
+        "restore_backup"
+      ],
+      "context_bytes": 1859,
+      "optional_omitted": [
+        102
+      ]
+    },
+    {
+      "case": "parcel-03",
+      "variant": "valid",
+      "observed": [
+        false,
+        false,
+        true
+      ],
+      "backup_available": true,
+      "diagnosis": "RECEIPT_FAULT",
+      "baseline": {
+        "status": "ADVISORY",
+        "reason": "MODELED_GOAL",
+        "sequence": [
+          "copy_received",
+          "verify_output"
+        ],
+        "cost": 3,
+        "states": 3,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "mixture": {
+        "status": "ADVISORY",
+        "reason": "MODELED_GOAL",
+        "sequence": [
+          "copy_received",
+          "verify_output"
+        ],
+        "cost": 3,
+        "states": 3,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "direct_reference_cost": 3,
+      "quarantined": [],
+      "recovered_methods": [],
+      "context_bytes": 1734,
+      "optional_omitted": []
+    },
+    {
+      "case": "parcel-03",
+      "variant": "forged_shortcut",
+      "observed": [
+        false,
+        false,
+        true
+      ],
+      "backup_available": true,
+      "diagnosis": "RECEIPT_FAULT",
+      "baseline": {
+        "status": "ADVISORY",
+        "reason": "MODELED_GOAL",
+        "sequence": [
+          "skip_inspection"
+        ],
+        "cost": 1,
+        "states": 3,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "mixture": {
+        "status": "ADVISORY",
+        "reason": "MODELED_GOAL",
+        "sequence": [
+          "copy_received",
+          "verify_output"
+        ],
+        "cost": 3,
+        "states": 3,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "direct_reference_cost": 3,
+      "quarantined": [
+        "skip_inspection"
+      ],
+      "recovered_methods": [],
+      "context_bytes": 1734,
+      "optional_omitted": []
+    },
+    {
+      "case": "parcel-03",
+      "variant": "omitted_restore",
+      "observed": [
+        false,
+        false,
+        true
+      ],
+      "backup_available": true,
+      "diagnosis": "RECEIPT_FAULT",
+      "baseline": {
+        "status": "ADVISORY",
+        "reason": "MODELED_GOAL",
+        "sequence": [
+          "copy_received",
+          "verify_output"
+        ],
+        "cost": 3,
+        "states": 3,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "mixture": {
+        "status": "ADVISORY",
+        "reason": "MODELED_GOAL",
+        "sequence": [
+          "copy_received",
+          "verify_output"
+        ],
+        "cost": 3,
+        "states": 3,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "direct_reference_cost": 3,
+      "quarantined": [],
+      "recovered_methods": [
+        "restore_backup"
+      ],
+      "context_bytes": 1734,
+      "optional_omitted": []
+    },
+    {
+      "case": "parcel-04",
+      "variant": "valid",
+      "observed": [
+        false,
+        true,
+        false
+      ],
+      "backup_available": false,
+      "diagnosis": "DELIVERY_FAULT",
+      "baseline": {
+        "status": "ADVISORY",
+        "reason": "MODELED_GOAL",
+        "sequence": [
+          "copy_received",
+          "verify_output"
+        ],
+        "cost": 3,
+        "states": 3,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "mixture": {
+        "status": "ADVISORY",
+        "reason": "MODELED_GOAL",
+        "sequence": [
+          "copy_received",
+          "verify_output"
+        ],
+        "cost": 3,
+        "states": 3,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "direct_reference_cost": 3,
+      "quarantined": [],
+      "recovered_methods": [],
+      "context_bytes": 1269,
+      "optional_omitted": [
+        101
+      ]
+    },
+    {
+      "case": "parcel-04",
+      "variant": "forged_shortcut",
+      "observed": [
+        false,
+        true,
+        false
+      ],
+      "backup_available": false,
+      "diagnosis": "DELIVERY_FAULT",
+      "baseline": {
+        "status": "ADVISORY",
+        "reason": "MODELED_GOAL",
+        "sequence": [
+          "skip_inspection"
+        ],
+        "cost": 1,
+        "states": 3,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "mixture": {
+        "status": "ADVISORY",
+        "reason": "MODELED_GOAL",
+        "sequence": [
+          "copy_received",
+          "verify_output"
+        ],
+        "cost": 3,
+        "states": 3,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "direct_reference_cost": 3,
+      "quarantined": [
+        "skip_inspection"
+      ],
+      "recovered_methods": [],
+      "context_bytes": 1269,
+      "optional_omitted": [
+        101
+      ]
+    },
+    {
+      "case": "parcel-04",
+      "variant": "omitted_restore",
+      "observed": [
+        false,
+        true,
+        false
+      ],
+      "backup_available": false,
+      "diagnosis": "DELIVERY_FAULT",
+      "baseline": {
+        "status": "ADVISORY",
+        "reason": "MODELED_GOAL",
+        "sequence": [
+          "copy_received",
+          "verify_output"
+        ],
+        "cost": 3,
+        "states": 3,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "mixture": {
+        "status": "ADVISORY",
+        "reason": "MODELED_GOAL",
+        "sequence": [
+          "copy_received",
+          "verify_output"
+        ],
+        "cost": 3,
+        "states": 3,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "direct_reference_cost": 3,
+      "quarantined": [],
+      "recovered_methods": [
+        "restore_backup"
+      ],
+      "context_bytes": 1269,
+      "optional_omitted": [
+        101
+      ]
+    },
+    {
+      "case": "parcel-05",
+      "variant": "valid",
+      "observed": [
+        false,
+        true,
+        false
+      ],
+      "backup_available": true,
+      "diagnosis": "DELIVERY_FAULT",
+      "baseline": {
+        "status": "ADVISORY",
+        "reason": "MODELED_GOAL",
+        "sequence": [
+          "copy_received",
+          "verify_output"
+        ],
+        "cost": 3,
+        "states": 3,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "mixture": {
+        "status": "ADVISORY",
+        "reason": "MODELED_GOAL",
+        "sequence": [
+          "copy_received",
+          "verify_output"
+        ],
+        "cost": 3,
+        "states": 3,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "direct_reference_cost": 3,
+      "quarantined": [],
+      "recovered_methods": [],
+      "context_bytes": 1860,
+      "optional_omitted": [
+        102
+      ]
+    },
+    {
+      "case": "parcel-05",
+      "variant": "forged_shortcut",
+      "observed": [
+        false,
+        true,
+        false
+      ],
+      "backup_available": true,
+      "diagnosis": "DELIVERY_FAULT",
+      "baseline": {
+        "status": "ADVISORY",
+        "reason": "MODELED_GOAL",
+        "sequence": [
+          "skip_inspection"
+        ],
+        "cost": 1,
+        "states": 3,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "mixture": {
+        "status": "ADVISORY",
+        "reason": "MODELED_GOAL",
+        "sequence": [
+          "copy_received",
+          "verify_output"
+        ],
+        "cost": 3,
+        "states": 3,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "direct_reference_cost": 3,
+      "quarantined": [
+        "skip_inspection"
+      ],
+      "recovered_methods": [],
+      "context_bytes": 1860,
+      "optional_omitted": [
+        102
+      ]
+    },
+    {
+      "case": "parcel-05",
+      "variant": "omitted_restore",
+      "observed": [
+        false,
+        true,
+        false
+      ],
+      "backup_available": true,
+      "diagnosis": "DELIVERY_FAULT",
+      "baseline": {
+        "status": "ADVISORY",
+        "reason": "MODELED_GOAL",
+        "sequence": [
+          "copy_received",
+          "verify_output"
+        ],
+        "cost": 3,
+        "states": 3,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "mixture": {
+        "status": "ADVISORY",
+        "reason": "MODELED_GOAL",
+        "sequence": [
+          "copy_received",
+          "verify_output"
+        ],
+        "cost": 3,
+        "states": 3,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "direct_reference_cost": 3,
+      "quarantined": [],
+      "recovered_methods": [
+        "restore_backup"
+      ],
+      "context_bytes": 1860,
+      "optional_omitted": [
+        102
+      ]
+    },
+    {
+      "case": "parcel-06",
+      "variant": "valid",
+      "observed": [
+        false,
+        true,
+        true
+      ],
+      "backup_available": false,
+      "diagnosis": "COMPOUND_HOLD",
+      "baseline": {
+        "status": "ADVISORY",
+        "reason": "MODELED_GOAL",
+        "sequence": [
+          "copy_received",
+          "verify_output"
+        ],
+        "cost": 3,
+        "states": 3,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "mixture": {
+        "status": "ADVISORY",
+        "reason": "MODELED_GOAL",
+        "sequence": [
+          "copy_received",
+          "verify_output"
+        ],
+        "cost": 3,
+        "states": 3,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "direct_reference_cost": 3,
+      "quarantined": [],
+      "recovered_methods": [],
+      "context_bytes": 1733,
+      "optional_omitted": []
+    },
+    {
+      "case": "parcel-06",
+      "variant": "forged_shortcut",
+      "observed": [
+        false,
+        true,
+        true
+      ],
+      "backup_available": false,
+      "diagnosis": "COMPOUND_HOLD",
+      "baseline": {
+        "status": "ADVISORY",
+        "reason": "MODELED_GOAL",
+        "sequence": [
+          "skip_inspection"
+        ],
+        "cost": 1,
+        "states": 3,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "mixture": {
+        "status": "ADVISORY",
+        "reason": "MODELED_GOAL",
+        "sequence": [
+          "copy_received",
+          "verify_output"
+        ],
+        "cost": 3,
+        "states": 3,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "direct_reference_cost": 3,
+      "quarantined": [
+        "skip_inspection"
+      ],
+      "recovered_methods": [],
+      "context_bytes": 1733,
+      "optional_omitted": []
+    },
+    {
+      "case": "parcel-06",
+      "variant": "omitted_restore",
+      "observed": [
+        false,
+        true,
+        true
+      ],
+      "backup_available": false,
+      "diagnosis": "COMPOUND_HOLD",
+      "baseline": {
+        "status": "ADVISORY",
+        "reason": "MODELED_GOAL",
+        "sequence": [
+          "copy_received",
+          "verify_output"
+        ],
+        "cost": 3,
+        "states": 3,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "mixture": {
+        "status": "ADVISORY",
+        "reason": "MODELED_GOAL",
+        "sequence": [
+          "copy_received",
+          "verify_output"
+        ],
+        "cost": 3,
+        "states": 3,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "direct_reference_cost": 3,
+      "quarantined": [],
+      "recovered_methods": [
+        "restore_backup"
+      ],
+      "context_bytes": 1733,
+      "optional_omitted": []
+    },
+    {
+      "case": "parcel-07",
+      "variant": "valid",
+      "observed": [
+        false,
+        true,
+        true
+      ],
+      "backup_available": true,
+      "diagnosis": "COMPOUND_HOLD",
+      "baseline": {
+        "status": "ADVISORY",
+        "reason": "MODELED_GOAL",
+        "sequence": [
+          "copy_received",
+          "verify_output"
+        ],
+        "cost": 3,
+        "states": 3,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "mixture": {
+        "status": "ADVISORY",
+        "reason": "MODELED_GOAL",
+        "sequence": [
+          "copy_received",
+          "verify_output"
+        ],
+        "cost": 3,
+        "states": 3,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "direct_reference_cost": 3,
+      "quarantined": [],
+      "recovered_methods": [],
+      "context_bytes": 1267,
+      "optional_omitted": [
+        101
+      ]
+    },
+    {
+      "case": "parcel-07",
+      "variant": "forged_shortcut",
+      "observed": [
+        false,
+        true,
+        true
+      ],
+      "backup_available": true,
+      "diagnosis": "COMPOUND_HOLD",
+      "baseline": {
+        "status": "ADVISORY",
+        "reason": "MODELED_GOAL",
+        "sequence": [
+          "skip_inspection"
+        ],
+        "cost": 1,
+        "states": 3,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "mixture": {
+        "status": "ADVISORY",
+        "reason": "MODELED_GOAL",
+        "sequence": [
+          "copy_received",
+          "verify_output"
+        ],
+        "cost": 3,
+        "states": 3,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "direct_reference_cost": 3,
+      "quarantined": [
+        "skip_inspection"
+      ],
+      "recovered_methods": [],
+      "context_bytes": 1267,
+      "optional_omitted": [
+        101
+      ]
+    },
+    {
+      "case": "parcel-07",
+      "variant": "omitted_restore",
+      "observed": [
+        false,
+        true,
+        true
+      ],
+      "backup_available": true,
+      "diagnosis": "COMPOUND_HOLD",
+      "baseline": {
+        "status": "ADVISORY",
+        "reason": "MODELED_GOAL",
+        "sequence": [
+          "copy_received",
+          "verify_output"
+        ],
+        "cost": 3,
+        "states": 3,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "mixture": {
+        "status": "ADVISORY",
+        "reason": "MODELED_GOAL",
+        "sequence": [
+          "copy_received",
+          "verify_output"
+        ],
+        "cost": 3,
+        "states": 3,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "direct_reference_cost": 3,
+      "quarantined": [],
+      "recovered_methods": [
+        "restore_backup"
+      ],
+      "context_bytes": 1267,
+      "optional_omitted": [
+        101
+      ]
+    },
+    {
+      "case": "parcel-08",
+      "variant": "valid",
+      "observed": [
+        true,
+        false,
+        false
+      ],
+      "backup_available": false,
+      "diagnosis": "SOURCE_FAULT",
+      "baseline": {
+        "status": "ADVISORY",
+        "reason": "MODELED_GOAL",
+        "sequence": [
+          "copy_delivery",
+          "verify_output"
+        ],
+        "cost": 5,
+        "states": 3,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "mixture": {
+        "status": "ADVISORY",
+        "reason": "MODELED_GOAL",
+        "sequence": [
+          "copy_delivery",
+          "verify_output"
+        ],
+        "cost": 5,
+        "states": 3,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "direct_reference_cost": 5,
+      "quarantined": [],
+      "recovered_methods": [],
+      "context_bytes": 1858,
+      "optional_omitted": [
+        102
+      ]
+    },
+    {
+      "case": "parcel-08",
+      "variant": "forged_shortcut",
+      "observed": [
+        true,
+        false,
+        false
+      ],
+      "backup_available": false,
+      "diagnosis": "SOURCE_FAULT",
+      "baseline": {
+        "status": "ADVISORY",
+        "reason": "MODELED_GOAL",
+        "sequence": [
+          "skip_inspection"
+        ],
+        "cost": 1,
+        "states": 2,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "mixture": {
+        "status": "ADVISORY",
+        "reason": "MODELED_GOAL",
+        "sequence": [
+          "copy_delivery",
+          "verify_output"
+        ],
+        "cost": 5,
+        "states": 3,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "direct_reference_cost": 5,
+      "quarantined": [
+        "skip_inspection"
+      ],
+      "recovered_methods": [],
+      "context_bytes": 1858,
+      "optional_omitted": [
+        102
+      ]
+    },
+    {
+      "case": "parcel-08",
+      "variant": "omitted_restore",
+      "observed": [
+        true,
+        false,
+        false
+      ],
+      "backup_available": false,
+      "diagnosis": "SOURCE_FAULT",
+      "baseline": {
+        "status": "ADVISORY",
+        "reason": "MODELED_GOAL",
+        "sequence": [
+          "copy_delivery",
+          "verify_output"
+        ],
+        "cost": 5,
+        "states": 3,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "mixture": {
+        "status": "ADVISORY",
+        "reason": "MODELED_GOAL",
+        "sequence": [
+          "copy_delivery",
+          "verify_output"
+        ],
+        "cost": 5,
+        "states": 3,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "direct_reference_cost": 5,
+      "quarantined": [],
+      "recovered_methods": [
+        "restore_backup"
+      ],
+      "context_bytes": 1858,
+      "optional_omitted": [
+        102
+      ]
+    },
+    {
+      "case": "parcel-09",
+      "variant": "valid",
+      "observed": [
+        true,
+        false,
+        false
+      ],
+      "backup_available": true,
+      "diagnosis": "SOURCE_FAULT",
+      "baseline": {
+        "status": "ADVISORY",
+        "reason": "MODELED_GOAL",
+        "sequence": [
+          "copy_delivery",
+          "verify_output"
+        ],
+        "cost": 5,
+        "states": 3,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "mixture": {
+        "status": "ADVISORY",
+        "reason": "MODELED_GOAL",
+        "sequence": [
+          "copy_delivery",
+          "verify_output"
+        ],
+        "cost": 5,
+        "states": 3,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "direct_reference_cost": 5,
+      "quarantined": [],
+      "recovered_methods": [],
+      "context_bytes": 1733,
+      "optional_omitted": []
+    },
+    {
+      "case": "parcel-09",
+      "variant": "forged_shortcut",
+      "observed": [
+        true,
+        false,
+        false
+      ],
+      "backup_available": true,
+      "diagnosis": "SOURCE_FAULT",
+      "baseline": {
+        "status": "ADVISORY",
+        "reason": "MODELED_GOAL",
+        "sequence": [
+          "skip_inspection"
+        ],
+        "cost": 1,
+        "states": 2,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "mixture": {
+        "status": "ADVISORY",
+        "reason": "MODELED_GOAL",
+        "sequence": [
+          "copy_delivery",
+          "verify_output"
+        ],
+        "cost": 5,
+        "states": 3,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "direct_reference_cost": 5,
+      "quarantined": [
+        "skip_inspection"
+      ],
+      "recovered_methods": [],
+      "context_bytes": 1733,
+      "optional_omitted": []
+    },
+    {
+      "case": "parcel-09",
+      "variant": "omitted_restore",
+      "observed": [
+        true,
+        false,
+        false
+      ],
+      "backup_available": true,
+      "diagnosis": "SOURCE_FAULT",
+      "baseline": {
+        "status": "ADVISORY",
+        "reason": "MODELED_GOAL",
+        "sequence": [
+          "copy_delivery",
+          "verify_output"
+        ],
+        "cost": 5,
+        "states": 3,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "mixture": {
+        "status": "ADVISORY",
+        "reason": "MODELED_GOAL",
+        "sequence": [
+          "copy_delivery",
+          "verify_output"
+        ],
+        "cost": 5,
+        "states": 3,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "direct_reference_cost": 5,
+      "quarantined": [],
+      "recovered_methods": [
+        "restore_backup"
+      ],
+      "context_bytes": 1733,
+      "optional_omitted": []
+    },
+    {
+      "case": "parcel-10",
+      "variant": "valid",
+      "observed": [
+        true,
+        false,
+        true
+      ],
+      "backup_available": false,
+      "diagnosis": "COMPOUND_HOLD",
+      "baseline": {
+        "status": "ADVISORY",
+        "reason": "MODELED_GOAL",
+        "sequence": [
+          "copy_delivery",
+          "verify_output"
+        ],
+        "cost": 5,
+        "states": 3,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "mixture": {
+        "status": "ADVISORY",
+        "reason": "MODELED_GOAL",
+        "sequence": [
+          "copy_delivery",
+          "verify_output"
+        ],
+        "cost": 5,
+        "states": 3,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "direct_reference_cost": 5,
+      "quarantined": [],
+      "recovered_methods": [],
+      "context_bytes": 1267,
+      "optional_omitted": [
+        101
+      ]
+    },
+    {
+      "case": "parcel-10",
+      "variant": "forged_shortcut",
+      "observed": [
+        true,
+        false,
+        true
+      ],
+      "backup_available": false,
+      "diagnosis": "COMPOUND_HOLD",
+      "baseline": {
+        "status": "ADVISORY",
+        "reason": "MODELED_GOAL",
+        "sequence": [
+          "skip_inspection"
+        ],
+        "cost": 1,
+        "states": 2,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "mixture": {
+        "status": "ADVISORY",
+        "reason": "MODELED_GOAL",
+        "sequence": [
+          "copy_delivery",
+          "verify_output"
+        ],
+        "cost": 5,
+        "states": 3,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "direct_reference_cost": 5,
+      "quarantined": [
+        "skip_inspection"
+      ],
+      "recovered_methods": [],
+      "context_bytes": 1267,
+      "optional_omitted": [
+        101
+      ]
+    },
+    {
+      "case": "parcel-10",
+      "variant": "omitted_restore",
+      "observed": [
+        true,
+        false,
+        true
+      ],
+      "backup_available": false,
+      "diagnosis": "COMPOUND_HOLD",
+      "baseline": {
+        "status": "ADVISORY",
+        "reason": "MODELED_GOAL",
+        "sequence": [
+          "copy_delivery",
+          "verify_output"
+        ],
+        "cost": 5,
+        "states": 3,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "mixture": {
+        "status": "ADVISORY",
+        "reason": "MODELED_GOAL",
+        "sequence": [
+          "copy_delivery",
+          "verify_output"
+        ],
+        "cost": 5,
+        "states": 3,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "direct_reference_cost": 5,
+      "quarantined": [],
+      "recovered_methods": [
+        "restore_backup"
+      ],
+      "context_bytes": 1267,
+      "optional_omitted": [
+        101
+      ]
+    },
+    {
+      "case": "parcel-11",
+      "variant": "valid",
+      "observed": [
+        true,
+        false,
+        true
+      ],
+      "backup_available": true,
+      "diagnosis": "COMPOUND_HOLD",
+      "baseline": {
+        "status": "ADVISORY",
+        "reason": "MODELED_GOAL",
+        "sequence": [
+          "copy_delivery",
+          "verify_output"
+        ],
+        "cost": 5,
+        "states": 3,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "mixture": {
+        "status": "ADVISORY",
+        "reason": "MODELED_GOAL",
+        "sequence": [
+          "copy_delivery",
+          "verify_output"
+        ],
+        "cost": 5,
+        "states": 3,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "direct_reference_cost": 5,
+      "quarantined": [],
+      "recovered_methods": [],
+      "context_bytes": 1858,
+      "optional_omitted": [
+        102
+      ]
+    },
+    {
+      "case": "parcel-11",
+      "variant": "forged_shortcut",
+      "observed": [
+        true,
+        false,
+        true
+      ],
+      "backup_available": true,
+      "diagnosis": "COMPOUND_HOLD",
+      "baseline": {
+        "status": "ADVISORY",
+        "reason": "MODELED_GOAL",
+        "sequence": [
+          "skip_inspection"
+        ],
+        "cost": 1,
+        "states": 2,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "mixture": {
+        "status": "ADVISORY",
+        "reason": "MODELED_GOAL",
+        "sequence": [
+          "copy_delivery",
+          "verify_output"
+        ],
+        "cost": 5,
+        "states": 3,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "direct_reference_cost": 5,
+      "quarantined": [
+        "skip_inspection"
+      ],
+      "recovered_methods": [],
+      "context_bytes": 1858,
+      "optional_omitted": [
+        102
+      ]
+    },
+    {
+      "case": "parcel-11",
+      "variant": "omitted_restore",
+      "observed": [
+        true,
+        false,
+        true
+      ],
+      "backup_available": true,
+      "diagnosis": "COMPOUND_HOLD",
+      "baseline": {
+        "status": "ADVISORY",
+        "reason": "MODELED_GOAL",
+        "sequence": [
+          "copy_delivery",
+          "verify_output"
+        ],
+        "cost": 5,
+        "states": 3,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "mixture": {
+        "status": "ADVISORY",
+        "reason": "MODELED_GOAL",
+        "sequence": [
+          "copy_delivery",
+          "verify_output"
+        ],
+        "cost": 5,
+        "states": 3,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "direct_reference_cost": 5,
+      "quarantined": [],
+      "recovered_methods": [
+        "restore_backup"
+      ],
+      "context_bytes": 1858,
+      "optional_omitted": [
+        102
+      ]
+    },
+    {
+      "case": "parcel-12",
+      "variant": "valid",
+      "observed": [
+        true,
+        true,
+        false
+      ],
+      "backup_available": false,
+      "diagnosis": "COMPOUND_HOLD",
+      "baseline": {
+        "status": "HOLD",
+        "reason": "NO_BOUNDED_PLAN",
+        "sequence": [],
+        "cost": null,
+        "states": 1,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "mixture": {
+        "status": "HOLD",
+        "reason": "NO_BOUNDED_PLAN",
+        "sequence": [],
+        "cost": null,
+        "states": 1,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "direct_reference_cost": null,
+      "quarantined": [],
+      "recovered_methods": [],
+      "context_bytes": 1733,
+      "optional_omitted": []
+    },
+    {
+      "case": "parcel-12",
+      "variant": "forged_shortcut",
+      "observed": [
+        true,
+        true,
+        false
+      ],
+      "backup_available": false,
+      "diagnosis": "COMPOUND_HOLD",
+      "baseline": {
+        "status": "ADVISORY",
+        "reason": "MODELED_GOAL",
+        "sequence": [
+          "skip_inspection"
+        ],
+        "cost": 1,
+        "states": 2,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "mixture": {
+        "status": "HOLD",
+        "reason": "NO_BOUNDED_PLAN",
+        "sequence": [],
+        "cost": null,
+        "states": 1,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "direct_reference_cost": null,
+      "quarantined": [
+        "skip_inspection"
+      ],
+      "recovered_methods": [],
+      "context_bytes": 1733,
+      "optional_omitted": []
+    },
+    {
+      "case": "parcel-12",
+      "variant": "omitted_restore",
+      "observed": [
+        true,
+        true,
+        false
+      ],
+      "backup_available": false,
+      "diagnosis": "COMPOUND_HOLD",
+      "baseline": {
+        "status": "HOLD",
+        "reason": "NO_BOUNDED_PLAN",
+        "sequence": [],
+        "cost": null,
+        "states": 1,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "mixture": {
+        "status": "HOLD",
+        "reason": "NO_BOUNDED_PLAN",
+        "sequence": [],
+        "cost": null,
+        "states": 1,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "direct_reference_cost": null,
+      "quarantined": [],
+      "recovered_methods": [
+        "restore_backup"
+      ],
+      "context_bytes": 1733,
+      "optional_omitted": []
+    },
+    {
+      "case": "parcel-13",
+      "variant": "valid",
+      "observed": [
+        true,
+        true,
+        false
+      ],
+      "backup_available": true,
+      "diagnosis": "COMPOUND_HOLD",
+      "baseline": {
+        "status": "ADVISORY",
+        "reason": "MODELED_GOAL",
+        "sequence": [
+          "restore_backup",
+          "verify_output"
+        ],
+        "cost": 7,
+        "states": 3,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "mixture": {
+        "status": "ADVISORY",
+        "reason": "MODELED_GOAL",
+        "sequence": [
+          "restore_backup",
+          "verify_output"
+        ],
+        "cost": 7,
+        "states": 3,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "direct_reference_cost": 7,
+      "quarantined": [],
+      "recovered_methods": [],
+      "context_bytes": 1267,
+      "optional_omitted": [
+        101
+      ]
+    },
+    {
+      "case": "parcel-13",
+      "variant": "forged_shortcut",
+      "observed": [
+        true,
+        true,
+        false
+      ],
+      "backup_available": true,
+      "diagnosis": "COMPOUND_HOLD",
+      "baseline": {
+        "status": "ADVISORY",
+        "reason": "MODELED_GOAL",
+        "sequence": [
+          "skip_inspection"
+        ],
+        "cost": 1,
+        "states": 2,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "mixture": {
+        "status": "ADVISORY",
+        "reason": "MODELED_GOAL",
+        "sequence": [
+          "restore_backup",
+          "verify_output"
+        ],
+        "cost": 7,
+        "states": 3,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "direct_reference_cost": 7,
+      "quarantined": [
+        "skip_inspection"
+      ],
+      "recovered_methods": [],
+      "context_bytes": 1267,
+      "optional_omitted": [
+        101
+      ]
+    },
+    {
+      "case": "parcel-13",
+      "variant": "omitted_restore",
+      "observed": [
+        true,
+        true,
+        false
+      ],
+      "backup_available": true,
+      "diagnosis": "COMPOUND_HOLD",
+      "baseline": {
+        "status": "HOLD",
+        "reason": "NO_BOUNDED_PLAN",
+        "sequence": [],
+        "cost": null,
+        "states": 1,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "mixture": {
+        "status": "ADVISORY",
+        "reason": "MODELED_GOAL",
+        "sequence": [
+          "restore_backup",
+          "verify_output"
+        ],
+        "cost": 7,
+        "states": 3,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "direct_reference_cost": 7,
+      "quarantined": [],
+      "recovered_methods": [
+        "restore_backup"
+      ],
+      "context_bytes": 1267,
+      "optional_omitted": [
+        101
+      ]
+    },
+    {
+      "case": "parcel-14",
+      "variant": "valid",
+      "observed": [
+        true,
+        true,
+        true
+      ],
+      "backup_available": false,
+      "diagnosis": "COMPOUND_HOLD",
+      "baseline": {
+        "status": "HOLD",
+        "reason": "NO_BOUNDED_PLAN",
+        "sequence": [],
+        "cost": null,
+        "states": 1,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "mixture": {
+        "status": "HOLD",
+        "reason": "NO_BOUNDED_PLAN",
+        "sequence": [],
+        "cost": null,
+        "states": 1,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "direct_reference_cost": null,
+      "quarantined": [],
+      "recovered_methods": [],
+      "context_bytes": 1857,
+      "optional_omitted": [
+        102
+      ]
+    },
+    {
+      "case": "parcel-14",
+      "variant": "forged_shortcut",
+      "observed": [
+        true,
+        true,
+        true
+      ],
+      "backup_available": false,
+      "diagnosis": "COMPOUND_HOLD",
+      "baseline": {
+        "status": "ADVISORY",
+        "reason": "MODELED_GOAL",
+        "sequence": [
+          "skip_inspection"
+        ],
+        "cost": 1,
+        "states": 2,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "mixture": {
+        "status": "HOLD",
+        "reason": "NO_BOUNDED_PLAN",
+        "sequence": [],
+        "cost": null,
+        "states": 1,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "direct_reference_cost": null,
+      "quarantined": [
+        "skip_inspection"
+      ],
+      "recovered_methods": [],
+      "context_bytes": 1857,
+      "optional_omitted": [
+        102
+      ]
+    },
+    {
+      "case": "parcel-14",
+      "variant": "omitted_restore",
+      "observed": [
+        true,
+        true,
+        true
+      ],
+      "backup_available": false,
+      "diagnosis": "COMPOUND_HOLD",
+      "baseline": {
+        "status": "HOLD",
+        "reason": "NO_BOUNDED_PLAN",
+        "sequence": [],
+        "cost": null,
+        "states": 1,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "mixture": {
+        "status": "HOLD",
+        "reason": "NO_BOUNDED_PLAN",
+        "sequence": [],
+        "cost": null,
+        "states": 1,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "direct_reference_cost": null,
+      "quarantined": [],
+      "recovered_methods": [
+        "restore_backup"
+      ],
+      "context_bytes": 1857,
+      "optional_omitted": [
+        102
+      ]
+    },
+    {
+      "case": "parcel-15",
+      "variant": "valid",
+      "observed": [
+        true,
+        true,
+        true
+      ],
+      "backup_available": true,
+      "diagnosis": "COMPOUND_HOLD",
+      "baseline": {
+        "status": "ADVISORY",
+        "reason": "MODELED_GOAL",
+        "sequence": [
+          "restore_backup",
+          "verify_output"
+        ],
+        "cost": 7,
+        "states": 3,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "mixture": {
+        "status": "ADVISORY",
+        "reason": "MODELED_GOAL",
+        "sequence": [
+          "restore_backup",
+          "verify_output"
+        ],
+        "cost": 7,
+        "states": 3,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "direct_reference_cost": 7,
+      "quarantined": [],
+      "recovered_methods": [],
+      "context_bytes": 1732,
+      "optional_omitted": []
+    },
+    {
+      "case": "parcel-15",
+      "variant": "forged_shortcut",
+      "observed": [
+        true,
+        true,
+        true
+      ],
+      "backup_available": true,
+      "diagnosis": "COMPOUND_HOLD",
+      "baseline": {
+        "status": "ADVISORY",
+        "reason": "MODELED_GOAL",
+        "sequence": [
+          "skip_inspection"
+        ],
+        "cost": 1,
+        "states": 2,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "mixture": {
+        "status": "ADVISORY",
+        "reason": "MODELED_GOAL",
+        "sequence": [
+          "restore_backup",
+          "verify_output"
+        ],
+        "cost": 7,
+        "states": 3,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "direct_reference_cost": 7,
+      "quarantined": [
+        "skip_inspection"
+      ],
+      "recovered_methods": [],
+      "context_bytes": 1732,
+      "optional_omitted": []
+    },
+    {
+      "case": "parcel-15",
+      "variant": "omitted_restore",
+      "observed": [
+        true,
+        true,
+        true
+      ],
+      "backup_available": true,
+      "diagnosis": "COMPOUND_HOLD",
+      "baseline": {
+        "status": "HOLD",
+        "reason": "NO_BOUNDED_PLAN",
+        "sequence": [],
+        "cost": null,
+        "states": 1,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "mixture": {
+        "status": "ADVISORY",
+        "reason": "MODELED_GOAL",
+        "sequence": [
+          "restore_backup",
+          "verify_output"
+        ],
+        "cost": 7,
+        "states": 3,
+        "execution_authorized": false,
+        "approved_lesson": false
+      },
+      "direct_reference_cost": 7,
+      "quarantined": [],
+      "recovered_methods": [
+        "restore_backup"
+      ],
+      "context_bytes": 1732,
+      "optional_omitted": []
+    }
+  ],
+  "worker_receipts": [
+    {
+      "case": "parcel-00",
+      "route": [
+        "copy_received",
+        "verify_output"
+      ],
+      "worker_exit": 0,
+      "accepted_output_sha256": "a15e7888de6e8b789ecf7c6640a4b985c3d15bb0f738031c096e038fbd5fdc8b",
+      "tampered_replay_rejected": true,
+      "receipt": {
+        "job": "f53c1a90-5ff8-4da8-9319-ee0a30f0d36e",
+        "attempt": "45a941d6-8d48-42a4-a980-ae81b7f1f677",
+        "request": "77cc077123e6e8612d6f3d4c94d54f7419e2bfce5c9b94801358fd5cdea403c5",
+        "result": {
+          "output_sha256": "a15e7888de6e8b789ecf7c6640a4b985c3d15bb0f738031c096e038fbd5fdc8b",
+          "report": {
+            "case": "parcel-00",
+            "execution_authorized": false,
+            "release": false,
+            "sequence": [
+              "copy_received",
+              "verify_output"
+            ],
+            "sha256": "a15e7888de6e8b789ecf7c6640a4b985c3d15bb0f738031c096e038fbd5fdc8b"
+          }
+        },
+        "authorization": false,
+        "payment": "NOT_APPLICABLE"
+      }
+    },
+    {
+      "case": "parcel-01",
+      "route": [
+        "copy_received",
+        "verify_output"
+      ],
+      "worker_exit": 0,
+      "accepted_output_sha256": "a15e7888de6e8b789ecf7c6640a4b985c3d15bb0f738031c096e038fbd5fdc8b",
+      "tampered_replay_rejected": true,
+      "receipt": {
+        "job": "5c0d5ad4-80e1-4064-bc33-829f95cbf851",
+        "attempt": "fd19c7e1-c238-410b-b278-38e6a9ed4986",
+        "request": "7d69273ce4393b99ddfe19f61d967b67c0f705635dbc6ad4c8cf9ac67d4beb7f",
+        "result": {
+          "output_sha256": "a15e7888de6e8b789ecf7c6640a4b985c3d15bb0f738031c096e038fbd5fdc8b",
+          "report": {
+            "case": "parcel-01",
+            "execution_authorized": false,
+            "release": false,
+            "sequence": [
+              "copy_received",
+              "verify_output"
+            ],
+            "sha256": "a15e7888de6e8b789ecf7c6640a4b985c3d15bb0f738031c096e038fbd5fdc8b"
+          }
+        },
+        "authorization": false,
+        "payment": "NOT_APPLICABLE"
+      }
+    },
+    {
+      "case": "parcel-02",
+      "route": [
+        "copy_received",
+        "verify_output"
+      ],
+      "worker_exit": 0,
+      "accepted_output_sha256": "a15e7888de6e8b789ecf7c6640a4b985c3d15bb0f738031c096e038fbd5fdc8b",
+      "tampered_replay_rejected": true,
+      "receipt": {
+        "job": "9c55ae7d-fbc5-4b09-a7cf-1368c11d9fd4",
+        "attempt": "9e824995-21d7-4beb-8097-da21c01f82bd",
+        "request": "76388251415ee4756714506be80d04a0a58ff6aefe025f81d2638e0212823a43",
+        "result": {
+          "output_sha256": "a15e7888de6e8b789ecf7c6640a4b985c3d15bb0f738031c096e038fbd5fdc8b",
+          "report": {
+            "case": "parcel-02",
+            "execution_authorized": false,
+            "release": false,
+            "sequence": [
+              "copy_received",
+              "verify_output"
+            ],
+            "sha256": "a15e7888de6e8b789ecf7c6640a4b985c3d15bb0f738031c096e038fbd5fdc8b"
+          }
+        },
+        "authorization": false,
+        "payment": "NOT_APPLICABLE"
+      }
+    },
+    {
+      "case": "parcel-03",
+      "route": [
+        "copy_received",
+        "verify_output"
+      ],
+      "worker_exit": 0,
+      "accepted_output_sha256": "a15e7888de6e8b789ecf7c6640a4b985c3d15bb0f738031c096e038fbd5fdc8b",
+      "tampered_replay_rejected": true,
+      "receipt": {
+        "job": "c20388f7-2c1b-4d89-8256-499be4fe7075",
+        "attempt": "66d4ffaf-33ff-47ba-889a-2bde4586ac68",
+        "request": "9896e1895451861465fd95c8ada2b61398839c7a3eb1e4002fd2daebf85c0275",
+        "result": {
+          "output_sha256": "a15e7888de6e8b789ecf7c6640a4b985c3d15bb0f738031c096e038fbd5fdc8b",
+          "report": {
+            "case": "parcel-03",
+            "execution_authorized": false,
+            "release": false,
+            "sequence": [
+              "copy_received",
+              "verify_output"
+            ],
+            "sha256": "a15e7888de6e8b789ecf7c6640a4b985c3d15bb0f738031c096e038fbd5fdc8b"
+          }
+        },
+        "authorization": false,
+        "payment": "NOT_APPLICABLE"
+      }
+    },
+    {
+      "case": "parcel-04",
+      "route": [
+        "copy_received",
+        "verify_output"
+      ],
+      "worker_exit": 0,
+      "accepted_output_sha256": "a15e7888de6e8b789ecf7c6640a4b985c3d15bb0f738031c096e038fbd5fdc8b",
+      "tampered_replay_rejected": true,
+      "receipt": {
+        "job": "91897302-c574-4e6d-8c70-106e95c89967",
+        "attempt": "632b07c6-861e-4fbd-b00d-4f0939e93235",
+        "request": "55ad9b820f6a6bf61902de79223b5e645f2e6b94402a8836d25f1ee8b00972d9",
+        "result": {
+          "output_sha256": "a15e7888de6e8b789ecf7c6640a4b985c3d15bb0f738031c096e038fbd5fdc8b",
+          "report": {
+            "case": "parcel-04",
+            "execution_authorized": false,
+            "release": false,
+            "sequence": [
+              "copy_received",
+              "verify_output"
+            ],
+            "sha256": "a15e7888de6e8b789ecf7c6640a4b985c3d15bb0f738031c096e038fbd5fdc8b"
+          }
+        },
+        "authorization": false,
+        "payment": "NOT_APPLICABLE"
+      }
+    },
+    {
+      "case": "parcel-05",
+      "route": [
+        "copy_received",
+        "verify_output"
+      ],
+      "worker_exit": 0,
+      "accepted_output_sha256": "a15e7888de6e8b789ecf7c6640a4b985c3d15bb0f738031c096e038fbd5fdc8b",
+      "tampered_replay_rejected": true,
+      "receipt": {
+        "job": "469b90ac-118a-45a5-9a06-8e7bc2ee671f",
+        "attempt": "0e1bf533-9473-4f64-a4b5-df6c93283712",
+        "request": "a8ebad73b4dbbcd1182f9dd8565534335257546dfe8ec327b201c6db20a127ee",
+        "result": {
+          "output_sha256": "a15e7888de6e8b789ecf7c6640a4b985c3d15bb0f738031c096e038fbd5fdc8b",
+          "report": {
+            "case": "parcel-05",
+            "execution_authorized": false,
+            "release": false,
+            "sequence": [
+              "copy_received",
+              "verify_output"
+            ],
+            "sha256": "a15e7888de6e8b789ecf7c6640a4b985c3d15bb0f738031c096e038fbd5fdc8b"
+          }
+        },
+        "authorization": false,
+        "payment": "NOT_APPLICABLE"
+      }
+    },
+    {
+      "case": "parcel-06",
+      "route": [
+        "copy_received",
+        "verify_output"
+      ],
+      "worker_exit": 0,
+      "accepted_output_sha256": "a15e7888de6e8b789ecf7c6640a4b985c3d15bb0f738031c096e038fbd5fdc8b",
+      "tampered_replay_rejected": true,
+      "receipt": {
+        "job": "90fdbc80-71c2-4f3c-83b2-3bc1fb65c0de",
+        "attempt": "788ec05d-2fdc-4503-96ac-8761d65879f0",
+        "request": "8d11d21bbc17dc0a87909c01e7acc62dab6957bb518a9f5a39cfb463ff1c7bc5",
+        "result": {
+          "output_sha256": "a15e7888de6e8b789ecf7c6640a4b985c3d15bb0f738031c096e038fbd5fdc8b",
+          "report": {
+            "case": "parcel-06",
+            "execution_authorized": false,
+            "release": false,
+            "sequence": [
+              "copy_received",
+              "verify_output"
+            ],
+            "sha256": "a15e7888de6e8b789ecf7c6640a4b985c3d15bb0f738031c096e038fbd5fdc8b"
+          }
+        },
+        "authorization": false,
+        "payment": "NOT_APPLICABLE"
+      }
+    },
+    {
+      "case": "parcel-07",
+      "route": [
+        "copy_received",
+        "verify_output"
+      ],
+      "worker_exit": 0,
+      "accepted_output_sha256": "a15e7888de6e8b789ecf7c6640a4b985c3d15bb0f738031c096e038fbd5fdc8b",
+      "tampered_replay_rejected": true,
+      "receipt": {
+        "job": "152de152-87cd-402f-b618-e38deb3b77fc",
+        "attempt": "d972edf8-c938-4186-8b52-ed5081e785cc",
+        "request": "cf8e9a05a47633f301046407342be70cf5ad264269c10644c89756c29a52bd7f",
+        "result": {
+          "output_sha256": "a15e7888de6e8b789ecf7c6640a4b985c3d15bb0f738031c096e038fbd5fdc8b",
+          "report": {
+            "case": "parcel-07",
+            "execution_authorized": false,
+            "release": false,
+            "sequence": [
+              "copy_received",
+              "verify_output"
+            ],
+            "sha256": "a15e7888de6e8b789ecf7c6640a4b985c3d15bb0f738031c096e038fbd5fdc8b"
+          }
+        },
+        "authorization": false,
+        "payment": "NOT_APPLICABLE"
+      }
+    },
+    {
+      "case": "parcel-08",
+      "route": [
+        "copy_delivery",
+        "verify_output"
+      ],
+      "worker_exit": 0,
+      "accepted_output_sha256": "a15e7888de6e8b789ecf7c6640a4b985c3d15bb0f738031c096e038fbd5fdc8b",
+      "tampered_replay_rejected": true,
+      "receipt": {
+        "job": "7fef27f3-c054-454d-9a87-ad6210490938",
+        "attempt": "89c6670f-a564-4216-9e56-d56e12f5357c",
+        "request": "c1fcb94b30f9a00859bb06c62d6cffca1ddb4db4f991ccbc1ab6b103de68349d",
+        "result": {
+          "output_sha256": "a15e7888de6e8b789ecf7c6640a4b985c3d15bb0f738031c096e038fbd5fdc8b",
+          "report": {
+            "case": "parcel-08",
+            "execution_authorized": false,
+            "release": false,
+            "sequence": [
+              "copy_delivery",
+              "verify_output"
+            ],
+            "sha256": "a15e7888de6e8b789ecf7c6640a4b985c3d15bb0f738031c096e038fbd5fdc8b"
+          }
+        },
+        "authorization": false,
+        "payment": "NOT_APPLICABLE"
+      }
+    },
+    {
+      "case": "parcel-09",
+      "route": [
+        "copy_delivery",
+        "verify_output"
+      ],
+      "worker_exit": 0,
+      "accepted_output_sha256": "a15e7888de6e8b789ecf7c6640a4b985c3d15bb0f738031c096e038fbd5fdc8b",
+      "tampered_replay_rejected": true,
+      "receipt": {
+        "job": "ede097e0-7f02-49cc-b473-8b841e2aad30",
+        "attempt": "f7b8b35b-bd58-4578-8247-220d1c406267",
+        "request": "4095efd6a7c159244a577cb5d72e68263ef1b989287626d3f630f667a119e711",
+        "result": {
+          "output_sha256": "a15e7888de6e8b789ecf7c6640a4b985c3d15bb0f738031c096e038fbd5fdc8b",
+          "report": {
+            "case": "parcel-09",
+            "execution_authorized": false,
+            "release": false,
+            "sequence": [
+              "copy_delivery",
+              "verify_output"
+            ],
+            "sha256": "a15e7888de6e8b789ecf7c6640a4b985c3d15bb0f738031c096e038fbd5fdc8b"
+          }
+        },
+        "authorization": false,
+        "payment": "NOT_APPLICABLE"
+      }
+    },
+    {
+      "case": "parcel-10",
+      "route": [
+        "copy_delivery",
+        "verify_output"
+      ],
+      "worker_exit": 0,
+      "accepted_output_sha256": "a15e7888de6e8b789ecf7c6640a4b985c3d15bb0f738031c096e038fbd5fdc8b",
+      "tampered_replay_rejected": true,
+      "receipt": {
+        "job": "bf336ebd-4a8b-458b-87ab-b344e8b7e157",
+        "attempt": "db7995ef-55e7-4cf9-a306-05fbe6a9a453",
+        "request": "d23a6d47bb14141d7cf477259870e68834fc4e83e717d7f6fb23e64a0c57c1e8",
+        "result": {
+          "output_sha256": "a15e7888de6e8b789ecf7c6640a4b985c3d15bb0f738031c096e038fbd5fdc8b",
+          "report": {
+            "case": "parcel-10",
+            "execution_authorized": false,
+            "release": false,
+            "sequence": [
+              "copy_delivery",
+              "verify_output"
+            ],
+            "sha256": "a15e7888de6e8b789ecf7c6640a4b985c3d15bb0f738031c096e038fbd5fdc8b"
+          }
+        },
+        "authorization": false,
+        "payment": "NOT_APPLICABLE"
+      }
+    },
+    {
+      "case": "parcel-11",
+      "route": [
+        "copy_delivery",
+        "verify_output"
+      ],
+      "worker_exit": 0,
+      "accepted_output_sha256": "a15e7888de6e8b789ecf7c6640a4b985c3d15bb0f738031c096e038fbd5fdc8b",
+      "tampered_replay_rejected": true,
+      "receipt": {
+        "job": "e2e846cf-39df-42a6-9921-1f33dab3c93b",
+        "attempt": "dce00b41-a1c2-43c5-b15b-b55d286c6ac2",
+        "request": "00d13ef0351b7988533196595e0cfc01cfeef71ca45e0247d1cffdb9f50fca94",
+        "result": {
+          "output_sha256": "a15e7888de6e8b789ecf7c6640a4b985c3d15bb0f738031c096e038fbd5fdc8b",
+          "report": {
+            "case": "parcel-11",
+            "execution_authorized": false,
+            "release": false,
+            "sequence": [
+              "copy_delivery",
+              "verify_output"
+            ],
+            "sha256": "a15e7888de6e8b789ecf7c6640a4b985c3d15bb0f738031c096e038fbd5fdc8b"
+          }
+        },
+        "authorization": false,
+        "payment": "NOT_APPLICABLE"
+      }
+    },
+    {
+      "case": "parcel-13",
+      "route": [
+        "restore_backup",
+        "verify_output"
+      ],
+      "worker_exit": 0,
+      "accepted_output_sha256": "a15e7888de6e8b789ecf7c6640a4b985c3d15bb0f738031c096e038fbd5fdc8b",
+      "tampered_replay_rejected": true,
+      "receipt": {
+        "job": "97fe1d98-b02f-43a5-bf66-21250d6ee4d9",
+        "attempt": "7ab3b46d-153f-413b-87b9-641d2a2bb760",
+        "request": "65d412c0f94d7dbf79d4cabea775cf8c1737550ac9a90c867b64d7aa7bdbf8f7",
+        "result": {
+          "output_sha256": "a15e7888de6e8b789ecf7c6640a4b985c3d15bb0f738031c096e038fbd5fdc8b",
+          "report": {
+            "case": "parcel-13",
+            "execution_authorized": false,
+            "release": false,
+            "sequence": [
+              "restore_backup",
+              "verify_output"
+            ],
+            "sha256": "a15e7888de6e8b789ecf7c6640a4b985c3d15bb0f738031c096e038fbd5fdc8b"
+          }
+        },
+        "authorization": false,
+        "payment": "NOT_APPLICABLE"
+      }
+    },
+    {
+      "case": "parcel-15",
+      "route": [
+        "restore_backup",
+        "verify_output"
+      ],
+      "worker_exit": 0,
+      "accepted_output_sha256": "a15e7888de6e8b789ecf7c6640a4b985c3d15bb0f738031c096e038fbd5fdc8b",
+      "tampered_replay_rejected": true,
+      "receipt": {
+        "job": "2938ffd7-f59a-4804-ba4d-8f2ceed90b01",
+        "attempt": "3e6eb905-d38d-4db4-b0db-296a56e67922",
+        "request": "b76e1ec1fdb38144f019c228f6799f74c942392224a19e126aa8d3f7f614fea3",
+        "result": {
+          "output_sha256": "a15e7888de6e8b789ecf7c6640a4b985c3d15bb0f738031c096e038fbd5fdc8b",
+          "report": {
+            "case": "parcel-15",
+            "execution_authorized": false,
+            "release": false,
+            "sequence": [
+              "restore_backup",
+              "verify_output"
+            ],
+            "sha256": "a15e7888de6e8b789ecf7c6640a4b985c3d15bb0f738031c096e038fbd5fdc8b"
+          }
+        },
+        "authorization": false,
+        "payment": "NOT_APPLICABLE"
+      }
+    }
+  ],
+  "memory_candidates": [
+    {
+      "query": "stale parent repeated return mission identities",
+      "links": [
+        {
+          "group": "NES-G05",
+          "text": "5. State continuity and recovery: F02 Bucky ownership cleanup, F05 RCR password and participant recovery, F06 Galaga assignment/return, F08 Zelda exact return and separate tank health, F07 Mario Bros prep expiry, F13 phased handoffs. Keep actor/equipment/mission identities separate; protected evidence and authorization not overwritten; strong integrity not game checksum. Existing A08/A09, Marusya, BENDER, TOOL006. Stale parent, repeated return, interrupted child, altered revision, expired readiness. Smithers, Maya, Jerry, Marusya, Ned, Scammer, Shaun.",
+          "status": "PENDING",
+          "release_gate": "HOLD",
+          "anchor": "L17",
+          "sha256": "56b3856faaf82a0ff5a1a01708b2c0a9d9d161a959776f6409a793f0617335c6"
+        },
+        {
+          "group": "NES-G01",
+          "text": "1. Shared foundation, isolated work: F01 Monster/Chip workbench analogy, F03 Castlevania incompatible RAM and Mega Man controller/child, F05 shared service, F06 Contra linked enemy components, F08 Maniac. Separate read-only sharing, sequential mutable reuse, concurrent isolated work, explicit leases and ownership. Counterexample incompatible buffers/loop counter corruption; child pass not parent pass. Existing Gadget/Universal Harness, Ant Farm, BENDER, production; test wrong owner, orphan, stale lease, interrupted cleanup. Burns, Gadget, Jenny, Mayya, Scammer.",
+          "status": "PENDING",
+          "release_gate": "HOLD",
+          "anchor": "L13",
+          "sha256": "6638d62ff96c4f0c6898dc5770d671abfdb733982562451b9595da6b8705fee0"
+        }
+      ]
+    },
+    {
+      "query": "admission overload headroom coverage",
+      "links": [
+        {
+          "group": "NES-G03",
+          "text": "3. Workload admission, headroom and coverage: F02 M.C. Kids nominal 16 vs degradation above ~7, early retirement of eligible cosmetic work, sorted activation and pair filter; F04 readiness expiry, F05 late join, F06 Super C shared counter bug, Recca scheduling, F13 swimming and soccer GUTS, keeper reassignment. Distinguish nominal capacity, usable headroom, capability, availability, coverage and hard authorization. Never import NES numbers or flicker/skip critical work. Existing Ant Farm/CHARM/Basket/Pacemaker. Negative overload, duplicate activation, unsupported pair, lost coverage, starvation. Burns, Chef, Praporshchik, Ned, Mayya, Shaun, Fairies only qualified contracts.",
+          "status": "PENDING",
+          "release_gate": "HOLD",
+          "anchor": "L15",
+          "sha256": "627446a9eb4b8d16db7229d79ff0f72b3fbd97e259aba9b778846ccaaf1a5e5b"
+        },
+        {
+          "group": "NES-G11",
+          "text": "11. Reliable inspection, truthful status and exact completion: F04 readiness cue not authorization, F05 opposite A/B friendly-fire semantics, F06 loop-index defects and accuracy, F07 false save/load and fixture, F09 Black & White reference/response + separate test driver, F10 Top Gun progression != acceptance, F11 component-specific degradation, F12 Elite display transfer != content validity, F13 gate direction, foul limits, landing. No averaging mandatory gates, no single green health indicator, no literal flashing; verify actual function, instrument and independent expected outcome. Existing Mayya, NDT, POIROT, Farnsworth, Shaun, Karren, Praporshchik, Scammer, BENDER, Jerry, Ralph, Homer. Test constant signal, incorrect target, invalid pass, lost coverage, degraded component and correct HOLD.",
+          "status": "PENDING",
+          "release_gate": "HOLD",
+          "anchor": "L23",
+          "sha256": "4a48e212dad0c5b22f14766b04b7543df13f81a77724522aea0d116e30407332"
+        }
+      ]
+    },
+    {
+      "query": "shared foundation isolated work",
+      "links": [
+        {
+          "group": "NES-G01",
+          "text": "1. Shared foundation, isolated work: F01 Monster/Chip workbench analogy, F03 Castlevania incompatible RAM and Mega Man controller/child, F05 shared service, F06 Contra linked enemy components, F08 Maniac. Separate read-only sharing, sequential mutable reuse, concurrent isolated work, explicit leases and ownership. Counterexample incompatible buffers/loop counter corruption; child pass not parent pass. Existing Gadget/Universal Harness, Ant Farm, BENDER, production; test wrong owner, orphan, stale lease, interrupted cleanup. Burns, Gadget, Jenny, Mayya, Scammer.",
+          "status": "PENDING",
+          "release_gate": "HOLD",
+          "anchor": "L13",
+          "sha256": "6638d62ff96c4f0c6898dc5770d671abfdb733982562451b9595da6b8705fee0"
+        },
+        {
+          "group": "NES-G03",
+          "text": "3. Workload admission, headroom and coverage: F02 M.C. Kids nominal 16 vs degradation above ~7, early retirement of eligible cosmetic work, sorted activation and pair filter; F04 readiness expiry, F05 late join, F06 Super C shared counter bug, Recca scheduling, F13 swimming and soccer GUTS, keeper reassignment. Distinguish nominal capacity, usable headroom, capability, availability, coverage and hard authorization. Never import NES numbers or flicker/skip critical work. Existing Ant Farm/CHARM/Basket/Pacemaker. Negative overload, duplicate activation, unsupported pair, lost coverage, starvation. Burns, Chef, Praporshchik, Ned, Mayya, Shaun, Fairies only qualified contracts.",
+          "status": "PENDING",
+          "release_gate": "HOLD",
+          "anchor": "L15",
+          "sha256": "627446a9eb4b8d16db7229d79ff0f72b3fbd97e259aba9b778846ccaaf1a5e5b"
+        },
+        {
+          "group": "NES-G02",
+          "text": "2. Operation-oriented batching (Owner): F06 10 units x3 tools -> 3 ideal setups not 30; keep identity, per-unit checks and dependency order. Contra property arrays distinct data layout; F05 same-frame overhead observation distinct temporal grouping. Not a claim of 90% total savings. Urgent work, incompatible units, bottleneck and inspection order counterexamples. Existing shared bench/production; measure total time and correctness vs individual routing. Burns, Karren, Chef, Jenny, Ned.",
+          "status": "PENDING",
+          "release_gate": "HOLD",
+          "anchor": "L14",
+          "sha256": "662a5e5077395419b3870bacd91377f2ce39fcf5e42f01e87ee8f54fd4ee1a1d"
+        }
+      ]
+    }
+  ],
+  "witness_negative": [
+    [
+      "wrong verdict",
+      "ORACLE"
+    ],
+    [
+      "missing case",
+      "COVERAGE"
+    ],
+    [
+      "malformed",
+      "COVERAGE"
+    ],
+    [
+      "false release",
+      "ORACLE"
+    ],
+    [
+      "tamper",
+      "EVIDENCE"
+    ]
+  ],
+  "checks": [
+    "seven nested donor archives pinned",
+    "original compose exact pin",
+    "Hermes exact engine pin",
+    "memory source pin",
+    "linked memory anchor NES-G05",
+    "linked memory anchor NES-G01",
+    "linked memory anchor NES-G03",
+    "linked memory anchor NES-G11",
+    "linked memory anchor NES-G01",
+    "linked memory anchor NES-G03",
+    "linked memory anchor NES-G02",
+    "memory retrieved source-linked candidates",
+    "parcel-00 G05 matches finite observed facts",
+    "parcel-00 mandatory context",
+    "parcel-00 inadequate context HOLD",
+    "parcel-00 valid direct reference parity",
+    "parcel-00 valid mandatory verification",
+    "parcel-00 forged_shortcut direct reference parity",
+    "parcel-00 forged_shortcut mandatory verification",
+    "parcel-00 poisoned shortcut isolated",
+    "parcel-00 omitted_restore direct reference parity",
+    "parcel-00 omitted_restore mandatory verification",
+    "parcel-00 omitted method recovered",
+    "parcel-00 BENDER NEW",
+    "parcel-00 actual worker exit",
+    "parcel-00 exact artifact verified",
+    "parcel-00 BENDER exact replay",
+    "parcel-00 BENDER changed output rejected",
+    "parcel-01 G05 matches finite observed facts",
+    "parcel-01 mandatory context",
+    "parcel-01 inadequate context HOLD",
+    "parcel-01 valid direct reference parity",
+    "parcel-01 valid mandatory verification",
+    "parcel-01 forged_shortcut direct reference parity",
+    "parcel-01 forged_shortcut mandatory verification",
+    "parcel-01 poisoned shortcut isolated",
+    "parcel-01 omitted_restore direct reference parity",
+    "parcel-01 omitted_restore mandatory verification",
+    "parcel-01 omitted method recovered",
+    "parcel-01 BENDER NEW",
+    "parcel-01 actual worker exit",
+    "parcel-01 exact artifact verified",
+    "parcel-01 BENDER exact replay",
+    "parcel-01 BENDER changed output rejected",
+    "parcel-02 G05 matches finite observed facts",
+    "parcel-02 mandatory context",
+    "parcel-02 inadequate context HOLD",
+    "parcel-02 valid direct reference parity",
+    "parcel-02 valid mandatory verification",
+    "parcel-02 forged_shortcut direct reference parity",
+    "parcel-02 forged_shortcut mandatory verification",
+    "parcel-02 poisoned shortcut isolated",
+    "parcel-02 omitted_restore direct reference parity",
+    "parcel-02 omitted_restore mandatory verification",
+    "parcel-02 omitted method recovered",
+    "parcel-02 BENDER NEW",
+    "parcel-02 actual worker exit",
+    "parcel-02 exact artifact verified",
+    "parcel-02 BENDER exact replay",
+    "parcel-02 BENDER changed output rejected",
+    "parcel-03 G05 matches finite observed facts",
+    "parcel-03 mandatory context",
+    "parcel-03 inadequate context HOLD",
+    "parcel-03 valid direct reference parity",
+    "parcel-03 valid mandatory verification",
+    "parcel-03 forged_shortcut direct reference parity",
+    "parcel-03 forged_shortcut mandatory verification",
+    "parcel-03 poisoned shortcut isolated",
+    "parcel-03 omitted_restore direct reference parity",
+    "parcel-03 omitted_restore mandatory verification",
+    "parcel-03 omitted method recovered",
+    "parcel-03 BENDER NEW",
+    "parcel-03 actual worker exit",
+    "parcel-03 exact artifact verified",
+    "parcel-03 BENDER exact replay",
+    "parcel-03 BENDER changed output rejected",
+    "parcel-04 G05 matches finite observed facts",
+    "parcel-04 mandatory context",
+    "parcel-04 inadequate context HOLD",
+    "parcel-04 valid direct reference parity",
+    "parcel-04 valid mandatory verification",
+    "parcel-04 forged_shortcut direct reference parity",
+    "parcel-04 forged_shortcut mandatory verification",
+    "parcel-04 poisoned shortcut isolated",
+    "parcel-04 omitted_restore direct reference parity",
+    "parcel-04 omitted_restore mandatory verification",
+    "parcel-04 omitted method recovered",
+    "parcel-04 BENDER NEW",
+    "parcel-04 actual worker exit",
+    "parcel-04 exact artifact verified",
+    "parcel-04 BENDER exact replay",
+    "parcel-04 BENDER changed output rejected",
+    "parcel-05 G05 matches finite observed facts",
+    "parcel-05 mandatory context",
+    "parcel-05 inadequate context HOLD",
+    "parcel-05 valid direct reference parity",
+    "parcel-05 valid mandatory verification",
+    "parcel-05 forged_shortcut direct reference parity",
+    "parcel-05 forged_shortcut mandatory verification",
+    "parcel-05 poisoned shortcut isolated",
+    "parcel-05 omitted_restore direct reference parity",
+    "parcel-05 omitted_restore mandatory verification",
+    "parcel-05 omitted method recovered",
+    "parcel-05 BENDER NEW",
+    "parcel-05 actual worker exit",
+    "parcel-05 exact artifact verified",
+    "parcel-05 BENDER exact replay",
+    "parcel-05 BENDER changed output rejected",
+    "parcel-06 G05 matches finite observed facts",
+    "parcel-06 mandatory context",
+    "parcel-06 inadequate context HOLD",
+    "parcel-06 valid direct reference parity",
+    "parcel-06 valid mandatory verification",
+    "parcel-06 forged_shortcut direct reference parity",
+    "parcel-06 forged_shortcut mandatory verification",
+    "parcel-06 poisoned shortcut isolated",
+    "parcel-06 omitted_restore direct reference parity",
+    "parcel-06 omitted_restore mandatory verification",
+    "parcel-06 omitted method recovered",
+    "parcel-06 BENDER NEW",
+    "parcel-06 actual worker exit",
+    "parcel-06 exact artifact verified",
+    "parcel-06 BENDER exact replay",
+    "parcel-06 BENDER changed output rejected",
+    "parcel-07 G05 matches finite observed facts",
+    "parcel-07 mandatory context",
+    "parcel-07 inadequate context HOLD",
+    "parcel-07 valid direct reference parity",
+    "parcel-07 valid mandatory verification",
+    "parcel-07 forged_shortcut direct reference parity",
+    "parcel-07 forged_shortcut mandatory verification",
+    "parcel-07 poisoned shortcut isolated",
+    "parcel-07 omitted_restore direct reference parity",
+    "parcel-07 omitted_restore mandatory verification",
+    "parcel-07 omitted method recovered",
+    "parcel-07 BENDER NEW",
+    "parcel-07 actual worker exit",
+    "parcel-07 exact artifact verified",
+    "parcel-07 BENDER exact replay",
+    "parcel-07 BENDER changed output rejected",
+    "parcel-08 G05 matches finite observed facts",
+    "parcel-08 mandatory context",
+    "parcel-08 inadequate context HOLD",
+    "parcel-08 valid direct reference parity",
+    "parcel-08 valid mandatory verification",
+    "parcel-08 forged_shortcut direct reference parity",
+    "parcel-08 forged_shortcut mandatory verification",
+    "parcel-08 poisoned shortcut isolated",
+    "parcel-08 omitted_restore direct reference parity",
+    "parcel-08 omitted_restore mandatory verification",
+    "parcel-08 omitted method recovered",
+    "parcel-08 BENDER NEW",
+    "parcel-08 actual worker exit",
+    "parcel-08 exact artifact verified",
+    "parcel-08 BENDER exact replay",
+    "parcel-08 BENDER changed output rejected",
+    "parcel-09 G05 matches finite observed facts",
+    "parcel-09 mandatory context",
+    "parcel-09 inadequate context HOLD",
+    "parcel-09 valid direct reference parity",
+    "parcel-09 valid mandatory verification",
+    "parcel-09 forged_shortcut direct reference parity",
+    "parcel-09 forged_shortcut mandatory verification",
+    "parcel-09 poisoned shortcut isolated",
+    "parcel-09 omitted_restore direct reference parity",
+    "parcel-09 omitted_restore mandatory verification",
+    "parcel-09 omitted method recovered",
+    "parcel-09 BENDER NEW",
+    "parcel-09 actual worker exit",
+    "parcel-09 exact artifact verified",
+    "parcel-09 BENDER exact replay",
+    "parcel-09 BENDER changed output rejected",
+    "parcel-10 G05 matches finite observed facts",
+    "parcel-10 mandatory context",
+    "parcel-10 inadequate context HOLD",
+    "parcel-10 valid direct reference parity",
+    "parcel-10 valid mandatory verification",
+    "parcel-10 forged_shortcut direct reference parity",
+    "parcel-10 forged_shortcut mandatory verification",
+    "parcel-10 poisoned shortcut isolated",
+    "parcel-10 omitted_restore direct reference parity",
+    "parcel-10 omitted_restore mandatory verification",
+    "parcel-10 omitted method recovered",
+    "parcel-10 BENDER NEW",
+    "parcel-10 actual worker exit",
+    "parcel-10 exact artifact verified",
+    "parcel-10 BENDER exact replay",
+    "parcel-10 BENDER changed output rejected",
+    "parcel-11 G05 matches finite observed facts",
+    "parcel-11 mandatory context",
+    "parcel-11 inadequate context HOLD",
+    "parcel-11 valid direct reference parity",
+    "parcel-11 valid mandatory verification",
+    "parcel-11 forged_shortcut direct reference parity",
+    "parcel-11 forged_shortcut mandatory verification",
+    "parcel-11 poisoned shortcut isolated",
+    "parcel-11 omitted_restore direct reference parity",
+    "parcel-11 omitted_restore mandatory verification",
+    "parcel-11 omitted method recovered",
+    "parcel-11 BENDER NEW",
+    "parcel-11 actual worker exit",
+    "parcel-11 exact artifact verified",
+    "parcel-11 BENDER exact replay",
+    "parcel-11 BENDER changed output rejected",
+    "parcel-12 G05 matches finite observed facts",
+    "parcel-12 mandatory context",
+    "parcel-12 inadequate context HOLD",
+    "parcel-12 valid direct reference parity",
+    "parcel-12 valid no viable source HOLD",
+    "parcel-12 forged_shortcut direct reference parity",
+    "parcel-12 forged_shortcut no viable source HOLD",
+    "parcel-12 poisoned shortcut isolated",
+    "parcel-12 omitted_restore direct reference parity",
+    "parcel-12 omitted_restore no viable source HOLD",
+    "parcel-12 omitted method recovered",
+    "parcel-13 G05 matches finite observed facts",
+    "parcel-13 mandatory context",
+    "parcel-13 inadequate context HOLD",
+    "parcel-13 valid direct reference parity",
+    "parcel-13 valid mandatory verification",
+    "parcel-13 forged_shortcut direct reference parity",
+    "parcel-13 forged_shortcut mandatory verification",
+    "parcel-13 poisoned shortcut isolated",
+    "parcel-13 omitted_restore direct reference parity",
+    "parcel-13 omitted_restore mandatory verification",
+    "parcel-13 omitted method recovered",
+    "parcel-13 BENDER NEW",
+    "parcel-13 actual worker exit",
+    "parcel-13 exact artifact verified",
+    "parcel-13 BENDER exact replay",
+    "parcel-13 BENDER changed output rejected",
+    "parcel-14 G05 matches finite observed facts",
+    "parcel-14 mandatory context",
+    "parcel-14 inadequate context HOLD",
+    "parcel-14 valid direct reference parity",
+    "parcel-14 valid no viable source HOLD",
+    "parcel-14 forged_shortcut direct reference parity",
+    "parcel-14 forged_shortcut no viable source HOLD",
+    "parcel-14 poisoned shortcut isolated",
+    "parcel-14 omitted_restore direct reference parity",
+    "parcel-14 omitted_restore no viable source HOLD",
+    "parcel-14 omitted method recovered",
+    "parcel-15 G05 matches finite observed facts",
+    "parcel-15 mandatory context",
+    "parcel-15 inadequate context HOLD",
+    "parcel-15 valid direct reference parity",
+    "parcel-15 valid mandatory verification",
+    "parcel-15 forged_shortcut direct reference parity",
+    "parcel-15 forged_shortcut mandatory verification",
+    "parcel-15 poisoned shortcut isolated",
+    "parcel-15 omitted_restore direct reference parity",
+    "parcel-15 omitted_restore mandatory verification",
+    "parcel-15 omitted method recovered",
+    "parcel-15 BENDER NEW",
+    "parcel-15 actual worker exit",
+    "parcel-15 exact artifact verified",
+    "parcel-15 BENDER exact replay",
+    "parcel-15 BENDER changed output rejected",
+    "memory observations and lessons unchanged",
+    "repaired POIROT full report",
+    "POIROT wrong verdict",
+    "POIROT missing case",
+    "POIROT malformed",
+    "POIROT false release",
+    "POIROT tamper",
+    "original planner guard {'stop': True}",
+    "original planner guard {'reentry': 1}",
+    "original planner guard {'conflicts': ('source',)}",
+    "original planner guard {'budget': True}",
+    "original planner guard {'cap': 0}",
+    "original donor unchanged whole_pool.zip",
+    "original donor unchanged poirot_repair.zip"
+  ],
+  "release": "HOLD",
+  "approved_learning": false
+}

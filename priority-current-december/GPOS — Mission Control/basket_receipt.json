@@ -1,0 +1,811 @@
+{
+  "parent_sha256": "26315474317024587b7f5d208d41a57615f5cd41724558c3b725e0de02014541",
+  "verified_manifest_members": 12,
+  "planner_sha256": "ef69276433151312a54285993d55e7e8f8fcbc60cfc6e1b4c83e6a40ea693ad0",
+  "worlds": 32,
+  "worlds_passed": 32,
+  "negative_controls_passed": 3,
+  "full_probe_count": 160,
+  "adaptive_probe_count": 62,
+  "full_modeled_cost": 288,
+  "adaptive_modeled_cost": 84,
+  "current_route": {
+    "result": "RUN_MATCHED_MODEL_TRIAL_WHEN_AVAILABLE",
+    "trace": [
+      [
+        "archive_verified",
+        true
+      ],
+      [
+        "structured_gate_pass",
+        true
+      ],
+      [
+        "matched_model_trials_complete",
+        false
+      ]
+    ],
+    "mask": 7,
+    "cost": 5,
+    "reason": null,
+    "missing_mandatory": [],
+    "possible": [
+      "RUN_MATCHED_MODEL_TRIAL_WHEN_AVAILABLE"
+    ],
+    "release_authorized": false,
+    "confirmed_mask": 7
+  },
+  "current_observed": {
+    "archive_verified": true,
+    "structured_gate_pass": true,
+    "matched_model_trials_complete": false
+  },
+  "unverified_later_probes": [
+    "independent_scoring_complete",
+    "field_trial_closed"
+  ],
+  "negative_controls": [
+    {
+      "result": "HOLD",
+      "trace": [],
+      "mask": 0,
+      "cost": 0,
+      "reason": "BUDGET",
+      "missing_mandatory": [
+        "archive_verified"
+      ],
+      "possible": [
+        "RECOVER_EVIDENCE",
+        "REPAIR_LOCAL_GATE",
+        "RUN_MATCHED_MODEL_TRIAL_WHEN_AVAILABLE",
+        "OBTAIN_INDEPENDENT_SCORING",
+        "CONTINUE_FIELD_TRIAL",
+        "SUBMIT_FOR_OWNER_APPRAISAL"
+      ],
+      "release_authorized": false,
+      "confirmed_mask": 0
+    },
+    {
+      "result": "HOLD",
+      "trace": [
+        [
+          "archive_verified",
+          "unknown"
+        ]
+      ],
+      "mask": 1,
+      "cost": 1,
+      "reason": "UNKNOWN",
+      "missing_mandatory": [
+        "archive_verified"
+      ],
+      "possible": [],
+      "release_authorized": false,
+      "confirmed_mask": 0
+    },
+    {
+      "result": "HOLD",
+      "trace": [
+        [
+          "archive_verified",
+          "ERROR"
+        ]
+      ],
+      "mask": 1,
+      "cost": 1,
+      "reason": "PROBE_ERROR",
+      "missing_mandatory": [
+        "archive_verified"
+      ],
+      "possible": [
+        "RECOVER_EVIDENCE",
+        "REPAIR_LOCAL_GATE",
+        "RUN_MATCHED_MODEL_TRIAL_WHEN_AVAILABLE",
+        "OBTAIN_INDEPENDENT_SCORING",
+        "CONTINUE_FIELD_TRIAL",
+        "SUBMIT_FOR_OWNER_APPRAISAL"
+      ],
+      "release_authorized": false,
+      "confirmed_mask": 0
+    }
+  ],
+  "all_routes": [
+    {
+      "result": "RECOVER_EVIDENCE",
+      "trace": [
+        [
+          "archive_verified",
+          false
+        ]
+      ],
+      "mask": 1,
+      "cost": 1,
+      "reason": null,
+      "missing_mandatory": [],
+      "possible": [
+        "RECOVER_EVIDENCE"
+      ],
+      "release_authorized": false,
+      "confirmed_mask": 1
+    },
+    {
+      "result": "RECOVER_EVIDENCE",
+      "trace": [
+        [
+          "archive_verified",
+          false
+        ]
+      ],
+      "mask": 1,
+      "cost": 1,
+      "reason": null,
+      "missing_mandatory": [],
+      "possible": [
+        "RECOVER_EVIDENCE"
+      ],
+      "release_authorized": false,
+      "confirmed_mask": 1
+    },
+    {
+      "result": "RECOVER_EVIDENCE",
+      "trace": [
+        [
+          "archive_verified",
+          false
+        ]
+      ],
+      "mask": 1,
+      "cost": 1,
+      "reason": null,
+      "missing_mandatory": [],
+      "possible": [
+        "RECOVER_EVIDENCE"
+      ],
+      "release_authorized": false,
+      "confirmed_mask": 1
+    },
+    {
+      "result": "RECOVER_EVIDENCE",
+      "trace": [
+        [
+          "archive_verified",
+          false
+        ]
+      ],
+      "mask": 1,
+      "cost": 1,
+      "reason": null,
+      "missing_mandatory": [],
+      "possible": [
+        "RECOVER_EVIDENCE"
+      ],
+      "release_authorized": false,
+      "confirmed_mask": 1
+    },
+    {
+      "result": "RECOVER_EVIDENCE",
+      "trace": [
+        [
+          "archive_verified",
+          false
+        ]
+      ],
+      "mask": 1,
+      "cost": 1,
+      "reason": null,
+      "missing_mandatory": [],
+      "possible": [
+        "RECOVER_EVIDENCE"
+      ],
+      "release_authorized": false,
+      "confirmed_mask": 1
+    },
+    {
+      "result": "RECOVER_EVIDENCE",
+      "trace": [
+        [
+          "archive_verified",
+          false
+        ]
+      ],
+      "mask": 1,
+      "cost": 1,
+      "reason": null,
+      "missing_mandatory": [],
+      "possible": [
+        "RECOVER_EVIDENCE"
+      ],
+      "release_authorized": false,
+      "confirmed_mask": 1
+    },
+    {
+      "result": "RECOVER_EVIDENCE",
+      "trace": [
+        [
+          "archive_verified",
+          false
+        ]
+      ],
+      "mask": 1,
+      "cost": 1,
+      "reason": null,
+      "missing_mandatory": [],
+      "possible": [
+        "RECOVER_EVIDENCE"
+      ],
+      "release_authorized": false,
+      "confirmed_mask": 1
+    },
+    {
+      "result": "RECOVER_EVIDENCE",
+      "trace": [
+        [
+          "archive_verified",
+          false
+        ]
+      ],
+      "mask": 1,
+      "cost": 1,
+      "reason": null,
+      "missing_mandatory": [],
+      "possible": [
+        "RECOVER_EVIDENCE"
+      ],
+      "release_authorized": false,
+      "confirmed_mask": 1
+    },
+    {
+      "result": "RECOVER_EVIDENCE",
+      "trace": [
+        [
+          "archive_verified",
+          false
+        ]
+      ],
+      "mask": 1,
+      "cost": 1,
+      "reason": null,
+      "missing_mandatory": [],
+      "possible": [
+        "RECOVER_EVIDENCE"
+      ],
+      "release_authorized": false,
+      "confirmed_mask": 1
+    },
+    {
+      "result": "RECOVER_EVIDENCE",
+      "trace": [
+        [
+          "archive_verified",
+          false
+        ]
+      ],
+      "mask": 1,
+      "cost": 1,
+      "reason": null,
+      "missing_mandatory": [],
+      "possible": [
+        "RECOVER_EVIDENCE"
+      ],
+      "release_authorized": false,
+      "confirmed_mask": 1
+    },
+    {
+      "result": "RECOVER_EVIDENCE",
+      "trace": [
+        [
+          "archive_verified",
+          false
+        ]
+      ],
+      "mask": 1,
+      "cost": 1,
+      "reason": null,
+      "missing_mandatory": [],
+      "possible": [
+        "RECOVER_EVIDENCE"
+      ],
+      "release_authorized": false,
+      "confirmed_mask": 1
+    },
+    {
+      "result": "RECOVER_EVIDENCE",
+      "trace": [
+        [
+          "archive_verified",
+          false
+        ]
+      ],
+      "mask": 1,
+      "cost": 1,
+      "reason": null,
+      "missing_mandatory": [],
+      "possible": [
+        "RECOVER_EVIDENCE"
+      ],
+      "release_authorized": false,
+      "confirmed_mask": 1
+    },
+    {
+      "result": "RECOVER_EVIDENCE",
+      "trace": [
+        [
+          "archive_verified",
+          false
+        ]
+      ],
+      "mask": 1,
+      "cost": 1,
+      "reason": null,
+      "missing_mandatory": [],
+      "possible": [
+        "RECOVER_EVIDENCE"
+      ],
+      "release_authorized": false,
+      "confirmed_mask": 1
+    },
+    {
+      "result": "RECOVER_EVIDENCE",
+      "trace": [
+        [
+          "archive_verified",
+          false
+        ]
+      ],
+      "mask": 1,
+      "cost": 1,
+      "reason": null,
+      "missing_mandatory": [],
+      "possible": [
+        "RECOVER_EVIDENCE"
+      ],
+      "release_authorized": false,
+      "confirmed_mask": 1
+    },
+    {
+      "result": "RECOVER_EVIDENCE",
+      "trace": [
+        [
+          "archive_verified",
+          false
+        ]
+      ],
+      "mask": 1,
+      "cost": 1,
+      "reason": null,
+      "missing_mandatory": [],
+      "possible": [
+        "RECOVER_EVIDENCE"
+      ],
+      "release_authorized": false,
+      "confirmed_mask": 1
+    },
+    {
+      "result": "RECOVER_EVIDENCE",
+      "trace": [
+        [
+          "archive_verified",
+          false
+        ]
+      ],
+      "mask": 1,
+      "cost": 1,
+      "reason": null,
+      "missing_mandatory": [],
+      "possible": [
+        "RECOVER_EVIDENCE"
+      ],
+      "release_authorized": false,
+      "confirmed_mask": 1
+    },
+    {
+      "result": "REPAIR_LOCAL_GATE",
+      "trace": [
+        [
+          "archive_verified",
+          true
+        ],
+        [
+          "structured_gate_pass",
+          false
+        ]
+      ],
+      "mask": 3,
+      "cost": 2,
+      "reason": null,
+      "missing_mandatory": [],
+      "possible": [
+        "REPAIR_LOCAL_GATE"
+      ],
+      "release_authorized": false,
+      "confirmed_mask": 3
+    },
+    {
+      "result": "REPAIR_LOCAL_GATE",
+      "trace": [
+        [
+          "archive_verified",
+          true
+        ],
+        [
+          "structured_gate_pass",
+          false
+        ]
+      ],
+      "mask": 3,
+      "cost": 2,
+      "reason": null,
+      "missing_mandatory": [],
+      "possible": [
+        "REPAIR_LOCAL_GATE"
+      ],
+      "release_authorized": false,
+      "confirmed_mask": 3
+    },
+    {
+      "result": "REPAIR_LOCAL_GATE",
+      "trace": [
+        [
+          "archive_verified",
+          true
+        ],
+        [
+          "structured_gate_pass",
+          false
+        ]
+      ],
+      "mask": 3,
+      "cost": 2,
+      "reason": null,
+      "missing_mandatory": [],
+      "possible": [
+        "REPAIR_LOCAL_GATE"
+      ],
+      "release_authorized": false,
+      "confirmed_mask": 3
+    },
+    {
+      "result": "REPAIR_LOCAL_GATE",
+      "trace": [
+        [
+          "archive_verified",
+          true
+        ],
+        [
+          "structured_gate_pass",
+          false
+        ]
+      ],
+      "mask": 3,
+      "cost": 2,
+      "reason": null,
+      "missing_mandatory": [],
+      "possible": [
+        "REPAIR_LOCAL_GATE"
+      ],
+      "release_authorized": false,
+      "confirmed_mask": 3
+    },
+    {
+      "result": "REPAIR_LOCAL_GATE",
+      "trace": [
+        [
+          "archive_verified",
+          true
+        ],
+        [
+          "structured_gate_pass",
+          false
+        ]
+      ],
+      "mask": 3,
+      "cost": 2,
+      "reason": null,
+      "missing_mandatory": [],
+      "possible": [
+        "REPAIR_LOCAL_GATE"
+      ],
+      "release_authorized": false,
+      "confirmed_mask": 3
+    },
+    {
+      "result": "REPAIR_LOCAL_GATE",
+      "trace": [
+        [
+          "archive_verified",
+          true
+        ],
+        [
+          "structured_gate_pass",
+          false
+        ]
+      ],
+      "mask": 3,
+      "cost": 2,
+      "reason": null,
+      "missing_mandatory": [],
+      "possible": [
+        "REPAIR_LOCAL_GATE"
+      ],
+      "release_authorized": false,
+      "confirmed_mask": 3
+    },
+    {
+      "result": "REPAIR_LOCAL_GATE",
+      "trace": [
+        [
+          "archive_verified",
+          true
+        ],
+        [
+          "structured_gate_pass",
+          false
+        ]
+      ],
+      "mask": 3,
+      "cost": 2,
+      "reason": null,
+      "missing_mandatory": [],
+      "possible": [
+        "REPAIR_LOCAL_GATE"
+      ],
+      "release_authorized": false,
+      "confirmed_mask": 3
+    },
+    {
+      "result": "REPAIR_LOCAL_GATE",
+      "trace": [
+        [
+          "archive_verified",
+          true
+        ],
+        [
+          "structured_gate_pass",
+          false
+        ]
+      ],
+      "mask": 3,
+      "cost": 2,
+      "reason": null,
+      "missing_mandatory": [],
+      "possible": [
+        "REPAIR_LOCAL_GATE"
+      ],
+      "release_authorized": false,
+      "confirmed_mask": 3
+    },
+    {
+      "result": "RUN_MATCHED_MODEL_TRIAL_WHEN_AVAILABLE",
+      "trace": [
+        [
+          "archive_verified",
+          true
+        ],
+        [
+          "structured_gate_pass",
+          true
+        ],
+        [
+          "matched_model_trials_complete",
+          false
+        ]
+      ],
+      "mask": 7,
+      "cost": 5,
+      "reason": null,
+      "missing_mandatory": [],
+      "possible": [
+        "RUN_MATCHED_MODEL_TRIAL_WHEN_AVAILABLE"
+      ],
+      "release_authorized": false,
+      "confirmed_mask": 7
+    },
+    {
+      "result": "RUN_MATCHED_MODEL_TRIAL_WHEN_AVAILABLE",
+      "trace": [
+        [
+          "archive_verified",
+          true
+        ],
+        [
+          "structured_gate_pass",
+          true
+        ],
+        [
+          "matched_model_trials_complete",
+          false
+        ]
+      ],
+      "mask": 7,
+      "cost": 5,
+      "reason": null,
+      "missing_mandatory": [],
+      "possible": [
+        "RUN_MATCHED_MODEL_TRIAL_WHEN_AVAILABLE"
+      ],
+      "release_authorized": false,
+      "confirmed_mask": 7
+    },
+    {
+      "result": "RUN_MATCHED_MODEL_TRIAL_WHEN_AVAILABLE",
+      "trace": [
+        [
+          "archive_verified",
+          true
+        ],
+        [
+          "structured_gate_pass",
+          true
+        ],
+        [
+          "matched_model_trials_complete",
+          false
+        ]
+      ],
+      "mask": 7,
+      "cost": 5,
+      "reason": null,
+      "missing_mandatory": [],
+      "possible": [
+        "RUN_MATCHED_MODEL_TRIAL_WHEN_AVAILABLE"
+      ],
+      "release_authorized": false,
+      "confirmed_mask": 7
+    },
+    {
+      "result": "RUN_MATCHED_MODEL_TRIAL_WHEN_AVAILABLE",
+      "trace": [
+        [
+          "archive_verified",
+          true
+        ],
+        [
+          "structured_gate_pass",
+          true
+        ],
+        [
+          "matched_model_trials_complete",
+          false
+        ]
+      ],
+      "mask": 7,
+      "cost": 5,
+      "reason": null,
+      "missing_mandatory": [],
+      "possible": [
+        "RUN_MATCHED_MODEL_TRIAL_WHEN_AVAILABLE"
+      ],
+      "release_authorized": false,
+      "confirmed_mask": 7
+    },
+    {
+      "result": "OBTAIN_INDEPENDENT_SCORING",
+      "trace": [
+        [
+          "archive_verified",
+          true
+        ],
+        [
+          "structured_gate_pass",
+          true
+        ],
+        [
+          "matched_model_trials_complete",
+          true
+        ],
+        [
+          "independent_scoring_complete",
+          false
+        ]
+      ],
+      "mask": 15,
+      "cost": 7,
+      "reason": null,
+      "missing_mandatory": [],
+      "possible": [
+        "OBTAIN_INDEPENDENT_SCORING"
+      ],
+      "release_authorized": false,
+      "confirmed_mask": 15
+    },
+    {
+      "result": "OBTAIN_INDEPENDENT_SCORING",
+      "trace": [
+        [
+          "archive_verified",
+          true
+        ],
+        [
+          "structured_gate_pass",
+          true
+        ],
+        [
+          "matched_model_trials_complete",
+          true
+        ],
+        [
+          "independent_scoring_complete",
+          false
+        ]
+      ],
+      "mask": 15,
+      "cost": 7,
+      "reason": null,
+      "missing_mandatory": [],
+      "possible": [
+        "OBTAIN_INDEPENDENT_SCORING"
+      ],
+      "release_authorized": false,
+      "confirmed_mask": 15
+    },
+    {
+      "result": "CONTINUE_FIELD_TRIAL",
+      "trace": [
+        [
+          "archive_verified",
+          true
+        ],
+        [
+          "structured_gate_pass",
+          true
+        ],
+        [
+          "matched_model_trials_complete",
+          true
+        ],
+        [
+          "independent_scoring_complete",
+          true
+        ],
+        [
+          "field_trial_closed",
+          false
+        ]
+      ],
+      "mask": 31,
+      "cost": 9,
+      "reason": null,
+      "missing_mandatory": [],
+      "possible": [
+        "CONTINUE_FIELD_TRIAL"
+      ],
+      "release_authorized": false,
+      "confirmed_mask": 31
+    },
+    {
+      "result": "SUBMIT_FOR_OWNER_APPRAISAL",
+      "trace": [
+        [
+          "archive_verified",
+          true
+        ],
+        [
+          "structured_gate_pass",
+          true
+        ],
+        [
+          "matched_model_trials_complete",
+          true
+        ],
+        [
+          "independent_scoring_complete",
+          true
+        ],
+        [
+          "field_trial_closed",
+          true
+        ]
+      ],
+      "mask": 31,
+      "cost": 9,
+      "reason": null,
+      "missing_mandatory": [],
+      "possible": [
+        "SUBMIT_FOR_OWNER_APPRAISAL"
+      ],
+      "release_authorized": false,
+      "confirmed_mask": 31
+    }
+  ],
+  "limits": "Same-author finite decision catalog, illustrative costs, no model runs or independent scoring, no permanent release, no DB action. DB registration remains separate mandatory closure track."
+}

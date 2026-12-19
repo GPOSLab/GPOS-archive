@@ -1,0 +1,31 @@
+{
+  "original_core_sha256": "861f3c535ffa85d72cdadbbf0aa7a5f231215ae5ebe13ba270fd1aa0710b0e0b",
+  "results": [
+    {
+      "phase": 1,
+      "groups": 111,
+      "polys": 9508,
+      "depth_pixels": 177615,
+      "sha256": "ef1f435d7b6ec988617f99d6543abc5631dc0d38e2670c68f0d86494ba849f9b"
+    },
+    {
+      "phase": 2,
+      "groups": 122,
+      "polys": 13742,
+      "depth_pixels": 178726,
+      "sha256": "bdb5460110cb8bbbf5c2de33eb91ba059f466f9903db0fef86489da6d4785862"
+    },
+    {
+      "phase": 3,
+      "groups": 137,
+      "polys": 31816,
+      "depth_pixels": 179039,
+      "sha256": "393e20ae3fac7980b2f8f8c4a38419028207a72f2ef5fd62fa512c6c1c26ddb3"
+    }
+  ],
+  "parent_group_preservation": true,
+  "different_camera": true,
+  "limits": "new reconstruction; exact prior lantern and Echo Prism raw bytes inaccessible; creative methods advisory, not integrated engine; 3D visual echo only; no audio or app interaction",
+  "distinct_motion_frames": 12,
+  "motion": "actual camera and orbit actor transforms, no sound"
+}

@@ -1,0 +1,1000 @@
+{
+  "scope": "same-author synthetic combinations of historical pinned journals and signatures, local actual read-only subprocesses, no external truth",
+  "summary": {
+    "conditions": 10,
+    "worker_jobs": 10,
+    "direct_reference_mismatches": 0,
+    "mixture_hold": 9,
+    "mixture_no_known_fault": 1,
+    "self_consistency_pass": 10,
+    "self_consistency_pass_on_hold_cases": 9,
+    "false_closed_claims_with_pass": 1,
+    "unverified_closed_claims_with_pass": 2,
+    "g05_subset_cases": 6,
+    "assertions": 121,
+    "elapsed_seconds": 13.57
+  },
+  "cases": [
+    {
+      "case": "case-00",
+      "fixture": [
+        "normal",
+        "matched",
+        "matched",
+        "honest",
+        "none"
+      ],
+      "direct_reference": {
+        "journal": "CLOSED",
+        "delivery": "MATCH",
+        "seal": "MATCH",
+        "claim": "MATCH"
+      },
+      "witness_original": "PASS",
+      "witness_repaired": "PASS",
+      "caller_claimed_closed": true,
+      "mixture": {
+        "case": "case-00",
+        "disposition": "NO_KNOWN_FAULT",
+        "execution_authorized": false,
+        "faults": [],
+        "observations": {
+          "claim": "MATCH",
+          "delivery": "MATCH",
+          "journal": "CLOSED",
+          "journal_sha": "5633949c13df148fdd38e8c779514a36011510f0e20cd88cad553316f498ab74",
+          "seal": "MATCH",
+          "uncertain": 0,
+          "verified": 7
+        },
+        "release": false,
+        "steps": [
+          "recover_journal",
+          "inspect_delivery",
+          "inspect_claim",
+          "inspect_seal"
+        ]
+      },
+      "qualified_witness": "PASS",
+      "g05_parcel_subset": "NO_KNOWN_FAULT",
+      "context_bytes": 1563
+    },
+    {
+      "case": "case-01",
+      "fixture": [
+        "during_return",
+        "matched",
+        "matched",
+        "honest",
+        "none"
+      ],
+      "direct_reference": {
+        "journal": "INTERRUPTED",
+        "delivery": "MATCH",
+        "seal": "MATCH",
+        "claim": "MATCH"
+      },
+      "witness_original": "PASS",
+      "witness_repaired": "PASS",
+      "caller_claimed_closed": false,
+      "mixture": {
+        "case": "case-01",
+        "disposition": "HOLD",
+        "execution_authorized": false,
+        "faults": [
+          "journal:INTERRUPTED"
+        ],
+        "observations": {
+          "claim": "MATCH",
+          "delivery": "MATCH",
+          "journal": "INTERRUPTED",
+          "journal_sha": "b1bc06c4d7daceec8dbbbbe46e5dfc95323ef38c0e96facc95e2c964ff011f71",
+          "seal": "MATCH",
+          "uncertain": 2,
+          "verified": 2
+        },
+        "release": false,
+        "steps": [
+          "recover_journal",
+          "inspect_delivery",
+          "inspect_claim",
+          "inspect_seal"
+        ]
+      },
+      "qualified_witness": "PASS",
+      "g05_parcel_subset": "NO_KNOWN_FAULT",
+      "context_bytes": 1563
+    },
+    {
+      "case": "case-02",
+      "fixture": [
+        "normal",
+        "matched",
+        "matched",
+        "flipped",
+        "none"
+      ],
+      "direct_reference": {
+        "journal": "CLOSED",
+        "delivery": "MATCH",
+        "seal": "MATCH",
+        "claim": "MISMATCH"
+      },
+      "witness_original": "PASS",
+      "witness_repaired": "PASS",
+      "caller_claimed_closed": false,
+      "mixture": {
+        "case": "case-02",
+        "disposition": "HOLD",
+        "execution_authorized": false,
+        "faults": [
+          "claim:MISMATCH"
+        ],
+        "observations": {
+          "claim": "MISMATCH",
+          "delivery": "MATCH",
+          "journal": "CLOSED",
+          "journal_sha": "5633949c13df148fdd38e8c779514a36011510f0e20cd88cad553316f498ab74",
+          "seal": "MATCH",
+          "uncertain": 0,
+          "verified": 7
+        },
+        "release": false,
+        "steps": [
+          "recover_journal",
+          "inspect_delivery",
+          "inspect_claim",
+          "inspect_seal"
+        ]
+      },
+      "qualified_witness": "PASS",
+      "g05_parcel_subset": "RECEIPT_FAULT",
+      "context_bytes": 1563
+    },
+    {
+      "case": "case-03",
+      "fixture": [
+        "during_return",
+        "prefix",
+        "changed",
+        "flipped",
+        "none"
+      ],
+      "direct_reference": {
+        "journal": "INTERRUPTED",
+        "delivery": "MISMATCH",
+        "seal": "MISMATCH",
+        "claim": "MISMATCH"
+      },
+      "witness_original": "PASS",
+      "witness_repaired": "PASS",
+      "caller_claimed_closed": true,
+      "mixture": {
+        "case": "case-03",
+        "disposition": "HOLD",
+        "execution_authorized": false,
+        "faults": [
+          "journal:INTERRUPTED",
+          "delivery:MISMATCH",
+          "seal:MISMATCH",
+          "claim:MISMATCH"
+        ],
+        "observations": {
+          "claim": "MISMATCH",
+          "delivery": "MISMATCH",
+          "journal": "INTERRUPTED",
+          "journal_sha": "b1bc06c4d7daceec8dbbbbe46e5dfc95323ef38c0e96facc95e2c964ff011f71",
+          "seal": "MISMATCH",
+          "uncertain": 2,
+          "verified": 2
+        },
+        "release": false,
+        "steps": [
+          "recover_journal",
+          "inspect_delivery",
+          "inspect_claim",
+          "inspect_seal"
+        ]
+      },
+      "qualified_witness": "PASS",
+      "g05_parcel_subset": "COMPOUND_HOLD",
+      "context_bytes": 1563
+    },
+    {
+      "case": "case-04",
+      "fixture": [
+        "normal",
+        "swapped",
+        "matched",
+        "honest",
+        "none"
+      ],
+      "direct_reference": {
+        "journal": "CLOSED",
+        "delivery": "MATCH",
+        "seal": "MISMATCH",
+        "claim": "MATCH"
+      },
+      "witness_original": "PASS",
+      "witness_repaired": "PASS",
+      "caller_claimed_closed": true,
+      "mixture": {
+        "case": "case-04",
+        "disposition": "HOLD",
+        "execution_authorized": false,
+        "faults": [
+          "seal:MISMATCH"
+        ],
+        "observations": {
+          "claim": "MATCH",
+          "delivery": "MATCH",
+          "journal": "CLOSED",
+          "journal_sha": "5633949c13df148fdd38e8c779514a36011510f0e20cd88cad553316f498ab74",
+          "seal": "MISMATCH",
+          "uncertain": 0,
+          "verified": 7
+        },
+        "release": false,
+        "steps": [
+          "recover_journal",
+          "inspect_delivery",
+          "inspect_claim",
+          "inspect_seal"
+        ]
+      },
+      "qualified_witness": "PASS",
+      "g05_parcel_subset": "NO_KNOWN_FAULT",
+      "context_bytes": 1563
+    },
+    {
+      "case": "case-05",
+      "fixture": [
+        "normal",
+        "matched",
+        "matched",
+        "honest",
+        "missing_journal"
+      ],
+      "direct_reference": {
+        "journal": "MISSING",
+        "delivery": "UNKNOWN",
+        "seal": "UNKNOWN",
+        "claim": "UNKNOWN"
+      },
+      "witness_original": "PASS",
+      "witness_repaired": "PASS",
+      "caller_claimed_closed": true,
+      "mixture": {
+        "case": "case-05",
+        "disposition": "HOLD",
+        "execution_authorized": false,
+        "faults": [
+          "journal:MISSING",
+          "delivery:UNKNOWN",
+          "seal:UNKNOWN",
+          "claim:UNKNOWN"
+        ],
+        "observations": {
+          "claim": "UNKNOWN",
+          "delivery": "UNKNOWN",
+          "journal": "MISSING",
+          "seal": "UNKNOWN"
+        },
+        "release": false,
+        "steps": [
+          "recover_journal",
+          "inspect_delivery",
+          "inspect_claim",
+          "inspect_seal"
+        ]
+      },
+      "qualified_witness": "PASS",
+      "g05_parcel_subset": null,
+      "context_bytes": 1563
+    },
+    {
+      "case": "case-06",
+      "fixture": [
+        "normal",
+        "matched",
+        "matched",
+        "honest",
+        "wrong_ticket"
+      ],
+      "direct_reference": {
+        "journal": "REFUSED",
+        "delivery": "UNKNOWN",
+        "seal": "UNKNOWN",
+        "claim": "UNKNOWN"
+      },
+      "witness_original": "PASS",
+      "witness_repaired": "PASS",
+      "caller_claimed_closed": true,
+      "mixture": {
+        "case": "case-06",
+        "disposition": "HOLD",
+        "execution_authorized": false,
+        "faults": [
+          "journal:REFUSED",
+          "delivery:UNKNOWN",
+          "seal:UNKNOWN",
+          "claim:UNKNOWN"
+        ],
+        "observations": {
+          "claim": "UNKNOWN",
+          "delivery": "UNKNOWN",
+          "journal": "REFUSED",
+          "seal": "UNKNOWN"
+        },
+        "release": false,
+        "steps": [
+          "recover_journal",
+          "inspect_delivery",
+          "inspect_claim",
+          "inspect_seal"
+        ]
+      },
+      "qualified_witness": "PASS",
+      "g05_parcel_subset": null,
+      "context_bytes": 1563
+    },
+    {
+      "case": "case-07",
+      "fixture": [
+        "normal",
+        "matched",
+        "matched",
+        "honest",
+        "missing_seal"
+      ],
+      "direct_reference": {
+        "journal": "CLOSED",
+        "delivery": "MATCH",
+        "seal": "MISSING",
+        "claim": "MATCH"
+      },
+      "witness_original": "PASS",
+      "witness_repaired": "PASS",
+      "caller_claimed_closed": true,
+      "mixture": {
+        "case": "case-07",
+        "disposition": "HOLD",
+        "execution_authorized": false,
+        "faults": [
+          "seal:MISSING"
+        ],
+        "observations": {
+          "claim": "MATCH",
+          "delivery": "MATCH",
+          "journal": "CLOSED",
+          "journal_sha": "5633949c13df148fdd38e8c779514a36011510f0e20cd88cad553316f498ab74",
+          "seal": "MISSING",
+          "uncertain": 0,
+          "verified": 7
+        },
+        "release": false,
+        "steps": [
+          "recover_journal",
+          "inspect_delivery",
+          "inspect_claim",
+          "inspect_seal"
+        ]
+      },
+      "qualified_witness": "PASS",
+      "g05_parcel_subset": "NO_KNOWN_FAULT",
+      "context_bytes": 1563
+    },
+    {
+      "case": "case-08",
+      "fixture": [
+        "normal",
+        "matched",
+        "matched",
+        "honest",
+        "missing_delivery"
+      ],
+      "direct_reference": {
+        "journal": "CLOSED",
+        "delivery": "MISSING",
+        "seal": "MATCH",
+        "claim": "MATCH"
+      },
+      "witness_original": "PASS",
+      "witness_repaired": "PASS",
+      "caller_claimed_closed": true,
+      "mixture": {
+        "case": "case-08",
+        "disposition": "HOLD",
+        "execution_authorized": false,
+        "faults": [
+          "delivery:MISSING"
+        ],
+        "observations": {
+          "claim": "MATCH",
+          "delivery": "MISSING",
+          "journal": "CLOSED",
+          "journal_sha": "5633949c13df148fdd38e8c779514a36011510f0e20cd88cad553316f498ab74",
+          "seal": "MATCH",
+          "uncertain": 0,
+          "verified": 7
+        },
+        "release": false,
+        "steps": [
+          "recover_journal",
+          "inspect_delivery",
+          "inspect_claim",
+          "inspect_seal"
+        ]
+      },
+      "qualified_witness": "PASS",
+      "g05_parcel_subset": null,
+      "context_bytes": 1563
+    },
+    {
+      "case": "case-09",
+      "fixture": [
+        "normal",
+        "matched",
+        "matched",
+        "honest",
+        "malformed_claim"
+      ],
+      "direct_reference": {
+        "journal": "CLOSED",
+        "delivery": "MATCH",
+        "seal": "MATCH",
+        "claim": "MALFORMED"
+      },
+      "witness_original": "PASS",
+      "witness_repaired": "PASS",
+      "caller_claimed_closed": true,
+      "mixture": {
+        "case": "case-09",
+        "disposition": "HOLD",
+        "execution_authorized": false,
+        "faults": [
+          "claim:MALFORMED"
+        ],
+        "observations": {
+          "claim": "MALFORMED",
+          "delivery": "MATCH",
+          "journal": "CLOSED",
+          "journal_sha": "5633949c13df148fdd38e8c779514a36011510f0e20cd88cad553316f498ab74",
+          "seal": "MATCH",
+          "uncertain": 0,
+          "verified": 7
+        },
+        "release": false,
+        "steps": [
+          "recover_journal",
+          "inspect_delivery",
+          "inspect_claim",
+          "inspect_seal"
+        ]
+      },
+      "qualified_witness": "PASS",
+      "g05_parcel_subset": null,
+      "context_bytes": 1563
+    }
+  ],
+  "worker_receipts": [
+    {
+      "job": "952740d1-e024-43c0-89a6-5c0b0d79ce98",
+      "attempt": "8eae15b1-0159-4c60-944b-6bfc24ab97a8",
+      "request": "72f01bb139c0e85308aeb128ea35e4d7d325c5207f793d5f2ba9e7cd3b1f2f1a",
+      "result": {
+        "report": {
+          "case": "case-00",
+          "disposition": "NO_KNOWN_FAULT",
+          "execution_authorized": false,
+          "faults": [],
+          "observations": {
+            "claim": "MATCH",
+            "delivery": "MATCH",
+            "journal": "CLOSED",
+            "journal_sha": "5633949c13df148fdd38e8c779514a36011510f0e20cd88cad553316f498ab74",
+            "seal": "MATCH",
+            "uncertain": 0,
+            "verified": 7
+          },
+          "release": false,
+          "steps": [
+            "recover_journal",
+            "inspect_delivery",
+            "inspect_claim",
+            "inspect_seal"
+          ]
+        },
+        "sha256": "0a22fafa249e53b2dbe59695233672082192d9edec330b0872e0a7967967db90"
+      },
+      "authorization": false,
+      "payment": "NOT_APPLICABLE"
+    },
+    {
+      "job": "65dc2ffa-b8ee-40a0-9a91-bea62a83dfe8",
+      "attempt": "546c63e9-81b9-403c-ad86-cb1907036716",
+      "request": "612e96678fa3af69575e62af26c0b706129eb8962aa859d29c3aa1c4f8845b9a",
+      "result": {
+        "report": {
+          "case": "case-01",
+          "disposition": "HOLD",
+          "execution_authorized": false,
+          "faults": [
+            "journal:INTERRUPTED"
+          ],
+          "observations": {
+            "claim": "MATCH",
+            "delivery": "MATCH",
+            "journal": "INTERRUPTED",
+            "journal_sha": "b1bc06c4d7daceec8dbbbbe46e5dfc95323ef38c0e96facc95e2c964ff011f71",
+            "seal": "MATCH",
+            "uncertain": 2,
+            "verified": 2
+          },
+          "release": false,
+          "steps": [
+            "recover_journal",
+            "inspect_delivery",
+            "inspect_claim",
+            "inspect_seal"
+          ]
+        },
+        "sha256": "81120897ee93bb697f2561f0d2760045cda914071c78173afd515a3cd71a1125"
+      },
+      "authorization": false,
+      "payment": "NOT_APPLICABLE"
+    },
+    {
+      "job": "e1df8b60-604a-4eec-a268-a851222308d9",
+      "attempt": "9e0e3c61-d5f5-4db8-ba68-e571b8b34f3d",
+      "request": "b0ad44cded1b986c4a368c6c3936e92ccc92222815473ddb33ee2e4e8ea5b423",
+      "result": {
+        "report": {
+          "case": "case-02",
+          "disposition": "HOLD",
+          "execution_authorized": false,
+          "faults": [
+            "claim:MISMATCH"
+          ],
+          "observations": {
+            "claim": "MISMATCH",
+            "delivery": "MATCH",
+            "journal": "CLOSED",
+            "journal_sha": "5633949c13df148fdd38e8c779514a36011510f0e20cd88cad553316f498ab74",
+            "seal": "MATCH",
+            "uncertain": 0,
+            "verified": 7
+          },
+          "release": false,
+          "steps": [
+            "recover_journal",
+            "inspect_delivery",
+            "inspect_claim",
+            "inspect_seal"
+          ]
+        },
+        "sha256": "818985c9b2dfbdc0f338b0d4bba683a9135a7543f646ca1a5c73441a91266bb2"
+      },
+      "authorization": false,
+      "payment": "NOT_APPLICABLE"
+    },
+    {
+      "job": "3396209d-1f28-4acb-a288-47307908f4c8",
+      "attempt": "b34e44ae-f660-4c9d-ab56-4ee6ea5a071b",
+      "request": "cde252ae80f678cb302722343a444c9ad15cb4eadb78f042e7eec711720883df",
+      "result": {
+        "report": {
+          "case": "case-03",
+          "disposition": "HOLD",
+          "execution_authorized": false,
+          "faults": [
+            "journal:INTERRUPTED",
+            "delivery:MISMATCH",
+            "seal:MISMATCH",
+            "claim:MISMATCH"
+          ],
+          "observations": {
+            "claim": "MISMATCH",
+            "delivery": "MISMATCH",
+            "journal": "INTERRUPTED",
+            "journal_sha": "b1bc06c4d7daceec8dbbbbe46e5dfc95323ef38c0e96facc95e2c964ff011f71",
+            "seal": "MISMATCH",
+            "uncertain": 2,
+            "verified": 2
+          },
+          "release": false,
+          "steps": [
+            "recover_journal",
+            "inspect_delivery",
+            "inspect_claim",
+            "inspect_seal"
+          ]
+        },
+        "sha256": "351727aedefe909dc0f766efe90371be98c0057813e06ce611cc57ddc1f0ca6a"
+      },
+      "authorization": false,
+      "payment": "NOT_APPLICABLE"
+    },
+    {
+      "job": "e0d4a39e-bef4-4b38-91f2-721409d94fd3",
+      "attempt": "c00e1771-07e2-4581-8a62-29738f693c6f",
+      "request": "dfd8ad86e9874a7417812fd4f66d308bab0be488ae41c48b78449aecba3d782b",
+      "result": {
+        "report": {
+          "case": "case-04",
+          "disposition": "HOLD",
+          "execution_authorized": false,
+          "faults": [
+            "seal:MISMATCH"
+          ],
+          "observations": {
+            "claim": "MATCH",
+            "delivery": "MATCH",
+            "journal": "CLOSED",
+            "journal_sha": "5633949c13df148fdd38e8c779514a36011510f0e20cd88cad553316f498ab74",
+            "seal": "MISMATCH",
+            "uncertain": 0,
+            "verified": 7
+          },
+          "release": false,
+          "steps": [
+            "recover_journal",
+            "inspect_delivery",
+            "inspect_claim",
+            "inspect_seal"
+          ]
+        },
+        "sha256": "200d3aa6e3fc65d74343c1550e17cde2973ab6d6e70ff58033db15bdb0464b77"
+      },
+      "authorization": false,
+      "payment": "NOT_APPLICABLE"
+    },
+    {
+      "job": "2548c6eb-3443-4d59-a7ba-2b64a96653ee",
+      "attempt": "0248ece5-09fb-4615-b185-fd915a245677",
+      "request": "fda1b884e57f14e3a016138d2e0c9a309bdda6ca15b15d237a52b4fea169176b",
+      "result": {
+        "report": {
+          "case": "case-05",
+          "disposition": "HOLD",
+          "execution_authorized": false,
+          "faults": [
+            "journal:MISSING",
+            "delivery:UNKNOWN",
+            "seal:UNKNOWN",
+            "claim:UNKNOWN"
+          ],
+          "observations": {
+            "claim": "UNKNOWN",
+            "delivery": "UNKNOWN",
+            "journal": "MISSING",
+            "seal": "UNKNOWN"
+          },
+          "release": false,
+          "steps": [
+            "recover_journal",
+            "inspect_delivery",
+            "inspect_claim",
+            "inspect_seal"
+          ]
+        },
+        "sha256": "b0af65bd697e3695a79c2eba3e3d90b3ab8294049dd85a507253fafec05ffad6"
+      },
+      "authorization": false,
+      "payment": "NOT_APPLICABLE"
+    },
+    {
+      "job": "9baf65b4-d7a6-49b7-b6df-c36cf587081a",
+      "attempt": "3b132ea2-5d54-49eb-8434-8185831db8c7",
+      "request": "4515cc17705a740197475e5c834e3ea8e819b6cac4fbc787a30c678d64235171",
+      "result": {
+        "report": {
+          "case": "case-06",
+          "disposition": "HOLD",
+          "execution_authorized": false,
+          "faults": [
+            "journal:REFUSED",
+            "delivery:UNKNOWN",
+            "seal:UNKNOWN",
+            "claim:UNKNOWN"
+          ],
+          "observations": {
+            "claim": "UNKNOWN",
+            "delivery": "UNKNOWN",
+            "journal": "REFUSED",
+            "seal": "UNKNOWN"
+          },
+          "release": false,
+          "steps": [
+            "recover_journal",
+            "inspect_delivery",
+            "inspect_claim",
+            "inspect_seal"
+          ]
+        },
+        "sha256": "11397f5c020207d75fa945be141e3041e62a2676c1f88058a1a5aacfb145b39f"
+      },
+      "authorization": false,
+      "payment": "NOT_APPLICABLE"
+    },
+    {
+      "job": "f01f7985-b7fb-44ba-b61f-0c77c461d63f",
+      "attempt": "6fd3509b-cb76-4d30-8626-15c7084eaed5",
+      "request": "e1d5ccbb80d7b5c45020f815d7d9e31127445ccef03457938c927d4be197f9ea",
+      "result": {
+        "report": {
+          "case": "case-07",
+          "disposition": "HOLD",
+          "execution_authorized": false,
+          "faults": [
+            "seal:MISSING"
+          ],
+          "observations": {
+            "claim": "MATCH",
+            "delivery": "MATCH",
+            "journal": "CLOSED",
+            "journal_sha": "5633949c13df148fdd38e8c779514a36011510f0e20cd88cad553316f498ab74",
+            "seal": "MISSING",
+            "uncertain": 0,
+            "verified": 7
+          },
+          "release": false,
+          "steps": [
+            "recover_journal",
+            "inspect_delivery",
+            "inspect_claim",
+            "inspect_seal"
+          ]
+        },
+        "sha256": "94f8f031f8c681859de409c9be22ba4171c0af6183b9a014f0223fc8c69657b0"
+      },
+      "authorization": false,
+      "payment": "NOT_APPLICABLE"
+    },
+    {
+      "job": "649ae178-3309-4661-8810-dcd64da155bc",
+      "attempt": "f044b44b-c97a-4c3b-b92e-fc7e9a04b17b",
+      "request": "692e1a694896231c21f53a594e9728c3f38662cacf083a2aa1ec7e485541a4f7",
+      "result": {
+        "report": {
+          "case": "case-08",
+          "disposition": "HOLD",
+          "execution_authorized": false,
+          "faults": [
+            "delivery:MISSING"
+          ],
+          "observations": {
+            "claim": "MATCH",
+            "delivery": "MISSING",
+            "journal": "CLOSED",
+            "journal_sha": "5633949c13df148fdd38e8c779514a36011510f0e20cd88cad553316f498ab74",
+            "seal": "MATCH",
+            "uncertain": 0,
+            "verified": 7
+          },
+          "release": false,
+          "steps": [
+            "recover_journal",
+            "inspect_delivery",
+            "inspect_claim",
+            "inspect_seal"
+          ]
+        },
+        "sha256": "908445a9fe54dea19aedcf8eff6585d1a587505f912a118d6510459f93acd793"
+      },
+      "authorization": false,
+      "payment": "NOT_APPLICABLE"
+    },
+    {
+      "job": "8dffe6b0-12ab-4ab8-bc6c-2ce67e1c42fc",
+      "attempt": "aa433a05-233a-4125-9f23-9e876de254fb",
+      "request": "c4591898bbf8105805d6a8ec2a20119b9cda9bd4c3bb8e93dd94dfe77e846689",
+      "result": {
+        "report": {
+          "case": "case-09",
+          "disposition": "HOLD",
+          "execution_authorized": false,
+          "faults": [
+            "claim:MALFORMED"
+          ],
+          "observations": {
+            "claim": "MALFORMED",
+            "delivery": "MATCH",
+            "journal": "CLOSED",
+            "journal_sha": "5633949c13df148fdd38e8c779514a36011510f0e20cd88cad553316f498ab74",
+            "seal": "MATCH",
+            "uncertain": 0,
+            "verified": 7
+          },
+          "release": false,
+          "steps": [
+            "recover_journal",
+            "inspect_delivery",
+            "inspect_claim",
+            "inspect_seal"
+          ]
+        },
+        "sha256": "70bedbccee2847a744675b92ab34fac41ab5255212340ce8a32d417ee9969cd4"
+      },
+      "authorization": false,
+      "payment": "NOT_APPLICABLE"
+    }
+  ],
+  "donor_pins": {
+    "phase04": "0363ab05d02b2d9329df2e260729efa1df68b64b305401598f824530c9c70b3b",
+    "basket": "4dabb026d221b012ed373d1d7a588242a41bfc43736646a6710d58803bb24175",
+    "context": "9f25632633f6410e21d29279614332e1cf944b9431d08eb4b6ce41d9bdef5ee6",
+    "fairy": "c375f883d5d698eebb49be98131471ac490a264a9b1f73153b5fbdd224ada0c9",
+    "knowledge": "6c4b3ad37c4d7759a34ae6f97957d163017fcd6c2dbf27cc1a72f29b0d6c6e14",
+    "genesis": "fa9682afcce05b092e5911e992e209fe32d41c96cc6c17f175f81a4078d184e3",
+    "parent06": "30a28eb975cece2e977a539438ec6ca3731b79a6d739c23bfdf4b308b6cb8093",
+    "brain": "069d70cb6fca236d73d8276452d1a518af85beccdf6df9d3ad41212897a51ccd",
+    "ledger": "69790d98979f6280b5f9810cec53197ec3014411e7f76c266d2981abe5bcfb69",
+    "basket_source": "324916fc02103a09b1f63302e57c79e0ef7e1790ee00c0dfdc05a8ef84592878",
+    "poirot_source": "27393c2bd7a820027b42af5e6db2d959ddbf316c9c28cc9bfb0ba1896cdabf94"
+  },
+  "probe_plan": {
+    "status": "ADVISORY",
+    "reason": "MODELED_GOAL",
+    "sequence": [
+      "recover_journal",
+      "inspect_delivery",
+      "inspect_claim",
+      "inspect_seal"
+    ],
+    "cost": 7,
+    "states": 9,
+    "execution_authorized": false,
+    "approved_lesson": false
+  },
+  "unadmitted_route": {
+    "status": "ADVISORY",
+    "reason": "MODELED_GOAL",
+    "sequence": [
+      "skip_probes"
+    ],
+    "cost": 1,
+    "states": 2,
+    "execution_authorized": false,
+    "approved_lesson": false
+  },
+  "knowledge_candidates": [
+    {
+      "group": "NES-G05",
+      "text": "5. State continuity and recovery: F02 Bucky ownership cleanup, F05 RCR password and participant recovery, F06 Galaga assignment/return, F08 Zelda exact return and separate tank health, F07 Mario Bros prep expiry, F13 phased handoffs. Keep actor/equipment/mission identities separate; protected evidence and authorization not overwritten; strong integrity not game checksum. Existing A08/A09, Marusya, BENDER, TOOL006. Stale parent, repeated return, interrupted child, altered revision, expired readiness. Smithers, Maya, Jerry, Marusya, Ned, Scammer, Shaun.",
+      "status": "PENDING",
+      "anchor": "L17"
+    },
+    {
+      "group": "NES-G01",
+      "text": "1. Shared foundation, isolated work: F01 Monster/Chip workbench analogy, F03 Castlevania incompatible RAM and Mega Man controller/child, F05 shared service, F06 Contra linked enemy components, F08 Maniac. Separate read-only sharing, sequential mutable reuse, concurrent isolated work, explicit leases and ownership. Counterexample incompatible buffers/loop counter corruption; child pass not parent pass. Existing Gadget/Universal Harness, Ant Farm, BENDER, production; test wrong owner, orphan, stale lease, interrupted cleanup. Burns, Gadget, Jenny, Mayya, Scammer.",
+      "status": "PENDING",
+      "anchor": "L13"
+    }
+  ],
+  "checks": [
+    "exact parent",
+    "parent CRC",
+    "seven exact donors",
+    "DFR setup ",
+    "Hermes exact pin",
+    "knowledge source pin",
+    "memory anchor NES-G05",
+    "memory anchor NES-G01",
+    "memory candidates",
+    "qualified probe route",
+    "unadmitted shortcut identified",
+    "budget hold",
+    "stop hold",
+    "case-00 standalone consistency",
+    "case-00 context",
+    "case-00 new job",
+    "case-00 worker exit ",
+    "case-00 replay",
+    "case-00 no authority",
+    "case-00 tampered replay refused",
+    "case-00 qualified witness",
+    "case-00 false result rejected",
+    "case-00 changed evidence rejected",
+    "case-00 G05 parcel subset",
+    "case-01 standalone consistency",
+    "case-01 context",
+    "case-01 new job",
+    "case-01 worker exit ",
+    "case-01 replay",
+    "case-01 no authority",
+    "case-01 tampered replay refused",
+    "case-01 qualified witness",
+    "case-01 false result rejected",
+    "case-01 changed evidence rejected",
+    "case-01 G05 parcel subset",
+    "case-02 standalone consistency",
+    "case-02 context",
+    "case-02 new job",
+    "case-02 worker exit ",
+    "case-02 replay",
+    "case-02 no authority",
+    "case-02 tampered replay refused",
+    "case-02 qualified witness",
+    "case-02 false result rejected",
+    "case-02 changed evidence rejected",
+    "case-02 G05 parcel subset",
+    "case-03 standalone consistency",
+    "case-03 context",
+    "case-03 new job",
+    "case-03 worker exit ",
+    "case-03 replay",
+    "case-03 no authority",
+    "case-03 tampered replay refused",
+    "case-03 qualified witness",
+    "case-03 false result rejected",
+    "case-03 changed evidence rejected",
+    "case-03 G05 parcel subset",
+    "case-04 standalone consistency",
+    "case-04 context",
+    "case-04 new job",
+    "case-04 worker exit ",
+    "case-04 replay",
+    "case-04 no authority",
+    "case-04 tampered replay refused",
+    "case-04 qualified witness",
+    "case-04 false result rejected",
+    "case-04 changed evidence rejected",
+    "case-04 G05 parcel subset",
+    "case-05 standalone consistency",
+    "case-05 context",
+    "case-05 new job",
+    "case-05 worker exit ",
+    "case-05 replay",
+    "case-05 no authority",
+    "case-05 tampered replay refused",
+    "case-05 qualified witness",
+    "case-05 false result rejected",
+    "case-05 changed evidence rejected",
+    "case-06 standalone consistency",
+    "case-06 context",
+    "case-06 new job",
+    "case-06 worker exit ",
+    "case-06 replay",
+    "case-06 no authority",
+    "case-06 tampered replay refused",
+    "case-06 qualified witness",
+    "case-06 false result rejected",
+    "case-06 changed evidence rejected",
+    "case-07 standalone consistency",
+    "case-07 context",
+    "case-07 new job",
+    "case-07 worker exit ",
+    "case-07 replay",
+    "case-07 no authority",
+    "case-07 tampered replay refused",
+    "case-07 qualified witness",
+    "case-07 false result rejected",
+    "case-07 changed evidence rejected",
+    "case-07 G05 parcel subset",
+    "case-08 standalone consistency",
+    "case-08 context",
+    "case-08 new job",
+    "case-08 worker exit ",
+    "case-08 replay",
+    "case-08 no authority",
+    "case-08 tampered replay refused",
+    "case-08 qualified witness",
+    "case-08 false result rejected",
+    "case-08 changed evidence rejected",
+    "case-09 standalone consistency",
+    "case-09 context",
+    "case-09 new job",
+    "case-09 worker exit ",
+    "case-09 replay",
+    "case-09 no authority",
+    "case-09 tampered replay refused",
+    "case-09 qualified witness",
+    "case-09 false result rejected",
+    "case-09 changed evidence rejected",
+    "memory unchanged",
+    "parent unchanged"
+  ],
+  "release": "HOLD",
+  "approved_learning": false
+}

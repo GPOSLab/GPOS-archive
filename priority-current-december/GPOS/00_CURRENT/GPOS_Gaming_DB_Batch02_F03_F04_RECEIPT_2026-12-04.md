@@ -1,0 +1,8 @@
+# GPOS — Gaming Technique database batch 02 receipt
+2026-12-04 Toronto. Owner requested database registration before F05. Existing private Knowledge Management index, append only, no schema/permission changes. Original LAB05 planner pin f37c978a9120d74552486968584c9c3928a75c1f5171d14b2ad2250223d93ebd verified; three plans on recovered prior Gaming partition, three tampered-source refusals. Live whole-base snapshot checked in transaction, exact target checked before commit; independent SQL readback confirmed 14 assets, 51 sources, 51 events, 37 relations (prior 14/48/48/34).
+
+- GAMING-NES-F03-DEEPENING | sequence 11 | file_000000003a3481f59f4f1721702c6f4a | 4115 bytes | SHA256 391cc0a03afe10d5e2ca64a847dc091b30de716f0ea0f4f230987bdc1f3ecb1d | LOCAL_CANDIDATE/HOLD
+- GAMING-NES-F04-OPENING | sequence 12 | file_000000007b1c81f5b95f7333a12c10cb | 3950 bytes | SHA256 642d407be97bd359afac4c69de7ce841d708a151992295752590741665949e9a | LOCAL_CANDIDATE/HOLD
+- GAMING-NES-F04-DEEPENING | sequence 13 | file_00000000379881f59eefb8a6045edb79 | 5352 bytes | SHA256 1fd3fe235ca770b5412e8a70bb93b968ceeb5769ff3f3cc16172ae88b35eed38 | LOCAL_CANDIDATE/HOLD
+
+Current latest gaming event: GAMING-NES-F04-DEEPENING, sequence 13. F03 seven donors and F04 four donors closed for discussion only by Owner NEXT. F05 Beat em up next, Battletoads & Double Dragon and TMNT III Manhattan Project. NES completion then Ant Farm upgrade then drawing. Original roster and 35 ingredients protected. Prior foundational archive recovery remains open. No qualification, implementation, independent character execution, learning awards or release. GPOS/DM GREEN registration; YELLOW candidate mechanisms; PURPLE implementation gates. Marusya receipt.

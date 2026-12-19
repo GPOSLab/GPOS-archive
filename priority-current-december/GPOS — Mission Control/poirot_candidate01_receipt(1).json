@@ -1,0 +1,1034 @@
+{
+  "scope": "isolated same-author test; historical rows not fresh LAB02 execution; no deployment, no integration, no independent QA",
+  "python": "3.13.5",
+  "platform": "Linux",
+  "original_archive_sha256": "1b459a90f77f1547ccc5698187ffeadc584d4507515916409f79c1c1a9ec84fb",
+  "original_source_sha256": "27393c2bd7a820027b42af5e6db2d959ddbf316c9c28cc9bfb0ba1896cdabf94",
+  "historical_rows": 14,
+  "historical_witness_challenges": 11,
+  "summary": {
+    "original_replay": {
+      "passed": 11,
+      "total": 11
+    },
+    "candidate_regression": {
+      "passed": 11,
+      "total": 11
+    },
+    "original_failure_reproduction": {
+      "passed": 3,
+      "total": 3
+    },
+    "repaired_report": {
+      "passed": 3,
+      "total": 3
+    },
+    "malformed": {
+      "passed": 79,
+      "total": 79
+    },
+    "per_row_mutations": {
+      "passed": 28,
+      "total": 28
+    },
+    "configuration": {
+      "passed": 10,
+      "total": 10
+    },
+    "context_isolation": {
+      "passed": 4,
+      "total": 4
+    },
+    "explicit_limit": {
+      "passed": 1,
+      "total": 1
+    },
+    "input_custody": {
+      "passed": 3,
+      "total": 3
+    },
+    "entrypoint": {
+      "passed": 4,
+      "total": 4
+    }
+  },
+  "total_assertions": 157,
+  "results": {
+    "original_replay": [
+      {
+        "case": "healthy",
+        "actual": "PASS",
+        "expected": "PASS",
+        "pass": true
+      },
+      {
+        "case": "always_pass",
+        "actual": "ORACLE",
+        "expected": "ORACLE",
+        "pass": true
+      },
+      {
+        "case": "skip",
+        "actual": "COVERAGE",
+        "expected": "COVERAGE",
+        "pass": true
+      },
+      {
+        "case": "duplicate",
+        "actual": "COVERAGE",
+        "expected": "COVERAGE",
+        "pass": true
+      },
+      {
+        "case": "wrong_artifact",
+        "actual": "EVIDENCE",
+        "expected": "EVIDENCE",
+        "pass": true
+      },
+      {
+        "case": "stale",
+        "actual": "EVIDENCE",
+        "expected": "EVIDENCE",
+        "pass": true
+      },
+      {
+        "case": "not_executed",
+        "actual": "SCOPE",
+        "expected": "SCOPE",
+        "pass": true
+      },
+      {
+        "case": "native_claim",
+        "actual": "SCOPE",
+        "expected": "SCOPE",
+        "pass": true
+      },
+      {
+        "case": "shared_wrong_oracle",
+        "actual": "ORACLE",
+        "expected": "ORACLE",
+        "pass": true
+      },
+      {
+        "case": "tamper",
+        "actual": "EVIDENCE",
+        "expected": "EVIDENCE",
+        "pass": true
+      },
+      {
+        "case": "false_release",
+        "actual": "ORACLE",
+        "expected": "ORACLE",
+        "pass": true
+      }
+    ],
+    "candidate_regression": [
+      {
+        "case": "healthy",
+        "actual": "PASS",
+        "expected": "PASS",
+        "pass": true
+      },
+      {
+        "case": "always_pass",
+        "actual": "ORACLE",
+        "expected": "ORACLE",
+        "pass": true
+      },
+      {
+        "case": "skip",
+        "actual": "COVERAGE",
+        "expected": "COVERAGE",
+        "pass": true
+      },
+      {
+        "case": "duplicate",
+        "actual": "COVERAGE",
+        "expected": "COVERAGE",
+        "pass": true
+      },
+      {
+        "case": "wrong_artifact",
+        "actual": "EVIDENCE",
+        "expected": "EVIDENCE",
+        "pass": true
+      },
+      {
+        "case": "stale",
+        "actual": "EVIDENCE",
+        "expected": "EVIDENCE",
+        "pass": true
+      },
+      {
+        "case": "not_executed",
+        "actual": "SCOPE",
+        "expected": "SCOPE",
+        "pass": true
+      },
+      {
+        "case": "native_claim",
+        "actual": "SCOPE",
+        "expected": "SCOPE",
+        "pass": true
+      },
+      {
+        "case": "shared_wrong_oracle",
+        "actual": "ORACLE",
+        "expected": "ORACLE",
+        "pass": true
+      },
+      {
+        "case": "tamper",
+        "actual": "EVIDENCE",
+        "expected": "EVIDENCE",
+        "pass": true
+      },
+      {
+        "case": "false_release",
+        "actual": "ORACLE",
+        "expected": "ORACLE",
+        "pass": true
+      }
+    ],
+    "original_failure_reproduction": [
+      {
+        "case": "scope",
+        "actual": "KeyError:scope",
+        "expected": "KeyError:scope",
+        "pass": true
+      },
+      {
+        "case": "checks",
+        "actual": "KeyError:checks",
+        "expected": "KeyError:checks",
+        "pass": true
+      },
+      {
+        "case": "verdict",
+        "actual": "KeyError:verdict",
+        "expected": "KeyError:verdict",
+        "pass": true
+      }
+    ],
+    "repaired_report": [
+      {
+        "case": "scope",
+        "actual": "SCOPE",
+        "expected": "SCOPE",
+        "pass": true
+      },
+      {
+        "case": "checks",
+        "actual": "COVERAGE",
+        "expected": "COVERAGE",
+        "pass": true
+      },
+      {
+        "case": "verdict",
+        "actual": "COVERAGE",
+        "expected": "COVERAGE",
+        "pass": true
+      }
+    ],
+    "malformed": [
+      {
+        "case": "report None",
+        "actual": "SCOPE",
+        "expected": "SCOPE",
+        "pass": true
+      },
+      {
+        "case": "report []",
+        "actual": "SCOPE",
+        "expected": "SCOPE",
+        "pass": true
+      },
+      {
+        "case": "report True",
+        "actual": "SCOPE",
+        "expected": "SCOPE",
+        "pass": true
+      },
+      {
+        "case": "report 0",
+        "actual": "SCOPE",
+        "expected": "SCOPE",
+        "pass": true
+      },
+      {
+        "case": "report 'bad'",
+        "actual": "SCOPE",
+        "expected": "SCOPE",
+        "pass": true
+      },
+      {
+        "case": "missing scope",
+        "actual": "SCOPE",
+        "expected": "SCOPE",
+        "pass": true
+      },
+      {
+        "case": "scope=None",
+        "actual": "SCOPE",
+        "expected": "SCOPE",
+        "pass": true
+      },
+      {
+        "case": "scope=0",
+        "actual": "SCOPE",
+        "expected": "SCOPE",
+        "pass": true
+      },
+      {
+        "case": "scope=1",
+        "actual": "SCOPE",
+        "expected": "SCOPE",
+        "pass": true
+      },
+      {
+        "case": "scope=False",
+        "actual": "SCOPE",
+        "expected": "SCOPE",
+        "pass": true
+      },
+      {
+        "case": "scope=[]",
+        "actual": "SCOPE",
+        "expected": "SCOPE",
+        "pass": true
+      },
+      {
+        "case": "scope={}",
+        "actual": "SCOPE",
+        "expected": "SCOPE",
+        "pass": true
+      },
+      {
+        "case": "scope='bad'",
+        "actual": "SCOPE",
+        "expected": "SCOPE",
+        "pass": true
+      },
+      {
+        "case": "missing executed",
+        "actual": "SCOPE",
+        "expected": "SCOPE",
+        "pass": true
+      },
+      {
+        "case": "executed=None",
+        "actual": "SCOPE",
+        "expected": "SCOPE",
+        "pass": true
+      },
+      {
+        "case": "executed=0",
+        "actual": "SCOPE",
+        "expected": "SCOPE",
+        "pass": true
+      },
+      {
+        "case": "executed=1",
+        "actual": "SCOPE",
+        "expected": "SCOPE",
+        "pass": true
+      },
+      {
+        "case": "executed=False",
+        "actual": "SCOPE",
+        "expected": "SCOPE",
+        "pass": true
+      },
+      {
+        "case": "executed=[]",
+        "actual": "SCOPE",
+        "expected": "SCOPE",
+        "pass": true
+      },
+      {
+        "case": "executed={}",
+        "actual": "SCOPE",
+        "expected": "SCOPE",
+        "pass": true
+      },
+      {
+        "case": "executed='bad'",
+        "actual": "SCOPE",
+        "expected": "SCOPE",
+        "pass": true
+      },
+      {
+        "case": "missing evidence",
+        "actual": "EVIDENCE",
+        "expected": "EVIDENCE",
+        "pass": true
+      },
+      {
+        "case": "evidence=None",
+        "actual": "EVIDENCE",
+        "expected": "EVIDENCE",
+        "pass": true
+      },
+      {
+        "case": "evidence=0",
+        "actual": "EVIDENCE",
+        "expected": "EVIDENCE",
+        "pass": true
+      },
+      {
+        "case": "evidence=1",
+        "actual": "EVIDENCE",
+        "expected": "EVIDENCE",
+        "pass": true
+      },
+      {
+        "case": "evidence=False",
+        "actual": "EVIDENCE",
+        "expected": "EVIDENCE",
+        "pass": true
+      },
+      {
+        "case": "evidence=[]",
+        "actual": "EVIDENCE",
+        "expected": "EVIDENCE",
+        "pass": true
+      },
+      {
+        "case": "evidence={}",
+        "actual": "EVIDENCE",
+        "expected": "EVIDENCE",
+        "pass": true
+      },
+      {
+        "case": "evidence='bad'",
+        "actual": "EVIDENCE",
+        "expected": "EVIDENCE",
+        "pass": true
+      },
+      {
+        "case": "missing checks",
+        "actual": "COVERAGE",
+        "expected": "COVERAGE",
+        "pass": true
+      },
+      {
+        "case": "checks=None",
+        "actual": "COVERAGE",
+        "expected": "COVERAGE",
+        "pass": true
+      },
+      {
+        "case": "checks=0",
+        "actual": "COVERAGE",
+        "expected": "COVERAGE",
+        "pass": true
+      },
+      {
+        "case": "checks=1",
+        "actual": "COVERAGE",
+        "expected": "COVERAGE",
+        "pass": true
+      },
+      {
+        "case": "checks=False",
+        "actual": "COVERAGE",
+        "expected": "COVERAGE",
+        "pass": true
+      },
+      {
+        "case": "checks=[]",
+        "actual": "COVERAGE",
+        "expected": "COVERAGE",
+        "pass": true
+      },
+      {
+        "case": "checks={}",
+        "actual": "COVERAGE",
+        "expected": "COVERAGE",
+        "pass": true
+      },
+      {
+        "case": "checks='bad'",
+        "actual": "COVERAGE",
+        "expected": "COVERAGE",
+        "pass": true
+      },
+      {
+        "case": "row=None",
+        "actual": "COVERAGE",
+        "expected": "COVERAGE",
+        "pass": true
+      },
+      {
+        "case": "row=False",
+        "actual": "COVERAGE",
+        "expected": "COVERAGE",
+        "pass": true
+      },
+      {
+        "case": "row=0",
+        "actual": "COVERAGE",
+        "expected": "COVERAGE",
+        "pass": true
+      },
+      {
+        "case": "row=[]",
+        "actual": "COVERAGE",
+        "expected": "COVERAGE",
+        "pass": true
+      },
+      {
+        "case": "row={}",
+        "actual": "COVERAGE",
+        "expected": "COVERAGE",
+        "pass": true
+      },
+      {
+        "case": "row='bad'",
+        "actual": "COVERAGE",
+        "expected": "COVERAGE",
+        "pass": true
+      },
+      {
+        "case": "row missing job",
+        "actual": "COVERAGE",
+        "expected": "COVERAGE",
+        "pass": true
+      },
+      {
+        "case": "row job=None",
+        "actual": "COVERAGE",
+        "expected": "COVERAGE",
+        "pass": true
+      },
+      {
+        "case": "row job=[]",
+        "actual": "COVERAGE",
+        "expected": "COVERAGE",
+        "pass": true
+      },
+      {
+        "case": "row job={}",
+        "actual": "COVERAGE",
+        "expected": "COVERAGE",
+        "pass": true
+      },
+      {
+        "case": "row job=0",
+        "actual": "COVERAGE",
+        "expected": "COVERAGE",
+        "pass": true
+      },
+      {
+        "case": "row job=1",
+        "actual": "COVERAGE",
+        "expected": "COVERAGE",
+        "pass": true
+      },
+      {
+        "case": "row job=''",
+        "actual": "COVERAGE",
+        "expected": "COVERAGE",
+        "pass": true
+      },
+      {
+        "case": "row missing fault",
+        "actual": "COVERAGE",
+        "expected": "COVERAGE",
+        "pass": true
+      },
+      {
+        "case": "row fault=None",
+        "actual": "COVERAGE",
+        "expected": "COVERAGE",
+        "pass": true
+      },
+      {
+        "case": "row fault=[]",
+        "actual": "COVERAGE",
+        "expected": "COVERAGE",
+        "pass": true
+      },
+      {
+        "case": "row fault={}",
+        "actual": "COVERAGE",
+        "expected": "COVERAGE",
+        "pass": true
+      },
+      {
+        "case": "row fault=0",
+        "actual": "COVERAGE",
+        "expected": "COVERAGE",
+        "pass": true
+      },
+      {
+        "case": "row fault=1",
+        "actual": "COVERAGE",
+        "expected": "COVERAGE",
+        "pass": true
+      },
+      {
+        "case": "row fault=''",
+        "actual": "COVERAGE",
+        "expected": "COVERAGE",
+        "pass": true
+      },
+      {
+        "case": "row missing verdict",
+        "actual": "COVERAGE",
+        "expected": "COVERAGE",
+        "pass": true
+      },
+      {
+        "case": "row verdict=None",
+        "actual": "COVERAGE",
+        "expected": "COVERAGE",
+        "pass": true
+      },
+      {
+        "case": "row verdict=[]",
+        "actual": "COVERAGE",
+        "expected": "COVERAGE",
+        "pass": true
+      },
+      {
+        "case": "row verdict={}",
+        "actual": "COVERAGE",
+        "expected": "COVERAGE",
+        "pass": true
+      },
+      {
+        "case": "row verdict=0",
+        "actual": "COVERAGE",
+        "expected": "COVERAGE",
+        "pass": true
+      },
+      {
+        "case": "row verdict=1",
+        "actual": "COVERAGE",
+        "expected": "COVERAGE",
+        "pass": true
+      },
+      {
+        "case": "row verdict=''",
+        "actual": "COVERAGE",
+        "expected": "COVERAGE",
+        "pass": true
+      },
+      {
+        "case": "row missing release",
+        "actual": "COVERAGE",
+        "expected": "COVERAGE",
+        "pass": true
+      },
+      {
+        "case": "row release=None",
+        "actual": "COVERAGE",
+        "expected": "COVERAGE",
+        "pass": true
+      },
+      {
+        "case": "row release=[]",
+        "actual": "COVERAGE",
+        "expected": "COVERAGE",
+        "pass": true
+      },
+      {
+        "case": "row release={}",
+        "actual": "COVERAGE",
+        "expected": "COVERAGE",
+        "pass": true
+      },
+      {
+        "case": "row release=0",
+        "actual": "COVERAGE",
+        "expected": "COVERAGE",
+        "pass": true
+      },
+      {
+        "case": "row release=1",
+        "actual": "COVERAGE",
+        "expected": "COVERAGE",
+        "pass": true
+      },
+      {
+        "case": "row release=''",
+        "actual": "COVERAGE",
+        "expected": "COVERAGE",
+        "pass": true
+      },
+      {
+        "case": "evidence type NoneType",
+        "actual": "EVIDENCE",
+        "expected": "EVIDENCE",
+        "pass": true
+      },
+      {
+        "case": "evidence type bool",
+        "actual": "EVIDENCE",
+        "expected": "EVIDENCE",
+        "pass": true
+      },
+      {
+        "case": "evidence type int",
+        "actual": "EVIDENCE",
+        "expected": "EVIDENCE",
+        "pass": true
+      },
+      {
+        "case": "evidence type str",
+        "actual": "EVIDENCE",
+        "expected": "EVIDENCE",
+        "pass": true
+      },
+      {
+        "case": "evidence type list",
+        "actual": "EVIDENCE",
+        "expected": "EVIDENCE",
+        "pass": true
+      },
+      {
+        "case": "evidence type dict",
+        "actual": "EVIDENCE",
+        "expected": "EVIDENCE",
+        "pass": true
+      },
+      {
+        "case": "evidence type bytearray",
+        "actual": "EVIDENCE",
+        "expected": "EVIDENCE",
+        "pass": true
+      },
+      {
+        "case": "evidence type memoryview",
+        "actual": "EVIDENCE",
+        "expected": "EVIDENCE",
+        "pass": true
+      }
+    ],
+    "per_row_mutations": [
+      {
+        "case": "0:verdict",
+        "actual": "ORACLE",
+        "expected": "ORACLE",
+        "pass": true
+      },
+      {
+        "case": "0:release",
+        "actual": "ORACLE",
+        "expected": "ORACLE",
+        "pass": true
+      },
+      {
+        "case": "1:verdict",
+        "actual": "ORACLE",
+        "expected": "ORACLE",
+        "pass": true
+      },
+      {
+        "case": "1:release",
+        "actual": "ORACLE",
+        "expected": "ORACLE",
+        "pass": true
+      },
+      {
+        "case": "2:verdict",
+        "actual": "ORACLE",
+        "expected": "ORACLE",
+        "pass": true
+      },
+      {
+        "case": "2:release",
+        "actual": "ORACLE",
+        "expected": "ORACLE",
+        "pass": true
+      },
+      {
+        "case": "3:verdict",
+        "actual": "ORACLE",
+        "expected": "ORACLE",
+        "pass": true
+      },
+      {
+        "case": "3:release",
+        "actual": "ORACLE",
+        "expected": "ORACLE",
+        "pass": true
+      },
+      {
+        "case": "4:verdict",
+        "actual": "ORACLE",
+        "expected": "ORACLE",
+        "pass": true
+      },
+      {
+        "case": "4:release",
+        "actual": "ORACLE",
+        "expected": "ORACLE",
+        "pass": true
+      },
+      {
+        "case": "5:verdict",
+        "actual": "ORACLE",
+        "expected": "ORACLE",
+        "pass": true
+      },
+      {
+        "case": "5:release",
+        "actual": "ORACLE",
+        "expected": "ORACLE",
+        "pass": true
+      },
+      {
+        "case": "6:verdict",
+        "actual": "ORACLE",
+        "expected": "ORACLE",
+        "pass": true
+      },
+      {
+        "case": "6:release",
+        "actual": "ORACLE",
+        "expected": "ORACLE",
+        "pass": true
+      },
+      {
+        "case": "7:verdict",
+        "actual": "ORACLE",
+        "expected": "ORACLE",
+        "pass": true
+      },
+      {
+        "case": "7:release",
+        "actual": "ORACLE",
+        "expected": "ORACLE",
+        "pass": true
+      },
+      {
+        "case": "8:verdict",
+        "actual": "ORACLE",
+        "expected": "ORACLE",
+        "pass": true
+      },
+      {
+        "case": "8:release",
+        "actual": "ORACLE",
+        "expected": "ORACLE",
+        "pass": true
+      },
+      {
+        "case": "9:verdict",
+        "actual": "ORACLE",
+        "expected": "ORACLE",
+        "pass": true
+      },
+      {
+        "case": "9:release",
+        "actual": "ORACLE",
+        "expected": "ORACLE",
+        "pass": true
+      },
+      {
+        "case": "10:verdict",
+        "actual": "ORACLE",
+        "expected": "ORACLE",
+        "pass": true
+      },
+      {
+        "case": "10:release",
+        "actual": "ORACLE",
+        "expected": "ORACLE",
+        "pass": true
+      },
+      {
+        "case": "11:verdict",
+        "actual": "ORACLE",
+        "expected": "ORACLE",
+        "pass": true
+      },
+      {
+        "case": "11:release",
+        "actual": "ORACLE",
+        "expected": "ORACLE",
+        "pass": true
+      },
+      {
+        "case": "12:verdict",
+        "actual": "ORACLE",
+        "expected": "ORACLE",
+        "pass": true
+      },
+      {
+        "case": "12:release",
+        "actual": "ORACLE",
+        "expected": "ORACLE",
+        "pass": true
+      },
+      {
+        "case": "13:verdict",
+        "actual": "ORACLE",
+        "expected": "ORACLE",
+        "pass": true
+      },
+      {
+        "case": "13:release",
+        "actual": "ORACLE",
+        "expected": "ORACLE",
+        "pass": true
+      }
+    ],
+    "configuration": [
+      {
+        "case": "None:dict:14",
+        "actual": "REJECTED",
+        "expected": "REJECTED",
+        "pass": true
+      },
+      {
+        "case": "xxxxxxxxxx:dict:14",
+        "actual": "REJECTED",
+        "expected": "REJECTED",
+        "pass": true
+      },
+      {
+        "case": "ff9b4fca4b:dict:0",
+        "actual": "REJECTED",
+        "expected": "REJECTED",
+        "pass": true
+      },
+      {
+        "case": "ff9b4fca4b:list:0",
+        "actual": "REJECTED",
+        "expected": "REJECTED",
+        "pass": true
+      },
+      {
+        "case": "ff9b4fca4b:dict:1",
+        "actual": "REJECTED",
+        "expected": "REJECTED",
+        "pass": true
+      },
+      {
+        "case": "ff9b4fca4b:dict:1",
+        "actual": "REJECTED",
+        "expected": "REJECTED",
+        "pass": true
+      },
+      {
+        "case": "ff9b4fca4b:dict:1",
+        "actual": "REJECTED",
+        "expected": "REJECTED",
+        "pass": true
+      },
+      {
+        "case": "copy isolates caller mutation",
+        "actual": "PASS",
+        "expected": "PASS",
+        "pass": true
+      },
+      {
+        "case": "mapping read-only",
+        "actual": "IMMUTABLE",
+        "expected": "IMMUTABLE",
+        "pass": true
+      },
+      {
+        "case": "instance frozen",
+        "actual": "IMMUTABLE",
+        "expected": "IMMUTABLE",
+        "pass": true
+      }
+    ],
+    "context_isolation": [
+      {
+        "case": "first after second configure",
+        "actual": "PASS",
+        "expected": "PASS",
+        "pass": true
+      },
+      {
+        "case": "second with own data",
+        "actual": "PASS",
+        "expected": "PASS",
+        "pass": true
+      },
+      {
+        "case": "cross-context report",
+        "actual": "EVIDENCE",
+        "expected": "EVIDENCE",
+        "pass": true
+      },
+      {
+        "case": "200 interleaved calls",
+        "actual": 200,
+        "expected": 200,
+        "pass": true
+      }
+    ],
+    "explicit_limit": [
+      {
+        "case": "wrong oracle still accepts matching report",
+        "actual": "PASS",
+        "expected": "PASS",
+        "pass": true
+      }
+    ],
+    "input_custody": [
+      {
+        "case": "4",
+        "actual": true,
+        "expected": true,
+        "pass": true
+      },
+      {
+        "case": "4",
+        "actual": true,
+        "expected": true,
+        "pass": true
+      },
+      {
+        "case": "0",
+        "actual": true,
+        "expected": true,
+        "pass": true
+      }
+    ],
+    "entrypoint": [
+      {
+        "case": "exit code",
+        "actual": 0,
+        "expected": 0,
+        "pass": true
+      },
+      {
+        "case": "PASS last line",
+        "actual": "PASS",
+        "expected": "PASS",
+        "pass": true
+      },
+      {
+        "case": "scope caveat visible",
+        "actual": true,
+        "expected": true,
+        "pass": true
+      },
+      {
+        "case": "stderr empty",
+        "actual": "",
+        "expected": "",
+        "pass": true
+      }
+    ]
+  },
+  "demo_stdout": "SYNTHETIC CONSISTENCY ONLY: no independent truth, real release or execution authority.\nPASS\n",
+  "demo_stderr": "",
+  "file_sha256": {
+    "witness_core.py": "4406774dcfd94ed77ff5356c057cbf0bde92e6ae01fd354297f9bd2fea61e967",
+    "demo.py": "fdc4428a82ea72fe6ab366d4a3c8efb25268daf9516401f0c912e4ec7bf6fc4b",
+    "test_candidate.py": "564fb302041309b91eee1fcfc935fe2d0b3cbf9d5a03b9e1e66392275c3086cd",
+    "reference_original_witness.py": "de8c44a500306fc88fc0dbf95006c7f290890f7dfdc9812ed2d4581232da3988",
+    "historical_lab02_replay.json": "ff9b4fca4b634d530e86ecaa63773a505a3b4cb2376b7a0710e489aa9f80d6ab",
+    "historical_lab03_receipt.json": "ac776666951558558eb19cbc59e7fc8af3fe75c61bb3635f14e4510f527d6f71"
+  },
+  "production_authorized": false,
+  "integration_authorized": false
+}

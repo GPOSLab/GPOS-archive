@@ -1,0 +1,126 @@
+{
+  "schema": "gpos.production.work-card-extension/1",
+  "date": "2026-12-01",
+  "parent": "Existing Production Cycle / Mission Control TOOL006",
+  "status": "Owner-directed first card pack; source-bounded production heads and stations, not complete GPOS organization",
+  "cards": [
+    {
+      "id": "MC",
+      "role": "Mission Control / TOOL006",
+      "trigger": "Parent mission, scope, authority, current route",
+      "machinery_and_duties": "RIGHT MEMORY; A08/A09; latest qualified loadout; no new factory | 2026-12-01 universal delta: Apply universal compatibility/learning re-entry to every substantive work order; select relevant cards, record target/version/environment, proof tier and qualified feedback route or exact missing socket; return to original mission.",
+      "handoff": "One work order and applicable cards",
+      "restriction": "Owner scope; separate device/sign/release gates",
+      "p4c_trial": "P4C mixed slice; installed P4A preserved; no production release"
+    },
+    {
+      "id": "MARGE",
+      "role": "Marge / Production creative direction",
+      "trigger": "New app or material redesign",
+      "machinery_and_duties": "Default creative brief, palette, hierarchy, icon intent; protect frozen artwork",
+      "handoff": "Master Brief to Jenny",
+      "restriction": "Actual preview and native visual acceptance distinct",
+      "p4c_trial": "Dark workshop teal, gold spark, grouped controls; response above controls"
+    },
+    {
+      "id": "JENNY",
+      "role": "Jenny / technical direction",
+      "trigger": "App source/build or integration",
+      "machinery_and_duties": "Kotlin 2.1.21, Java, Compose/Material3, Room; module boundaries; latest tool qualification | 2026-12-01 universal delta: Select qualified compatible versions from actual target requirements; preserve LKG; compare side-by-side equipment/adapters before upgrade or rebuild.",
+      "handoff": "Exact source delta, resource mapping, build order",
+      "restriction": "Do not reopen P3E contextual selector or add irrelevant C++/network",
+      "p4c_trial": "New lab04c package; reuse all Java core unchanged; offline; no upgrade server"
+    },
+    {
+      "id": "ART",
+      "role": "Art Pipe / UI Forge / Blue Dragon (Marge/Jenny route)",
+      "trigger": "Graphical UI or launcher icon",
+      "machinery_and_duties": "M9 alpha layout audit; Blue Dragon v0.5 export; Gecko/Chameleon when useful",
+      "handoff": "Original icon source, density resources, layout report",
+      "restriction": "Actual native sizes and launcher still require field acceptance",
+      "p4c_trial": "Executed Blue Dragon exporter and M9 synthetic audit; material engine N/A for flat restrained UI"
+    },
+    {
+      "id": "GADGET",
+      "role": "Gadget / inventive combination adviser",
+      "trigger": "Useful combination of proven donors",
+      "machinery_and_duties": "Selective reuse; compare simpler control; no new authority",
+      "handoff": "Testable alternative to Jenny",
+      "restriction": "Advisory, not autonomous worker",
+      "p4c_trial": "Reuse P4Probe body in onboard test function; isolate diagnostic DB"
+    },
+    {
+      "id": "PLUMB",
+      "role": "Mario / UFO, Luigi when broken interface",
+      "trigger": "Multiple producer connections",
+      "machinery_and_duties": "Trace source→resources→manifest→APK→receipt | 2026-12-01 universal delta: Locate failing layer with smallest discriminating probe; scoped workaround and evidence, no inferred root cause.",
+      "handoff": "Pinned contract and failure location",
+      "restriction": "No claimed native tool dispatch",
+      "p4c_trial": "Compose + icon resource + self-check + unchanged core mapped"
+    },
+    {
+      "id": "BAKERY",
+      "role": "APK Builder / Lil Baker",
+      "trigger": "Actual Android manufacture",
+      "machinery_and_duties": "Gradle 8.10.2, AGP 8.7.3, JDK21, SDK35; admitted stock; strict offline | 2026-12-01 universal delta: Use compatible qualified equipment and exact version receipts; isolated side-by-side when justified, no blanket upgrades; bounded recipe/recovery plan.",
+      "handoff": "Unsigned APK and source/tool/evidence receipt",
+      "restriction": "No keys or installation; C++/JNI/OkHttp/Retrofit N/A for offline slice",
+      "p4c_trial": "Prepared P4C recipe; field build pending"
+    },
+    {
+      "id": "QA",
+      "role": "Mayya / Donkey Laboratory",
+      "trigger": "Any substantive app build/test",
+      "machinery_and_duties": "JUnit, Mockito subclass, Gradle XML, scoped NewApi Lint; 05E instrumentation when available | 2026-12-01 universal delta: Separate availability, initialization, lifecycle, product tests and recovery; apply only relevant stages; deadlines and residual-process accounting; no false PASS.",
+      "handoff": "Positive/negative evidence, failures and HOLD",
+      "restriction": "No laptop dependency for routine checks; self-check not independent instrumentation",
+      "p4c_trial": "QA01 before bake; repeat scoped candidate Lint; 148 JVM regressions; native self-check pending"
+    },
+    {
+      "id": "VISUAL",
+      "role": "Kolobok / Jerry",
+      "trigger": "Visual output or handoff",
+      "machinery_and_duties": "Touch geometry, labels, overflow, icon safe zone, filename-independent delivery | 2026-12-01 universal delta: Use qualified feedback route before requesting Owner evidence; minimum necessary manual fallback.",
+      "handoff": "Actual measurements and visible seam report",
+      "restriction": "Synthetic ≠ native",
+      "p4c_trial": "M9 synthetic 3 good/3 negative; icon density rasters; native visual check pending"
+    },
+    {
+      "id": "CONTROL",
+      "role": "Team Karren / Dobby",
+      "trigger": "Artifact movement or final accounting",
+      "machinery_and_duties": "Hash, package, TEST classification, no overwrite; correct shelf; Praporshchik resource check",
+      "handoff": "Exact receipt and verified visible path",
+      "restriction": "No ordinary Downloads staging; keys private; no deletion",
+      "p4c_trial": "Unsigned candidate to GPOS/APKs/TEST/PocketAbomination after hash readback"
+    },
+    {
+      "id": "ASSURANCE",
+      "role": "Farnsworth / AntiSKID",
+      "trigger": "Material PASS/finality claims",
+      "machinery_and_duties": "Challenge actual tests and evidence tiers; negative control | 2026-12-01 universal delta: Distinguish stage PASS, timeout, whole-tree recovery, source proof and target proof; verify relevant positive/negative postconditions.",
+      "handoff": "Scoped claim verdict",
+      "restriction": "No global PASS from compile",
+      "p4c_trial": "Local art and JVM only; field QA and native runtime pending"
+    },
+    {
+      "id": "GATE",
+      "role": "Spike / Release Pack",
+      "trigger": "Release, deploy or final delivery",
+      "machinery_and_duties": "Exact gate evidence, signer and rollback, Owner authorization",
+      "handoff": "PASS/RESTRICT/HOLD for actual scope",
+      "restriction": "No production signing, installation, release or deletion",
+      "p4c_trial": "P4C unsigned trial only; signing and install separate"
+    },
+    {
+      "id": "SCRIBE",
+      "role": "Marusya / continuity; Bone Mining party",
+      "trigger": "Substantive work / material state change",
+      "machinery_and_duties": "Current pointer, source pins, supersessions, evidence and candidate reuse | 2026-12-01 universal delta: Route material lessons through existing Hermes/Bone/TOOL007/Learning Runtime to applicable real targets; maintain provenance, implementation and later reuse states; no local-only capture of genuinely shared lessons.",
+      "handoff": "Durable checkpoint and exact next step",
+      "restriction": "No invented Bones/XP; no universal runtime proof",
+      "p4c_trial": "Card pack + P4C source trial; R-014F OPEN"
+    }
+  ],
+  "evolution": "Version additive card revisions after qualified evidence; retain exact source pointers and supersession; load only applicable roles; no duplicate authorities; no claimed universal hook."
+}
