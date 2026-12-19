@@ -1,0 +1,14 @@
+# RWOB Office — progress-report preparation brief
+Internal handoff for the existing RWOB project, 15 December 2026. For Office and Ilya review only; not a message already sent to Carby Sum.
+
+Please prepare a concise, professional English progress update for Carby, in the spirit of our Friday reporting. Proposed reporting date Friday, December 18; use the actual reporting date and refresh status before submission. Keep the update to completed RWOB work, current limitations, and next steps. Do not describe internal GPOS development or disclose any private organizational data, credentials, internal training files, source archives or partner-review correspondence. Do not send anything or undertake implementation. Ilya reviews and sends personally.
+
+## Verified working status as of December 15
+- Previous Friday, December 11: Ilya sent a voluntary directory-review package, intended as executive summary and detailed report (outgoing message/attachment display documented; recipient delivery, reading and approval not established). Do not resend or imply feedback received.
+- Since then: investigated mobile-friendly Team Board task-list approaches; compared ordinary GoHighLevel CRM Tasks, Project Management Tasks and possible authenticated display routes, including limitations for volunteer access. Two separate technical reviews received and incorporated into a revised internal design note. This is research and design preparation, not a live-account feasibility test or approved architecture.
+- Preliminary recommendation: retain one authoritative task source; use a simple mobile-first My Tasks view, with an appropriate authorized team view. Prefer supported native capabilities if the current account and role workflow support them; avoid duplicate data and unnecessary subscriptions.
+- Pending: confirm actual account entitlement, task family, permitted volunteer access and required workflow; recover the original Build Pack and Knowledge v3 through approved RWOB channels. Verify normal phone-browser use. No changes to the existing board or sheet, no page build, publication, spend or account change.
+- Next: authorized read-only inspection of the existing account and relevant source documents; finalize design recommendation; seek Carby's approval of final Design Note before creating pages, and review before team release. No confirmed deadline or delivery promise.
+
+## Requested Office return
+A brief English client-facing progress update, ideally one screen or one page, separating Completed / Current recommendation / Next step. Do not claim official task completion, implementation, account verification or acceptance. Keep internal technical details out. Mark as DRAFT FOR ILYA REVIEW. If Office has newer authoritative project evidence, reconcile it explicitly; do not invent missing facts. No send to Carby, no partner dispatch or HighLevel changes. 

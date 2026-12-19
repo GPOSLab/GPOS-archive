@@ -1,0 +1,85 @@
+{
+  "scope": "disposable synthetic voxel fixture; same-author checks; no original engine execution",
+  "checks": [
+    "different labelled occupancy",
+    "equal silhouette axis 0",
+    "equal silhouette axis 1",
+    "equal silhouette axis 2",
+    "equal count does not establish identity",
+    "rotation preserves count",
+    "rotation preserves pair distances",
+    "four quarter turns restore exact cells",
+    "known coordinate rotates correctly",
+    "both candidates retained from silhouettes",
+    "height measurement distinguishes candidates",
+    "overlap flagged at occupied position",
+    "clear placement not flagged"
+  ],
+  "passed": 13,
+  "silhouette_only_result": "HOLD_AMBIGUOUS",
+  "additional_observation": "height at labelled x=0,y=0 distinguishes these two candidates only",
+  "A": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      1,
+      0
+    ],
+    [
+      1,
+      0,
+      0
+    ],
+    [
+      1,
+      1,
+      0
+    ],
+    [
+      1,
+      1,
+      1
+    ]
+  ],
+  "B": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      1,
+      1
+    ],
+    [
+      1,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      0
+    ]
+  ]
+}
