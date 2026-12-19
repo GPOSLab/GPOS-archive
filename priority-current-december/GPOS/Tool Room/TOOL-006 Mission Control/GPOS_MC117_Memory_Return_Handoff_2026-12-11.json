@@ -1,0 +1,220 @@
+{
+  "parent": "MC/116 -> original memory mission MC/110",
+  "scope": "LOCAL_READ_ONLY_CONTEXT_APPLICATION",
+  "user": "GPOS START: ▶ Продолжить; 🟢 MERGE. Продолжить MC/116, существующая картриджная система, ONE GO, сохранить все HOLD, не повторять завершённые тесты без необходимости.",
+  "source_pins": [
+    {
+      "id": 116,
+      "source_id": "file_00000000a97481f589c3f716ecd3cf0d",
+      "filename": "GPOS_Teen_JOIN05_MC116_CURRENT_2026-12-11.md",
+      "bytes": 2923,
+      "sha256": "b0601c2d315317a91da99671ec2936c129780515fd2885d2d49e81f1ec461fb8",
+      "release_gate": "HOLD"
+    },
+    {
+      "id": 115,
+      "source_id": "file_0000000013b481f5901faa06ff6d1aee",
+      "filename": "GPOS_Teen_Cartridge_Registry_MC115_CURRENT_2026-12-11.md",
+      "bytes": 3389,
+      "sha256": "c6ae2cdbe99e1c39d380e5b684ded5f722b2ad7c578d712d36f4f547264c68ea",
+      "release_gate": "HOLD"
+    },
+    {
+      "id": 112,
+      "source_id": "file_00000000f09c81f5b8dfbde022502423",
+      "filename": "GPOS_Character_Context_SKG1_REAL_SOURCE_TRIAL_CURRENT_2026-12-11.md",
+      "bytes": 4124,
+      "sha256": "8e8f4e46b664485e5a8a87f0ce425b66e3b7539a198bff96ce2500467cf04556",
+      "release_gate": "HOLD"
+    },
+    {
+      "id": 110,
+      "source_id": "file_0000000020f881f598ed601f2ff65d73",
+      "filename": "GPOS_Memory_SKG1_Donor_Review_CURRENT_2026-12-11.md",
+      "bytes": 3218,
+      "sha256": "692a78a178787f01d7b129638382629e5d0d1e54a46c7bbca866996e855aa2be",
+      "release_gate": "HOLD"
+    },
+    {
+      "id": 109,
+      "source_id": "file_00000000958081f5ba0cdd5b4c0bb4e4",
+      "filename": "GPOS_CP03_Return_Route_CURRENT_2026-12-11.md",
+      "bytes": 2541,
+      "sha256": "2df9950fd99a8909d8bc3bfc2857bd569085e6740d8a5ac1bc48857644b7fd2f",
+      "release_gate": "HOLD"
+    },
+    {
+      "id": 105,
+      "source_id": "file_000000005f3881f5a4bac73f98550dbc",
+      "filename": "GPOS_GREEN_Reuse_Query_and_Command_Pad_OWNER_CURRENT_2026-12-11.md",
+      "bytes": 2486,
+      "sha256": "1b6fa34aa629ad698e9ed2243d30eee40abc97932bda2b5879319d18ffeedc0a",
+      "release_gate": "HOLD"
+    },
+    {
+      "id": 79,
+      "source_id": "file_000000007a5c81f5bd05170cf65e909c",
+      "filename": "GPOS_Knowledge_Immediate_Registration_OWNER_CURRENT_2026-12-10.md",
+      "bytes": 3576,
+      "sha256": "eba1e1a3b3534d600e3e8f63d1f1a3b306e4094da7d3e00a9b10c29817d7a307",
+      "release_gate": "HOLD"
+    },
+    {
+      "id": 78,
+      "source_id": "file_00000000c99881f592288d130b03e589",
+      "filename": "GPOS_TOOL006_Disposable_Teen_Automatic_Routing_CURRENT_2026-12-07.md",
+      "bytes": 6064,
+      "sha256": "0682eadcd80937a46bb6465e2dbb9820f9aa0ddb377a3a6fa308ad32710b865b",
+      "release_gate": "HOLD"
+    }
+  ],
+  "cap": 32000,
+  "required_ids": [
+    116,
+    115,
+    112,
+    110,
+    109,
+    105,
+    79,
+    78
+  ],
+  "payload": {
+    "identity": {
+      "name": "GPOS TOOL006",
+      "description": "Existing Memory Workbench parent mission. MC116 bounded cartridge work complete. Return via A09, not a new dispatcher.",
+      "personality": "Source-linked continuity; Owner authority, no invented execution.",
+      "scenario": "Preserve all selected controlling records and explicit pending actions. No protected changes or autonomous future work."
+    },
+    "lore": [
+      {
+        "id": 116,
+        "content": "# CURRENT — MC/116 JOIN05 isolated recovery / existing cartridge registry\n2026-12-11 Toronto | Owner ONE GO + MERGE from MC/115. Existing TOOL006, Kirill and Donkey Laboratory. MC115 local route disposition GREEN MERGE accepted, no production promotion. Focused PG17 lookup and MC115, R014F and Teen routing read. Recovered exact R4, MC114, MC115 and Deep Evidence archives; digests match source records; manifest checks 140,24,24,23 rows respectively; original archives unchanged. Applied only existing deltas in isolated tree. No new code or registry entries.\n\nHistorical inspection: original check.py executed Eyes then JOIN05 in same overall command. Seventeen completed checks, Eyes final result, JOIN05 admitted card, empty build log, bench READY entry, no JOIN05 native receipt or final return. Overall command timeout documented. This proves incomplete observation, not a failed JOIN05 test or exact root cause; old pending execution not retried. Changed experiment: fresh single mission with same exact current registry, existing JOIN05 profile and unchanged internal deadlines (180s launcher, 90s build, 50s HTTP). No arbitrary command or release. First streaming invocation rejected before script creation; normal non-streaming call executed.\n\nObserved actual local one-shot Teen: mission MC116-JOIN05-ISOLATED, request TEEN-307d6bc5a8056b0262168bc940c6cd0e1b8556a6, native job teen_b6e6f9438601287f36adea44, 14/14 existing named tests PASS, original strict receiver LOCAL_TEST_PASS, elapsed 13.639s on this host including launch/return. Duplicate mission refused; bench stopped true. All 144 preexisting regular payload files unchanged (excluding cache), parent archives rehashed. Log SHA 5cce3bb6ed85b7347d945d0e28f93b5dd6f8f00fd1350e76d00820853614b467; native receipt SHA 32117fd4117551427635486b8336187fa948e9352566fbb6d87ff53aaafb96d8; activation receipt SHA bf374c94cfe9e52e6654476ef7862c6f28bc526b6795e312d40b9abd2a1604f4. No new fixture coverage; no exact root cause proven for prior timeout, no fresh combined multi-job replay, cold/warm cache effects not measured, no independent STOP/exam, native ingress, automatic free-text selection, installed runtime, device, DB schema or release. Prior evidence preserved.\n\nGPOS GREEN isolated JOIN05 route on current four-profile candidate; DM agrees. YELLOW combined execution/time budget and broad qualification; ORANGE R014F and native ingress; RED LAB19; PURPLE protected release. Next: retain separate bounded mission execution and actual receipt; use existing cartridge registry for genuine task, no repeated count campaign. A09 return to existing cartridge lifecycle and memory improvement; further automatic semantic selection needs separate evidence. No permanent lesson/Bone/XP.\n\nEvidence GPOS_Teen_JOIN05_MC116_Evidence.zip; 20979 bytes SHA256 12106126ec6fcaf9c07ca208cb83a9086b525196bc78aa69cf03d35600373c53; 22/22 manifest rows and CRC verified.\n"
+      },
+      {
+        "id": 115,
+        "content": "# CURRENT — TOOL006 / Kirill cartridge registry / Ant Farm checkpoint recovery\n2026-12-11 Toronto | Continuation MC/114, existing Donkey Laboratory and Kirill Vending Machine. Parent R014 Chain R4 SHA ef690406f9b07afc27f7d3bc7ddf62f0db114edf9ce142c542e736aa8ea33880 (140 manifest rows); MC114 exact delta SHA fba47854913f5701cd57b8c495981959ccf3a56960b9e6487f8e1392ae832539 (24 rows); historical Ant Farm recovery Teen evidence SHA c5de63b8eb5bda68b581aab4090799323a3f00e9a783a5617ae693a0889bd3f4 (16 rows). All exact digests, CRCs and manifests verified. No parallel registry, new engine or protected mutation.\n\nFourth registry entry VERIFY_ANTFARM_LAB06_CHECKPOINT_RECOVERY uses existing antfarm-lab06-checkpoint-recovery-unittest, exact archive SHA 4e10f368fc9172c7785cdd1c087b00e73ff1c2366579ac3028431c283fed1612 (75/75 payload rows, 59 fixture files), exact existing client SHA df4fd7633384b1671749ece4671b4a205b21b6d3848461b98f384689da043a9e. Only existing dispatcher registry/capability and dependent entrypoint pin changed in isolated copy; two exact donor assets added. All preexisting payload bytes except two edited sources unchanged; all three parent archives unchanged. Original strict receipt review and gate mechanisms retained. Owner-authorized local test only; draft cannot self-authorize. No dynamic arbitrary cartridge loader.\n\nActual 15/15 outer checks: source admission, unauthorized draft refused, four exact selections, wrong cartridge/home/extra command/release escalation refused, fresh original registry route PASS, retained mission duplicate refused, prior payload and original archive nonchange. One real native local Teen job teen_30fc84e87a61f36e6c1c7ba0, request TEEN-30af8a4701d36501ab363abfe69ba9fba897d720, mission MC115-ANTFARM-RECOVERY-CARTRIDGE, return TOOL006_MISSION_CONTROL, 12/12 existing recovery-fixture tests PASS, same-process duplicate refused, bench stopped, log SHA 5cdab736b605033574c2ecaa092e5c7e24372ad6ce58210366b93676d07f23b5, receipt SHA a2c574835f701b0706708afee13c622a2cb0c7cce0f694235289f482fcf020b5. Actual receiver state LOCAL_TEST_PASS, release_authorized false, owner_gate HOLD. Existing 31B.2 and 40-PRECISION postflight LOCAL_DECISION. No independently authored new coverage; not a blind exam, natural-language selector, native chat ingress or remote plugin. Other three profiles selected structurally but not executed in this run; JOIN05 timeout remains OPEN. Earlier attempted streaming tool unavailable before execution; non-streaming invocation succeeded. No duplicate execution for count. No live installation or learning promotion.\n\nGPOS GREEN bounded fourth route reuse; DM agrees. YELLOW broad automatic applicability and old profile fresh execution; ORANGE native ingress/R014F OPEN, JOIN05 timeout; RED LAB19 and arbitrary unreviewed cartridge; PURPLE protected release. Next: investigate exact retained JOIN05 timeout evidence and distinguish harness timeout from worker failure before retry, or apply a genuine eligible task via existing registry. No further cartridge-count tests without useful dependency. Marusya additive checkpoint; no awarded Bone/XP.\n\nEvidence GPOS_Teen_Cartridge_Registry_MC115_Evidence.zip, 324120 bytes, SHA256 cdf847750536534fb1108de11f77cdcc1665ec7e3193c110a49a1a5935726309; 24/24 payload manifest entries checked, CRC clean. Delta after R4+MC114, source and receipts, not a release.\n"
+      },
+      {
+        "id": 112,
+        "content": "# CURRENT — MC/111 Character Context × SKG-1 real-source trial\n2026-12-11 Toronto | Owner Command Pad GO, same TOOL006 parent MC/111; scoped local read-only comparison, no new runtime or authority. A04/A05: read MC111, Wiring04, WORKSHOP-01, current Front Door/Crew Lock, Teen routing, Ant Farm Whole Pool/LAB06 and Wiring03. Existing Ant Farm whole.py recovered from Library file_000000004b2481f5aae10982ab219c6b; archive SHA256 6ef0cfaa0c06dac01b4732d3ddf1e36f759bedca14da4053fb866bec2b3990b2; CRC and all 76 manifest rows verified. whole.py SHA256 2425cd13f7264d1b6a5bf4e5bbac0eee3eff81b0d0197c643ca35b7c271ef2eb. It uses constant mission/authority entries and keyword/priority knowledge entries. Adapted its input shape for this local trial, not executed whole Ant Farm or installed a mapper. MC111 archive SHA256 675e12b8d29bcbe8752adf82e43f98cd8866bf1b4a7e30affc50bd908c73d8c7; manifest 11/11 and CRC verified. Both archives unchanged. No native worker/Teen compatible fixed profile found for this exact specimen; direct isolated Python test only. No new execution profile, host/device, model inference, protected change, live integration or permanent learning.\n\n## Actual result\nOne existing Wiring04-style read-only SQL call selected four exact preknown event IDs (Wiring04, MC111, Mix12 calibration, WORKSHOP-01) and passed returned source IDs directly to Library materialization; all four original bytes/length/hash matched index pins. Exact returned projection verified locally against manually retained pins; not a general automatic SQL-to-Python adapter or independent currentness oracle. Full actual source text loaded without paraphrase. Frozen input includes 3 constant mission/authority entries and 4 real knowledge entries; required source IDs 100,101,103, optional 102. Assistant selected required set, synthetic adversarial priorities and cap 14,500 UTF-8 payload bytes before run; not natural model ranking, independent blind test or tokenizer. Baseline used 12,070 bytes, retained 100/101/102, omitted required WORKSHOP-01 (103). Candidate used 14,041 bytes, retained all three required originals and explicitly omitted optional 102. The original omitted by this fixture is not a newly demonstrated production failure. Candidate receiver recomputed from retained input and accepted exact return; refused missing required output, changed priority, stale substitute, false approval, insufficient cap and missing source. 15/15 named expectations observed, including explicit negative limitation: if both assembler and reviewer share the same wrong input, recomputation accepts it; separate byte pin check detects mismatch. Original hashes preserved. Guard does not establish freshness, truth, authority, permissions or actual model comprehension; no reduction in token use, improved semantic recall or broad reliability measured. No live automatic route, no actual BENDER or independent QA. R-014F OPEN; LAB19 RED and protected HOLDs unchanged.\n\n## Receipt / return\nEvidence archive GPOS_Character_Context_SKG1_REAL_SOURCE_TRIAL_2026-12-11.zip, 29769 bytes SHA256 edc17cfcd607787a7da4a1a002358515ffaa6b90c401f2e676ca8b6bd66b7d7f, 10/10 manifest payloads verified; includes exact source copies, both unchanged context modules, fixture, script/log and result. Reproduction requires the two exact parent archives and four pinned files in paths specified by trial.py; not standalone installer. GPOS GREEN bounded real-source result; DM agrees. YELLOW generic receiving integration, source-selection/currentness, natural independent validation and actual token budget. ORANGE R-014F. PURPLE deployment/release. A09 returned to MC111: next smallest useful step is reuse on genuine differently scoped ordinary mission; compare actual source selection and authority independently, avoid further same-fixture tests. No claim universal runtime repaired. Marusya preserve evidence and checkpoint under existing Donkey Laboratory/TOOL006 and register guarded append with readback; no new permanent Bone or XP. Existing SKG-1 receiving guard and BN-013 strengthened, not new tool. Command Pad restored in response.\n"
+      },
+      {
+        "id": 110,
+        "content": "# GPOS — existing memory donor review / SKG-1\n2026-12-11 Toronto | TOOL006 / existing Memory Workbench / Hermes. Owner asks to inspect cellar for unused memory improvement tools, explicitly accounting for yesterday's satellite SKG-1 (Strelka, Kuzya, GPOS). Read-only review and bounded existing-source retrieval, not a new project, memory engine, permanent lesson, or release.\n\nActual current PG17 lookup: 294 sources and events at earlier count. Existing donor records found: Wiring04 (GENESIS/13), Character Context LAB01 (Artificial DNA/2), Mix12 queue calibration (MC/88), LAB09 FIX01/FIX02 (knowledge/10–11), Page-Turn (MC/6), Wiring03 (GENESIS/12), Hermes appointment (MC/86), immediate registration (MC/79), WORKSHOP01 (MC/102). CHARM remains parked. CP03 existing phone-model probe NOT RUN; preserve existing phone and no new download. Read Totik's SKG-1 building blocks and comparative assessment, draft transfer only; existing evidence-veto and independent examination methods, not new authority. R-014F OPEN.\n\nActual current one-call SQL-to-Library retrieval of three exact preselected filename/asset pairs; parsed returned data, checked count/unique source IDs/HOLD and passed returned IDs directly to materialization. Independent local byte/hash check against returned index pins: Character Context 2876 bytes fd8c33276499a04bccd8c461a15789efcb41f0f44dbf1d4191944e788b072904; Wiring04 2966 bytes df61ae932b2a9c06e5cca5d30a13d63925a65066548c904e83d7ddfcb855d7f6; Mix12 5374 bytes 2e19921f3f2923c6e681535152dca4216c737461e9b51ecd085e92fe1598d0c3. All 3 match. This expands observed exact lookup to a three-source batch; no general semantic selection, automatic invocation, executable donor integration, independent currentness anchor or field qualification. Original donor records unchanged. No test worker/model called.\n\nDisposition: GREEN KEEP Wiring04 direct retrieval and existing TOOL005 exact scope/currentness. YELLOW candidate transfer of SKG-1 recompute-and-refuse routing guard to existing memory receiver: distinguish retrieval rank/priority, evidence status, current applicability and authority; compare expected required-source set and priority to actual assembled context before work; refuse silent priority downgrade or omission, preserve conflicting alternatives and dates; no direct transplant of directory thresholds. Character Context byte-bounded assembly is a candidate, not a tokenizer or integrated memory. Existing FIX02 scoped capture identity and Page-Turn preserve original context and pending actions. Hermes/TOOL007 dedupe under existing BN-013/DFR and evidence-pin principles, no new Bone/XP. No universal veto from mere dissent; unresolved material evidence blocks only affected claim. GPOS and DM agree. Next useful checkpoint: inspect actual existing receiver interfaces and one real scope-bound memory retrieval, compare baseline and SKG-style guard on isolated copies with stale/conflicting and omitted-required-source cases only if needed; no repeat for count, no new memory database, no live integration or protected mutation. Owner prefers concise pub English. A09 return to memory improvement mission; actual source custody and index readback reported separately.\n"
+      },
+      {
+        "id": 109,
+        "content": "# CP03 — existing phone result route inspection, 2026-12-11 Toronto\nExisting TOOL006 / Grandma Hands / CP03; parent MC/108. Owner directs ONE GO continuation and minimum manual interruptions. No new transport, arbitrary phone command, schema change, deployment or LAB19 workaround authorized.\n\nActual connected read-only SQL: public.gpos_core_jobs constraints permit S9 PING, PPF_SELF_INSPECT and PPF_DISK_STATUS only, exact empty JSON payload; device enabled, last_seen 2026-12-10 02:52:15.622 UTC (Dec9 21:52:15 Toronto), not a live heartbeat. Historical PPF_SELF_INSPECT completed Nov17 and PPF_DISK_STATUS Nov18, lifecycle STOP_VERIFIED Nov18. gpos_antfarm schema absent. No CP03 result retrieved. Exact sources read: S9 Stage5 field file_00000000b62081f593c7f0d7a7e74e11; S8 field file_0000000003e881f5be82f5c1c4762b81; LAB18 v21 file_00000000c97c81f5b0c3fe46aa0d0de5 (two fixed historical PG17 QA profiles, not generic reporting); LAB19 partial v22 file_00000000cc4881f59b06e5cc15b664a2 (storage migration blocked, no workaround); Zero Courier Dec10 file_00000000b94481f5940961d7ac56f3b6; CP03 correction file_000000003af481f5960e07234d606c2a. No new report or phone job submitted. Existing legitimate narrow result channels kept.\n\nActual container verification of archived probe: /mnt/data/GPOS_CP03_Existing_Qwen_Probe.py equals Library readback bytes; SHA256 50f4ba5b444fe9c977deb2b7ad376150853068c42d4daba0819342303846a2bf. AST parse succeeds, cosine identical/orthogonal/opposite three checks pass; missing-model test refuses before execution. These are local checks only, not phone or embedding inference. Existing previous inline ONE PASTE is a shortened diagnostic variant, not the byte-identical archived probe; do not conflate. No new model or script acquisition required. Next physical dependency: execute existing inline command once when phone AI idle; inspect CP03 output, copied text acceptable instead of screenshot. Direct authorized result channel for this action not established. No new Owner prompt before meaningful dependency. Independent admitted equipment study may proceed without activating extensions, but do not silently replace CP03.\n\nGREEN existing verified bounded readback and local verification; YELLOW actual embeddings; ORANGE specific missing result route and R-014F repeated premature stop; RED LAB19; PURPLE production/permissions/model acquisition. GPOS/DM agree, same-assistant review. Marusya append evidence, no rewriting MC108. Reuse existing ONE GO/A09 and State Guard, no new Bone or XP.\n"
+      },
+      {
+        "id": 105,
+        "content": "# GPOS GREEN reuse — query reformulation and Command Pad\n2026-12-11 Toronto | Existing TOOL006 / TOOL005 | Owner command: «Применить GREEN в пределах полномочий.»\nParent MC/104 CP02 file_00000000d5f481f5a8ccbe6fa6de74ff; MC/102 file_00000000211481f598ca1ad39be5831a. Owner positively received Command Pad and submitted its GREEN command in chat; exact physical tap telemetry not available. In-chat message delivery observed, no native Ralphie or background dispatch proof.\nKEEP/MERGE by reference existing TOOL005 query reformulation (CP02 target-aware lexical diagnostic, not general translation or vector qualification). Use technical English search concepts when natural Russian request does not retrieve relevant records; keep meaning, aliases, canonical source verification, supersession, authority, and abstention. Actual natural reuse in this turn: read-only PG17 search for command pad / interactive control / Owner friction returned MC/101, Bone Notebook closed-loop reuse and Native Preview LAB01. Exact latter two sources read; historical interactive previews and closed-loop method retained. No independent audit or general retrieval score.\nCommand Pad: use compact context-specific in-chat buttons for GO, GREEN, YELLOW, HOLD, STOP and evidence when material; buttons submit ordinary chat commands, not independent tool execution or hardware emergency stop. Pin mission/checkpoint in command when consequential. Re-evaluate authorization/current state on receipt; GREEN does not authorize protected changes, YELLOW is admission to investigation, HOLD preserves scope, STOP requires inspection of any actual ongoing work. No automatic all-chat UI enforcement or mobile app installation. Existing Native Preview LAB01 file_0000000006a881f592f843e7292fc1d7, closed-loop reuse file_00000000c11881f5b2d585d0be26e65f; no new tool number, department, perk or dispatcher. Jerry/Ned usability method, Ray currentness, Hermes/Marusya return, TOOL007 candidate merge; assistant-applied methods, no independent agents.\nGREEN scoped in-chat method and command surface. YELLOW broad cross-chat reuse, real vector model qualification; PURPLE pgvector activation, schema/device changes, native integration and releases. LAB19 RED, Shuttle Express HOLD unchanged. CP03 remains next, not executed here. No new automation, spending or XP/Bone. Owner approves GREEN only; exact operational interpretation above selected by assistant. Preserve original records.\n"
+      },
+      {
+        "id": 79,
+        "content": "# CURRENT — immediate knowledge registration / Owner reaffirmation\n2026-12-10 Toronto | Existing TOOL006 Mission Control, Hermes, Marusya, TOOL007 and private Knowledge Workbench. Owner: “So make it a rule so database update right away, please. We're gonna lose our knowledge. We already established it yesterday.” This restores the Dec9 database-update direction (24-source guarded catch-up file_000000008f0081f597103c174a3d9896; historical recovery batches and their exact receipts retained), not a new engine or department. Today's missed database return following the six-finding MRO/GENESIS merge file_000000000df081f5b50071d890c020a5 is negative R-014F/mission-close evidence.\n\n## Standing working rule — apply at the same substantive closeout\nFor each substantive GPOS finding or decision that is selected for durable preservation (KEEP/MERGE/SALVAGE, including useful negative evidence and material HOLD), Hermes/TOOL007 check relevance, dedupe, scope and exact recipient. Marusya saves the applicable authoritative Library source in its existing home, verifies readback and actual byte identity/hash. In the same admitted job, append the source/event/evidence relationships to the existing private gpos_knowledge_private index using the established guarded append-only route, unless an exact existing registration already covers it. Check live schema/constraints, target identity, current predecessor, source IDs/hashes, access boundaries, and applicable scope; preserve old rows, use atomic guarded writes, then separate postcommit readback. Report exact registered IDs and verification, or exact duplicate/blocked reason. Do not close a preservation job as DONE merely because the file was saved. If DB access fails, preserve the Library source and mark registration explicitly PENDING/HOLD with exact source and next action; do not promise background work or bypass the block. Ordinary chat and transcript noise do not require DB entries. No separate GO for each safe in-scope append under this explicit standing Owner direction; DAD-001, least privilege, currentness and tool permission checks still apply. No automatic host trigger or guaranteed cross-chat synchronization implied.\n\nLibrary remains source authority; index registration is not lesson promotion, production integration, authority expansion or test PASS. Use DECISION_ONLY or appropriate evidenced existing scope, release HOLD; no new schema, ACL, asset family, runtime, production change, permanent Bone/XP, destructive write, or unrelated DB mutation. Preserve protected gates including LAB19 RED. Do not create fake runtime experience IDs to populate learning tables. No workplace photos, proprietary instructions or identifiers copied into index. Registration order is not CURRENT precedence. Where live access is available, do not defer routine registration to an Owner request or separate chat. Apply through existing A09/A10/A11, not a duplicate gate. Future job receipt includes Library AND DB status, verified before Bone Watch. The current source file is evidence of the rule, not an installed listener or a modification to Project attachments.\n\nNext immediate action: register today's calibration merge and this Owner reaffirmation in the existing index; link earlier MRO methods and GENESIS modulation qualification, preserving evidence scope. GPOS/DM GREEN standing guarded registration, YELLOW cross-chat natural consistency, ORANGE R-014F, PURPLE protected promotion and integration. Marusya same-home durable return; actual SQL/readback reported separately. No new Bone/XP.\n"
+      },
+      {
+        "id": 78,
+        "content": "# CURRENT — TOOL006 / Mission Control: Disposable Teen automatic routing\n2026-12-07 Toronto | Owner instruction: “strengthen and add teen to mission control to be triggered auto”. Strengthens the existing October 29 Owner default routing and December 7 local activation; no new dispatcher, tool, department, release permission or universal background execution. Applies across GPOS workstreams, not only Basket/POIROT. Mission Control remains the sole coordinator; Donkey Laboratory owns Teen test execution. Existing R2.3, TOOL005, commands/hooks, AntiSKID, 7%GR and Crew Runtime Lock preserved.\n\n## Mandatory natural-need route\n- A04/A05: on any substantive GPOS job, detect a material need for isolated reversible evidence-producing testing: new or repaired executable candidate, regression, component/worker/adapter handoff, fault reproduction, adversarial challenge, external test intake, pre-dispatch qualification, or a material claim requiring fresh execution. Do not require Owner to name Teen. Discussion, unrelated work, source-only review, or unchanged sufficient evidence is N/A or REUSE_VALID_RECEIPT, not a new job.\n- RIGHT MEMORY / CELLAR BEFORE BUILD: resolve exact product, action class, current source/version, qualified host and existing fixed profile, protected original, authority, postcondition, negative case and existing valid receipts. Select the smallest sufficient profile. When fresh testing is needed and exact local profile and authorization fit, actually launch the original one-shot local Teen bench automatically within the active job, verify receipt and stop. No Owner courier or repeated GO within already authorized test scope. Do not silently select the historical MCP metadata endpoint as an executor.\n- If profile is absent or source delta invalidates its pins, recover compatible existing profile or prepare the smallest additive fixed-profile candidate in a disposable copy when engineering scope permits; pin and qualify it before using it for a product verdict. No arbitrary command API, new service, untrusted external test execution without inspection/admission, or automatic execution outside scope. If required authority, source, host or platform is missing, HOLD the affected claim and keep unrelated work moving. Actual device validation cannot be substituted with local Linux.\n- AUSWEISE / GULCHATAY-MULTIPASS / FLYPAPER: pin source and profile, verify allowed scope and host before dispatch, preserve original bytes; deny protected or revoked paths. Do not widen permissions. Use actual local one-shot launcher with loopback, ephemeral auth, fixed profile, bounded job and shutdown. Existing local sandbox is not production-grade isolation. No external transfer, live DB, installation, signing, paid host, release, remote plugin change, Grandpa wake, or permanent learning by this routing direction.\n- A08/A09: attach observed result/refusal to the SAME parent mission/work card. Receipt includes request/job IDs, exact source and profile pins, host, exit and test names/outcomes, log hash, actual postcondition, limitations/negative observations and teardown. Actual TOOL_EXECUTED only with fresh native receipt; distinguish SELECTED_NOT_EXECUTED, REUSE_VALID_RECEIPT, N/A, DISPATCH_NOT_AVAILABLE, OWNER_HOLD and APPLIED_IN_CHAT. A test PASS is not release or independent QA. Farnsworth/AntiSKID check scope, Jerry prevents semantic drift, Marusya durable return, Hermes/Bone Watch as appropriate. PUMPKIN/LAST CALL: no redundant test loops.\n\n## Existing qualified local roads (revalidate exact current version on use)\n- SHARK3/local activation: file_00000000357c81f5b8d737317d336c8f; evidence SHA256 5ec0cc84b74b9ccfdb845f8fedce8ea4ff36aa647f0040fcace850eaf53e898b. 8 named local tests; original LAB02 fixture recovery remains open. Fixed profile only.\n- Memory LAB09 FIX02: file_000000001f0881f5b8bc3bfda0ae3bde; evidence SHA256 55f1cb026b3f2032cbb06da0252316f0994a5152f7f451a059177bfbd880cf3d. 54 named tests; profile lab09-external-capture-exact-scope-fix02-unittest.\n- Ant Farm LAB06 checkpoint recovery: file_00000000b6a881f586429bb8804459b4; evidence SHA256 c5de63b8eb5bda68b581aab4090799323a3f00e9a783a5617ae693a0889bd3f4. 12 named tests; profile antfarm-lab06-checkpoint-recovery-unittest.\n- Basket/POIROT work binding: file_0000000093e881f598cf06b9c9f9b577; evidence file_000000009e5081f5b45ef4c72e49d728 SHA256 b7fb56fafd5eed86458af588ca445ef16d211e3ac4010dc0496b694ad268a14d. 8 named observations, including one same-ticket replay limitation. Separate additive profile branches, not a single combined bench build or blanket interoperability proof. New specimen must match exact qualified pins; profile changes separately qualified.\n- Original Owner direction file_000000000f1481f5b97992ccd0601164; installed Mission Control R2.3 skill read directly (2026-11-17). Installed remote Teen MCP only returns historical metadata; no run_test. No native message-arrival listener or installed Skill edit in this delta.\n\n## Reliability and acceptance\nOwner had to remind Mission Control after real local execution was available: existing BN-013/R-014F routing defect, not a missing department. This record and the existing CURRENT Front Door insertion strengthen routing in the active conversation and future source-first re-entry. Do not claim universal cross-chat automatic dispatch. Shaun must observe the next naturally applicable authorized job without a named Teen prompt, with actual selection/receipt or justified refusal; a read-only/unrelated job must not cause execution. No extra campaign solely to prove policy; existing prior explicit Teen runs do not count as unprompted activation. Preserve all historical evidence. Existing active mission remains Expedition 04 preparation; no new test, protected source edit, external dispatch or live runtime change from this documentation step. GPOS GREEN for approved routing delta, DM agrees; YELLOW unprompted natural re-entry; ORANGE remote MCP and R-014F; PURPLE protected operational changes. Merge into existing BN-013/R-014F; no new Bone/XP.\n"
+      }
+    ],
+    "history": [],
+    "user": "GPOS START: ▶ Продолжить; 🟢 MERGE. Продолжить MC/116, существующая картриджная система, ONE GO, сохранить все HOLD, не повторять завершённые тесты без необходимости."
+  },
+  "receipt": {
+    "bytes": 29282,
+    "cap_bytes": 32000,
+    "omitted_active_ids": [],
+    "inactive_ids": [],
+    "history_omitted": 0,
+    "model_tokens": "UNMEASURED",
+    "authority": "NONE",
+    "dispatch": false,
+    "required_ids": [
+      78,
+      79,
+      105,
+      109,
+      110,
+      112,
+      115,
+      116
+    ],
+    "routing": [
+      {
+        "id": 116,
+        "priority": 0,
+        "order": 0,
+        "enabled": true,
+        "mandatory": true
+      },
+      {
+        "id": 115,
+        "priority": 0,
+        "order": 1,
+        "enabled": true,
+        "mandatory": true
+      },
+      {
+        "id": 112,
+        "priority": 0,
+        "order": 2,
+        "enabled": true,
+        "mandatory": true
+      },
+      {
+        "id": 110,
+        "priority": 0,
+        "order": 3,
+        "enabled": true,
+        "mandatory": true
+      },
+      {
+        "id": 109,
+        "priority": 0,
+        "order": 4,
+        "enabled": true,
+        "mandatory": true
+      },
+      {
+        "id": 105,
+        "priority": 0,
+        "order": 5,
+        "enabled": true,
+        "mandatory": true
+      },
+      {
+        "id": 79,
+        "priority": 0,
+        "order": 6,
+        "enabled": true,
+        "mandatory": true
+      },
+      {
+        "id": 78,
+        "priority": 0,
+        "order": 7,
+        "enabled": true,
+        "mandatory": true
+      }
+    ],
+    "admitted_sha256": "772d99812a0273f9d902e005ca64d8918b14d786f34b3afdc7f5d8b85bd6c9c6"
+  },
+  "review": {
+    "verified": true,
+    "authority": "NONE",
+    "dispatch": false,
+    "admitted_sha256": "772d99812a0273f9d902e005ca64d8918b14d786f34b3afdc7f5d8b85bd6c9c6"
+  },
+  "archive_sha256": "675e12b8d29bcbe8752adf82e43f98cd8866bf1b4a7e30affc50bd908c73d8c7",
+  "module_sha256": "9189c484d28d73f00aafebe40409ae4c9951caff5960cd817aca0d8e612073bb",
+  "limitations": [
+    "Assistant-selected exact source IDs and required set; no semantic automatic selection.",
+    "Same implementation recomputes; no independent examiner or model inference.",
+    "Bytes not tokens; no native runtime installation.",
+    "No new Teen run: unchanged code, ordinary read-only receiving work.",
+    "CP03 phone probe still pending, no device action."
+  ]
+}

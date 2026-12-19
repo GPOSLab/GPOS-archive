@@ -1,0 +1,47 @@
+{
+  "scope": "local preview and read-only archived evidence replay; existing governing record scoped adoption pending actual readback",
+  "old_crate_sha256": "f112577e35c631ebe344d60655db8b0136fa9180d35369e8c37dbf28c280f79c",
+  "candidate_crate_sha256": "43d8500f609af0a989ef9a3918f66fedeaaed469d9c6d7eb07914cbc58dd284b",
+  "package": "GPOS_R014F_Deep05_06_Gate_Migration_CANDIDATE_2026-12-09.zip",
+  "package_sha256": "0926f0487c8612f8005fc69aa6ea1840ade8e2894893f3a29e8f2fe404a81eb5",
+  "archive_pins": {
+    "GPOS_TOOL006_Gate_Crate_AUG01_Disposable_Local_Hostile_Tests_2026-11-20.zip": "0c856169c73e65c47df2a284637ab1f4f61321a62013d12c398379b949355ec6",
+    "GPOS_TOOL006_Logic_Gate_Crate_AUG03_Real_Return_Audit_Source_2026-11-20.zip": "cda175bb119b3db4433e88b755bb6c3e469defb2985ae0a1f5a2b977d5c95d92",
+    "GPOS_TOOL006_Logic_Gate_Crate_AUG02_Gated_Preview_And_Hostile_QA_2026-11-20.zip": "ecedc6ce98a51ccedd861a88c92762d349c0eb1184ba14bcac00322042633501",
+    "GPOS_TOOL006_GENESIS_Teen_Gated_Connection_Evidence_2026-12-07.zip": "4f17387a76b49389e6d90dcb437c2521ac0be8cc7a1a2ad1a90e17064fd20e4c"
+  },
+  "results": {
+    "original_units": 44,
+    "migration_units": 44,
+    "repaired_units": 44,
+    "original_preview": 17,
+    "migration_preview": 17,
+    "repaired_targeted_preview": 6,
+    "targeted_before": "9/21",
+    "targeted_after": "21/21",
+    "separate_checker_each": "1+12",
+    "dec7_review_each": "exact pre/post parity + 3 altered return refusals; no worker"
+  },
+  "rollback_verified": {
+    "GPOS_CURRENT_TRUTH.md": "f9b7a6de6dec1d560e0e14825a211eb5df9ca2a767f5cd0b5a27d7d4dfee126b",
+    "GPOS_GAME_MANUAL_LIVING_CURRENT.md": "cdef8b3fc394a5e478704a2108024922b52e4a5a0a220daa2a6007e802f41c21",
+    "GPOS_R014F_Command_Hook_Activation_Recurrence_CURRENT_2026-12-07.md": "e1a179abab2aa6899c1dd86d3a50c6c0b29cb119fa682a01e3d6b9578a378af8",
+    "GPOS_BONE_NOTEBOOK_CURRENT.md": "b2f687e80f393cecdccd304241aa792c0cd7cb091039ce8d2bc4a08f9bed64a9",
+    "GPOS_00_CURRENT_FRONT_DOOR_POINTER.md": "c8a0ab44120f202d85e069e51156f9498913d15dac1b0d8b2a3a69dc1224564f"
+  },
+  "adopted_candidate_hashes": {
+    "GPOS_CURRENT_TRUTH.md": "747d05a21af5783ae6f1f3461623b03983a109f27f1b93d7c7374726a67175f3",
+    "GPOS_GAME_MANUAL_LIVING_CURRENT.md": "95a0e3c9103ebd95e473c6827b46d2eca137329591ee7cb7ab8eae12e9cf3060",
+    "GPOS_R014F_Command_Hook_Activation_Recurrence_CURRENT_2026-12-07.md": "5250d60ea264f736086191b4314416929454e5aeed35be67d8d3a6f3a5821bee",
+    "GPOS_BONE_NOTEBOOK_CURRENT.md": "792620ebf300b5d654b084736947c9cf1a78a9999d8e526bbc59eb55df4a4d48",
+    "GPOS_00_CURRENT_FRONT_DOOR_POINTER.md": "dce185595e469c32648b532e78dfbc632ad768297a12bbe34e074c6c6383d7e6"
+  },
+  "limitations": [
+    "local same-author",
+    "old Crate not replaced",
+    "no native execution or Skill install",
+    "full JOIN03/04 + gates combined receiver migration pending",
+    "no new DB write",
+    "Core v0.4 universal promotion YELLOW"
+  ]
+}

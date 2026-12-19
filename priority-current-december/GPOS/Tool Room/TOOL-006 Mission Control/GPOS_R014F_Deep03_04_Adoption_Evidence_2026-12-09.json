@@ -1,0 +1,41 @@
+{
+  "source_delta_sha256": "4e86d60afa378c963a92eb023fceb402be836e8314b163ba61c3e4ec494dd978",
+  "original_selector_checks": "22/25",
+  "revised_selector_checks": "25/25",
+  "readback_before_update": "4/4 rollback copies exactly match current_before",
+  "source_insertion_checks": [
+    {
+      "name": "GPOS_CREW_RUNTIME_LOCK_CURRENT.md",
+      "old_sha256": "b30dbd995b5863c7815d6a79ad37321d52932468dd192c7d77c428204e2ce5c5",
+      "new_sha256": "30f6485acbabeccf77e7e8b513fe8aa572e5b0b4709f787a1ae35f65e3ade84b",
+      "old_bytes": 17378,
+      "new_bytes": 23159,
+      "reversible_insertion_bytes": 5781
+    },
+    {
+      "name": "GPOS_OWNER_COMMAND_HANDBOOK_CGW95_2026-10-08.md",
+      "old_sha256": "cbb03aa7c71802ff8f5b49c414df48172470af9e745f8dffd07fb0b681d759b2",
+      "new_sha256": "2aff33b7ea7eb889dd9697ca6d3aeee3bf2bfdb1b3be12390ce1a2ecc7f6f442",
+      "old_bytes": 23871,
+      "new_bytes": 28997,
+      "reversible_insertion_bytes": 5126
+    },
+    {
+      "name": "GPOS_R014F_Command_Hook_Activation_Recurrence_CURRENT_2026-12-07.md",
+      "old_sha256": "a28ccbf4478f01f115c5a5806f3bfc6582cf7553163dead46aade7594469a374",
+      "new_sha256": "e1a179abab2aa6899c1dd86d3a50c6c0b29cb119fa682a01e3d6b9578a378af8",
+      "old_bytes": 17483,
+      "new_bytes": 24553,
+      "reversible_insertion_bytes": 7070
+    },
+    {
+      "name": "GPOS_BONE_NOTEBOOK_CURRENT.md",
+      "old_sha256": "81769085d8f5ad8425d9a3b557d17c1d46e27c0f691beaa2056d3d9eb2608984",
+      "new_sha256": "b2f687e80f393cecdccd304241aa792c0cd7cb091039ce8d2bc4a08f9bed64a9",
+      "old_bytes": 69914,
+      "new_bytes": 71413,
+      "reversible_insertion_bytes": 1499
+    }
+  ],
+  "qualification_boundary": "candidate source delta only; current conversational policy updates require successful actual library writes and readback; no live installed or database mutation"
+}

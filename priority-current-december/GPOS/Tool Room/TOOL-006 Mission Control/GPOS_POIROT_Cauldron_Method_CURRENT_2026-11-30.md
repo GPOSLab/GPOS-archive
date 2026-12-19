@@ -1,0 +1,29 @@
+# POIROT — The Cauldron Method
+2026-11-30 Toronto | Owner request: save and name the combined Grandpa investigation approach, give it to POIROT so it is not forgotten.
+
+## Identity and home
+Working name selected by DM: **POIROT — The Cauldron Method** (short invocation: **POIROT, CAULDRON**). Existing Abomination 004 is the method's logical custodian; existing TOOL006 Mission Control is the continuity home, original executable donors remain in Donkey Laboratory. This is an additive named advisory method, not a new character, authority, numbered tool, approved perk, deployed engine or replacement of POIROT LAB03. Name can be changed by Owner. The Owner's recalled phrase **Nine Rabbits Theory (9 rabits)** is explicitly retained as an unresolved source-recovery lead; exact definition and composition not recovered by Library and past-conversation searches. Do not equate it with the steps below or fabricate nine historical steps.
+
+## My English / trigger
+When evidence conflicts, a diagnosis seems too easy, repeated repairs fail, or a high-consequence identity/continuity claim rests on weak evidence, select the smallest applicable combination of our existing mechanisms. Investigate the evidence before repairing the equipment. Don't count repeated conclusions as independent witnesses. Don't require the Owner to remember the donor names. Simple deterministic questions should use direct exact checks, not a full Cauldron ceremony.
+
+## Working composition (new advisory synthesis, not recovered Nine Rabbits doctrine)
+1. Ray / RIGHT MEMORY / RTFM: recover applicable exact sources, versions, device and evidence; separate observations from interpretations, freeze prior claim.
+2. CC13 / fresh-eyes method: reconstruct from raw evidence before correlation where feasible; test competing explanations and applicable exceptions; record actual independence and shared lineage. Missing evidence remains unknown.
+3. Diagnostic Basket: select the least-cost decisive discriminator, preserve mandatory independent checks; unknown/compound fault HOLD rather than speculative repair.
+4. POIROT: witness claim-specific source identity, scope, coverage, contradiction and postcondition; reject fabricated completion or permission. Oracle fixtures are not external truth.
+5. Zoidberg/Hibbert / existing TOOL004: only after fault localization, choose narrow reversible repair from exact donor and test the affected postcondition; preserve originals and rollback. No repair unless authorized.
+6. Pumpkin / Shaun: stop unchanged retries; require changed falsifiable hypothesis/instrument and bounded budget. Retain failed claims, do not quietly erase them.
+7. DFR / Marusya / Hermes: preserve actual sequence, provenance, supersession and return correction to the proper existing home; acknowledgments are not proof of applied correction. DFR sealing optional only when qualified and useful; no false completeness.
+8. Gulchatay / MULTIPASS / Tom / Spike: identity != authority; preserve independent gates and Owner decisions. No mechanism can authorize production itself. Qwen/Ant Farm may assist only where interpretation adds value and approved host is available. Pressure Soundtrack optional, only if useful signal resolution demonstrated.
+
+## Evidence lineage / scope
+- GPOS_Cauldron01_LAB09_Marusya_2026-11-28.md: local 244/244 assertions, blind-complete and competing hypothesis 13/13 vs flawed first/anchored 8/13; shared parser/source/author, no independent ground truth. LAB08 lineage distinction.
+- GPOS_Cauldron01_LAB05_Marusya_2026-11-28.md: bounded changed-instrument fallback; GPOS_Cauldron01_LAB10_Marusya_2026-11-28.md: correction return and partial acknowledgment; LAB11 TOOL004 repair experiment.
+- GPOS_Abominations_Reverse_Transfer_Campaign_Closeout_2026-11-27.md: original four Abominations, donor reuse only at appropriate scope.
+- GPOS_Cauldron01_LAB16_Marusya_2026-11-28.md: Double Abomination local 194/194 assertions, 96 replayed outcomes, seven new compound cases; model stand-in; Basket 32->26 probes, 112->84 modeled units, no runtime benchmark; DFR 31 observed probe events and 8 checks; soundtrack all 400 Hz, not discriminating. No production authority.
+- GPOS_Cauldron01_LAB17_Field_Return_2026-11-28.md: actual Grandpa reported Qwen BASE 2/8, AIDED 7/8, BASE_REPEAT 2/8; guarded 8/8 each, host-only also 8/8. Screenshot-derived, raw receipt not independently inspected. Aided route uses subset of LAB16 donors, not full mix; no generalized model improvement, independent QA or measured speed gain.
+- Bakery v1-intake/GPOS_LilBaker_Upgrade06F_POIROT_Envelope_Witness_CURRENT_2026-11-30.md: actual original LAB03 witness AST used for KeyGen contradiction, 9/9 same-author report challenges, no signer identity proof or native adoption. Old written hash and current displayed hash differ at two adjacent characters; plausible transcription error remains hypothesis. Preserve both. Next decisive evidence is authorized local recovery and historical public certificate comparison; permanent use HOLD. No new key experiment authorized by this naming request.
+
+## Disposition
+GPOS GREEN keep documented donor evidence and apply advisory methods where appropriate; DM agrees. YELLOW combined method generalized usefulness and exact Nine Rabbits recovery. ORANGE missed automatic routing previously; repair in-chat via this return pointer, no claim installed automatic dispatch. PURPLE production integration, permanent perk/learning promotion, private key recovery/signing and release beyond existing explicit scope. No new executable, independent character execution, test run, Bone or XP from naming. Marusya: save in TOOL006 existing home and cross-reference in Bakery intake; do not overwrite historical records. When Nine Rabbits source is recovered append exact definition and provenance, reconcile with method, no silent replacement.

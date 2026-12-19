@@ -1,0 +1,50 @@
+{
+  "scope": "static source consolidation only; no Project attachment, independent natural-use test or live change",
+  "output": "GPOS_Mission_Control_Project_Sources_CURRENT_v076_2026-12-08.md",
+  "sha256": "5a2834c2958e4c3410a93933e1ca3b4f1befad73572196c8ed74200e6d0acdc8",
+  "bytes": 21704,
+  "unique_source_pins_verified": 21,
+  "checks": {
+    "all_original_inputs_unchanged": true,
+    "all_source_pins_checked": true,
+    "candidate_sha_matches_receipt": true,
+    "candidate_crc_and_member_count": true,
+    "eleven_skill_entrypoints": true,
+    "five_delta_history_included": true,
+    "four_project_originals_retained": true,
+    "field_evidence_and_negative_retained": true,
+    "receipt_placement": true,
+    "LAB19_block_preserved": true,
+    "no_full_qualification_claim": true,
+    "original_mission_preserved": true,
+    "output_valid_utf8_and_nonempty": true
+  },
+  "passed": 13,
+  "total": 13,
+  "originals": {
+    "/mnt/data/GPOS_Universe_v070_Project_Sources_Addendum_2026-12-08.md": "e2dfc89d3f35168f523b61c9d0f0135307a5edad7b958094699f13eb046a57eb",
+    "/mnt/data/GPOS_Universe_v071_Project_Sources_Delta_2026-12-08.md": "8a29d0fe7716c2b2dcc96bffd7728a43c98684b8a8df5affb6a2328e687c34de",
+    "/mnt/data/GPOS_Universe_v074_Project_Sources_Delta_2026-12-08.md": "4928f6895541ddcfcf0f045ed38408ec3ba9fd8af2ebb9a7eec1e38372002214",
+    "/mnt/data/GPOS_Universe_v075_Project_Sources_Delta_2026-12-08.md": "0e7c11f5b1cd435c3bb0d98e99b50345392ff6e6572837ed48020224de8cc1d8",
+    "/mnt/data/GPOS_Universe_v076_Project_Sources_Delta_2026-12-08.md": "52b471f08ccd4ca06d1599c15b2ada874a571c350d39aaf6cddf289db96a2b8d",
+    "/mnt/data/universe_hands/sources/GPOS_Mission_Control_Project_Source_Refresh_2026-12-08.md": "876c9085194cf1b220a9ae4660f74749b970f5d78f1d7cbf70a7a5a9027dfdf1",
+    "/mnt/data/GPOS_Mission_Control_Continuity_Starter_2026-10-25.md": "0d34efbac63e89b433f295e016526360ae46ad51471cddce7115b6a053d12fe5",
+    "/mnt/data/GPOS_Mission_Control_Migration_Inventory_2026-10-25.md": "3274d788a09ccc8a908678f114fe61769e95730a307d014680132ddeae16c56b",
+    "/mnt/data/GPOS Plugin.txt": "5b640518d121828625723c3c4fad576345090eb29404c5b33f883da0fa9adee2",
+    "/mnt/data/GPOS_Chessboard_Sanity_Part_1_Current_Source_2026-10-31.md": "32b84e99e87517de495655af832f01bd61e6feb5795b3e33d9926c040254f2fc"
+  },
+  "candidate_sha256": "ac8b5a674ec8d3ae3b0303489a74ef0624b65343b6ed6fc6dd34a8367347fef3",
+  "skills": [
+    "gpos-absolute-brain",
+    "gpos-antiskid-qa",
+    "gpos-character-barrel",
+    "gpos-commands-hooks",
+    "gpos-full-production-cycle",
+    "gpos-genesis",
+    "gpos-grandma-hands",
+    "gpos-hermes",
+    "gpos-mission-control-antfarm",
+    "gpos-poirot",
+    "gpos-universe-main"
+  ]
+}

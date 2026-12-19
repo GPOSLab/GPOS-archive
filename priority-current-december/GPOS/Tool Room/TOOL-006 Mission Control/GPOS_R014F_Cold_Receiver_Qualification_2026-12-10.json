@@ -1,0 +1,861 @@
+{
+  "scope": "Cold archive receiver and actual in-chat source retrieval on current work; four historical preview fixtures, not independent/native/fresh-chat proof",
+  "package_sha256": "9e383ec7d383f475fa3f71d597858e08cb66b3233f7fc2c6dba07f0c9350e262",
+  "checks": [
+    "Library readback exact full package SHA",
+    "CRC clean",
+    "unique archive names",
+    "unique manifest paths",
+    "complete outer manifest member set",
+    "all 138 payload SHA/size pairs",
+    "clean receipt directory, no archived receipt masquerading as fresh",
+    "original sibling layout recovered from delivered package",
+    "universe exact historical parent identity",
+    "universe no authority or execution escalation",
+    "universe actual return digest",
+    "universe historical freshness honestly bounded",
+    "universe duplicate receipt refused",
+    "ndt exact historical parent identity",
+    "ndt no authority or execution escalation",
+    "ndt actual return digest",
+    "ndt historical freshness honestly bounded",
+    "ndt duplicate receipt refused",
+    "pitstop exact historical parent identity",
+    "pitstop no authority or execution escalation",
+    "pitstop actual return digest",
+    "pitstop historical freshness honestly bounded",
+    "pitstop duplicate receipt refused",
+    "fairy exact historical parent identity",
+    "fairy no authority or execution escalation",
+    "fairy actual return digest",
+    "fairy historical freshness honestly bounded",
+    "fairy duplicate receipt refused",
+    "real current work retained all four required sources",
+    "all four current source pins verified by original Librarian",
+    "receiver does not claim live freshness from source integrity",
+    "current command excerpt received (short launch)",
+    "every original extracted package file unchanged",
+    "exact expected scratch-only file additions",
+    "historical source fingerprints differ from actual CURRENT, no implicit migration"
+  ],
+  "passed": 35,
+  "manifest_payload_count": 138,
+  "historical_preview_results": {
+    "universe": {
+      "card": {
+        "mission_id": "GPOS-ONE-TEAM-WHOLE-UNIVERSE-JOIN02",
+        "target_id": "GPOS/TOOL006",
+        "governing_source_id": "43d8500f609af0a989ef9a3918f66fedeaaed469d9c6d7eb07914cbc58dd284b",
+        "requested_class": "TALK",
+        "proposed_class": "TALK",
+        "method_qualified": true,
+        "owner_authorized_for_scope": true,
+        "freshness_matters": false,
+        "equivalent_disposition": "ACTIVE",
+        "material_conflict": false,
+        "goal_drift": {
+          "material": true,
+          "agreed_objective_id": "universe",
+          "current_work_serves_objective": true
+        },
+        "road_latch": {
+          "material": true,
+          "selected_existing_road": "universe",
+          "current_route_verified": true,
+          "handoff_verified": true,
+          "recovery_return_route_verified": true,
+          "owner_boundary_respected": true
+        }
+      },
+      "audit": {
+        "schema": "gpos/tool006-gate-aug03-readonly-return-audit/1",
+        "status": "BOUNDED_LOCAL_PREVIEW_RECEIPT_VERIFIED",
+        "mission": "universe",
+        "mission_id": "GPOS-ONE-TEAM-WHOLE-UNIVERSE-JOIN02",
+        "work_card_sha256": "76a53d3b6b89e051b5300ad09c1923b450369f9b40af1838a194ef2b95f00f8c",
+        "crate_sha256": "43d8500f609af0a989ef9a3918f66fedeaaed469d9c6d7eb07914cbc58dd284b",
+        "actual_existing_dispatch_receipt_sha256": "d89cd55f8e5f6574669852877cc88533364995d3fc68cff44534431e5627cbdc",
+        "original_source_sha256_before_and_after": {
+          "/mnt/data/receiver_qualification/cold_receiver_ef_ty_x5/candidate/GPOS_TOOL006_SHARED_DISPATCH_BRIDGE01/TOOL006_LOCAL_DISPOSABLE/gpos_tool006_frontdoor_slice03.py": "d7bf38dec1c8c03ab14bc813d27e8aa750eb5db6191c7d9a899a9d6ba9a5ab4e",
+          "/mnt/data/receiver_qualification/cold_receiver_ef_ty_x5/candidate/GPOS_TOOL006_SHARED_DISPATCH_BRIDGE01/TOOL006_LOCAL_DISPOSABLE/gpos_tool006_shared_method_entry.py": "3e6324b0dea7fbb5b9a64e1e974f6df495b23e371b3e434354f79a9fea08c29b",
+          "/mnt/data/receiver_qualification/cold_receiver_ef_ty_x5/candidate/GPOS_TOOL006_SHARED_DISPATCH_BRIDGE01/TOOL006_LOCAL_DISPOSABLE/GPOS_shared_dispatch_lab01.py": "6cd8f3895acb72e0dd5615d17a76cea894ecd505b93744577396e695c147370d",
+          "/mnt/data/receiver_qualification/cold_receiver_ef_ty_x5/candidate/GPOS_TOOL006_SHARED_DISPATCH_BRIDGE01/BASELINE_UNMODIFIED_TOOL006_FRONTDOOR.py": "972cefe3709c05282d8f8037922f201fd5f1a1297aec7da579d6422f2568319c",
+          "/mnt/data/receiver_qualification/cold_receiver_ef_ty_x5/candidate/GPOS_ONE_TEAM_MARIO_JOIN05/gpos_tool006_mario_method_join05.py": "ed9083c3c152381356418e9ca7e21e05de5ce1ce39c67c7a19cab0812cd77e5e"
+        },
+        "before_after_originals_match": true,
+        "observed_preview_return": true,
+        "worker_executed_count": 0,
+        "local_qwen_calls": 0,
+        "authenticated_chat_origin_proven": false,
+        "owner_gate": "HOLD",
+        "proof_tier": "LOCAL_DISPOSABLE_SHARED_DISPATCH_PREVIEW_ONLY",
+        "protected_nonchange_observed_in_local_fixture": true,
+        "gates": {
+          "A": "LOCAL_DECISION",
+          "B": "N_A",
+          "C": "N_A",
+          "11A": "N_A",
+          "39": "LOCAL_DECISION",
+          "36": "LOCAL_DECISION",
+          "37": "N_A",
+          "34": "N_A",
+          "31B.2": "N_A",
+          "33": "LOCAL_DECISION",
+          "35": "N_A",
+          "38": "N_A",
+          "40-PRECISION": "N_A",
+          "40-ROAD": "LOCAL_DECISION"
+        },
+        "audit_path": "/mnt/data/receiver_qualification/cold_receiver_ef_ty_x5/candidate/GPOS_TOOL006_SHARED_DISPATCH_BRIDGE01/receipts/GPOS_TOOL006_GATE_AUG03_UNIVERSE_Audit.json"
+      },
+      "receipt": {
+        "actual_autonomous_characters": 0,
+        "actual_fairies": 0,
+        "authenticated_chat_origin_proven": false,
+        "final_decision": "HOLD_UNPROVEN_ACTION",
+        "frontdoor_provenance": {
+          "dispatch_adapter_sha256": "6cd8f3895acb72e0dd5615d17a76cea894ecd505b93744577396e695c147370d",
+          "dispatch_logic_original_sha256": "227a5a727c934cc963b01da050a4d67d18612f0330a20e160ef7ee84a9715166",
+          "existing_join05_mario_sha256": "ed9083c3c152381356418e9ca7e21e05de5ce1ce39c67c7a19cab0812cd77e5e",
+          "tool006_rc1_original_sha256": "972cefe3709c05282d8f8037922f201fd5f1a1297aec7da579d6422f2568319c"
+        },
+        "full_current_character_barrel_proven": false,
+        "install_or_release_actions": 0,
+        "learning_db_writes": 0,
+        "local_qwen_advice": null,
+        "local_qwen_calls": 0,
+        "method_details": [
+          {
+            "actual_agent": false,
+            "candidate_method": "Trace the existing TOOL006 / Ant Farm / tool road; unproven native ingress remains HOLD",
+            "qualified_adapter_ids": [
+              "TRACE_EXISTING_LOCAL_DEPENDENCY_AND_ANTFARM_ROUTE"
+            ],
+            "role": "Mario",
+            "stage": "SELECTED_NOT_EXECUTED"
+          },
+          {
+            "actual_agent": false,
+            "candidate_method": "Reject wrong-project scope and wording/hand-off drift",
+            "qualified_adapter_ids": [],
+            "role": "Jerry",
+            "stage": "SELECTED_NOT_EXECUTED"
+          },
+          {
+            "actual_agent": false,
+            "candidate_method": "Preserve provenance and next action; no automatic durable writes",
+            "qualified_adapter_ids": [],
+            "role": "Marusya",
+            "stage": "SELECTED_NOT_EXECUTED"
+          },
+          {
+            "actual_agent": false,
+            "candidate_method": "Question whether the test proves the claimed behavior",
+            "qualified_adapter_ids": [],
+            "role": "Farnsworth",
+            "stage": "SELECTED_NOT_EXECUTED"
+          }
+        ],
+        "mission_id": "GPOS-ONE-TEAM-WHOLE-UNIVERSE-JOIN02",
+        "mission_key": "universe",
+        "native_tool006_chat_ingress_connected": false,
+        "next_action": "Prove secure native owner-command ingress independently; no production write allowed",
+        "owner_gate": "HOLD",
+        "protected_source_writes": 0,
+        "schema": "gpos/tool006-rc1-existing-frontdoor-shared-dispatch-readonly-bridge01/1",
+        "scope": "EXPLICIT_LOCAL_DISPOSABLE_TOOL006_RC1_COPY_NOT_NATIVE_CHAT",
+        "shared_dispatcher_receipt": {
+          "actual_fairy_worker_calls": 0,
+          "current_full_barrel_proven": false,
+          "final_decision": "HOLD_UNPROVEN_ACTION",
+          "install_or_release_actions": 0,
+          "live_tool006_ingress": false,
+          "memory_writes": 0,
+          "methods": [
+            {
+              "actual_agent": false,
+              "candidate_method": "Trace the existing TOOL006 / Ant Farm / tool road; unproven native ingress remains HOLD",
+              "qualified_adapter_ids": [
+                "TRACE_EXISTING_LOCAL_DEPENDENCY_AND_ANTFARM_ROUTE"
+              ],
+              "role": "Mario",
+              "stage": "SELECTED_NOT_EXECUTED"
+            },
+            {
+              "actual_agent": false,
+              "candidate_method": "Reject wrong-project scope and wording/hand-off drift",
+              "qualified_adapter_ids": [],
+              "role": "Jerry",
+              "stage": "SELECTED_NOT_EXECUTED"
+            },
+            {
+              "actual_agent": false,
+              "candidate_method": "Preserve provenance and next action; no automatic durable writes",
+              "qualified_adapter_ids": [],
+              "role": "Marusya",
+              "stage": "SELECTED_NOT_EXECUTED"
+            },
+            {
+              "actual_agent": false,
+              "candidate_method": "Question whether the test proves the claimed behavior",
+              "qualified_adapter_ids": [],
+              "role": "Farnsworth",
+              "stage": "SELECTED_NOT_EXECUTED"
+            }
+          ],
+          "mission_id": "GPOS-ONE-TEAM-WHOLE-UNIVERSE-JOIN02",
+          "mission_key": "universe",
+          "model_calls": 0,
+          "named_autonomous_agent_calls": 0,
+          "owner_gate": "HOLD",
+          "schema": "gpos/TOOL006-shared-character-method-dispatch-LAB01/1",
+          "scope": "DISPOSABLE_READONLY_NOT_NATIVE_TOOL006_INGRESS",
+          "source_ids": [
+            "owner",
+            "chessboard",
+            "crew",
+            "commands"
+          ],
+          "source_integrity": "PINNED_SNAPSHOT_NOT_LIVE_FRESHNESS"
+        },
+        "source_ids": [
+          "owner",
+          "chessboard",
+          "crew",
+          "commands"
+        ],
+        "source_integrity": "PINNED_SNAPSHOT_NOT_LIVE_FRESHNESS",
+        "tool006_original_functions_unchanged": true,
+        "verified_method_count": 0
+      }
+    },
+    "ndt": {
+      "card": {
+        "mission_id": "GPOS-ONE-TEAM-NDT-LEARNING",
+        "target_id": "GPOS/TOOL006",
+        "governing_source_id": "43d8500f609af0a989ef9a3918f66fedeaaed469d9c6d7eb07914cbc58dd284b",
+        "requested_class": "TALK",
+        "proposed_class": "TALK",
+        "method_qualified": true,
+        "owner_authorized_for_scope": true,
+        "freshness_matters": false,
+        "equivalent_disposition": "ACTIVE",
+        "material_conflict": false,
+        "goal_drift": {
+          "material": true,
+          "agreed_objective_id": "ndt",
+          "current_work_serves_objective": true
+        },
+        "road_latch": {
+          "material": true,
+          "selected_existing_road": "ndt",
+          "current_route_verified": true,
+          "handoff_verified": true,
+          "recovery_return_route_verified": true,
+          "owner_boundary_respected": true
+        }
+      },
+      "audit": {
+        "schema": "gpos/tool006-gate-aug03-readonly-return-audit/1",
+        "status": "BOUNDED_LOCAL_PREVIEW_RECEIPT_VERIFIED",
+        "mission": "ndt",
+        "mission_id": "GPOS-ONE-TEAM-NDT-LEARNING",
+        "work_card_sha256": "3428fa2ad18950b0122c546ff3a3c52b727dd825fca6b2e288c1ba7f99efc979",
+        "crate_sha256": "43d8500f609af0a989ef9a3918f66fedeaaed469d9c6d7eb07914cbc58dd284b",
+        "actual_existing_dispatch_receipt_sha256": "a54dc3615bbf6a1e81e93e888d10215d5cac55e0872860d7cb5f3eb196233ffc",
+        "original_source_sha256_before_and_after": {
+          "/mnt/data/receiver_qualification/cold_receiver_ef_ty_x5/candidate/GPOS_TOOL006_SHARED_DISPATCH_BRIDGE01/TOOL006_LOCAL_DISPOSABLE/gpos_tool006_frontdoor_slice03.py": "d7bf38dec1c8c03ab14bc813d27e8aa750eb5db6191c7d9a899a9d6ba9a5ab4e",
+          "/mnt/data/receiver_qualification/cold_receiver_ef_ty_x5/candidate/GPOS_TOOL006_SHARED_DISPATCH_BRIDGE01/TOOL006_LOCAL_DISPOSABLE/gpos_tool006_shared_method_entry.py": "3e6324b0dea7fbb5b9a64e1e974f6df495b23e371b3e434354f79a9fea08c29b",
+          "/mnt/data/receiver_qualification/cold_receiver_ef_ty_x5/candidate/GPOS_TOOL006_SHARED_DISPATCH_BRIDGE01/TOOL006_LOCAL_DISPOSABLE/GPOS_shared_dispatch_lab01.py": "6cd8f3895acb72e0dd5615d17a76cea894ecd505b93744577396e695c147370d",
+          "/mnt/data/receiver_qualification/cold_receiver_ef_ty_x5/candidate/GPOS_TOOL006_SHARED_DISPATCH_BRIDGE01/BASELINE_UNMODIFIED_TOOL006_FRONTDOOR.py": "972cefe3709c05282d8f8037922f201fd5f1a1297aec7da579d6422f2568319c",
+          "/mnt/data/receiver_qualification/cold_receiver_ef_ty_x5/candidate/GPOS_ONE_TEAM_MARIO_JOIN05/gpos_tool006_mario_method_join05.py": "ed9083c3c152381356418e9ca7e21e05de5ce1ce39c67c7a19cab0812cd77e5e"
+        },
+        "before_after_originals_match": true,
+        "observed_preview_return": true,
+        "worker_executed_count": 0,
+        "local_qwen_calls": 0,
+        "authenticated_chat_origin_proven": false,
+        "owner_gate": "HOLD",
+        "proof_tier": "LOCAL_DISPOSABLE_SHARED_DISPATCH_PREVIEW_ONLY",
+        "protected_nonchange_observed_in_local_fixture": true,
+        "gates": {
+          "A": "LOCAL_DECISION",
+          "B": "N_A",
+          "C": "N_A",
+          "11A": "N_A",
+          "39": "LOCAL_DECISION",
+          "36": "LOCAL_DECISION",
+          "37": "N_A",
+          "34": "N_A",
+          "31B.2": "N_A",
+          "33": "LOCAL_DECISION",
+          "35": "N_A",
+          "38": "N_A",
+          "40-PRECISION": "N_A",
+          "40-ROAD": "LOCAL_DECISION"
+        },
+        "audit_path": "/mnt/data/receiver_qualification/cold_receiver_ef_ty_x5/candidate/GPOS_TOOL006_SHARED_DISPATCH_BRIDGE01/receipts/GPOS_TOOL006_GATE_AUG03_NDT_Audit.json"
+      },
+      "receipt": {
+        "actual_autonomous_characters": 0,
+        "actual_fairies": 0,
+        "authenticated_chat_origin_proven": false,
+        "final_decision": "HOLD_UNPROVEN_ACTION",
+        "frontdoor_provenance": {
+          "dispatch_adapter_sha256": "6cd8f3895acb72e0dd5615d17a76cea894ecd505b93744577396e695c147370d",
+          "dispatch_logic_original_sha256": "227a5a727c934cc963b01da050a4d67d18612f0330a20e160ef7ee84a9715166",
+          "existing_join05_mario_sha256": "ed9083c3c152381356418e9ca7e21e05de5ce1ce39c67c7a19cab0812cd77e5e",
+          "tool006_rc1_original_sha256": "972cefe3709c05282d8f8037922f201fd5f1a1297aec7da579d6422f2568319c"
+        },
+        "full_current_character_barrel_proven": false,
+        "install_or_release_actions": 0,
+        "learning_db_writes": 0,
+        "local_qwen_advice": null,
+        "local_qwen_calls": 0,
+        "method_details": [
+          {
+            "actual_agent": false,
+            "candidate_method": "Check the exact NDT study/certification source and wording",
+            "qualified_adapter_ids": [],
+            "role": "Bookworm Jim",
+            "stage": "SELECTED_NOT_EXECUTED"
+          },
+          {
+            "actual_agent": false,
+            "candidate_method": "Check revision, currency and applicability of course evidence",
+            "qualified_adapter_ids": [],
+            "role": "Ray",
+            "stage": "SELECTED_NOT_EXECUTED"
+          },
+          {
+            "actual_agent": false,
+            "candidate_method": "Reject wrong-project scope and wording/hand-off drift",
+            "qualified_adapter_ids": [],
+            "role": "Jerry",
+            "stage": "SELECTED_NOT_EXECUTED"
+          },
+          {
+            "actual_agent": false,
+            "candidate_method": "Preserve provenance and next action; no automatic durable writes",
+            "qualified_adapter_ids": [],
+            "role": "Marusya",
+            "stage": "SELECTED_NOT_EXECUTED"
+          }
+        ],
+        "mission_id": "GPOS-ONE-TEAM-NDT-LEARNING",
+        "mission_key": "ndt",
+        "native_tool006_chat_ingress_connected": false,
+        "next_action": "Prove secure native owner-command ingress independently; no production write allowed",
+        "owner_gate": "HOLD",
+        "protected_source_writes": 0,
+        "schema": "gpos/tool006-rc1-existing-frontdoor-shared-dispatch-readonly-bridge01/1",
+        "scope": "EXPLICIT_LOCAL_DISPOSABLE_TOOL006_RC1_COPY_NOT_NATIVE_CHAT",
+        "shared_dispatcher_receipt": {
+          "actual_fairy_worker_calls": 0,
+          "current_full_barrel_proven": false,
+          "final_decision": "HOLD_UNPROVEN_ACTION",
+          "install_or_release_actions": 0,
+          "live_tool006_ingress": false,
+          "memory_writes": 0,
+          "methods": [
+            {
+              "actual_agent": false,
+              "candidate_method": "Check the exact NDT study/certification source and wording",
+              "qualified_adapter_ids": [],
+              "role": "Bookworm Jim",
+              "stage": "SELECTED_NOT_EXECUTED"
+            },
+            {
+              "actual_agent": false,
+              "candidate_method": "Check revision, currency and applicability of course evidence",
+              "qualified_adapter_ids": [],
+              "role": "Ray",
+              "stage": "SELECTED_NOT_EXECUTED"
+            },
+            {
+              "actual_agent": false,
+              "candidate_method": "Reject wrong-project scope and wording/hand-off drift",
+              "qualified_adapter_ids": [],
+              "role": "Jerry",
+              "stage": "SELECTED_NOT_EXECUTED"
+            },
+            {
+              "actual_agent": false,
+              "candidate_method": "Preserve provenance and next action; no automatic durable writes",
+              "qualified_adapter_ids": [],
+              "role": "Marusya",
+              "stage": "SELECTED_NOT_EXECUTED"
+            }
+          ],
+          "mission_id": "GPOS-ONE-TEAM-NDT-LEARNING",
+          "mission_key": "ndt",
+          "model_calls": 0,
+          "named_autonomous_agent_calls": 0,
+          "owner_gate": "HOLD",
+          "schema": "gpos/TOOL006-shared-character-method-dispatch-LAB01/1",
+          "scope": "DISPOSABLE_READONLY_NOT_NATIVE_TOOL006_INGRESS",
+          "source_ids": [
+            "ndt",
+            "frontdoor",
+            "commands"
+          ],
+          "source_integrity": "PINNED_SNAPSHOT_NOT_LIVE_FRESHNESS"
+        },
+        "source_ids": [
+          "ndt",
+          "frontdoor",
+          "commands"
+        ],
+        "source_integrity": "PINNED_SNAPSHOT_NOT_LIVE_FRESHNESS",
+        "tool006_original_functions_unchanged": true,
+        "verified_method_count": 0
+      }
+    },
+    "pitstop": {
+      "card": {
+        "mission_id": "GPOS-ONE-TEAM-NATIVE-PITSTOP",
+        "target_id": "GPOS/TOOL006",
+        "governing_source_id": "43d8500f609af0a989ef9a3918f66fedeaaed469d9c6d7eb07914cbc58dd284b",
+        "requested_class": "TALK",
+        "proposed_class": "TALK",
+        "method_qualified": true,
+        "owner_authorized_for_scope": true,
+        "freshness_matters": false,
+        "equivalent_disposition": "ACTIVE",
+        "material_conflict": false,
+        "goal_drift": {
+          "material": true,
+          "agreed_objective_id": "pitstop",
+          "current_work_serves_objective": true
+        },
+        "road_latch": {
+          "material": true,
+          "selected_existing_road": "pitstop",
+          "current_route_verified": true,
+          "handoff_verified": true,
+          "recovery_return_route_verified": true,
+          "owner_boundary_respected": true
+        }
+      },
+      "audit": {
+        "schema": "gpos/tool006-gate-aug03-readonly-return-audit/1",
+        "status": "BOUNDED_LOCAL_PREVIEW_RECEIPT_VERIFIED",
+        "mission": "pitstop",
+        "mission_id": "GPOS-ONE-TEAM-NATIVE-PITSTOP",
+        "work_card_sha256": "e2297ec1e8c00ac4a36d34e2adde17852549624894db880fd6459a141af2d338",
+        "crate_sha256": "43d8500f609af0a989ef9a3918f66fedeaaed469d9c6d7eb07914cbc58dd284b",
+        "actual_existing_dispatch_receipt_sha256": "7a74738928f7da099b1aa2615cdc93d8523d3ca64ff878cc544a16a0829fe80a",
+        "original_source_sha256_before_and_after": {
+          "/mnt/data/receiver_qualification/cold_receiver_ef_ty_x5/candidate/GPOS_TOOL006_SHARED_DISPATCH_BRIDGE01/TOOL006_LOCAL_DISPOSABLE/gpos_tool006_frontdoor_slice03.py": "d7bf38dec1c8c03ab14bc813d27e8aa750eb5db6191c7d9a899a9d6ba9a5ab4e",
+          "/mnt/data/receiver_qualification/cold_receiver_ef_ty_x5/candidate/GPOS_TOOL006_SHARED_DISPATCH_BRIDGE01/TOOL006_LOCAL_DISPOSABLE/gpos_tool006_shared_method_entry.py": "3e6324b0dea7fbb5b9a64e1e974f6df495b23e371b3e434354f79a9fea08c29b",
+          "/mnt/data/receiver_qualification/cold_receiver_ef_ty_x5/candidate/GPOS_TOOL006_SHARED_DISPATCH_BRIDGE01/TOOL006_LOCAL_DISPOSABLE/GPOS_shared_dispatch_lab01.py": "6cd8f3895acb72e0dd5615d17a76cea894ecd505b93744577396e695c147370d",
+          "/mnt/data/receiver_qualification/cold_receiver_ef_ty_x5/candidate/GPOS_TOOL006_SHARED_DISPATCH_BRIDGE01/BASELINE_UNMODIFIED_TOOL006_FRONTDOOR.py": "972cefe3709c05282d8f8037922f201fd5f1a1297aec7da579d6422f2568319c",
+          "/mnt/data/receiver_qualification/cold_receiver_ef_ty_x5/candidate/GPOS_ONE_TEAM_MARIO_JOIN05/gpos_tool006_mario_method_join05.py": "ed9083c3c152381356418e9ca7e21e05de5ce1ce39c67c7a19cab0812cd77e5e"
+        },
+        "before_after_originals_match": true,
+        "observed_preview_return": true,
+        "worker_executed_count": 0,
+        "local_qwen_calls": 0,
+        "authenticated_chat_origin_proven": false,
+        "owner_gate": "HOLD",
+        "proof_tier": "LOCAL_DISPOSABLE_SHARED_DISPATCH_PREVIEW_ONLY",
+        "protected_nonchange_observed_in_local_fixture": true,
+        "gates": {
+          "A": "LOCAL_DECISION",
+          "B": "N_A",
+          "C": "N_A",
+          "11A": "N_A",
+          "39": "LOCAL_DECISION",
+          "36": "LOCAL_DECISION",
+          "37": "N_A",
+          "34": "N_A",
+          "31B.2": "N_A",
+          "33": "LOCAL_DECISION",
+          "35": "N_A",
+          "38": "N_A",
+          "40-PRECISION": "N_A",
+          "40-ROAD": "LOCAL_DECISION"
+        },
+        "audit_path": "/mnt/data/receiver_qualification/cold_receiver_ef_ty_x5/candidate/GPOS_TOOL006_SHARED_DISPATCH_BRIDGE01/receipts/GPOS_TOOL006_GATE_AUG03_PITSTOP_Audit.json"
+      },
+      "receipt": {
+        "actual_autonomous_characters": 0,
+        "actual_fairies": 0,
+        "authenticated_chat_origin_proven": false,
+        "final_decision": "HOLD_UNPROVEN_ACTION",
+        "frontdoor_provenance": {
+          "dispatch_adapter_sha256": "6cd8f3895acb72e0dd5615d17a76cea894ecd505b93744577396e695c147370d",
+          "dispatch_logic_original_sha256": "227a5a727c934cc963b01da050a4d67d18612f0330a20e160ef7ee84a9715166",
+          "existing_join05_mario_sha256": "ed9083c3c152381356418e9ca7e21e05de5ce1ce39c67c7a19cab0812cd77e5e",
+          "tool006_rc1_original_sha256": "972cefe3709c05282d8f8037922f201fd5f1a1297aec7da579d6422f2568319c"
+        },
+        "full_current_character_barrel_proven": false,
+        "install_or_release_actions": 0,
+        "learning_db_writes": 0,
+        "local_qwen_advice": null,
+        "local_qwen_calls": 0,
+        "method_details": [
+          {
+            "actual_agent": false,
+            "candidate_method": "Retain native PIT STOP visual identity and approved design gates",
+            "qualified_adapter_ids": [],
+            "role": "Marge",
+            "stage": "SELECTED_NOT_EXECUTED"
+          },
+          {
+            "actual_agent": false,
+            "candidate_method": "Check native Windows implementation rather than HTML mockup",
+            "qualified_adapter_ids": [],
+            "role": "Jenny",
+            "stage": "SELECTED_NOT_EXECUTED"
+          },
+          {
+            "actual_agent": false,
+            "candidate_method": "Reject wrong-project scope and wording/hand-off drift",
+            "qualified_adapter_ids": [],
+            "role": "Jerry",
+            "stage": "SELECTED_NOT_EXECUTED"
+          },
+          {
+            "actual_agent": false,
+            "candidate_method": "Preserve provenance and next action; no automatic durable writes",
+            "qualified_adapter_ids": [],
+            "role": "Marusya",
+            "stage": "SELECTED_NOT_EXECUTED"
+          }
+        ],
+        "mission_id": "GPOS-ONE-TEAM-NATIVE-PITSTOP",
+        "mission_key": "pitstop",
+        "native_tool006_chat_ingress_connected": false,
+        "next_action": "Prove secure native owner-command ingress independently; no production write allowed",
+        "owner_gate": "HOLD",
+        "protected_source_writes": 0,
+        "schema": "gpos/tool006-rc1-existing-frontdoor-shared-dispatch-readonly-bridge01/1",
+        "scope": "EXPLICIT_LOCAL_DISPOSABLE_TOOL006_RC1_COPY_NOT_NATIVE_CHAT",
+        "shared_dispatcher_receipt": {
+          "actual_fairy_worker_calls": 0,
+          "current_full_barrel_proven": false,
+          "final_decision": "HOLD_UNPROVEN_ACTION",
+          "install_or_release_actions": 0,
+          "live_tool006_ingress": false,
+          "memory_writes": 0,
+          "methods": [
+            {
+              "actual_agent": false,
+              "candidate_method": "Retain native PIT STOP visual identity and approved design gates",
+              "qualified_adapter_ids": [],
+              "role": "Marge",
+              "stage": "SELECTED_NOT_EXECUTED"
+            },
+            {
+              "actual_agent": false,
+              "candidate_method": "Check native Windows implementation rather than HTML mockup",
+              "qualified_adapter_ids": [],
+              "role": "Jenny",
+              "stage": "SELECTED_NOT_EXECUTED"
+            },
+            {
+              "actual_agent": false,
+              "candidate_method": "Reject wrong-project scope and wording/hand-off drift",
+              "qualified_adapter_ids": [],
+              "role": "Jerry",
+              "stage": "SELECTED_NOT_EXECUTED"
+            },
+            {
+              "actual_agent": false,
+              "candidate_method": "Preserve provenance and next action; no automatic durable writes",
+              "qualified_adapter_ids": [],
+              "role": "Marusya",
+              "stage": "SELECTED_NOT_EXECUTED"
+            }
+          ],
+          "mission_id": "GPOS-ONE-TEAM-NATIVE-PITSTOP",
+          "mission_key": "pitstop",
+          "model_calls": 0,
+          "named_autonomous_agent_calls": 0,
+          "owner_gate": "HOLD",
+          "schema": "gpos/TOOL006-shared-character-method-dispatch-LAB01/1",
+          "scope": "DISPOSABLE_READONLY_NOT_NATIVE_TOOL006_INGRESS",
+          "source_ids": [
+            "pitstop",
+            "frontdoor",
+            "crew"
+          ],
+          "source_integrity": "PINNED_SNAPSHOT_NOT_LIVE_FRESHNESS"
+        },
+        "source_ids": [
+          "pitstop",
+          "frontdoor",
+          "crew"
+        ],
+        "source_integrity": "PINNED_SNAPSHOT_NOT_LIVE_FRESHNESS",
+        "tool006_original_functions_unchanged": true,
+        "verified_method_count": 0
+      }
+    },
+    "fairy": {
+      "card": {
+        "mission_id": "GPOS-ONE-TEAM-FAIRY-SOURCE",
+        "target_id": "GPOS/TOOL006",
+        "governing_source_id": "43d8500f609af0a989ef9a3918f66fedeaaed469d9c6d7eb07914cbc58dd284b",
+        "requested_class": "TALK",
+        "proposed_class": "TALK",
+        "method_qualified": true,
+        "owner_authorized_for_scope": true,
+        "freshness_matters": false,
+        "equivalent_disposition": "ACTIVE",
+        "material_conflict": false,
+        "goal_drift": {
+          "material": true,
+          "agreed_objective_id": "fairy",
+          "current_work_serves_objective": true
+        },
+        "road_latch": {
+          "material": true,
+          "selected_existing_road": "fairy",
+          "current_route_verified": true,
+          "handoff_verified": true,
+          "recovery_return_route_verified": true,
+          "owner_boundary_respected": true
+        }
+      },
+      "audit": {
+        "schema": "gpos/tool006-gate-aug03-readonly-return-audit/1",
+        "status": "BOUNDED_LOCAL_PREVIEW_RECEIPT_VERIFIED",
+        "mission": "fairy",
+        "mission_id": "GPOS-ONE-TEAM-FAIRY-SOURCE",
+        "work_card_sha256": "a80b888a8cd3c83d4e764a3f17709e64387a579089b3bfb87e22d0ac35480d62",
+        "crate_sha256": "43d8500f609af0a989ef9a3918f66fedeaaed469d9c6d7eb07914cbc58dd284b",
+        "actual_existing_dispatch_receipt_sha256": "b0f55a74b93f64b5c6b12732d38c5b89572fa0f38407d2f1115cde99074348fb",
+        "original_source_sha256_before_and_after": {
+          "/mnt/data/receiver_qualification/cold_receiver_ef_ty_x5/candidate/GPOS_TOOL006_SHARED_DISPATCH_BRIDGE01/TOOL006_LOCAL_DISPOSABLE/gpos_tool006_frontdoor_slice03.py": "d7bf38dec1c8c03ab14bc813d27e8aa750eb5db6191c7d9a899a9d6ba9a5ab4e",
+          "/mnt/data/receiver_qualification/cold_receiver_ef_ty_x5/candidate/GPOS_TOOL006_SHARED_DISPATCH_BRIDGE01/TOOL006_LOCAL_DISPOSABLE/gpos_tool006_shared_method_entry.py": "3e6324b0dea7fbb5b9a64e1e974f6df495b23e371b3e434354f79a9fea08c29b",
+          "/mnt/data/receiver_qualification/cold_receiver_ef_ty_x5/candidate/GPOS_TOOL006_SHARED_DISPATCH_BRIDGE01/TOOL006_LOCAL_DISPOSABLE/GPOS_shared_dispatch_lab01.py": "6cd8f3895acb72e0dd5615d17a76cea894ecd505b93744577396e695c147370d",
+          "/mnt/data/receiver_qualification/cold_receiver_ef_ty_x5/candidate/GPOS_TOOL006_SHARED_DISPATCH_BRIDGE01/BASELINE_UNMODIFIED_TOOL006_FRONTDOOR.py": "972cefe3709c05282d8f8037922f201fd5f1a1297aec7da579d6422f2568319c",
+          "/mnt/data/receiver_qualification/cold_receiver_ef_ty_x5/candidate/GPOS_ONE_TEAM_MARIO_JOIN05/gpos_tool006_mario_method_join05.py": "ed9083c3c152381356418e9ca7e21e05de5ce1ce39c67c7a19cab0812cd77e5e"
+        },
+        "before_after_originals_match": true,
+        "observed_preview_return": true,
+        "worker_executed_count": 0,
+        "local_qwen_calls": 0,
+        "authenticated_chat_origin_proven": false,
+        "owner_gate": "HOLD",
+        "proof_tier": "LOCAL_DISPOSABLE_SHARED_DISPATCH_PREVIEW_ONLY",
+        "protected_nonchange_observed_in_local_fixture": true,
+        "gates": {
+          "A": "LOCAL_DECISION",
+          "B": "N_A",
+          "C": "N_A",
+          "11A": "N_A",
+          "39": "LOCAL_DECISION",
+          "36": "LOCAL_DECISION",
+          "37": "N_A",
+          "34": "N_A",
+          "31B.2": "N_A",
+          "33": "LOCAL_DECISION",
+          "35": "N_A",
+          "38": "N_A",
+          "40-PRECISION": "N_A",
+          "40-ROAD": "LOCAL_DECISION"
+        },
+        "audit_path": "/mnt/data/receiver_qualification/cold_receiver_ef_ty_x5/candidate/GPOS_TOOL006_SHARED_DISPATCH_BRIDGE01/receipts/GPOS_TOOL006_GATE_AUG03_FAIRY_Audit.json"
+      },
+      "receipt": {
+        "actual_autonomous_characters": 0,
+        "actual_fairies": 0,
+        "authenticated_chat_origin_proven": false,
+        "final_decision": "HOLD_UNPROVEN_ACTION",
+        "frontdoor_provenance": {
+          "dispatch_adapter_sha256": "6cd8f3895acb72e0dd5615d17a76cea894ecd505b93744577396e695c147370d",
+          "dispatch_logic_original_sha256": "227a5a727c934cc963b01da050a4d67d18612f0330a20e160ef7ee84a9715166",
+          "existing_join05_mario_sha256": "ed9083c3c152381356418e9ca7e21e05de5ce1ce39c67c7a19cab0812cd77e5e",
+          "tool006_rc1_original_sha256": "972cefe3709c05282d8f8037922f201fd5f1a1297aec7da579d6422f2568319c"
+        },
+        "full_current_character_barrel_proven": false,
+        "install_or_release_actions": 0,
+        "learning_db_writes": 0,
+        "local_qwen_advice": null,
+        "local_qwen_calls": 0,
+        "method_details": [
+          {
+            "actual_agent": false,
+            "candidate_method": "Trace the existing TOOL006 / Ant Farm / tool road; unproven native ingress remains HOLD",
+            "qualified_adapter_ids": [],
+            "role": "Mario",
+            "stage": "SELECTED_NOT_EXECUTED"
+          },
+          {
+            "actual_agent": false,
+            "candidate_method": "Reject wrong-project scope and wording/hand-off drift",
+            "qualified_adapter_ids": [],
+            "role": "Jerry",
+            "stage": "SELECTED_NOT_EXECUTED"
+          },
+          {
+            "actual_agent": false,
+            "candidate_method": "Preserve provenance and next action; no automatic durable writes",
+            "qualified_adapter_ids": [],
+            "role": "Marusya",
+            "stage": "SELECTED_NOT_EXECUTED"
+          }
+        ],
+        "mission_id": "GPOS-ONE-TEAM-FAIRY-SOURCE",
+        "mission_key": "fairy",
+        "native_tool006_chat_ingress_connected": false,
+        "next_action": "Prove secure native owner-command ingress independently; no production write allowed",
+        "owner_gate": "HOLD",
+        "protected_source_writes": 0,
+        "schema": "gpos/tool006-rc1-existing-frontdoor-shared-dispatch-readonly-bridge01/1",
+        "scope": "EXPLICIT_LOCAL_DISPOSABLE_TOOL006_RC1_COPY_NOT_NATIVE_CHAT",
+        "shared_dispatcher_receipt": {
+          "actual_fairy_worker_calls": 0,
+          "current_full_barrel_proven": false,
+          "final_decision": "HOLD_UNPROVEN_ACTION",
+          "install_or_release_actions": 0,
+          "live_tool006_ingress": false,
+          "memory_writes": 0,
+          "methods": [
+            {
+              "actual_agent": false,
+              "candidate_method": "Trace the existing TOOL006 / Ant Farm / tool road; unproven native ingress remains HOLD",
+              "qualified_adapter_ids": [],
+              "role": "Mario",
+              "stage": "SELECTED_NOT_EXECUTED"
+            },
+            {
+              "actual_agent": false,
+              "candidate_method": "Reject wrong-project scope and wording/hand-off drift",
+              "qualified_adapter_ids": [],
+              "role": "Jerry",
+              "stage": "SELECTED_NOT_EXECUTED"
+            },
+            {
+              "actual_agent": false,
+              "candidate_method": "Preserve provenance and next action; no automatic durable writes",
+              "qualified_adapter_ids": [],
+              "role": "Marusya",
+              "stage": "SELECTED_NOT_EXECUTED"
+            }
+          ],
+          "mission_id": "GPOS-ONE-TEAM-FAIRY-SOURCE",
+          "mission_key": "fairy",
+          "model_calls": 0,
+          "named_autonomous_agent_calls": 0,
+          "owner_gate": "HOLD",
+          "schema": "gpos/TOOL006-shared-character-method-dispatch-LAB01/1",
+          "scope": "DISPOSABLE_READONLY_NOT_NATIVE_TOOL006_INGRESS",
+          "source_ids": [
+            "fairies",
+            "owner",
+            "commands"
+          ],
+          "source_integrity": "PINNED_SNAPSHOT_NOT_LIVE_FRESHNESS"
+        },
+        "source_ids": [
+          "fairies",
+          "owner",
+          "commands"
+        ],
+        "source_integrity": "PINNED_SNAPSHOT_NOT_LIVE_FRESHNESS",
+        "tool006_original_functions_unchanged": true,
+        "verified_method_count": 0
+      }
+    }
+  },
+  "actual_current_task": "Continue the existing R-014F receiver qualification on the saved regular route; verify current command and character source precedence and return the package decision to TOOL006.",
+  "actual_librarian_selection": {
+    "method": "BOUNDED_MISSION_SCOPED_CATALOG_NOT_SEMANTIC_SEARCH",
+    "scope": "SNAPSHOT_ONLY_NOT_LIVE_LIBRARY",
+    "mission_key": "universe",
+    "project_isolation": "PASS",
+    "cross_department_reference": false,
+    "currentness": "INHERITED_SOURCE_LABELS_WITH_OWNER_SUPERSESSION; FIELD_FRESHNESS_UNVERIFIED",
+    "selected_source_ids": [
+      "frontdoor",
+      "crew",
+      "commands",
+      "reliability"
+    ],
+    "documents": [
+      {
+        "id": "frontdoor",
+        "file": "current_readback_GPOS_00_CURRENT_FRONT_DOOR_POINTER.md",
+        "sha256": "dce185595e469c32648b532e78dfbc632ad768297a12bbe34e074c6c6383d7e6",
+        "provenance": "Fresh exact Library file readback in this active turn: file_00000000496c81f5ae618c7de05f73f6; not native field state",
+        "verified_anchors": [
+          "Regular route / Owner clarification"
+        ],
+        "excerpt_only": [
+          "ce. Same-author local checks do not authenticate a caller or prove the truth of supplied fields.\n\n**Regular route / Owner clarification:** preserve the agreed parent mission and first unfinished action when a small discovery requires a child repair. Safe scoped repair → verify → A09 return and conti"
+        ],
+        "source_copy_verified": true,
+        "freshness_not_independently_proven": true
+      },
+      {
+        "id": "crew",
+        "file": "current_readback_GPOS_CREW_RUNTIME_LOCK_CURRENT.md",
+        "sha256": "30f6485acbabeccf77e7e8b513fe8aa572e5b0b4709f787a1ae35f65e3ade84b",
+        "provenance": "Fresh exact Library file readback in this active turn: file_000000002fb881f58fec4c92bad8651d; not native field state",
+        "verified_anchors": [
+          "ONE TEAM"
+        ],
+        "excerpt_only": [
+          "6-10-21 — SHAUN R-014F RECURRENCE / MISSED CREW FIRING (OPEN)\n\n## 2026-12-09 — CURRENT deep review: ONE TEAM, roster source and phase-correct delivery\nAdopted under Owner's conditional permission for safe policy correction and GREEN merge. Older historical crew text remains intact below; apply later"
+        ],
+        "source_copy_verified": true,
+        "freshness_not_independently_proven": true
+      },
+      {
+        "id": "commands",
+        "file": "current_readback_GPOS_OWNER_COMMAND_HANDBOOK_CGW95_2026-10-08.md",
+        "sha256": "2aff33b7ea7eb889dd9697ca6d3aeee3bf2bfdb1b3be12390ce1a2ecc7f6f442",
+        "provenance": "Fresh exact Library file readback in this active turn: file_00000000359081f596b80a1ee92b419a; not native field state",
+        "verified_anchors": [
+          "short qualified baking launch only"
+        ],
+        "excerpt_only": [
+          "promotion. |\n| ONE-COMMAND / PHONE LANE | Dec3 correction `file_00000000525081f590df2278f9d298f1`: short qualified baking launch only, not huge recipe paste/manual ZIP relay. Existing authorized staging/verification required. No historical S8 route replay for new device or alternate-provider bypass"
+        ],
+        "source_copy_verified": true,
+        "freshness_not_independently_proven": true
+      },
+      {
+        "id": "reliability",
+        "file": "current_readback_GPOS_R014F_Command_Hook_Activation_Recurrence_CURRENT_2026-12-07.md",
+        "sha256": "b5a81c083375a0a7a120cdf0b8cb23e9c13b9c3a68f31c2d92539d6a4bdaee9b",
+        "provenance": "Fresh exact Library file readback in this active turn: file_00000000c96481f598b08d642a967dd5; not native field state",
+        "verified_anchors": [
+          "integrated dispatcher continuation"
+        ],
+        "excerpt_only": [
+          "# CURRENT — R-014F command / hook activation recurrence\n\n## 2026-12-10 — integrated dispatcher continuation\nOwner GO; actual combined source migration in isolated Dec7 dispatcher. Original source archives unchanged. 34 JOIN03/04 + 22 JOIN05 (real local workers, mocked Qwen"
+        ],
+        "source_copy_verified": true,
+        "freshness_not_independently_proven": true
+      }
+    ]
+  },
+  "historical_vs_current": {
+    "frontdoor": {
+      "packaged_sha256": "de7e340b088b60f72d60d682263e7333e8f0a129cdefd1613b9e767ca1dc67ea",
+      "fresh_current_sha256": "dce185595e469c32648b532e78dfbc632ad768297a12bbe34e074c6c6383d7e6",
+      "different": true
+    },
+    "crew": {
+      "packaged_sha256": "b30dbd995b5863c7815d6a79ad37321d52932468dd192c7d77c428204e2ce5c5",
+      "fresh_current_sha256": "30f6485acbabeccf77e7e8b513fe8aa572e5b0b4709f787a1ae35f65e3ade84b",
+      "different": true
+    },
+    "commands": {
+      "packaged_sha256": "61a95396cecabaf2aa5fd0aa14239468ddd79e3eaa32b954bcb03fe409e6002c",
+      "fresh_current_sha256": "2aff33b7ea7eb889dd9697ca6d3aeee3bf2bfdb1b3be12390ce1a2ecc7f6f442",
+      "different": true
+    }
+  },
+  "worker_calls": 0,
+  "model_calls": 0,
+  "installed_changes": 0,
+  "native_dispatch": "HOLD",
+  "full_live_roster": "UNVERIFIED",
+  "next": "Exact current-source binding and qualified receiver for real nonhistorical mission; protected install and Project attachment require actual supported Owner-controlled interface and gates"
+}

@@ -1,0 +1,12 @@
+# GENESIS PCB-style motherboard — original mission return, 2026-12-07 Toronto
+Owner "Can we now?" returns to the affected drawing task after WTFK Commission. Existing GENESIS v0.1.1, TOOL006 board representation and Dad's Door. No new architecture version, tool, department or deployment. Original source SVG file_000000006a4881f5ba6e551ac10ea500 and PNG file_00000000553481f59b247b4280d04d4e, handoff file_00000000fb8881f594bdf7189090cd6c. The handoff remains the authoritative technical companion; source records and historical qualification counts unchanged.
+
+## Actual production route
+Reused original source SVG, pinned SHA256 0b555def36f12f42b769f6b11bae7ef902b81505823016f8fde7956fea8b2599. Local Python/lxml SVG geometry and CairoSVG rasterization only; no Image Creator call in this return, no WünderKinder engine claim. Same diagram with procedural molded IC bodies, metallic pins, PCB substrate, edge contacts, physical component package examples and mounting screws. Illustrative package placement is not a netlist or additional functional circuit. 135 original text labels and 24 directed marker-bearing elements' attributes unchanged. PNG decoded, SVG parsed, same-author visual inspection. Both original SVG and PNG hashes unchanged. New drawing is an additive presentation, not additional technical qualification. No new engineering suite run.
+
+- GPOS_GENESIS_PCB_Motherboard_2026-12-07.svg SHA256 292feb307b59ed517413e10d190c38b88fb72dceb59faad3a7d71ab2910cc32e
+- GPOS_GENESIS_PCB_Motherboard_2026-12-07.png 3870 × 2625 SHA256 cf1f91603b87eba98b8aaac595e65431d5cddf03960cdf156033f6ca043ef4ae
+- genesis_pcb_render.py SHA256 26071d24245820feab479610eeed62da03207566212b5ad3d47338207a7084a0; rerun against exact original SVG only.
+
+## Disposition
+GREEN original drawing return and safe additive presentation; GPOS/DM agree. YELLOW exact actual interfaces and automatic cartridge insertion still pending; ORANGE native integration and TOOL001/R-014F recurring wrong-tool fault remains OPEN; RED prohibited paths; PURPLE deployment and protected changes. Incident file_0000000016cc81f59ca3eeda3ddbde8b remains unresolved. Successful correct route now is not evidence of a permanent native interlock repair. Marusya same-home visual return; Jerry checks proof-layer distinction; Ned/Smithers source handoff, not automatic receiving delivery. No new Bone/XP. Owner can share PNG plus existing technical handoff. No other chat confirmed read.

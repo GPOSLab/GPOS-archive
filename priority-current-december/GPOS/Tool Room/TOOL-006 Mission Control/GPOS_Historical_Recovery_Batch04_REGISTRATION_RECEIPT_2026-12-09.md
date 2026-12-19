@@ -1,0 +1,18 @@
+# GPOS Batch04 actual registration receipt
+2026-12-09 Toronto. Continue Batch03. This is the post-commit handoff, not another knowledge entry. Working-method merge file_000000009e5081f591bea52cf72e2aee, GPOS_Historical_Recovery_Batch04_Instruction_Clarity_MERGE_2026-12-09.md, 7829 bytes, SHA256 abb161ac780b5b49963d636bab15f372fd6d4804b4927abf45ab3468ed1fbc84. Library readback cmp and SHA256 confirmed. Original five historical sources materialized and SHA256 computed in container as listed in merge record. No proprietary CMM images or procedure uploaded. Prior MRO record unchanged.
+
+## Actual private PG17 transaction
+One atomic DO appended 6 sources/events and 7 evidence relations, including explicit PRESERVES edge from new MRO clarity record to TOOL006-MRO-WORKING-METHODS-20261209. Guarded all seven baseline object counts/digests; locked six tables, checked exact prior registration sequence, ID/filename/hash duplicate guards, exact JSON inserted-row comparison, six original table digests excluding added events, private schema ACL/RLS/security-invoker before and after. No schema change, UPDATE, DELETE, grant, learning promotion or release. Commit returned [] and separate SELECT readback verified all six exact identities and seven edges. Post counts sources 160, events 160, relations 142, assets 22, learning groups 12, learning links 24; zero non-HOLD, duplicate hash groups and orphan sources. Pre counts 154/154/135. Original table contents preserved by digest guard. All six DECISION_ONLY/HOLD. Historical tests not rerun. Assistant selected placement and cross-link under existing asset families; no new family or current source authority. Event sequences are registration lineage, not source chronology.
+
+| Asset/sequence | Event ID | Source file ID |
+|---|---|---|
+| mission_control/31 | TOOL006-HISTORY-B001 | file_00000000bd1481f5a8032f5edd212435 |
+| mission_control/32 | TOOL006-HISTORY-FULL-GATE-F001-F003 | file_0000000074f481f5b4a509c2767c3962 |
+| mission_control/33 | TOOL006-HISTORY-GATE-INTEGRATION-GI001-GI004 | file_00000000620c81f590a42626d4da79a7 |
+| mission_control/34 | TOOL006-HISTORY-SEMANTIC-FIDELITY-SF001-SF003 | file_00000000626481f5b860c0829c49ca97 |
+| security_gate/2 | SECURITY-GATE-HISTORY-SG001-SG003 | file_000000007d2881f5bfe6a96a3b336206 |
+| mission_control/35 | TOOL006-MRO-INSTRUCTION-CLARITY-MERGE-20261209 | file_000000009e5081f591bea52cf72e2aee |
+
+Currentness restriction unchanged: latest_selected_checkpoint selects registration tail, not applicable operational authority. No view repair. R-014F remains OPEN; protected executable/Core/learning/release HOLDs, LAB19 RED. GPOS GREEN merge as working method, DM agrees; YELLOW actual recipient effectiveness and historic recovery coverage. Original manufacturer's intent unverified; no approved aviation procedure derived. No character mirrors reactivated; historical semantic translation is a separate method. No XP/Bone awarded. Preserve this receipt and original sources; no duplicate registration for receipt.
+
+Next: TOOL001 capability card file_00000000706481f59d6759adef8485d1 and original image routing receipt file_000000005c1081f5b30dc41b47cf55ee; exact archive files file_00000000b13081f5ad5968a5237b9bc1 and file_00000000ed8c81f593d8c08f85c8f612 as applicable; TOOL002 archive file_00000000ef4081f59a7418133d513d40; TOOL003 file_00000000ccec81f68dc362a97c598576; TOOL004–007 recover exact originals by title. Inspect before use; compare DB/source identities. Continue remaining September, October, November, December inventory, no full recovery claim. Exam preparation paused for preservation. No background execution. Jerry currentness and clarity, Marusya receipt, standing Bone appraisal; no duplicate doctrine. 

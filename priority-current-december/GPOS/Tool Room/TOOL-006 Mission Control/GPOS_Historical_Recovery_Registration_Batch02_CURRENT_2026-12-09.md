@@ -1,0 +1,47 @@
+# CURRENT recovery handoff — historical registration Batch 02
+2026-12-09 Toronto | Existing TOOL006 / Jim's Library / Hermes / TOOL007 / Knowledge Workbench. Owner directs use of all previous knowledge, following historical preservation instruction. Continue Batch01 `file_00000000f7f881f5ba1d44d6c0448c2c`; exam preparation remains paused. This is a bounded reconciliation batch, not exhaustive archive recovery, current Core modification or executable integration. No new machinery, authority, XP, Bone, schema, or learning promotion.
+
+## Actual work and readback
+Reopened eight exact source records, materialized bytes and computed SHA256 locally. Compared existing database filename/finding search and relevant current anchors, including R3.5 candidate (not attached) and active R2. Original 7%GR v0.3 and AM-001 remain distinguished; no v0.4 promotion. The six-table guarded append used exact seven-object baseline digests, locks, duplicate ID/hash/name rejection, predecessor verification, private schema/RLS/ACL checks, full inserted-row JSON comparisons, original six-table digests excluding new IDs and postconditions. Commit returned successfully. Separate postcommit SELECT returned all eight exact identities, bytes and hashes; counts 138 -> 146 sources, 138 -> 146 events, 119 -> 127 evidence relations, 22 assets unchanged. Zero duplicate hash groups, orphan sources or non-HOLD release gates in readback. No original row update/delete, schema change or release. Original six-table content checked unchanged in transaction. Evidence scope DECISION_ONLY for all eight; original historical results not rerun. Assistant selected existing asset placement, archival classification and registration lineage. Date is source date, not registration date. The relation PRESERVES is registration lineage, not claim of historical chronological succession or supersession.
+
+| Asset / seq | Event | Original file ID | Filename | Bytes | SHA256 |
+|---|---|---|---|---:|---|
+| knowledge/18 | KNOWLEDGE-HISTORY-7GR-CORE-V03 | file_00000000b83c81f5854568dc26ed1023 | 7gr-core.v0.3.yaml | 4170 | 87c88582258d6a3433f6cdcff0f9d5be1c8f84039bff24b24655aea67928f4f8 |
+| knowledge/19 | KNOWLEDGE-HISTORY-7GR-RESULT-CONTRACT | file_000000008d1081f5add5f0664d40eaef | 7gr-result.v0.3.schema.json | 1777 | cc0161d8c0fdb13c1ba7740bfbfdc699ef80d14bbd0c7576e26bb589407ea8b8 |
+| knowledge/20 | KNOWLEDGE-HISTORY-7GR-AM001 | file_0000000086d48230beb277264a355f38 | 7GR_AM_001_PRECISION_AND_RULE_AUTHORITY_AMENDMENT.md | 7258 | 91774bd0d20aef8f23fea6bbd4da778096214c877d64e6f4802b31b54160fdee |
+| mission_control/26 | TOOL006-HISTORY-BIGBANG-MRO-INSPECTION01 | file_000000000d8481f5bdb1bfa4a25b7096 | GPOS_FIELD_INSPECTION_01_MRO_NDT_KOLOBOK_RAY_VALIDATED_2026-09-11.md | 20684 | 595181387278835c349c1e0dd094983026d8b30db7184c32906c6e2317aceab9 |
+| mission_control/27 | TOOL006-HISTORY-BIGBANG-RESOURCES-INSPECTION02 | file_000000000ec081f5ba5ee6e28b813d19 | GPOS_FIELD_INSPECTION_02_RECORDS_RESOURCES_KARREN_PRAPOR_MARUSYA_2026-09-11.md | 17925 | fa1537d836beca158fa4d78beff187fd925021c489010b2eae31cb1a77035c31 |
+| mission_control/28 | TOOL006-HISTORY-BIGBANG-WORKPACKS | file_00000000a03481f5a5dc8bcb35c52802 | GPOS_BIG_BANG_DEPARTMENT_WORK_PACKS_CURRENT_2026-09-11.md | 8540 | e9738341681a4e2d85664abb17e4d0299a75094fdcff007b667e6c58aac1a59e |
+| mission_control/29 | TOOL006-HISTORY-BIGBANG-WORKER-CHECKOUT | file_00000000021c81f69d9819f890a012a5 | GPOS_BIG_BANG_WORKER_CHECKOUT_CURRENT_2026-09-11.md | 6647 | 85616c250388824315994c5d5a0e71c682aafbb98d2f6bad57b23bb7b34a6ab6 |
+| mission_control/30 | TOOL006-HISTORY-BIGBANG-PRETEST-AUDIT | file_00000000585081f59233725183c20fc7 | GPOS_BIG_BANG_PRETEST_INDEPENDENT_AUDIT_2026-09-11.md | 5559 | c5f33851b3fd578c1d081f4818a067a64bc1c4a88924352100183fd74c12a571 |
+
+## Material currentness finding — ORANGE consumer/selection seam
+Direct query of pg_get_viewdef confirmed `gpos_knowledge_private.latest_selected_checkpoint` selects each asset's highest sequence_no, not the newest source date or governing revision. Before Batch02, actual view returned historical SLIME-FACTORY and STAGE2-CONVERGENCE as the knowledge and mission_control tails respectively (sequence 17/25). It is a registration-tail view; this behavior is consistent with its SQL, but treating it as current operational truth is unsafe during historical backfill. This is a demonstrated consequence of Batch01 registration, not a hypothetical bug. No schema/view change authorized or made. Do not use date alone as a replacement authority selector either. Explicitly record this in receiver next_action/limitations. R-014F remains open. Do not treat a historical registration as current permission or replace newer operational sources.
+
+### Applied existing methods, not new doctrine
+- M002 Fast Re-entry / Stale Bread, Ray and TOOL005: use exact applicable event/source identities and verify revision/scope. Separate historical donor from current receiver. Re-read the applicable original on need, not the entire archive every time.
+- NDT Guy / Kolobok / Ray: locate actual indication (view returning historical tails), inspect SQL and row outputs, check authority/applicability, then disposition. Do not claim underlying view malfunctions; consumer assumption is the risk. Keep evidence before repair.
+- Karren / Prapor / Marusya: reconcile expected +8 / recorded +8 / actual +8, explain lineage, preserve exact per-source identity. A title match is not completeness proof. No fabricated coverage percent. Distinguish old reported capacity/XP state from present state.
+- 7%GR v0.3 / active AM-001: use exact counts/bytes/hashes for custody, retain uncertainty on behavior, distinguish invariant vs standard vs target. No literal 7% target; keep existing route. Original four-state machine contract is not a replacement for current five-color reporting; no schema rewrite.
+- Big Bang workpacks and checkout: use right worker/source/command/path/evidence/return per material need through ONE TEAM/Ant Farm and Ned/Smithers. Do not reinstate September role assignments or treat dry run as independent specialist qualification.
+- Farnsworth/Chef: preserve negative evidence, original blind independence and preparation-vs-test boundary. No new awards, independent examiner claims or rerun for counts. Candidate historical loot is not automatically promoted.
+
+### Verified exact-identity retrieval (postcommit)
+Read-only SELECT against upgrade_event and source_record returned all five specified operational anchors with correct asset, date, evidence_scope and HOLD. For example:
+```sql
+SELECT e.event_id,e.asset_id,e.event_date,e.evidence_scope,e.release_gate,s.filename,s.source_id,s.sha256
+FROM gpos_knowledge_private.upgrade_event e
+JOIN gpos_knowledge_private.source_record s USING(source_id)
+WHERE e.event_id IN (
+ 'KNOWLEDGE-LAB09-FIX02',
+ 'KNOWLEDGE-COLLECTIVE-INHERITANCE-POSTEXAM',
+ 'TOOL006-UNIVERSE-V079-R35-CONSOLIDATION',
+ 'TOOL006-ONE-TEAM-MOLECULAR-CONNECTIVITY',
+ 'GENESIS-TRANSPORT-COLLABORATIVE-COORDINATION');
+```
+The actual postcommit query returned the same five identities using event_id, asset, date, scope, gate, filename (not source_id/sha in that final query). This example adds source_id/sha for future exact recovery, not an additional tested execution. The returned anchors are scoped candidates/working-method records, not blanket current authority. R3.5 remains candidate unattached; active R2 remains unchanged. Use governing current source and Owner decisions. This is a safe read-side method for the present known records, not a deployed universal selector or proof of natural cross-chat memory retrieval. Existing table/view semantics are unchanged; inspect actual consuming code before any future repair and retain currentness restriction meanwhile.
+
+## Open work / next exact source identities
+Batch01 items 1 and 2 covered in this batch (eight original records including AM-001). Continue Batch01 item 3 with original LAMB01–04 closeouts (`file_00000000c33c81f5a3e2b08babc6fe26`, `file_00000000459881f5870f1c7142733e03`, `file_00000000cfc881f58d339f183faf953f`, `file_000000006e8881f5807405f29b430d30`) and REL001, REL002, REL003 team (`file_00000000ec6881f585f621806dc1e53b`, `file_00000000554881f5b5349211834629b6`, `file_00000000c9d481f5993b8e8b1defca33`). Recover corresponding original evidence archives and preserve hashes; compare distinct actual evidence, not repeat Slime Factory summary or prior registrations. Then continue chronological Library pagination and targeted earlier chats as defined in Batch01. Preserve original red/green and orbit sketches already verified in Batch01, no duplicate image copy. Keep actual current pointers and historical donor links separate. Other databases/registries not fully reconciled. No assumption of access to every past chat or lost artifact. No automatic background execution.
+
+GREEN eight exact source registrations and five current-candidate identity readbacks. YELLOW receiving-end automatic use and full archival coverage unqualified. ORANGE registration-tail-as-current misuse and R-014F remain open; no global retrieval repair claimed. RED LAB19 unchanged. PURPLE existing protected implementation/release/Core/learning gates. GPOS and DM agree on bounded preservation and use. Marusya records actual checkpoint; Jerry catches the Stale Bread seam; Dobby/Gertruda/Bone Smuggler classify as reuse of existing M002/RIGHT MEMORY/DFR lesson, no new Bone or XP.
