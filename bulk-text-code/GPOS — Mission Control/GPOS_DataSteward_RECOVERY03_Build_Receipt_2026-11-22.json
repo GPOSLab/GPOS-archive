@@ -1,0 +1,59 @@
+{
+  "schema": "gpos/data-steward-recovery03/build-evidence/1",
+  "date": "2026-11-22",
+  "workstream": "Data Steward RECOVERY03 isolated XLSX add-on",
+  "status": "LOCAL_PASS_WINDOWS_CROSSBUILD_NATIVE_HOLD",
+  "owner_go": "automatic XLSX exporter using Owner-frozen Green Grid v3; qualification includes refusal",
+  "source_base_R02_sha256": "162fba00ef9f7ba43309f915dcbe347eb8ad5321afd7613e01526cbffefda3f9",
+  "frozen_visual_master_sha256": "3d33fe7aff7c3db2e9f747bf88662cbee3da04ddf7f54054538f656afc71a0b0",
+  "compiled_windows_x64_exe_sha256": "2dc6261017374fd96e2e63295c40bc1ba1523fe24d2637f8e63c6f753fc6d4ca",
+  "go_version": "go1.23.2 linux/amd64; GOOS=windows GOARCH=amd64 CGO_ENABLED=0 crossbuild",
+  "qa": {
+    "go_tests_pass": 36,
+    "go_vet": "PASS",
+    "fixture_audits": 13,
+    "fixture_exports_pass": 11,
+    "fixture_hold_expected": 2,
+    "excel_independent_import": "PASS via artifact_tool",
+    "excel_formula_elements": 0,
+    "dirty_pub_rows": 13,
+    "dirty_pub_columns": 7,
+    "dirty_pub_changed_cells": 3,
+    "dirty_pub_review_required": 9,
+    "dirty_pub_previous_grandpa_csv_hash_match": true,
+    "unsupported_schemas_refuse_xlsx": true,
+    "conflicting_headers_refuse": true,
+    "no_overwrite_and_cleanup": true
+  },
+  "export_scope": "optional XLSX only for exact seven-column Orders schema; original CSV path unchanged for other valid datasets",
+  "known_limitations": [
+    "R03 Windows native run not yet observed",
+    "color risk severity authority still unverified; visual only",
+    "Microsoft Excel/LibreOffice on Grandpa native display not yet observed",
+    "customer consent not authenticated",
+    "formula-like text downstream security not fully qualified",
+    "no general-schema XLSX template, commercial release HOLD"
+  ],
+  "outputs": {
+    "windows_trial_kit": {
+      "path": "/mnt/data/GPOS_DataSteward_RECOVERY03_Windows_Trial_Kit_2026-11-22.zip",
+      "size_bytes": 1263616,
+      "sha256": "05be797b78da699d93e6d29092feb2e6ea9acfe4b79e6197066d1436efb89bd8"
+    },
+    "source_zip": {
+      "path": "/mnt/data/GPOS_DataSteward_RECOVERY03_Source_2026-11-22.zip",
+      "size_bytes": 140525,
+      "sha256": "5f0f43051bdb29791bde0f4134b126ff1fa97b797528c0ee83e1e88bb28df375"
+    },
+    "all_in_one": {
+      "path": "/mnt/data/GPOS_DataSteward_RECOVERY03_ALL_IN_ONE_2026-11-22.zip",
+      "size_bytes": 1397561,
+      "sha256": "cbf59e0eaff38315e48f7cf2f39e9077664d010c6e09aa281debebf9096afdd7"
+    },
+    "local_xlsx_example": {
+      "path": "/mnt/data/DS_RECOVERY03_WORK/test_outputs/green.xlsx",
+      "size_bytes": 8998,
+      "sha256": "565b877b9a646b64cbf0b0eb5cedda04633612eb8258bdf595bc2929ae7d7641"
+    }
+  }
+}

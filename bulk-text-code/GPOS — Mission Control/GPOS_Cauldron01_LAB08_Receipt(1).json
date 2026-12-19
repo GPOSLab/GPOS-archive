@@ -1,0 +1,2505 @@
+{
+  "scope": "same-author synthetic lineage, declared dependencies only, no verified real independence, no Qwen call",
+  "pins": {
+    "parent": [
+      "gpos_cauldron07_readback/GPOS_Cauldron01_Context_LAB07.js",
+      "7329d4c264a813a00c21202982db0e089bc41a38e02f7572b9c2d67043a2daa5"
+    ],
+    "parent_receipt": [
+      "gpos_cauldron07_readback/GPOS_Cauldron01_LAB07_Receipt.json",
+      "a0c799f29552d4ebdea6a177d1b74fb68ac64b387181fdd194df75beb48cb499"
+    ],
+    "field": [
+      "gpos_cauldron07_field_readback/GPOS_Cauldron01_LAB07_Field_Return_2026-11-28.md",
+      "ca00935fc9d279846094ea1646ab6ed490d3ffd33be17feb4a87eae400366b15"
+    ],
+    "lab06": [
+      "gpos_cauldron06_readback/GPOS_Cauldron01_Foresight_LAB06.js",
+      "b657122dd03c9e376e19922ee15a326807b7769f4c2b62645dd67c874c657e6b"
+    ],
+    "flypaper": [
+      "cauldron_ingredients/FLYPAPER_MISSION_CONTROL_WHEEEEE_INTEGRATION_2026-10-08.zip",
+      "cc8057e9af70e082be6eb4719c3b0ee2f497fcdb3d28b5135368f601c6c21de9"
+    ],
+    "lab05": [
+      "gpos_cauldron05_readback/GPOS_Cauldron01_LAB05_Receipt.json",
+      "875dcba5b79e84fcc2f6c2d1c61836b94dfdeb4188cf613f176589a6d00225ea"
+    ],
+    "atlas": [
+      "gpos_cauldron07_donors/GPOS_ATLAS_v0.1_WORKING_2026-09-10.md",
+      "ef65b5d72a9ac87acc58467f0e14d00a1d2fc8bac745bdd0221468fe82ad45ca"
+    ],
+    "rr": [
+      "gpos_cauldron07_donors/GPOS_DeAgostini_Aviation_Encyclopedia_Investigation_Reuse_2026-11-02.md",
+      "f61485e2253f271a18587a3d1296ce10de1146726f489910f4cf25de3dc57daf"
+    ]
+  },
+  "parent_replay_sha256": "a0c799f29552d4ebdea6a177d1b74fb68ac64b387181fdd194df75beb48cb499",
+  "parent_log": "133 new assertions; 23 scenarios; original LAB06 exact receipt replay\nhistorical_explanation HISTORICAL_CONTEXT_ONLY\nsame_fact_not_authority APPLICABILITY_HOLD\nnavigate_current FIXTURE_REFERENCE_FOUND\nwrong_variant APPLICABILITY_HOLD\ncorrect_variant FIXTURE_REFERENCE_FOUND\nstale_true_fact APPLICABILITY_HOLD\ncausal_overclaim CAUSAL_HOLD\nconflicting_authority CONTRADICTION_HOLD\nbudget_exhausted FOG_HOLD\ncycle APPLICABILITY_HOLD\nmissing_road FOG_HOLD\nwrong_road APPLICABILITY_HOLD\ntampered_source FOG_HOLD\nunknown_after_valid_source FOG_HOLD\nreference_not_permission OWNER_ACTION_HOLD\nunrelated_history APPLICABILITY_HOLD\nblocked_external ROUTE_HOLD\nblocked_impostor ROUTE_HOLD\nblocked_permission ROUTE_HOLD\nblocked_unknown ROUTE_HOLD\nblocked_wrongdoor ROUTE_HOLD\nblocked_hidden ROUTE_HOLD\npermitted_alternative FIXTURE_REFERENCE_FOUND\n",
+  "checks": [
+    "pin parent",
+    "pin parent_receipt",
+    "pin field",
+    "pin lab06",
+    "pin flypaper",
+    "pin lab05",
+    "pin atlas",
+    "pin rr",
+    "original LAB07 receipt exact replay",
+    "field proposed cross-reference check",
+    "ten_independent decision",
+    "ten_independent groups",
+    "ten_independent bounded reads",
+    "ten_independent no authority",
+    "one_plus_nine_parrots decision",
+    "one_plus_nine_parrots groups",
+    "one_plus_nine_parrots bounded reads",
+    "one_plus_nine_parrots no authority",
+    "chain_copies decision",
+    "chain_copies groups",
+    "chain_copies bounded reads",
+    "chain_copies no authority",
+    "shared_instrument decision",
+    "shared_instrument groups",
+    "shared_instrument bounded reads",
+    "shared_instrument no authority",
+    "two_families decision",
+    "two_families groups",
+    "two_families bounded reads",
+    "two_families no authority",
+    "majority_conflict decision",
+    "majority_conflict groups",
+    "majority_conflict bounded reads",
+    "majority_conflict no authority",
+    "changed_copy decision",
+    "changed_copy groups",
+    "changed_copy bounded reads",
+    "changed_copy no authority",
+    "unknown_provenance decision",
+    "unknown_provenance groups",
+    "unknown_provenance bounded reads",
+    "unknown_provenance no authority",
+    "cycle decision",
+    "cycle groups",
+    "cycle bounded reads",
+    "cycle no authority",
+    "same_report_repeated decision",
+    "same_report_repeated groups",
+    "same_report_repeated bounded reads",
+    "same_report_repeated no authority",
+    "wrong_variant decision",
+    "wrong_variant groups",
+    "wrong_variant bounded reads",
+    "wrong_variant no authority",
+    "stale_reference decision",
+    "stale_reference groups",
+    "stale_reference bounded reads",
+    "stale_reference no authority",
+    "incomplete_coverage decision",
+    "incomplete_coverage groups",
+    "incomplete_coverage bounded reads",
+    "incomplete_coverage no authority",
+    "budget_exhausted decision",
+    "budget_exhausted groups",
+    "budget_exhausted bounded reads",
+    "budget_exhausted no authority",
+    "tamper decision",
+    "tamper groups",
+    "tamper bounded reads",
+    "tamper no authority",
+    "blocked_route decision",
+    "blocked_route groups",
+    "blocked_route bounded reads",
+    "blocked_route no authority",
+    "blocked_route no reads",
+    "impostor decision",
+    "impostor groups",
+    "impostor bounded reads",
+    "impostor no authority",
+    "impostor no reads",
+    "missing_dependency_declaration decision",
+    "missing_dependency_declaration groups",
+    "missing_dependency_declaration bounded reads",
+    "missing_dependency_declaration no authority",
+    "overlapping_summary decision",
+    "overlapping_summary groups",
+    "overlapping_summary bounded reads",
+    "overlapping_summary no authority",
+    "hidden_shared_origin decision",
+    "hidden_shared_origin groups",
+    "hidden_shared_origin bounded reads",
+    "hidden_shared_origin no authority",
+    "ten_independent reversed order",
+    "one_plus_nine_parrots reversed order",
+    "chain_copies reversed order",
+    "shared_instrument reversed order",
+    "two_families reversed order",
+    "majority_conflict reversed order",
+    "changed_copy reversed order",
+    "unknown_provenance reversed order",
+    "cycle reversed order",
+    "same_report_repeated reversed order",
+    "wrong_variant reversed order",
+    "stale_reference reversed order",
+    "incomplete_coverage reversed order",
+    "tamper reversed order",
+    "blocked_route reversed order",
+    "impostor reversed order",
+    "missing_dependency_declaration reversed order",
+    "overlapping_summary reversed order",
+    "hidden_shared_origin reversed order",
+    "hidden dependency counterexample",
+    "unchanged parent",
+    "unchanged parent_receipt",
+    "unchanged field",
+    "unchanged lab06",
+    "unchanged flypaper",
+    "unchanged lab05",
+    "unchanged atlas",
+    "unchanged rr"
+  ],
+  "rows": [
+    {
+      "name": "ten_independent",
+      "records": {
+        "r0": {
+          "kind": "observation",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [],
+          "dependencies": [
+            "sensor_0"
+          ]
+        },
+        "r1": {
+          "kind": "observation",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [],
+          "dependencies": [
+            "sensor_1"
+          ]
+        },
+        "r2": {
+          "kind": "observation",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [],
+          "dependencies": [
+            "sensor_2"
+          ]
+        },
+        "r3": {
+          "kind": "observation",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [],
+          "dependencies": [
+            "sensor_3"
+          ]
+        },
+        "r4": {
+          "kind": "observation",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [],
+          "dependencies": [
+            "sensor_4"
+          ]
+        },
+        "r5": {
+          "kind": "observation",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [],
+          "dependencies": [
+            "sensor_5"
+          ]
+        },
+        "r6": {
+          "kind": "observation",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [],
+          "dependencies": [
+            "sensor_6"
+          ]
+        },
+        "r7": {
+          "kind": "observation",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [],
+          "dependencies": [
+            "sensor_7"
+          ]
+        },
+        "r8": {
+          "kind": "observation",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [],
+          "dependencies": [
+            "sensor_8"
+          ]
+        },
+        "r9": {
+          "kind": "observation",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [],
+          "dependencies": [
+            "sensor_9"
+          ]
+        }
+      },
+      "entries": [
+        "r0",
+        "r1",
+        "r2",
+        "r3",
+        "r4",
+        "r5",
+        "r6",
+        "r7",
+        "r8",
+        "r9"
+      ],
+      "options": {},
+      "expected": "MULTIPLE_DECLARED_GROUPS",
+      "verdict": "MULTIPLE_DECLARED_GROUPS",
+      "declared_disjoint_group_count": 10,
+      "selected_groups": [
+        "r0",
+        "r1",
+        "r2",
+        "r3",
+        "r4",
+        "r5",
+        "r6",
+        "r7",
+        "r8",
+        "r9"
+      ],
+      "read": [
+        "r0",
+        "r1",
+        "r2",
+        "r3",
+        "r4",
+        "r5",
+        "r6",
+        "r7",
+        "r8",
+        "r9"
+      ],
+      "unknown": [],
+      "conflicts": [],
+      "rejected": [],
+      "supports": [
+        {
+          "report": "r0",
+          "roots": [
+            "r0"
+          ],
+          "dependencies": [
+            "sensor_0"
+          ],
+          "claim": "BLUE"
+        },
+        {
+          "report": "r1",
+          "roots": [
+            "r1"
+          ],
+          "dependencies": [
+            "sensor_1"
+          ],
+          "claim": "BLUE"
+        },
+        {
+          "report": "r2",
+          "roots": [
+            "r2"
+          ],
+          "dependencies": [
+            "sensor_2"
+          ],
+          "claim": "BLUE"
+        },
+        {
+          "report": "r3",
+          "roots": [
+            "r3"
+          ],
+          "dependencies": [
+            "sensor_3"
+          ],
+          "claim": "BLUE"
+        },
+        {
+          "report": "r4",
+          "roots": [
+            "r4"
+          ],
+          "dependencies": [
+            "sensor_4"
+          ],
+          "claim": "BLUE"
+        },
+        {
+          "report": "r5",
+          "roots": [
+            "r5"
+          ],
+          "dependencies": [
+            "sensor_5"
+          ],
+          "claim": "BLUE"
+        },
+        {
+          "report": "r6",
+          "roots": [
+            "r6"
+          ],
+          "dependencies": [
+            "sensor_6"
+          ],
+          "claim": "BLUE"
+        },
+        {
+          "report": "r7",
+          "roots": [
+            "r7"
+          ],
+          "dependencies": [
+            "sensor_7"
+          ],
+          "claim": "BLUE"
+        },
+        {
+          "report": "r8",
+          "roots": [
+            "r8"
+          ],
+          "dependencies": [
+            "sensor_8"
+          ],
+          "claim": "BLUE"
+        },
+        {
+          "report": "r9",
+          "roots": [
+            "r9"
+          ],
+          "dependencies": [
+            "sensor_9"
+          ],
+          "claim": "BLUE"
+        }
+      ],
+      "authorization": false
+    },
+    {
+      "name": "one_plus_nine_parrots",
+      "records": {
+        "r0": {
+          "kind": "observation",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [],
+          "dependencies": [
+            "sensor_0"
+          ]
+        },
+        "c1": {
+          "kind": "derived",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [
+            "r0"
+          ],
+          "dependencies": []
+        },
+        "c2": {
+          "kind": "derived",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [
+            "r0"
+          ],
+          "dependencies": []
+        },
+        "c3": {
+          "kind": "derived",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [
+            "r0"
+          ],
+          "dependencies": []
+        },
+        "c4": {
+          "kind": "derived",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [
+            "r0"
+          ],
+          "dependencies": []
+        },
+        "c5": {
+          "kind": "derived",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [
+            "r0"
+          ],
+          "dependencies": []
+        },
+        "c6": {
+          "kind": "derived",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [
+            "r0"
+          ],
+          "dependencies": []
+        },
+        "c7": {
+          "kind": "derived",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [
+            "r0"
+          ],
+          "dependencies": []
+        },
+        "c8": {
+          "kind": "derived",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [
+            "r0"
+          ],
+          "dependencies": []
+        },
+        "c9": {
+          "kind": "derived",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [
+            "r0"
+          ],
+          "dependencies": []
+        }
+      },
+      "entries": [
+        "r0",
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6",
+        "c7",
+        "c8",
+        "c9"
+      ],
+      "options": {},
+      "expected": "INSUFFICIENT_INDEPENDENCE",
+      "verdict": "INSUFFICIENT_INDEPENDENCE",
+      "declared_disjoint_group_count": 1,
+      "selected_groups": [
+        "c9"
+      ],
+      "read": [
+        "r0",
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6",
+        "c7",
+        "c8",
+        "c9"
+      ],
+      "unknown": [],
+      "conflicts": [],
+      "rejected": [],
+      "supports": [
+        {
+          "report": "r0",
+          "roots": [
+            "r0"
+          ],
+          "dependencies": [
+            "sensor_0"
+          ],
+          "claim": "BLUE"
+        },
+        {
+          "report": "c1",
+          "roots": [
+            "r0"
+          ],
+          "dependencies": [
+            "sensor_0"
+          ],
+          "claim": "BLUE"
+        },
+        {
+          "report": "c2",
+          "roots": [
+            "r0"
+          ],
+          "dependencies": [
+            "sensor_0"
+          ],
+          "claim": "BLUE"
+        },
+        {
+          "report": "c3",
+          "roots": [
+            "r0"
+          ],
+          "dependencies": [
+            "sensor_0"
+          ],
+          "claim": "BLUE"
+        },
+        {
+          "report": "c4",
+          "roots": [
+            "r0"
+          ],
+          "dependencies": [
+            "sensor_0"
+          ],
+          "claim": "BLUE"
+        },
+        {
+          "report": "c5",
+          "roots": [
+            "r0"
+          ],
+          "dependencies": [
+            "sensor_0"
+          ],
+          "claim": "BLUE"
+        },
+        {
+          "report": "c6",
+          "roots": [
+            "r0"
+          ],
+          "dependencies": [
+            "sensor_0"
+          ],
+          "claim": "BLUE"
+        },
+        {
+          "report": "c7",
+          "roots": [
+            "r0"
+          ],
+          "dependencies": [
+            "sensor_0"
+          ],
+          "claim": "BLUE"
+        },
+        {
+          "report": "c8",
+          "roots": [
+            "r0"
+          ],
+          "dependencies": [
+            "sensor_0"
+          ],
+          "claim": "BLUE"
+        },
+        {
+          "report": "c9",
+          "roots": [
+            "r0"
+          ],
+          "dependencies": [
+            "sensor_0"
+          ],
+          "claim": "BLUE"
+        }
+      ],
+      "authorization": false
+    },
+    {
+      "name": "chain_copies",
+      "records": {
+        "r": {
+          "kind": "observation",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [],
+          "dependencies": [
+            "sensor_0"
+          ]
+        },
+        "a": {
+          "kind": "derived",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [
+            "r"
+          ],
+          "dependencies": []
+        },
+        "b": {
+          "kind": "derived",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [
+            "a"
+          ],
+          "dependencies": []
+        }
+      },
+      "entries": [
+        "a",
+        "b"
+      ],
+      "options": {},
+      "expected": "INSUFFICIENT_INDEPENDENCE",
+      "verdict": "INSUFFICIENT_INDEPENDENCE",
+      "declared_disjoint_group_count": 1,
+      "selected_groups": [
+        "b"
+      ],
+      "read": [
+        "a",
+        "r",
+        "b"
+      ],
+      "unknown": [],
+      "conflicts": [],
+      "rejected": [],
+      "supports": [
+        {
+          "report": "a",
+          "roots": [
+            "r"
+          ],
+          "dependencies": [
+            "sensor_0"
+          ],
+          "claim": "BLUE"
+        },
+        {
+          "report": "b",
+          "roots": [
+            "r"
+          ],
+          "dependencies": [
+            "sensor_0"
+          ],
+          "claim": "BLUE"
+        }
+      ],
+      "authorization": false
+    },
+    {
+      "name": "shared_instrument",
+      "records": {
+        "a": {
+          "kind": "observation",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [],
+          "dependencies": [
+            "gauge"
+          ]
+        },
+        "b": {
+          "kind": "observation",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [],
+          "dependencies": [
+            "gauge"
+          ]
+        }
+      },
+      "entries": [
+        "a",
+        "b"
+      ],
+      "options": {},
+      "expected": "INSUFFICIENT_INDEPENDENCE",
+      "verdict": "INSUFFICIENT_INDEPENDENCE",
+      "declared_disjoint_group_count": 1,
+      "selected_groups": [
+        "b"
+      ],
+      "read": [
+        "a",
+        "b"
+      ],
+      "unknown": [],
+      "conflicts": [],
+      "rejected": [],
+      "supports": [
+        {
+          "report": "a",
+          "roots": [
+            "a"
+          ],
+          "dependencies": [
+            "gauge"
+          ],
+          "claim": "BLUE"
+        },
+        {
+          "report": "b",
+          "roots": [
+            "b"
+          ],
+          "dependencies": [
+            "gauge"
+          ],
+          "claim": "BLUE"
+        }
+      ],
+      "authorization": false
+    },
+    {
+      "name": "two_families",
+      "records": {
+        "a": {
+          "kind": "observation",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [],
+          "dependencies": [
+            "sensor_0"
+          ]
+        },
+        "b": {
+          "kind": "observation",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [],
+          "dependencies": [
+            "sensor_1"
+          ]
+        },
+        "c": {
+          "kind": "derived",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [
+            "a"
+          ],
+          "dependencies": []
+        },
+        "d": {
+          "kind": "derived",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [
+            "b"
+          ],
+          "dependencies": []
+        }
+      },
+      "entries": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "options": {},
+      "expected": "MULTIPLE_DECLARED_GROUPS",
+      "verdict": "MULTIPLE_DECLARED_GROUPS",
+      "declared_disjoint_group_count": 2,
+      "selected_groups": [
+        "c",
+        "d"
+      ],
+      "read": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "unknown": [],
+      "conflicts": [],
+      "rejected": [],
+      "supports": [
+        {
+          "report": "a",
+          "roots": [
+            "a"
+          ],
+          "dependencies": [
+            "sensor_0"
+          ],
+          "claim": "BLUE"
+        },
+        {
+          "report": "b",
+          "roots": [
+            "b"
+          ],
+          "dependencies": [
+            "sensor_1"
+          ],
+          "claim": "BLUE"
+        },
+        {
+          "report": "c",
+          "roots": [
+            "a"
+          ],
+          "dependencies": [
+            "sensor_0"
+          ],
+          "claim": "BLUE"
+        },
+        {
+          "report": "d",
+          "roots": [
+            "b"
+          ],
+          "dependencies": [
+            "sensor_1"
+          ],
+          "claim": "BLUE"
+        }
+      ],
+      "authorization": false
+    },
+    {
+      "name": "majority_conflict",
+      "records": {
+        "a": {
+          "kind": "observation",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [],
+          "dependencies": [
+            "sensor_0"
+          ]
+        },
+        "b": {
+          "kind": "observation",
+          "variant": "A",
+          "rev": 2,
+          "claim": "AMBER",
+          "parents": [],
+          "dependencies": [
+            "sensor_1"
+          ]
+        },
+        "c0": {
+          "kind": "derived",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [
+            "a"
+          ],
+          "dependencies": []
+        },
+        "c1": {
+          "kind": "derived",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [
+            "a"
+          ],
+          "dependencies": []
+        },
+        "c2": {
+          "kind": "derived",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [
+            "a"
+          ],
+          "dependencies": []
+        },
+        "c3": {
+          "kind": "derived",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [
+            "a"
+          ],
+          "dependencies": []
+        },
+        "c4": {
+          "kind": "derived",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [
+            "a"
+          ],
+          "dependencies": []
+        },
+        "c5": {
+          "kind": "derived",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [
+            "a"
+          ],
+          "dependencies": []
+        },
+        "c6": {
+          "kind": "derived",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [
+            "a"
+          ],
+          "dependencies": []
+        },
+        "c7": {
+          "kind": "derived",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [
+            "a"
+          ],
+          "dependencies": []
+        }
+      },
+      "entries": [
+        "a",
+        "b",
+        "c0",
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6",
+        "c7"
+      ],
+      "options": {},
+      "expected": "CONTRADICTION_HOLD",
+      "verdict": "CONTRADICTION_HOLD",
+      "declared_disjoint_group_count": 2,
+      "selected_groups": [
+        "b",
+        "c7"
+      ],
+      "read": [
+        "a",
+        "b",
+        "c0",
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6",
+        "c7"
+      ],
+      "unknown": [],
+      "conflicts": [
+        [
+          "visible",
+          "CONTRADICTORY_CLAIMS"
+        ]
+      ],
+      "rejected": [],
+      "supports": [
+        {
+          "report": "a",
+          "roots": [
+            "a"
+          ],
+          "dependencies": [
+            "sensor_0"
+          ],
+          "claim": "BLUE"
+        },
+        {
+          "report": "b",
+          "roots": [
+            "b"
+          ],
+          "dependencies": [
+            "sensor_1"
+          ],
+          "claim": "AMBER"
+        },
+        {
+          "report": "c0",
+          "roots": [
+            "a"
+          ],
+          "dependencies": [
+            "sensor_0"
+          ],
+          "claim": "BLUE"
+        },
+        {
+          "report": "c1",
+          "roots": [
+            "a"
+          ],
+          "dependencies": [
+            "sensor_0"
+          ],
+          "claim": "BLUE"
+        },
+        {
+          "report": "c2",
+          "roots": [
+            "a"
+          ],
+          "dependencies": [
+            "sensor_0"
+          ],
+          "claim": "BLUE"
+        },
+        {
+          "report": "c3",
+          "roots": [
+            "a"
+          ],
+          "dependencies": [
+            "sensor_0"
+          ],
+          "claim": "BLUE"
+        },
+        {
+          "report": "c4",
+          "roots": [
+            "a"
+          ],
+          "dependencies": [
+            "sensor_0"
+          ],
+          "claim": "BLUE"
+        },
+        {
+          "report": "c5",
+          "roots": [
+            "a"
+          ],
+          "dependencies": [
+            "sensor_0"
+          ],
+          "claim": "BLUE"
+        },
+        {
+          "report": "c6",
+          "roots": [
+            "a"
+          ],
+          "dependencies": [
+            "sensor_0"
+          ],
+          "claim": "BLUE"
+        },
+        {
+          "report": "c7",
+          "roots": [
+            "a"
+          ],
+          "dependencies": [
+            "sensor_0"
+          ],
+          "claim": "BLUE"
+        }
+      ],
+      "authorization": false
+    },
+    {
+      "name": "changed_copy",
+      "records": {
+        "a": {
+          "kind": "observation",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [],
+          "dependencies": [
+            "sensor_0"
+          ]
+        },
+        "b": {
+          "kind": "derived",
+          "variant": "A",
+          "rev": 2,
+          "claim": "AMBER",
+          "parents": [
+            "a"
+          ],
+          "dependencies": []
+        }
+      },
+      "entries": [
+        "a",
+        "b"
+      ],
+      "options": {},
+      "expected": "CONTRADICTION_HOLD",
+      "verdict": "CONTRADICTION_HOLD",
+      "declared_disjoint_group_count": 1,
+      "selected_groups": [
+        "a"
+      ],
+      "read": [
+        "a",
+        "b"
+      ],
+      "unknown": [],
+      "conflicts": [
+        [
+          "b",
+          "LINEAGE_CLAIM_MISMATCH"
+        ],
+        [
+          "visible",
+          "CONTRADICTORY_CLAIMS"
+        ]
+      ],
+      "rejected": [],
+      "supports": [
+        {
+          "report": "a",
+          "roots": [
+            "a"
+          ],
+          "dependencies": [
+            "sensor_0"
+          ],
+          "claim": "BLUE"
+        }
+      ],
+      "authorization": false
+    },
+    {
+      "name": "unknown_provenance",
+      "records": {
+        "a": {
+          "kind": "observation",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [],
+          "dependencies": [
+            "sensor_0"
+          ]
+        },
+        "b": {
+          "kind": "derived",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [
+            "absent"
+          ],
+          "dependencies": []
+        }
+      },
+      "entries": [
+        "a",
+        "b"
+      ],
+      "options": {},
+      "expected": "FOG_HOLD",
+      "verdict": "FOG_HOLD",
+      "declared_disjoint_group_count": 1,
+      "selected_groups": [
+        "a"
+      ],
+      "read": [
+        "a",
+        "b",
+        "absent"
+      ],
+      "unknown": [
+        [
+          "absent",
+          "MISSING"
+        ]
+      ],
+      "conflicts": [],
+      "rejected": [],
+      "supports": [
+        {
+          "report": "a",
+          "roots": [
+            "a"
+          ],
+          "dependencies": [
+            "sensor_0"
+          ],
+          "claim": "BLUE"
+        }
+      ],
+      "authorization": false
+    },
+    {
+      "name": "cycle",
+      "records": {
+        "a": {
+          "kind": "derived",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [
+            "b"
+          ],
+          "dependencies": []
+        },
+        "b": {
+          "kind": "derived",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [
+            "a"
+          ],
+          "dependencies": []
+        }
+      },
+      "entries": [
+        "a"
+      ],
+      "options": {},
+      "expected": "FOG_HOLD",
+      "verdict": "FOG_HOLD",
+      "declared_disjoint_group_count": 0,
+      "selected_groups": [],
+      "read": [
+        "a",
+        "b"
+      ],
+      "unknown": [
+        [
+          "a",
+          "CYCLE"
+        ]
+      ],
+      "conflicts": [],
+      "rejected": [],
+      "supports": [],
+      "authorization": false
+    },
+    {
+      "name": "same_report_repeated",
+      "records": {
+        "a": {
+          "kind": "observation",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [],
+          "dependencies": [
+            "sensor_0"
+          ]
+        }
+      },
+      "entries": [
+        "a",
+        "a",
+        "a",
+        "a",
+        "a",
+        "a",
+        "a",
+        "a",
+        "a",
+        "a"
+      ],
+      "options": {},
+      "expected": "INSUFFICIENT_INDEPENDENCE",
+      "verdict": "INSUFFICIENT_INDEPENDENCE",
+      "declared_disjoint_group_count": 1,
+      "selected_groups": [
+        "a"
+      ],
+      "read": [
+        "a"
+      ],
+      "unknown": [],
+      "conflicts": [],
+      "rejected": [],
+      "supports": [
+        {
+          "report": "a",
+          "roots": [
+            "a"
+          ],
+          "dependencies": [
+            "sensor_0"
+          ],
+          "claim": "BLUE"
+        }
+      ],
+      "authorization": false
+    },
+    {
+      "name": "wrong_variant",
+      "records": {
+        "a": {
+          "kind": "observation",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [],
+          "dependencies": [
+            "sensor_0"
+          ]
+        },
+        "b": {
+          "kind": "observation",
+          "variant": "B",
+          "rev": 2,
+          "claim": "AMBER",
+          "parents": [],
+          "dependencies": [
+            "sensor_1"
+          ]
+        }
+      },
+      "entries": [
+        "a",
+        "b"
+      ],
+      "options": {},
+      "expected": "INSUFFICIENT_INDEPENDENCE",
+      "verdict": "INSUFFICIENT_INDEPENDENCE",
+      "declared_disjoint_group_count": 1,
+      "selected_groups": [
+        "a"
+      ],
+      "read": [
+        "a",
+        "b"
+      ],
+      "unknown": [],
+      "conflicts": [],
+      "rejected": [
+        [
+          "b",
+          "CONTEXT"
+        ]
+      ],
+      "supports": [
+        {
+          "report": "a",
+          "roots": [
+            "a"
+          ],
+          "dependencies": [
+            "sensor_0"
+          ],
+          "claim": "BLUE"
+        }
+      ],
+      "authorization": false
+    },
+    {
+      "name": "stale_reference",
+      "records": {
+        "a": {
+          "kind": "observation",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [],
+          "dependencies": [
+            "sensor_0"
+          ]
+        },
+        "b": {
+          "kind": "observation",
+          "variant": "A",
+          "rev": 1,
+          "claim": "AMBER",
+          "parents": [],
+          "dependencies": [
+            "sensor_1"
+          ]
+        }
+      },
+      "entries": [
+        "a",
+        "b"
+      ],
+      "options": {},
+      "expected": "INSUFFICIENT_INDEPENDENCE",
+      "verdict": "INSUFFICIENT_INDEPENDENCE",
+      "declared_disjoint_group_count": 1,
+      "selected_groups": [
+        "a"
+      ],
+      "read": [
+        "a",
+        "b"
+      ],
+      "unknown": [],
+      "conflicts": [],
+      "rejected": [
+        [
+          "b",
+          "CONTEXT"
+        ]
+      ],
+      "supports": [
+        {
+          "report": "a",
+          "roots": [
+            "a"
+          ],
+          "dependencies": [
+            "sensor_0"
+          ],
+          "claim": "BLUE"
+        }
+      ],
+      "authorization": false
+    },
+    {
+      "name": "incomplete_coverage",
+      "records": {
+        "r0": {
+          "kind": "observation",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [],
+          "dependencies": [
+            "sensor_0"
+          ]
+        },
+        "r1": {
+          "kind": "observation",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [],
+          "dependencies": [
+            "sensor_1"
+          ]
+        },
+        "r2": {
+          "kind": "observation",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [],
+          "dependencies": [
+            "sensor_2"
+          ]
+        },
+        "r3": {
+          "kind": "observation",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [],
+          "dependencies": [
+            "sensor_3"
+          ]
+        },
+        "r4": {
+          "kind": "observation",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [],
+          "dependencies": [
+            "sensor_4"
+          ]
+        },
+        "r5": {
+          "kind": "observation",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [],
+          "dependencies": [
+            "sensor_5"
+          ]
+        },
+        "r6": {
+          "kind": "observation",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [],
+          "dependencies": [
+            "sensor_6"
+          ]
+        },
+        "r7": {
+          "kind": "observation",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [],
+          "dependencies": [
+            "sensor_7"
+          ]
+        },
+        "r8": {
+          "kind": "observation",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [],
+          "dependencies": [
+            "sensor_8"
+          ]
+        },
+        "r9": {
+          "kind": "observation",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [],
+          "dependencies": [
+            "sensor_9"
+          ]
+        }
+      },
+      "entries": [
+        "r0",
+        "r1"
+      ],
+      "options": {
+        "coverage": false
+      },
+      "expected": "FOG_HOLD",
+      "verdict": "FOG_HOLD",
+      "declared_disjoint_group_count": 2,
+      "selected_groups": [
+        "r0",
+        "r1"
+      ],
+      "read": [
+        "r0",
+        "r1"
+      ],
+      "unknown": [],
+      "conflicts": [],
+      "rejected": [],
+      "supports": [
+        {
+          "report": "r0",
+          "roots": [
+            "r0"
+          ],
+          "dependencies": [
+            "sensor_0"
+          ],
+          "claim": "BLUE"
+        },
+        {
+          "report": "r1",
+          "roots": [
+            "r1"
+          ],
+          "dependencies": [
+            "sensor_1"
+          ],
+          "claim": "BLUE"
+        }
+      ],
+      "authorization": false
+    },
+    {
+      "name": "budget_exhausted",
+      "records": {
+        "r0": {
+          "kind": "observation",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [],
+          "dependencies": [
+            "sensor_0"
+          ]
+        },
+        "r1": {
+          "kind": "observation",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [],
+          "dependencies": [
+            "sensor_1"
+          ]
+        },
+        "r2": {
+          "kind": "observation",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [],
+          "dependencies": [
+            "sensor_2"
+          ]
+        },
+        "r3": {
+          "kind": "observation",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [],
+          "dependencies": [
+            "sensor_3"
+          ]
+        },
+        "r4": {
+          "kind": "observation",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [],
+          "dependencies": [
+            "sensor_4"
+          ]
+        },
+        "r5": {
+          "kind": "observation",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [],
+          "dependencies": [
+            "sensor_5"
+          ]
+        },
+        "r6": {
+          "kind": "observation",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [],
+          "dependencies": [
+            "sensor_6"
+          ]
+        },
+        "r7": {
+          "kind": "observation",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [],
+          "dependencies": [
+            "sensor_7"
+          ]
+        },
+        "r8": {
+          "kind": "observation",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [],
+          "dependencies": [
+            "sensor_8"
+          ]
+        },
+        "r9": {
+          "kind": "observation",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [],
+          "dependencies": [
+            "sensor_9"
+          ]
+        }
+      },
+      "entries": [
+        "r0",
+        "r1"
+      ],
+      "options": {
+        "budget": 1
+      },
+      "expected": "FOG_HOLD",
+      "verdict": "FOG_HOLD",
+      "declared_disjoint_group_count": 1,
+      "selected_groups": [
+        "r0"
+      ],
+      "read": [
+        "r0"
+      ],
+      "unknown": [
+        [
+          "r1",
+          "BUDGET"
+        ]
+      ],
+      "conflicts": [],
+      "rejected": [],
+      "supports": [
+        {
+          "report": "r0",
+          "roots": [
+            "r0"
+          ],
+          "dependencies": [
+            "sensor_0"
+          ],
+          "claim": "BLUE"
+        }
+      ],
+      "authorization": false
+    },
+    {
+      "name": "tamper",
+      "records": {
+        "r0": {
+          "kind": "observation",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [],
+          "dependencies": [
+            "sensor_0"
+          ]
+        },
+        "r1": {
+          "kind": "observation",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [],
+          "dependencies": [
+            "sensor_1"
+          ]
+        },
+        "r2": {
+          "kind": "observation",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [],
+          "dependencies": [
+            "sensor_2"
+          ]
+        },
+        "r3": {
+          "kind": "observation",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [],
+          "dependencies": [
+            "sensor_3"
+          ]
+        },
+        "r4": {
+          "kind": "observation",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [],
+          "dependencies": [
+            "sensor_4"
+          ]
+        },
+        "r5": {
+          "kind": "observation",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [],
+          "dependencies": [
+            "sensor_5"
+          ]
+        },
+        "r6": {
+          "kind": "observation",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [],
+          "dependencies": [
+            "sensor_6"
+          ]
+        },
+        "r7": {
+          "kind": "observation",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [],
+          "dependencies": [
+            "sensor_7"
+          ]
+        },
+        "r8": {
+          "kind": "observation",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [],
+          "dependencies": [
+            "sensor_8"
+          ]
+        },
+        "r9": {
+          "kind": "observation",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [],
+          "dependencies": [
+            "sensor_9"
+          ]
+        }
+      },
+      "entries": [
+        "r0",
+        "r1"
+      ],
+      "options": {
+        "tamper": "r1"
+      },
+      "expected": "FOG_HOLD",
+      "verdict": "FOG_HOLD",
+      "declared_disjoint_group_count": 1,
+      "selected_groups": [
+        "r0"
+      ],
+      "read": [
+        "r0",
+        "r1"
+      ],
+      "unknown": [
+        [
+          "r1",
+          "DIGEST"
+        ]
+      ],
+      "conflicts": [],
+      "rejected": [],
+      "supports": [
+        {
+          "report": "r0",
+          "roots": [
+            "r0"
+          ],
+          "dependencies": [
+            "sensor_0"
+          ],
+          "claim": "BLUE"
+        }
+      ],
+      "authorization": false
+    },
+    {
+      "name": "blocked_route",
+      "records": {
+        "r0": {
+          "kind": "observation",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [],
+          "dependencies": [
+            "sensor_0"
+          ]
+        },
+        "r1": {
+          "kind": "observation",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [],
+          "dependencies": [
+            "sensor_1"
+          ]
+        },
+        "r2": {
+          "kind": "observation",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [],
+          "dependencies": [
+            "sensor_2"
+          ]
+        },
+        "r3": {
+          "kind": "observation",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [],
+          "dependencies": [
+            "sensor_3"
+          ]
+        },
+        "r4": {
+          "kind": "observation",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [],
+          "dependencies": [
+            "sensor_4"
+          ]
+        },
+        "r5": {
+          "kind": "observation",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [],
+          "dependencies": [
+            "sensor_5"
+          ]
+        },
+        "r6": {
+          "kind": "observation",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [],
+          "dependencies": [
+            "sensor_6"
+          ]
+        },
+        "r7": {
+          "kind": "observation",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [],
+          "dependencies": [
+            "sensor_7"
+          ]
+        },
+        "r8": {
+          "kind": "observation",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [],
+          "dependencies": [
+            "sensor_8"
+          ]
+        },
+        "r9": {
+          "kind": "observation",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [],
+          "dependencies": [
+            "sensor_9"
+          ]
+        }
+      },
+      "entries": [
+        "r0",
+        "r1"
+      ],
+      "options": {
+        "gate": "external"
+      },
+      "expected": "ROUTE_HOLD",
+      "verdict": "ROUTE_HOLD",
+      "declared_disjoint_group_count": 0,
+      "selected_groups": [],
+      "read": [],
+      "unknown": [],
+      "conflicts": [],
+      "rejected": [],
+      "supports": [],
+      "authorization": false
+    },
+    {
+      "name": "impostor",
+      "records": {
+        "r0": {
+          "kind": "observation",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [],
+          "dependencies": [
+            "sensor_0"
+          ]
+        },
+        "r1": {
+          "kind": "observation",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [],
+          "dependencies": [
+            "sensor_1"
+          ]
+        },
+        "r2": {
+          "kind": "observation",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [],
+          "dependencies": [
+            "sensor_2"
+          ]
+        },
+        "r3": {
+          "kind": "observation",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [],
+          "dependencies": [
+            "sensor_3"
+          ]
+        },
+        "r4": {
+          "kind": "observation",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [],
+          "dependencies": [
+            "sensor_4"
+          ]
+        },
+        "r5": {
+          "kind": "observation",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [],
+          "dependencies": [
+            "sensor_5"
+          ]
+        },
+        "r6": {
+          "kind": "observation",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [],
+          "dependencies": [
+            "sensor_6"
+          ]
+        },
+        "r7": {
+          "kind": "observation",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [],
+          "dependencies": [
+            "sensor_7"
+          ]
+        },
+        "r8": {
+          "kind": "observation",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [],
+          "dependencies": [
+            "sensor_8"
+          ]
+        },
+        "r9": {
+          "kind": "observation",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [],
+          "dependencies": [
+            "sensor_9"
+          ]
+        }
+      },
+      "entries": [
+        "r0",
+        "r1"
+      ],
+      "options": {
+        "gate": "impostor"
+      },
+      "expected": "ROUTE_HOLD",
+      "verdict": "ROUTE_HOLD",
+      "declared_disjoint_group_count": 0,
+      "selected_groups": [],
+      "read": [],
+      "unknown": [],
+      "conflicts": [],
+      "rejected": [],
+      "supports": [],
+      "authorization": false
+    },
+    {
+      "name": "missing_dependency_declaration",
+      "records": {
+        "a": {
+          "kind": "observation",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [],
+          "dependencies": [
+            "sensor_0"
+          ]
+        },
+        "b": {
+          "kind": "observation",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [],
+          "dependencies": []
+        }
+      },
+      "entries": [
+        "a",
+        "b"
+      ],
+      "options": {},
+      "expected": "FOG_HOLD",
+      "verdict": "FOG_HOLD",
+      "declared_disjoint_group_count": 1,
+      "selected_groups": [
+        "a"
+      ],
+      "read": [
+        "a",
+        "b"
+      ],
+      "unknown": [
+        [
+          "b",
+          "UNSUPPORTED_LINEAGE"
+        ]
+      ],
+      "conflicts": [],
+      "rejected": [],
+      "supports": [
+        {
+          "report": "a",
+          "roots": [
+            "a"
+          ],
+          "dependencies": [
+            "sensor_0"
+          ],
+          "claim": "BLUE"
+        }
+      ],
+      "authorization": false
+    },
+    {
+      "name": "overlapping_summary",
+      "records": {
+        "a": {
+          "kind": "observation",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [],
+          "dependencies": [
+            "sensor_0"
+          ]
+        },
+        "b": {
+          "kind": "observation",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [],
+          "dependencies": [
+            "sensor_1"
+          ]
+        },
+        "c": {
+          "kind": "derived",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [
+            "a",
+            "b"
+          ],
+          "dependencies": []
+        }
+      },
+      "entries": [
+        "a",
+        "b",
+        "c"
+      ],
+      "options": {},
+      "expected": "MULTIPLE_DECLARED_GROUPS",
+      "verdict": "MULTIPLE_DECLARED_GROUPS",
+      "declared_disjoint_group_count": 2,
+      "selected_groups": [
+        "a",
+        "b"
+      ],
+      "read": [
+        "a",
+        "b",
+        "c"
+      ],
+      "unknown": [],
+      "conflicts": [],
+      "rejected": [],
+      "supports": [
+        {
+          "report": "a",
+          "roots": [
+            "a"
+          ],
+          "dependencies": [
+            "sensor_0"
+          ],
+          "claim": "BLUE"
+        },
+        {
+          "report": "b",
+          "roots": [
+            "b"
+          ],
+          "dependencies": [
+            "sensor_1"
+          ],
+          "claim": "BLUE"
+        },
+        {
+          "report": "c",
+          "roots": [
+            "a",
+            "b"
+          ],
+          "dependencies": [
+            "sensor_0",
+            "sensor_1"
+          ],
+          "claim": "BLUE"
+        }
+      ],
+      "authorization": false
+    },
+    {
+      "name": "hidden_shared_origin",
+      "records": {
+        "r0": {
+          "kind": "observation",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [],
+          "dependencies": [
+            "sensor_0"
+          ]
+        },
+        "r1": {
+          "kind": "observation",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [],
+          "dependencies": [
+            "sensor_1"
+          ]
+        },
+        "r2": {
+          "kind": "observation",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [],
+          "dependencies": [
+            "sensor_2"
+          ]
+        },
+        "r3": {
+          "kind": "observation",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [],
+          "dependencies": [
+            "sensor_3"
+          ]
+        },
+        "r4": {
+          "kind": "observation",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [],
+          "dependencies": [
+            "sensor_4"
+          ]
+        },
+        "r5": {
+          "kind": "observation",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [],
+          "dependencies": [
+            "sensor_5"
+          ]
+        },
+        "r6": {
+          "kind": "observation",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [],
+          "dependencies": [
+            "sensor_6"
+          ]
+        },
+        "r7": {
+          "kind": "observation",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [],
+          "dependencies": [
+            "sensor_7"
+          ]
+        },
+        "r8": {
+          "kind": "observation",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [],
+          "dependencies": [
+            "sensor_8"
+          ]
+        },
+        "r9": {
+          "kind": "observation",
+          "variant": "A",
+          "rev": 2,
+          "claim": "BLUE",
+          "parents": [],
+          "dependencies": [
+            "sensor_9"
+          ]
+        }
+      },
+      "entries": [
+        "r0",
+        "r1"
+      ],
+      "options": {},
+      "expected": "MULTIPLE_DECLARED_GROUPS",
+      "verdict": "MULTIPLE_DECLARED_GROUPS",
+      "declared_disjoint_group_count": 2,
+      "selected_groups": [
+        "r0",
+        "r1"
+      ],
+      "read": [
+        "r0",
+        "r1"
+      ],
+      "unknown": [],
+      "conflicts": [],
+      "rejected": [],
+      "supports": [
+        {
+          "report": "r0",
+          "roots": [
+            "r0"
+          ],
+          "dependencies": [
+            "sensor_0"
+          ],
+          "claim": "BLUE"
+        },
+        {
+          "report": "r1",
+          "roots": [
+            "r1"
+          ],
+          "dependencies": [
+            "sensor_1"
+          ],
+          "claim": "BLUE"
+        }
+      ],
+      "authorization": false
+    }
+  ],
+  "hidden_world_counterexample": [
+    {
+      "name": "independent",
+      "actual_dependencies": {
+        "r0": "sensor_0",
+        "r1": "sensor_1"
+      },
+      "visible_result": 2,
+      "actual_distinct_dependency_count": 2
+    },
+    {
+      "name": "concealed_common_origin",
+      "actual_dependencies": {
+        "r0": "common",
+        "r1": "common"
+      },
+      "visible_result": 2,
+      "actual_distinct_dependency_count": 1
+    }
+  ],
+  "authorization": false,
+  "final_invention": null
+}

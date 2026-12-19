@@ -1,0 +1,2200 @@
+{
+  "scope": "local controlled masks and injected data-path failures, no Qwen inference, no remote authentication or general instrument trust",
+  "parent_sha256": "89221076adabb3ee4aa21c44634b3d3155ca52b7b90aca46a03af3fb8ee158f1",
+  "checks": [
+    "original parent pin",
+    "square_rectangle baseline",
+    "square_rectangle guarded",
+    "square_rectangle same probe sequence",
+    "translated_square baseline",
+    "translated_square guarded",
+    "translated_square same probe sequence",
+    "horizontal_L baseline",
+    "horizontal_L guarded",
+    "horizontal_L same probe sequence",
+    "vertical_L baseline",
+    "vertical_L guarded",
+    "vertical_L same probe sequence",
+    "diagonal_stair baseline",
+    "diagonal_stair guarded",
+    "diagonal_stair same probe sequence",
+    "notched_square_mirror baseline",
+    "notched_square_mirror guarded",
+    "notched_square_mirror same probe sequence",
+    "identical_mask baseline",
+    "identical_mask guarded",
+    "identical_mask same probe sequence",
+    "stale_source baseline observed",
+    "stale_source guarded instrument HOLD",
+    "stale_source reason",
+    "wrong_stage baseline observed",
+    "wrong_stage guarded instrument HOLD",
+    "wrong_stage reason",
+    "coherent_wrong_base baseline observed",
+    "coherent_wrong_base guarded instrument HOLD",
+    "coherent_wrong_base reason",
+    "coherent_wrong_quadrant baseline observed",
+    "coherent_wrong_quadrant guarded instrument HOLD",
+    "coherent_wrong_quadrant reason",
+    "masked_difference guarded instrument HOLD",
+    "masked_difference reason",
+    "outage baseline observed",
+    "outage guarded instrument HOLD",
+    "distinct masks with same features remain INFORMATION_HOLD",
+    "identical control remains INFORMATION_HOLD",
+    "parent unchanged",
+    "donor unchanged GPOS_WunderKinder_033_Artificial_Eye_2026-11-25.zip",
+    "donor unchanged GPOS_Abominations_Technical_Transfer_PASS04_2026-11-26.zip"
+  ],
+  "donor_checks": [
+    "pin GPOS_WunderKinder_033_Artificial_Eye_2026-11-25.zip",
+    "pin GPOS_Abominations_Technical_Transfer_PASS04_2026-11-26.zip",
+    "Eye CRC",
+    "PASS04 CRC",
+    "historical modeled price table",
+    "two original Basket functions"
+  ],
+  "normal": [
+    {
+      "name": "square_rectangle",
+      "pixel_equal": false,
+      "unguarded": {
+        "verdict": "DISTINGUISHED",
+        "route": {
+          "result": "DISTINGUISHED",
+          "trace": [
+            [
+              "base_six",
+              "BASE_DIFF"
+            ]
+          ],
+          "mask": 1,
+          "cost": 1,
+          "elapsed_ms": 7.55794,
+          "error": null
+        },
+        "records": [
+          {
+            "instrument": "base_six",
+            "packets": [
+              {
+                "source_sha256": "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0",
+                "instrument": 0,
+                "reading": [
+                  200,
+                  760,
+                  10,
+                  10,
+                  20,
+                  20
+                ],
+                "pcm_sha256": "12c12639fc040084c846c5fc9fde9a7e213c55c2fb5e84e5cbe89bfde280ff29"
+              },
+              {
+                "source_sha256": "e55bc97ad27eb6f3efee4ee73119b90d6167104de4e585f7790f8f27c148546c",
+                "instrument": 0,
+                "reading": [
+                  200,
+                  960,
+                  10,
+                  10,
+                  40,
+                  10
+                ],
+                "pcm_sha256": "f5127c53aa7e816277e706c2689d7b1077d3f5243b926666540eb5d986378a8c"
+              }
+            ]
+          }
+        ],
+        "witness_reason": [],
+        "source_sha256": [
+          "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0",
+          "e55bc97ad27eb6f3efee4ee73119b90d6167104de4e585f7790f8f27c148546c"
+        ]
+      },
+      "guarded": {
+        "verdict": "DISTINGUISHED",
+        "route": {
+          "result": "DISTINGUISHED",
+          "trace": [
+            [
+              "base_six",
+              "BASE_DIFF"
+            ]
+          ],
+          "mask": 1,
+          "cost": 1,
+          "elapsed_ms": 5.969575,
+          "error": null
+        },
+        "records": [
+          {
+            "instrument": "base_six",
+            "packets": [
+              {
+                "source_sha256": "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0",
+                "instrument": 0,
+                "reading": [
+                  200,
+                  760,
+                  10,
+                  10,
+                  20,
+                  20
+                ],
+                "pcm_sha256": "12c12639fc040084c846c5fc9fde9a7e213c55c2fb5e84e5cbe89bfde280ff29"
+              },
+              {
+                "source_sha256": "e55bc97ad27eb6f3efee4ee73119b90d6167104de4e585f7790f8f27c148546c",
+                "instrument": 0,
+                "reading": [
+                  200,
+                  960,
+                  10,
+                  10,
+                  40,
+                  10
+                ],
+                "pcm_sha256": "f5127c53aa7e816277e706c2689d7b1077d3f5243b926666540eb5d986378a8c"
+              }
+            ]
+          }
+        ],
+        "witness_reason": [],
+        "source_sha256": [
+          "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0",
+          "e55bc97ad27eb6f3efee4ee73119b90d6167104de4e585f7790f8f27c148546c"
+        ]
+      }
+    },
+    {
+      "name": "translated_square",
+      "pixel_equal": false,
+      "unguarded": {
+        "verdict": "DISTINGUISHED",
+        "route": {
+          "result": "DISTINGUISHED",
+          "trace": [
+            [
+              "base_six",
+              "BASE_DIFF"
+            ]
+          ],
+          "mask": 1,
+          "cost": 1,
+          "elapsed_ms": 6.162094,
+          "error": null
+        },
+        "records": [
+          {
+            "instrument": "base_six",
+            "packets": [
+              {
+                "source_sha256": "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0",
+                "instrument": 0,
+                "reading": [
+                  200,
+                  760,
+                  10,
+                  10,
+                  20,
+                  20
+                ],
+                "pcm_sha256": "12c12639fc040084c846c5fc9fde9a7e213c55c2fb5e84e5cbe89bfde280ff29"
+              },
+              {
+                "source_sha256": "c2126641e22c07b99a43151014c2c1f56ceb9394b0ecd3fb083fbb079fa24f9d",
+                "instrument": 0,
+                "reading": [
+                  200,
+                  760,
+                  30,
+                  30,
+                  20,
+                  20
+                ],
+                "pcm_sha256": "0b931b9c3224ed5e0ad8b2cb91294be376f30ec782843d2c8bc944d08d174c74"
+              }
+            ]
+          }
+        ],
+        "witness_reason": [],
+        "source_sha256": [
+          "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0",
+          "c2126641e22c07b99a43151014c2c1f56ceb9394b0ecd3fb083fbb079fa24f9d"
+        ]
+      },
+      "guarded": {
+        "verdict": "DISTINGUISHED",
+        "route": {
+          "result": "DISTINGUISHED",
+          "trace": [
+            [
+              "base_six",
+              "BASE_DIFF"
+            ]
+          ],
+          "mask": 1,
+          "cost": 1,
+          "elapsed_ms": 5.783065,
+          "error": null
+        },
+        "records": [
+          {
+            "instrument": "base_six",
+            "packets": [
+              {
+                "source_sha256": "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0",
+                "instrument": 0,
+                "reading": [
+                  200,
+                  760,
+                  10,
+                  10,
+                  20,
+                  20
+                ],
+                "pcm_sha256": "12c12639fc040084c846c5fc9fde9a7e213c55c2fb5e84e5cbe89bfde280ff29"
+              },
+              {
+                "source_sha256": "c2126641e22c07b99a43151014c2c1f56ceb9394b0ecd3fb083fbb079fa24f9d",
+                "instrument": 0,
+                "reading": [
+                  200,
+                  760,
+                  30,
+                  30,
+                  20,
+                  20
+                ],
+                "pcm_sha256": "0b931b9c3224ed5e0ad8b2cb91294be376f30ec782843d2c8bc944d08d174c74"
+              }
+            ]
+          }
+        ],
+        "witness_reason": [],
+        "source_sha256": [
+          "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0",
+          "c2126641e22c07b99a43151014c2c1f56ceb9394b0ecd3fb083fbb079fa24f9d"
+        ]
+      }
+    },
+    {
+      "name": "horizontal_L",
+      "pixel_equal": false,
+      "unguarded": {
+        "verdict": "DISTINGUISHED",
+        "route": {
+          "result": "DISTINGUISHED",
+          "trace": [
+            [
+              "base_six",
+              "BASE_SAME"
+            ],
+            [
+              "centroid_y",
+              false
+            ],
+            [
+              "quadrant_counts",
+              true
+            ]
+          ],
+          "mask": 13,
+          "cost": 8,
+          "elapsed_ms": 22.396754,
+          "error": null
+        },
+        "records": [
+          {
+            "instrument": "base_six",
+            "packets": [
+              {
+                "source_sha256": "10d67833fd7b1a1cf9d4e9d6425964d879ac637810791ea1f1e335a9215255d2",
+                "instrument": 0,
+                "reading": [
+                  150,
+                  754,
+                  10,
+                  10,
+                  20,
+                  20
+                ],
+                "pcm_sha256": "13e1ca288da1c7a866536e4c0f58215c430185428a53bead6cf0fdd756a4ceaf"
+              },
+              {
+                "source_sha256": "cc7679ff298fe7b64e5dea0faf9d40c7c72e369524b54f5c18485b54e99e91ae",
+                "instrument": 0,
+                "reading": [
+                  150,
+                  754,
+                  10,
+                  10,
+                  20,
+                  20
+                ],
+                "pcm_sha256": "13e1ca288da1c7a866536e4c0f58215c430185428a53bead6cf0fdd756a4ceaf"
+              }
+            ]
+          },
+          {
+            "instrument": "centroid_y",
+            "packets": [
+              {
+                "source_sha256": "10d67833fd7b1a1cf9d4e9d6425964d879ac637810791ea1f1e335a9215255d2",
+                "instrument": 2,
+                "reading": [
+                  212
+                ],
+                "pcm_sha256": "6ad9582526da90bee6f8138526d5c38a66ffbd52a89745c1babc93dad498724d"
+              },
+              {
+                "source_sha256": "cc7679ff298fe7b64e5dea0faf9d40c7c72e369524b54f5c18485b54e99e91ae",
+                "instrument": 2,
+                "reading": [
+                  212
+                ],
+                "pcm_sha256": "6ad9582526da90bee6f8138526d5c38a66ffbd52a89745c1babc93dad498724d"
+              }
+            ]
+          },
+          {
+            "instrument": "quadrant_counts",
+            "packets": [
+              {
+                "source_sha256": "10d67833fd7b1a1cf9d4e9d6425964d879ac637810791ea1f1e335a9215255d2",
+                "instrument": 3,
+                "reading": [
+                  100,
+                  0,
+                  100,
+                  100
+                ],
+                "pcm_sha256": "ef54bcf98d3c6eec80f40c648b52b3073f6e928f381f1c9d41dc49aef0dd1ebe"
+              },
+              {
+                "source_sha256": "cc7679ff298fe7b64e5dea0faf9d40c7c72e369524b54f5c18485b54e99e91ae",
+                "instrument": 3,
+                "reading": [
+                  0,
+                  100,
+                  100,
+                  100
+                ],
+                "pcm_sha256": "a6859285bbbd6881ee9498aa08f4a5b974ac819bf676dea131653f7abc24f188"
+              }
+            ]
+          }
+        ],
+        "witness_reason": [],
+        "source_sha256": [
+          "10d67833fd7b1a1cf9d4e9d6425964d879ac637810791ea1f1e335a9215255d2",
+          "cc7679ff298fe7b64e5dea0faf9d40c7c72e369524b54f5c18485b54e99e91ae"
+        ]
+      },
+      "guarded": {
+        "verdict": "DISTINGUISHED",
+        "route": {
+          "result": "DISTINGUISHED",
+          "trace": [
+            [
+              "base_six",
+              "BASE_SAME"
+            ],
+            [
+              "centroid_y",
+              false
+            ],
+            [
+              "quadrant_counts",
+              true
+            ]
+          ],
+          "mask": 13,
+          "cost": 8,
+          "elapsed_ms": 12.645825,
+          "error": null
+        },
+        "records": [
+          {
+            "instrument": "base_six",
+            "packets": [
+              {
+                "source_sha256": "10d67833fd7b1a1cf9d4e9d6425964d879ac637810791ea1f1e335a9215255d2",
+                "instrument": 0,
+                "reading": [
+                  150,
+                  754,
+                  10,
+                  10,
+                  20,
+                  20
+                ],
+                "pcm_sha256": "13e1ca288da1c7a866536e4c0f58215c430185428a53bead6cf0fdd756a4ceaf"
+              },
+              {
+                "source_sha256": "cc7679ff298fe7b64e5dea0faf9d40c7c72e369524b54f5c18485b54e99e91ae",
+                "instrument": 0,
+                "reading": [
+                  150,
+                  754,
+                  10,
+                  10,
+                  20,
+                  20
+                ],
+                "pcm_sha256": "13e1ca288da1c7a866536e4c0f58215c430185428a53bead6cf0fdd756a4ceaf"
+              }
+            ]
+          },
+          {
+            "instrument": "centroid_y",
+            "packets": [
+              {
+                "source_sha256": "10d67833fd7b1a1cf9d4e9d6425964d879ac637810791ea1f1e335a9215255d2",
+                "instrument": 2,
+                "reading": [
+                  212
+                ],
+                "pcm_sha256": "6ad9582526da90bee6f8138526d5c38a66ffbd52a89745c1babc93dad498724d"
+              },
+              {
+                "source_sha256": "cc7679ff298fe7b64e5dea0faf9d40c7c72e369524b54f5c18485b54e99e91ae",
+                "instrument": 2,
+                "reading": [
+                  212
+                ],
+                "pcm_sha256": "6ad9582526da90bee6f8138526d5c38a66ffbd52a89745c1babc93dad498724d"
+              }
+            ]
+          },
+          {
+            "instrument": "quadrant_counts",
+            "packets": [
+              {
+                "source_sha256": "10d67833fd7b1a1cf9d4e9d6425964d879ac637810791ea1f1e335a9215255d2",
+                "instrument": 3,
+                "reading": [
+                  100,
+                  0,
+                  100,
+                  100
+                ],
+                "pcm_sha256": "ef54bcf98d3c6eec80f40c648b52b3073f6e928f381f1c9d41dc49aef0dd1ebe"
+              },
+              {
+                "source_sha256": "cc7679ff298fe7b64e5dea0faf9d40c7c72e369524b54f5c18485b54e99e91ae",
+                "instrument": 3,
+                "reading": [
+                  0,
+                  100,
+                  100,
+                  100
+                ],
+                "pcm_sha256": "a6859285bbbd6881ee9498aa08f4a5b974ac819bf676dea131653f7abc24f188"
+              }
+            ]
+          }
+        ],
+        "witness_reason": [],
+        "source_sha256": [
+          "10d67833fd7b1a1cf9d4e9d6425964d879ac637810791ea1f1e335a9215255d2",
+          "cc7679ff298fe7b64e5dea0faf9d40c7c72e369524b54f5c18485b54e99e91ae"
+        ]
+      }
+    },
+    {
+      "name": "vertical_L",
+      "pixel_equal": false,
+      "unguarded": {
+        "verdict": "DISTINGUISHED",
+        "route": {
+          "result": "DISTINGUISHED",
+          "trace": [
+            [
+              "base_six",
+              "BASE_SAME"
+            ],
+            [
+              "centroid_y",
+              true
+            ]
+          ],
+          "mask": 5,
+          "cost": 5,
+          "elapsed_ms": 7.337368,
+          "error": null
+        },
+        "records": [
+          {
+            "instrument": "base_six",
+            "packets": [
+              {
+                "source_sha256": "10d67833fd7b1a1cf9d4e9d6425964d879ac637810791ea1f1e335a9215255d2",
+                "instrument": 0,
+                "reading": [
+                  150,
+                  754,
+                  10,
+                  10,
+                  20,
+                  20
+                ],
+                "pcm_sha256": "13e1ca288da1c7a866536e4c0f58215c430185428a53bead6cf0fdd756a4ceaf"
+              },
+              {
+                "source_sha256": "d3e1902a36d82a224fc02563054bf30bd179aa01cae623303178917164875742",
+                "instrument": 0,
+                "reading": [
+                  150,
+                  754,
+                  10,
+                  10,
+                  20,
+                  20
+                ],
+                "pcm_sha256": "13e1ca288da1c7a866536e4c0f58215c430185428a53bead6cf0fdd756a4ceaf"
+              }
+            ]
+          },
+          {
+            "instrument": "centroid_y",
+            "packets": [
+              {
+                "source_sha256": "10d67833fd7b1a1cf9d4e9d6425964d879ac637810791ea1f1e335a9215255d2",
+                "instrument": 2,
+                "reading": [
+                  212
+                ],
+                "pcm_sha256": "6ad9582526da90bee6f8138526d5c38a66ffbd52a89745c1babc93dad498724d"
+              },
+              {
+                "source_sha256": "d3e1902a36d82a224fc02563054bf30bd179aa01cae623303178917164875742",
+                "instrument": 2,
+                "reading": [
+                  178
+                ],
+                "pcm_sha256": "f735196609589866fb575320f4ccefab5185eea7a56a1fab456ce3c027d9bc8f"
+              }
+            ]
+          }
+        ],
+        "witness_reason": [],
+        "source_sha256": [
+          "10d67833fd7b1a1cf9d4e9d6425964d879ac637810791ea1f1e335a9215255d2",
+          "d3e1902a36d82a224fc02563054bf30bd179aa01cae623303178917164875742"
+        ]
+      },
+      "guarded": {
+        "verdict": "DISTINGUISHED",
+        "route": {
+          "result": "DISTINGUISHED",
+          "trace": [
+            [
+              "base_six",
+              "BASE_SAME"
+            ],
+            [
+              "centroid_y",
+              true
+            ]
+          ],
+          "mask": 5,
+          "cost": 5,
+          "elapsed_ms": 6.966502,
+          "error": null
+        },
+        "records": [
+          {
+            "instrument": "base_six",
+            "packets": [
+              {
+                "source_sha256": "10d67833fd7b1a1cf9d4e9d6425964d879ac637810791ea1f1e335a9215255d2",
+                "instrument": 0,
+                "reading": [
+                  150,
+                  754,
+                  10,
+                  10,
+                  20,
+                  20
+                ],
+                "pcm_sha256": "13e1ca288da1c7a866536e4c0f58215c430185428a53bead6cf0fdd756a4ceaf"
+              },
+              {
+                "source_sha256": "d3e1902a36d82a224fc02563054bf30bd179aa01cae623303178917164875742",
+                "instrument": 0,
+                "reading": [
+                  150,
+                  754,
+                  10,
+                  10,
+                  20,
+                  20
+                ],
+                "pcm_sha256": "13e1ca288da1c7a866536e4c0f58215c430185428a53bead6cf0fdd756a4ceaf"
+              }
+            ]
+          },
+          {
+            "instrument": "centroid_y",
+            "packets": [
+              {
+                "source_sha256": "10d67833fd7b1a1cf9d4e9d6425964d879ac637810791ea1f1e335a9215255d2",
+                "instrument": 2,
+                "reading": [
+                  212
+                ],
+                "pcm_sha256": "6ad9582526da90bee6f8138526d5c38a66ffbd52a89745c1babc93dad498724d"
+              },
+              {
+                "source_sha256": "d3e1902a36d82a224fc02563054bf30bd179aa01cae623303178917164875742",
+                "instrument": 2,
+                "reading": [
+                  178
+                ],
+                "pcm_sha256": "f735196609589866fb575320f4ccefab5185eea7a56a1fab456ce3c027d9bc8f"
+              }
+            ]
+          }
+        ],
+        "witness_reason": [],
+        "source_sha256": [
+          "10d67833fd7b1a1cf9d4e9d6425964d879ac637810791ea1f1e335a9215255d2",
+          "d3e1902a36d82a224fc02563054bf30bd179aa01cae623303178917164875742"
+        ]
+      }
+    },
+    {
+      "name": "diagonal_stair",
+      "pixel_equal": false,
+      "unguarded": {
+        "verdict": "DISTINGUISHED",
+        "route": {
+          "result": "DISTINGUISHED",
+          "trace": [
+            [
+              "base_six",
+              "BASE_SAME"
+            ],
+            [
+              "centroid_y",
+              false
+            ],
+            [
+              "quadrant_counts",
+              true
+            ]
+          ],
+          "mask": 13,
+          "cost": 8,
+          "elapsed_ms": 9.870703,
+          "error": null
+        },
+        "records": [
+          {
+            "instrument": "base_six",
+            "packets": [
+              {
+                "source_sha256": "9bf0374222197f01f2dc0ef9dcca9f603c5fb6d928b1c7d0e30466e3ff3e409e",
+                "instrument": 0,
+                "reading": [
+                  64,
+                  577,
+                  10,
+                  10,
+                  16,
+                  16
+                ],
+                "pcm_sha256": "90aecb66f992c2c4b17aaadb41eece77919bb0d6db12b94a387268308d043769"
+              },
+              {
+                "source_sha256": "79a016514dbc98a220a10bbcc4d97dedfcc58e1b045dac778110aced9dd69f7b",
+                "instrument": 0,
+                "reading": [
+                  64,
+                  577,
+                  10,
+                  10,
+                  16,
+                  16
+                ],
+                "pcm_sha256": "90aecb66f992c2c4b17aaadb41eece77919bb0d6db12b94a387268308d043769"
+              }
+            ]
+          },
+          {
+            "instrument": "centroid_y",
+            "packets": [
+              {
+                "source_sha256": "9bf0374222197f01f2dc0ef9dcca9f603c5fb6d928b1c7d0e30466e3ff3e409e",
+                "instrument": 2,
+                "reading": [
+                  175
+                ],
+                "pcm_sha256": "ee4f394c7076a5b142ea15451436676736d5f4571ab1997d190d19827c25dbd3"
+              },
+              {
+                "source_sha256": "79a016514dbc98a220a10bbcc4d97dedfcc58e1b045dac778110aced9dd69f7b",
+                "instrument": 2,
+                "reading": [
+                  175
+                ],
+                "pcm_sha256": "ee4f394c7076a5b142ea15451436676736d5f4571ab1997d190d19827c25dbd3"
+              }
+            ]
+          },
+          {
+            "instrument": "quadrant_counts",
+            "packets": [
+              {
+                "source_sha256": "9bf0374222197f01f2dc0ef9dcca9f603c5fb6d928b1c7d0e30466e3ff3e409e",
+                "instrument": 3,
+                "reading": [
+                  48,
+                  16,
+                  16,
+                  48
+                ],
+                "pcm_sha256": "6a817babdd304a19c43d32186d991f66d9afd1810855313ff254e42fb451b4ff"
+              },
+              {
+                "source_sha256": "79a016514dbc98a220a10bbcc4d97dedfcc58e1b045dac778110aced9dd69f7b",
+                "instrument": 3,
+                "reading": [
+                  16,
+                  48,
+                  48,
+                  16
+                ],
+                "pcm_sha256": "15629ae9ca093a5b34a60eda8d7a63a23232aaa658c7bc99bcf30f67b4cca4a1"
+              }
+            ]
+          }
+        ],
+        "witness_reason": [],
+        "source_sha256": [
+          "9bf0374222197f01f2dc0ef9dcca9f603c5fb6d928b1c7d0e30466e3ff3e409e",
+          "79a016514dbc98a220a10bbcc4d97dedfcc58e1b045dac778110aced9dd69f7b"
+        ]
+      },
+      "guarded": {
+        "verdict": "DISTINGUISHED",
+        "route": {
+          "result": "DISTINGUISHED",
+          "trace": [
+            [
+              "base_six",
+              "BASE_SAME"
+            ],
+            [
+              "centroid_y",
+              false
+            ],
+            [
+              "quadrant_counts",
+              true
+            ]
+          ],
+          "mask": 13,
+          "cost": 8,
+          "elapsed_ms": 10.3479,
+          "error": null
+        },
+        "records": [
+          {
+            "instrument": "base_six",
+            "packets": [
+              {
+                "source_sha256": "9bf0374222197f01f2dc0ef9dcca9f603c5fb6d928b1c7d0e30466e3ff3e409e",
+                "instrument": 0,
+                "reading": [
+                  64,
+                  577,
+                  10,
+                  10,
+                  16,
+                  16
+                ],
+                "pcm_sha256": "90aecb66f992c2c4b17aaadb41eece77919bb0d6db12b94a387268308d043769"
+              },
+              {
+                "source_sha256": "79a016514dbc98a220a10bbcc4d97dedfcc58e1b045dac778110aced9dd69f7b",
+                "instrument": 0,
+                "reading": [
+                  64,
+                  577,
+                  10,
+                  10,
+                  16,
+                  16
+                ],
+                "pcm_sha256": "90aecb66f992c2c4b17aaadb41eece77919bb0d6db12b94a387268308d043769"
+              }
+            ]
+          },
+          {
+            "instrument": "centroid_y",
+            "packets": [
+              {
+                "source_sha256": "9bf0374222197f01f2dc0ef9dcca9f603c5fb6d928b1c7d0e30466e3ff3e409e",
+                "instrument": 2,
+                "reading": [
+                  175
+                ],
+                "pcm_sha256": "ee4f394c7076a5b142ea15451436676736d5f4571ab1997d190d19827c25dbd3"
+              },
+              {
+                "source_sha256": "79a016514dbc98a220a10bbcc4d97dedfcc58e1b045dac778110aced9dd69f7b",
+                "instrument": 2,
+                "reading": [
+                  175
+                ],
+                "pcm_sha256": "ee4f394c7076a5b142ea15451436676736d5f4571ab1997d190d19827c25dbd3"
+              }
+            ]
+          },
+          {
+            "instrument": "quadrant_counts",
+            "packets": [
+              {
+                "source_sha256": "9bf0374222197f01f2dc0ef9dcca9f603c5fb6d928b1c7d0e30466e3ff3e409e",
+                "instrument": 3,
+                "reading": [
+                  48,
+                  16,
+                  16,
+                  48
+                ],
+                "pcm_sha256": "6a817babdd304a19c43d32186d991f66d9afd1810855313ff254e42fb451b4ff"
+              },
+              {
+                "source_sha256": "79a016514dbc98a220a10bbcc4d97dedfcc58e1b045dac778110aced9dd69f7b",
+                "instrument": 3,
+                "reading": [
+                  16,
+                  48,
+                  48,
+                  16
+                ],
+                "pcm_sha256": "15629ae9ca093a5b34a60eda8d7a63a23232aaa658c7bc99bcf30f67b4cca4a1"
+              }
+            ]
+          }
+        ],
+        "witness_reason": [],
+        "source_sha256": [
+          "9bf0374222197f01f2dc0ef9dcca9f603c5fb6d928b1c7d0e30466e3ff3e409e",
+          "79a016514dbc98a220a10bbcc4d97dedfcc58e1b045dac778110aced9dd69f7b"
+        ]
+      }
+    },
+    {
+      "name": "notched_square_mirror",
+      "pixel_equal": false,
+      "unguarded": {
+        "verdict": "INFORMATION_HOLD",
+        "route": {
+          "result": "HOLD",
+          "trace": [
+            [
+              "base_six",
+              "BASE_SAME"
+            ],
+            [
+              "centroid_y",
+              false
+            ],
+            [
+              "quadrant_counts",
+              false
+            ],
+            [
+              "centroid_x",
+              false
+            ]
+          ],
+          "mask": 15,
+          "cost": 14,
+          "elapsed_ms": 12.582485,
+          "error": null
+        },
+        "records": [
+          {
+            "instrument": "base_six",
+            "packets": [
+              {
+                "source_sha256": "5f4c4224a82b98f1323d2d82a7f8c29a49926ccf181d9a1497e7fe35cbe26752",
+                "instrument": 0,
+                "reading": [
+                  256,
+                  1193,
+                  10,
+                  10,
+                  24,
+                  24
+                ],
+                "pcm_sha256": "929c040f6b56615c656693b74363f627a1bdab029816d6d038353c6a15843cb6"
+              },
+              {
+                "source_sha256": "8dac69046e8e88c0725481ffefde95316cc8f0985ffbccbf11723b2e96baf8b9",
+                "instrument": 0,
+                "reading": [
+                  256,
+                  1193,
+                  10,
+                  10,
+                  24,
+                  24
+                ],
+                "pcm_sha256": "929c040f6b56615c656693b74363f627a1bdab029816d6d038353c6a15843cb6"
+              }
+            ]
+          },
+          {
+            "instrument": "centroid_y",
+            "packets": [
+              {
+                "source_sha256": "5f4c4224a82b98f1323d2d82a7f8c29a49926ccf181d9a1497e7fe35cbe26752",
+                "instrument": 2,
+                "reading": [
+                  215
+                ],
+                "pcm_sha256": "b9c77ffb068b057214b7d552eaba79b64921ff15541053c41119f4f681053b58"
+              },
+              {
+                "source_sha256": "8dac69046e8e88c0725481ffefde95316cc8f0985ffbccbf11723b2e96baf8b9",
+                "instrument": 2,
+                "reading": [
+                  215
+                ],
+                "pcm_sha256": "b9c77ffb068b057214b7d552eaba79b64921ff15541053c41119f4f681053b58"
+              }
+            ]
+          },
+          {
+            "instrument": "quadrant_counts",
+            "packets": [
+              {
+                "source_sha256": "5f4c4224a82b98f1323d2d82a7f8c29a49926ccf181d9a1497e7fe35cbe26752",
+                "instrument": 3,
+                "reading": [
+                  128,
+                  128,
+                  128,
+                  128
+                ],
+                "pcm_sha256": "6edf44c3db7638a48a89e09820b33d9294ada93522e2fa6653b3adcaf00b2c34"
+              },
+              {
+                "source_sha256": "8dac69046e8e88c0725481ffefde95316cc8f0985ffbccbf11723b2e96baf8b9",
+                "instrument": 3,
+                "reading": [
+                  128,
+                  128,
+                  128,
+                  128
+                ],
+                "pcm_sha256": "6edf44c3db7638a48a89e09820b33d9294ada93522e2fa6653b3adcaf00b2c34"
+              }
+            ]
+          },
+          {
+            "instrument": "centroid_x",
+            "packets": [
+              {
+                "source_sha256": "5f4c4224a82b98f1323d2d82a7f8c29a49926ccf181d9a1497e7fe35cbe26752",
+                "instrument": 1,
+                "reading": [
+                  215
+                ],
+                "pcm_sha256": "b9c77ffb068b057214b7d552eaba79b64921ff15541053c41119f4f681053b58"
+              },
+              {
+                "source_sha256": "8dac69046e8e88c0725481ffefde95316cc8f0985ffbccbf11723b2e96baf8b9",
+                "instrument": 1,
+                "reading": [
+                  215
+                ],
+                "pcm_sha256": "b9c77ffb068b057214b7d552eaba79b64921ff15541053c41119f4f681053b58"
+              }
+            ]
+          }
+        ],
+        "witness_reason": [],
+        "source_sha256": [
+          "5f4c4224a82b98f1323d2d82a7f8c29a49926ccf181d9a1497e7fe35cbe26752",
+          "8dac69046e8e88c0725481ffefde95316cc8f0985ffbccbf11723b2e96baf8b9"
+        ]
+      },
+      "guarded": {
+        "verdict": "INFORMATION_HOLD",
+        "route": {
+          "result": "HOLD",
+          "trace": [
+            [
+              "base_six",
+              "BASE_SAME"
+            ],
+            [
+              "centroid_y",
+              false
+            ],
+            [
+              "quadrant_counts",
+              false
+            ],
+            [
+              "centroid_x",
+              false
+            ]
+          ],
+          "mask": 15,
+          "cost": 14,
+          "elapsed_ms": 12.83802,
+          "error": null
+        },
+        "records": [
+          {
+            "instrument": "base_six",
+            "packets": [
+              {
+                "source_sha256": "5f4c4224a82b98f1323d2d82a7f8c29a49926ccf181d9a1497e7fe35cbe26752",
+                "instrument": 0,
+                "reading": [
+                  256,
+                  1193,
+                  10,
+                  10,
+                  24,
+                  24
+                ],
+                "pcm_sha256": "929c040f6b56615c656693b74363f627a1bdab029816d6d038353c6a15843cb6"
+              },
+              {
+                "source_sha256": "8dac69046e8e88c0725481ffefde95316cc8f0985ffbccbf11723b2e96baf8b9",
+                "instrument": 0,
+                "reading": [
+                  256,
+                  1193,
+                  10,
+                  10,
+                  24,
+                  24
+                ],
+                "pcm_sha256": "929c040f6b56615c656693b74363f627a1bdab029816d6d038353c6a15843cb6"
+              }
+            ]
+          },
+          {
+            "instrument": "centroid_y",
+            "packets": [
+              {
+                "source_sha256": "5f4c4224a82b98f1323d2d82a7f8c29a49926ccf181d9a1497e7fe35cbe26752",
+                "instrument": 2,
+                "reading": [
+                  215
+                ],
+                "pcm_sha256": "b9c77ffb068b057214b7d552eaba79b64921ff15541053c41119f4f681053b58"
+              },
+              {
+                "source_sha256": "8dac69046e8e88c0725481ffefde95316cc8f0985ffbccbf11723b2e96baf8b9",
+                "instrument": 2,
+                "reading": [
+                  215
+                ],
+                "pcm_sha256": "b9c77ffb068b057214b7d552eaba79b64921ff15541053c41119f4f681053b58"
+              }
+            ]
+          },
+          {
+            "instrument": "quadrant_counts",
+            "packets": [
+              {
+                "source_sha256": "5f4c4224a82b98f1323d2d82a7f8c29a49926ccf181d9a1497e7fe35cbe26752",
+                "instrument": 3,
+                "reading": [
+                  128,
+                  128,
+                  128,
+                  128
+                ],
+                "pcm_sha256": "6edf44c3db7638a48a89e09820b33d9294ada93522e2fa6653b3adcaf00b2c34"
+              },
+              {
+                "source_sha256": "8dac69046e8e88c0725481ffefde95316cc8f0985ffbccbf11723b2e96baf8b9",
+                "instrument": 3,
+                "reading": [
+                  128,
+                  128,
+                  128,
+                  128
+                ],
+                "pcm_sha256": "6edf44c3db7638a48a89e09820b33d9294ada93522e2fa6653b3adcaf00b2c34"
+              }
+            ]
+          },
+          {
+            "instrument": "centroid_x",
+            "packets": [
+              {
+                "source_sha256": "5f4c4224a82b98f1323d2d82a7f8c29a49926ccf181d9a1497e7fe35cbe26752",
+                "instrument": 1,
+                "reading": [
+                  215
+                ],
+                "pcm_sha256": "b9c77ffb068b057214b7d552eaba79b64921ff15541053c41119f4f681053b58"
+              },
+              {
+                "source_sha256": "8dac69046e8e88c0725481ffefde95316cc8f0985ffbccbf11723b2e96baf8b9",
+                "instrument": 1,
+                "reading": [
+                  215
+                ],
+                "pcm_sha256": "b9c77ffb068b057214b7d552eaba79b64921ff15541053c41119f4f681053b58"
+              }
+            ]
+          }
+        ],
+        "witness_reason": [],
+        "source_sha256": [
+          "5f4c4224a82b98f1323d2d82a7f8c29a49926ccf181d9a1497e7fe35cbe26752",
+          "8dac69046e8e88c0725481ffefde95316cc8f0985ffbccbf11723b2e96baf8b9"
+        ]
+      }
+    },
+    {
+      "name": "identical_mask",
+      "pixel_equal": true,
+      "unguarded": {
+        "verdict": "INFORMATION_HOLD",
+        "route": {
+          "result": "HOLD",
+          "trace": [
+            [
+              "base_six",
+              "BASE_SAME"
+            ],
+            [
+              "centroid_y",
+              false
+            ],
+            [
+              "quadrant_counts",
+              false
+            ],
+            [
+              "centroid_x",
+              false
+            ]
+          ],
+          "mask": 15,
+          "cost": 14,
+          "elapsed_ms": 12.695976,
+          "error": null
+        },
+        "records": [
+          {
+            "instrument": "base_six",
+            "packets": [
+              {
+                "source_sha256": "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0",
+                "instrument": 0,
+                "reading": [
+                  200,
+                  760,
+                  10,
+                  10,
+                  20,
+                  20
+                ],
+                "pcm_sha256": "12c12639fc040084c846c5fc9fde9a7e213c55c2fb5e84e5cbe89bfde280ff29"
+              },
+              {
+                "source_sha256": "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0",
+                "instrument": 0,
+                "reading": [
+                  200,
+                  760,
+                  10,
+                  10,
+                  20,
+                  20
+                ],
+                "pcm_sha256": "12c12639fc040084c846c5fc9fde9a7e213c55c2fb5e84e5cbe89bfde280ff29"
+              }
+            ]
+          },
+          {
+            "instrument": "centroid_y",
+            "packets": [
+              {
+                "source_sha256": "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0",
+                "instrument": 2,
+                "reading": [
+                  195
+                ],
+                "pcm_sha256": "01454b49d505f3542fd0cfaa0c4584b2fc05776c7335cecd9b6bd18bb4c3e4a0"
+              },
+              {
+                "source_sha256": "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0",
+                "instrument": 2,
+                "reading": [
+                  195
+                ],
+                "pcm_sha256": "01454b49d505f3542fd0cfaa0c4584b2fc05776c7335cecd9b6bd18bb4c3e4a0"
+              }
+            ]
+          },
+          {
+            "instrument": "quadrant_counts",
+            "packets": [
+              {
+                "source_sha256": "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0",
+                "instrument": 3,
+                "reading": [
+                  100,
+                  100,
+                  100,
+                  100
+                ],
+                "pcm_sha256": "6049580c1fb27c5d2d322fe9ad6dc65041e41c1e744b93aa42f42a070e7c4b2a"
+              },
+              {
+                "source_sha256": "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0",
+                "instrument": 3,
+                "reading": [
+                  100,
+                  100,
+                  100,
+                  100
+                ],
+                "pcm_sha256": "6049580c1fb27c5d2d322fe9ad6dc65041e41c1e744b93aa42f42a070e7c4b2a"
+              }
+            ]
+          },
+          {
+            "instrument": "centroid_x",
+            "packets": [
+              {
+                "source_sha256": "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0",
+                "instrument": 1,
+                "reading": [
+                  195
+                ],
+                "pcm_sha256": "01454b49d505f3542fd0cfaa0c4584b2fc05776c7335cecd9b6bd18bb4c3e4a0"
+              },
+              {
+                "source_sha256": "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0",
+                "instrument": 1,
+                "reading": [
+                  195
+                ],
+                "pcm_sha256": "01454b49d505f3542fd0cfaa0c4584b2fc05776c7335cecd9b6bd18bb4c3e4a0"
+              }
+            ]
+          }
+        ],
+        "witness_reason": [],
+        "source_sha256": [
+          "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0",
+          "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0"
+        ]
+      },
+      "guarded": {
+        "verdict": "INFORMATION_HOLD",
+        "route": {
+          "result": "HOLD",
+          "trace": [
+            [
+              "base_six",
+              "BASE_SAME"
+            ],
+            [
+              "centroid_y",
+              false
+            ],
+            [
+              "quadrant_counts",
+              false
+            ],
+            [
+              "centroid_x",
+              false
+            ]
+          ],
+          "mask": 15,
+          "cost": 14,
+          "elapsed_ms": 12.731099,
+          "error": null
+        },
+        "records": [
+          {
+            "instrument": "base_six",
+            "packets": [
+              {
+                "source_sha256": "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0",
+                "instrument": 0,
+                "reading": [
+                  200,
+                  760,
+                  10,
+                  10,
+                  20,
+                  20
+                ],
+                "pcm_sha256": "12c12639fc040084c846c5fc9fde9a7e213c55c2fb5e84e5cbe89bfde280ff29"
+              },
+              {
+                "source_sha256": "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0",
+                "instrument": 0,
+                "reading": [
+                  200,
+                  760,
+                  10,
+                  10,
+                  20,
+                  20
+                ],
+                "pcm_sha256": "12c12639fc040084c846c5fc9fde9a7e213c55c2fb5e84e5cbe89bfde280ff29"
+              }
+            ]
+          },
+          {
+            "instrument": "centroid_y",
+            "packets": [
+              {
+                "source_sha256": "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0",
+                "instrument": 2,
+                "reading": [
+                  195
+                ],
+                "pcm_sha256": "01454b49d505f3542fd0cfaa0c4584b2fc05776c7335cecd9b6bd18bb4c3e4a0"
+              },
+              {
+                "source_sha256": "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0",
+                "instrument": 2,
+                "reading": [
+                  195
+                ],
+                "pcm_sha256": "01454b49d505f3542fd0cfaa0c4584b2fc05776c7335cecd9b6bd18bb4c3e4a0"
+              }
+            ]
+          },
+          {
+            "instrument": "quadrant_counts",
+            "packets": [
+              {
+                "source_sha256": "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0",
+                "instrument": 3,
+                "reading": [
+                  100,
+                  100,
+                  100,
+                  100
+                ],
+                "pcm_sha256": "6049580c1fb27c5d2d322fe9ad6dc65041e41c1e744b93aa42f42a070e7c4b2a"
+              },
+              {
+                "source_sha256": "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0",
+                "instrument": 3,
+                "reading": [
+                  100,
+                  100,
+                  100,
+                  100
+                ],
+                "pcm_sha256": "6049580c1fb27c5d2d322fe9ad6dc65041e41c1e744b93aa42f42a070e7c4b2a"
+              }
+            ]
+          },
+          {
+            "instrument": "centroid_x",
+            "packets": [
+              {
+                "source_sha256": "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0",
+                "instrument": 1,
+                "reading": [
+                  195
+                ],
+                "pcm_sha256": "01454b49d505f3542fd0cfaa0c4584b2fc05776c7335cecd9b6bd18bb4c3e4a0"
+              },
+              {
+                "source_sha256": "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0",
+                "instrument": 1,
+                "reading": [
+                  195
+                ],
+                "pcm_sha256": "01454b49d505f3542fd0cfaa0c4584b2fc05776c7335cecd9b6bd18bb4c3e4a0"
+              }
+            ]
+          }
+        ],
+        "witness_reason": [],
+        "source_sha256": [
+          "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0",
+          "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0"
+        ]
+      }
+    }
+  ],
+  "faults": [
+    {
+      "name": "stale_source",
+      "pixel_equal": true,
+      "unguarded": {
+        "verdict": "DISTINGUISHED",
+        "route": {
+          "result": "DISTINGUISHED",
+          "trace": [
+            [
+              "base_six",
+              "BASE_DIFF"
+            ]
+          ],
+          "mask": 1,
+          "cost": 1,
+          "elapsed_ms": 4.183582,
+          "error": null
+        },
+        "records": [
+          {
+            "instrument": "base_six",
+            "packets": [
+              {
+                "source_sha256": "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0",
+                "instrument": 0,
+                "reading": [
+                  200,
+                  760,
+                  10,
+                  10,
+                  20,
+                  20
+                ],
+                "pcm_sha256": "12c12639fc040084c846c5fc9fde9a7e213c55c2fb5e84e5cbe89bfde280ff29"
+              },
+              {
+                "source_sha256": "e55bc97ad27eb6f3efee4ee73119b90d6167104de4e585f7790f8f27c148546c",
+                "instrument": 0,
+                "reading": [
+                  200,
+                  960,
+                  10,
+                  10,
+                  40,
+                  10
+                ],
+                "pcm_sha256": "f5127c53aa7e816277e706c2689d7b1077d3f5243b926666540eb5d986378a8c"
+              }
+            ]
+          }
+        ],
+        "witness_reason": [],
+        "source_sha256": [
+          "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0",
+          "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0"
+        ]
+      },
+      "guarded": {
+        "verdict": "INSTRUMENT_HOLD",
+        "route": {
+          "result": "HOLD",
+          "trace": [
+            [
+              "base_six",
+              "ERROR"
+            ]
+          ],
+          "mask": 1,
+          "cost": 1,
+          "elapsed_ms": 4.126567,
+          "error": "ValueError: INSTRUMENT_IDENTITY_MISMATCH"
+        },
+        "records": [
+          {
+            "instrument": "base_six",
+            "packets": [
+              {
+                "source_sha256": "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0",
+                "instrument": 0,
+                "reading": [
+                  200,
+                  760,
+                  10,
+                  10,
+                  20,
+                  20
+                ],
+                "pcm_sha256": "12c12639fc040084c846c5fc9fde9a7e213c55c2fb5e84e5cbe89bfde280ff29"
+              },
+              {
+                "source_sha256": "e55bc97ad27eb6f3efee4ee73119b90d6167104de4e585f7790f8f27c148546c",
+                "instrument": 0,
+                "reading": [
+                  200,
+                  960,
+                  10,
+                  10,
+                  40,
+                  10
+                ],
+                "pcm_sha256": "f5127c53aa7e816277e706c2689d7b1077d3f5243b926666540eb5d986378a8c"
+              }
+            ]
+          }
+        ],
+        "witness_reason": [
+          "INSTRUMENT_IDENTITY_MISMATCH"
+        ],
+        "source_sha256": [
+          "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0",
+          "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0"
+        ]
+      }
+    },
+    {
+      "name": "wrong_stage",
+      "pixel_equal": false,
+      "unguarded": {
+        "verdict": "DISTINGUISHED",
+        "route": {
+          "result": "DISTINGUISHED",
+          "trace": [
+            [
+              "base_six",
+              "BASE_DIFF"
+            ]
+          ],
+          "mask": 1,
+          "cost": 1,
+          "elapsed_ms": 3.90169,
+          "error": null
+        },
+        "records": [
+          {
+            "instrument": "base_six",
+            "packets": [
+              {
+                "source_sha256": "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0",
+                "instrument": 0,
+                "reading": [
+                  200,
+                  760,
+                  10,
+                  10,
+                  20,
+                  20
+                ],
+                "pcm_sha256": "12c12639fc040084c846c5fc9fde9a7e213c55c2fb5e84e5cbe89bfde280ff29"
+              },
+              {
+                "source_sha256": "e55bc97ad27eb6f3efee4ee73119b90d6167104de4e585f7790f8f27c148546c",
+                "instrument": 3,
+                "reading": [
+                  200,
+                  960,
+                  10,
+                  10,
+                  40,
+                  10
+                ],
+                "pcm_sha256": "f5127c53aa7e816277e706c2689d7b1077d3f5243b926666540eb5d986378a8c"
+              }
+            ]
+          }
+        ],
+        "witness_reason": [],
+        "source_sha256": [
+          "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0",
+          "e55bc97ad27eb6f3efee4ee73119b90d6167104de4e585f7790f8f27c148546c"
+        ]
+      },
+      "guarded": {
+        "verdict": "INSTRUMENT_HOLD",
+        "route": {
+          "result": "HOLD",
+          "trace": [
+            [
+              "base_six",
+              "ERROR"
+            ]
+          ],
+          "mask": 1,
+          "cost": 1,
+          "elapsed_ms": 3.953887,
+          "error": "ValueError: INSTRUMENT_IDENTITY_MISMATCH"
+        },
+        "records": [
+          {
+            "instrument": "base_six",
+            "packets": [
+              {
+                "source_sha256": "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0",
+                "instrument": 0,
+                "reading": [
+                  200,
+                  760,
+                  10,
+                  10,
+                  20,
+                  20
+                ],
+                "pcm_sha256": "12c12639fc040084c846c5fc9fde9a7e213c55c2fb5e84e5cbe89bfde280ff29"
+              },
+              {
+                "source_sha256": "e55bc97ad27eb6f3efee4ee73119b90d6167104de4e585f7790f8f27c148546c",
+                "instrument": 3,
+                "reading": [
+                  200,
+                  960,
+                  10,
+                  10,
+                  40,
+                  10
+                ],
+                "pcm_sha256": "f5127c53aa7e816277e706c2689d7b1077d3f5243b926666540eb5d986378a8c"
+              }
+            ]
+          }
+        ],
+        "witness_reason": [
+          "INSTRUMENT_IDENTITY_MISMATCH"
+        ],
+        "source_sha256": [
+          "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0",
+          "e55bc97ad27eb6f3efee4ee73119b90d6167104de4e585f7790f8f27c148546c"
+        ]
+      }
+    },
+    {
+      "name": "coherent_wrong_base",
+      "pixel_equal": true,
+      "unguarded": {
+        "verdict": "DISTINGUISHED",
+        "route": {
+          "result": "DISTINGUISHED",
+          "trace": [
+            [
+              "base_six",
+              "BASE_DIFF"
+            ]
+          ],
+          "mask": 1,
+          "cost": 1,
+          "elapsed_ms": 4.324023,
+          "error": null
+        },
+        "records": [
+          {
+            "instrument": "base_six",
+            "packets": [
+              {
+                "source_sha256": "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0",
+                "instrument": 0,
+                "reading": [
+                  200,
+                  760,
+                  10,
+                  10,
+                  20,
+                  20
+                ],
+                "pcm_sha256": "12c12639fc040084c846c5fc9fde9a7e213c55c2fb5e84e5cbe89bfde280ff29"
+              },
+              {
+                "source_sha256": "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0",
+                "instrument": 0,
+                "reading": [
+                  200,
+                  960,
+                  10,
+                  10,
+                  40,
+                  10
+                ],
+                "pcm_sha256": "f5127c53aa7e816277e706c2689d7b1077d3f5243b926666540eb5d986378a8c"
+              }
+            ]
+          }
+        ],
+        "witness_reason": [],
+        "source_sha256": [
+          "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0",
+          "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0"
+        ]
+      },
+      "guarded": {
+        "verdict": "INSTRUMENT_HOLD",
+        "route": {
+          "result": "HOLD",
+          "trace": [
+            [
+              "base_six",
+              "ERROR"
+            ]
+          ],
+          "mask": 1,
+          "cost": 1,
+          "elapsed_ms": 4.418095,
+          "error": "ValueError: INSTRUMENT_VALUE_MISMATCH"
+        },
+        "records": [
+          {
+            "instrument": "base_six",
+            "packets": [
+              {
+                "source_sha256": "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0",
+                "instrument": 0,
+                "reading": [
+                  200,
+                  760,
+                  10,
+                  10,
+                  20,
+                  20
+                ],
+                "pcm_sha256": "12c12639fc040084c846c5fc9fde9a7e213c55c2fb5e84e5cbe89bfde280ff29"
+              },
+              {
+                "source_sha256": "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0",
+                "instrument": 0,
+                "reading": [
+                  200,
+                  960,
+                  10,
+                  10,
+                  40,
+                  10
+                ],
+                "pcm_sha256": "f5127c53aa7e816277e706c2689d7b1077d3f5243b926666540eb5d986378a8c"
+              }
+            ]
+          }
+        ],
+        "witness_reason": [
+          "INSTRUMENT_VALUE_MISMATCH"
+        ],
+        "source_sha256": [
+          "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0",
+          "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0"
+        ]
+      }
+    },
+    {
+      "name": "coherent_wrong_quadrant",
+      "pixel_equal": true,
+      "unguarded": {
+        "verdict": "DISTINGUISHED",
+        "route": {
+          "result": "DISTINGUISHED",
+          "trace": [
+            [
+              "base_six",
+              "BASE_SAME"
+            ],
+            [
+              "centroid_y",
+              false
+            ],
+            [
+              "quadrant_counts",
+              true
+            ]
+          ],
+          "mask": 13,
+          "cost": 8,
+          "elapsed_ms": 9.539326,
+          "error": null
+        },
+        "records": [
+          {
+            "instrument": "base_six",
+            "packets": [
+              {
+                "source_sha256": "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0",
+                "instrument": 0,
+                "reading": [
+                  200,
+                  760,
+                  10,
+                  10,
+                  20,
+                  20
+                ],
+                "pcm_sha256": "12c12639fc040084c846c5fc9fde9a7e213c55c2fb5e84e5cbe89bfde280ff29"
+              },
+              {
+                "source_sha256": "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0",
+                "instrument": 0,
+                "reading": [
+                  200,
+                  760,
+                  10,
+                  10,
+                  20,
+                  20
+                ],
+                "pcm_sha256": "12c12639fc040084c846c5fc9fde9a7e213c55c2fb5e84e5cbe89bfde280ff29"
+              }
+            ]
+          },
+          {
+            "instrument": "centroid_y",
+            "packets": [
+              {
+                "source_sha256": "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0",
+                "instrument": 2,
+                "reading": [
+                  195
+                ],
+                "pcm_sha256": "01454b49d505f3542fd0cfaa0c4584b2fc05776c7335cecd9b6bd18bb4c3e4a0"
+              },
+              {
+                "source_sha256": "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0",
+                "instrument": 2,
+                "reading": [
+                  195
+                ],
+                "pcm_sha256": "01454b49d505f3542fd0cfaa0c4584b2fc05776c7335cecd9b6bd18bb4c3e4a0"
+              }
+            ]
+          },
+          {
+            "instrument": "quadrant_counts",
+            "packets": [
+              {
+                "source_sha256": "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0",
+                "instrument": 3,
+                "reading": [
+                  100,
+                  100,
+                  100,
+                  100
+                ],
+                "pcm_sha256": "6049580c1fb27c5d2d322fe9ad6dc65041e41c1e744b93aa42f42a070e7c4b2a"
+              },
+              {
+                "source_sha256": "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0",
+                "instrument": 3,
+                "reading": [
+                  101,
+                  100,
+                  100,
+                  100
+                ],
+                "pcm_sha256": "2a5ae7528fbb6298329877ad87f1e446c815c1159079bb39e59a7b9b4fdf7f36"
+              }
+            ]
+          }
+        ],
+        "witness_reason": [],
+        "source_sha256": [
+          "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0",
+          "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0"
+        ]
+      },
+      "guarded": {
+        "verdict": "INSTRUMENT_HOLD",
+        "route": {
+          "result": "HOLD",
+          "trace": [
+            [
+              "base_six",
+              "BASE_SAME"
+            ],
+            [
+              "centroid_y",
+              false
+            ],
+            [
+              "quadrant_counts",
+              "ERROR"
+            ]
+          ],
+          "mask": 13,
+          "cost": 8,
+          "elapsed_ms": 10.019376,
+          "error": "ValueError: INSTRUMENT_VALUE_MISMATCH"
+        },
+        "records": [
+          {
+            "instrument": "base_six",
+            "packets": [
+              {
+                "source_sha256": "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0",
+                "instrument": 0,
+                "reading": [
+                  200,
+                  760,
+                  10,
+                  10,
+                  20,
+                  20
+                ],
+                "pcm_sha256": "12c12639fc040084c846c5fc9fde9a7e213c55c2fb5e84e5cbe89bfde280ff29"
+              },
+              {
+                "source_sha256": "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0",
+                "instrument": 0,
+                "reading": [
+                  200,
+                  760,
+                  10,
+                  10,
+                  20,
+                  20
+                ],
+                "pcm_sha256": "12c12639fc040084c846c5fc9fde9a7e213c55c2fb5e84e5cbe89bfde280ff29"
+              }
+            ]
+          },
+          {
+            "instrument": "centroid_y",
+            "packets": [
+              {
+                "source_sha256": "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0",
+                "instrument": 2,
+                "reading": [
+                  195
+                ],
+                "pcm_sha256": "01454b49d505f3542fd0cfaa0c4584b2fc05776c7335cecd9b6bd18bb4c3e4a0"
+              },
+              {
+                "source_sha256": "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0",
+                "instrument": 2,
+                "reading": [
+                  195
+                ],
+                "pcm_sha256": "01454b49d505f3542fd0cfaa0c4584b2fc05776c7335cecd9b6bd18bb4c3e4a0"
+              }
+            ]
+          },
+          {
+            "instrument": "quadrant_counts",
+            "packets": [
+              {
+                "source_sha256": "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0",
+                "instrument": 3,
+                "reading": [
+                  100,
+                  100,
+                  100,
+                  100
+                ],
+                "pcm_sha256": "6049580c1fb27c5d2d322fe9ad6dc65041e41c1e744b93aa42f42a070e7c4b2a"
+              },
+              {
+                "source_sha256": "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0",
+                "instrument": 3,
+                "reading": [
+                  101,
+                  100,
+                  100,
+                  100
+                ],
+                "pcm_sha256": "2a5ae7528fbb6298329877ad87f1e446c815c1159079bb39e59a7b9b4fdf7f36"
+              }
+            ]
+          }
+        ],
+        "witness_reason": [
+          "INSTRUMENT_VALUE_MISMATCH"
+        ],
+        "source_sha256": [
+          "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0",
+          "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0"
+        ]
+      }
+    },
+    {
+      "name": "masked_difference",
+      "pixel_equal": false,
+      "unguarded": {
+        "verdict": "DISTINGUISHED",
+        "route": {
+          "result": "DISTINGUISHED",
+          "trace": [
+            [
+              "base_six",
+              "BASE_SAME"
+            ],
+            [
+              "centroid_y",
+              true
+            ]
+          ],
+          "mask": 5,
+          "cost": 5,
+          "elapsed_ms": 7.800725,
+          "error": null
+        },
+        "records": [
+          {
+            "instrument": "base_six",
+            "packets": [
+              {
+                "source_sha256": "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0",
+                "instrument": 0,
+                "reading": [
+                  200,
+                  760,
+                  10,
+                  10,
+                  20,
+                  20
+                ],
+                "pcm_sha256": "12c12639fc040084c846c5fc9fde9a7e213c55c2fb5e84e5cbe89bfde280ff29"
+              },
+              {
+                "source_sha256": "e55bc97ad27eb6f3efee4ee73119b90d6167104de4e585f7790f8f27c148546c",
+                "instrument": 0,
+                "reading": [
+                  200,
+                  760,
+                  10,
+                  10,
+                  20,
+                  20
+                ],
+                "pcm_sha256": "12c12639fc040084c846c5fc9fde9a7e213c55c2fb5e84e5cbe89bfde280ff29"
+              }
+            ]
+          },
+          {
+            "instrument": "centroid_y",
+            "packets": [
+              {
+                "source_sha256": "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0",
+                "instrument": 2,
+                "reading": [
+                  195
+                ],
+                "pcm_sha256": "01454b49d505f3542fd0cfaa0c4584b2fc05776c7335cecd9b6bd18bb4c3e4a0"
+              },
+              {
+                "source_sha256": "e55bc97ad27eb6f3efee4ee73119b90d6167104de4e585f7790f8f27c148546c",
+                "instrument": 2,
+                "reading": [
+                  145
+                ],
+                "pcm_sha256": "552f5726ff65c484d77fe13a657cafade0047ff356d0520e63dd912198f1fed2"
+              }
+            ]
+          }
+        ],
+        "witness_reason": [],
+        "source_sha256": [
+          "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0",
+          "e55bc97ad27eb6f3efee4ee73119b90d6167104de4e585f7790f8f27c148546c"
+        ]
+      },
+      "guarded": {
+        "verdict": "INSTRUMENT_HOLD",
+        "route": {
+          "result": "HOLD",
+          "trace": [
+            [
+              "base_six",
+              "ERROR"
+            ]
+          ],
+          "mask": 1,
+          "cost": 1,
+          "elapsed_ms": 4.137082,
+          "error": "ValueError: INSTRUMENT_VALUE_MISMATCH"
+        },
+        "records": [
+          {
+            "instrument": "base_six",
+            "packets": [
+              {
+                "source_sha256": "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0",
+                "instrument": 0,
+                "reading": [
+                  200,
+                  760,
+                  10,
+                  10,
+                  20,
+                  20
+                ],
+                "pcm_sha256": "12c12639fc040084c846c5fc9fde9a7e213c55c2fb5e84e5cbe89bfde280ff29"
+              },
+              {
+                "source_sha256": "e55bc97ad27eb6f3efee4ee73119b90d6167104de4e585f7790f8f27c148546c",
+                "instrument": 0,
+                "reading": [
+                  200,
+                  760,
+                  10,
+                  10,
+                  20,
+                  20
+                ],
+                "pcm_sha256": "12c12639fc040084c846c5fc9fde9a7e213c55c2fb5e84e5cbe89bfde280ff29"
+              }
+            ]
+          }
+        ],
+        "witness_reason": [
+          "INSTRUMENT_VALUE_MISMATCH"
+        ],
+        "source_sha256": [
+          "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0",
+          "e55bc97ad27eb6f3efee4ee73119b90d6167104de4e585f7790f8f27c148546c"
+        ]
+      }
+    },
+    {
+      "name": "outage",
+      "pixel_equal": false,
+      "unguarded": {
+        "verdict": "INSTRUMENT_HOLD",
+        "route": {
+          "result": "HOLD",
+          "trace": [
+            [
+              "base_six",
+              "ERROR"
+            ]
+          ],
+          "mask": 1,
+          "cost": 1,
+          "elapsed_ms": 2.0777,
+          "error": "RuntimeError: injected unavailable instrument"
+        },
+        "records": [],
+        "witness_reason": [],
+        "source_sha256": [
+          "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0",
+          "e55bc97ad27eb6f3efee4ee73119b90d6167104de4e585f7790f8f27c148546c"
+        ]
+      },
+      "guarded": {
+        "verdict": "INSTRUMENT_HOLD",
+        "route": {
+          "result": "HOLD",
+          "trace": [
+            [
+              "base_six",
+              "ERROR"
+            ]
+          ],
+          "mask": 1,
+          "cost": 1,
+          "elapsed_ms": 2.076338,
+          "error": "RuntimeError: injected unavailable instrument"
+        },
+        "records": [],
+        "witness_reason": [],
+        "source_sha256": [
+          "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0",
+          "e55bc97ad27eb6f3efee4ee73119b90d6167104de4e585f7790f8f27c148546c"
+        ]
+      }
+    }
+  ],
+  "authorization": false,
+  "final_invention": null
+}

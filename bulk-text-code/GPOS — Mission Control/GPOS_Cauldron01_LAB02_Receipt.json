@@ -1,0 +1,231 @@
+{
+  "scope": "same-author synthetic masks and exact digital PCM; no live Qwen, product, or real acoustic validation",
+  "donor_pins": {
+    "GPOS_WunderKinder_033_Artificial_Eye_2026-11-25.zip": "072383d7191379a5090d89c8358f9af25b80ebd6ab582aa034bb55f2b2fd9824",
+    "GPOS_Abominations_Technical_Transfer_PASS04_2026-11-26.zip": "12e45b96f0a0bdacdfcc23b0e3f9be295c4230f552d2db1de7c35be0af8390db"
+  },
+  "eye_sha256": "81d3a4f8d6dff71e8aaecc513acff046729a4bab379ff6cc2f36c129cd71e5f6",
+  "sound_sha256": "49c26d35be2c4cfa2030585b302ecedea178626a5c93a309a69b89eac045b205",
+  "checks": [
+    "archive pin GPOS_WunderKinder_033_Artificial_Eye_2026-11-25.zip",
+    "archive pin GPOS_Abominations_Technical_Transfer_PASS04_2026-11-26.zip",
+    "Eye CRC",
+    "Soundtrack CRC",
+    "A decoded features",
+    "B decoded features",
+    "C decoded features",
+    "D decoded features",
+    "E decoded features",
+    "area-only collision A B C",
+    "full sequence separates A B C",
+    "mirror pair D E differs in pixels",
+    "mirror pair D E same six features",
+    "mirror pair D E same exact PCM",
+    "truncated rejected",
+    "silence rejected",
+    "altered_sample rejected",
+    "missing_marker rejected",
+    "valid alternate packet decodes",
+    "unchanged GPOS_WunderKinder_033_Artificial_Eye_2026-11-25.zip",
+    "unchanged GPOS_Abominations_Technical_Transfer_PASS04_2026-11-26.zip",
+    "WAV round trip"
+  ],
+  "rows": {
+    "A": {
+      "eye": {
+        "area_pixels": 400,
+        "perimeter_px": 76.0,
+        "bounds_xywh": [
+          10,
+          10,
+          20,
+          20
+        ],
+        "polygon_iou": 1.0
+      },
+      "frequencies_hz": [
+        320,
+        600,
+        1160,
+        420,
+        420,
+        410,
+        410,
+        330,
+        340,
+        350
+      ],
+      "decoded": {
+        "area_pixels": 400,
+        "perimeter_px": 76.0,
+        "bounds_xywh": [
+          10,
+          10,
+          20,
+          20
+        ]
+      },
+      "pcm_sha256": "4de91c3da494066834968d42335724253c1979c4dd0faece4183e99a71d3d994"
+    },
+    "B": {
+      "eye": {
+        "area_pixels": 400,
+        "perimeter_px": 96.0,
+        "bounds_xywh": [
+          10,
+          10,
+          40,
+          10
+        ],
+        "polygon_iou": 1.0
+      },
+      "frequencies_hz": [
+        320,
+        600,
+        1360,
+        440,
+        410,
+        410,
+        410,
+        330,
+        340,
+        350
+      ],
+      "decoded": {
+        "area_pixels": 400,
+        "perimeter_px": 96.0,
+        "bounds_xywh": [
+          10,
+          10,
+          40,
+          10
+        ]
+      },
+      "pcm_sha256": "3246d69427feba3cdf3195a2e3c6f5ef9f4173491fe4b4718029bca2853b707d"
+    },
+    "C": {
+      "eye": {
+        "area_pixels": 400,
+        "perimeter_px": 76.0,
+        "bounds_xywh": [
+          30,
+          30,
+          20,
+          20
+        ],
+        "polygon_iou": 1.0
+      },
+      "frequencies_hz": [
+        320,
+        600,
+        1160,
+        420,
+        420,
+        430,
+        430,
+        330,
+        340,
+        350
+      ],
+      "decoded": {
+        "area_pixels": 400,
+        "perimeter_px": 76.0,
+        "bounds_xywh": [
+          30,
+          30,
+          20,
+          20
+        ]
+      },
+      "pcm_sha256": "7b83c97800602cb7d65c447a01a02e98b3b04bb8e264e69930ad535ae49cdec5"
+    },
+    "D": {
+      "eye": {
+        "area_pixels": 300,
+        "perimeter_px": 75.41421353816986,
+        "bounds_xywh": [
+          10,
+          10,
+          20,
+          20
+        ],
+        "polygon_iou": 1.0
+      },
+      "frequencies_hz": [
+        320,
+        550,
+        1154,
+        420,
+        420,
+        410,
+        410,
+        330,
+        340,
+        350
+      ],
+      "decoded": {
+        "area_pixels": 300,
+        "perimeter_px": 75.4,
+        "bounds_xywh": [
+          10,
+          10,
+          20,
+          20
+        ]
+      },
+      "pcm_sha256": "5b98a9f313e85e2c1ef884b35a3082877f581870927b538e7cf0cd759622e7cf"
+    },
+    "E": {
+      "eye": {
+        "area_pixels": 300,
+        "perimeter_px": 75.41421353816986,
+        "bounds_xywh": [
+          10,
+          10,
+          20,
+          20
+        ],
+        "polygon_iou": 1.0
+      },
+      "frequencies_hz": [
+        320,
+        550,
+        1154,
+        420,
+        420,
+        410,
+        410,
+        330,
+        340,
+        350
+      ],
+      "decoded": {
+        "area_pixels": 300,
+        "perimeter_px": 75.4,
+        "bounds_xywh": [
+          10,
+          10,
+          20,
+          20
+        ]
+      },
+      "pcm_sha256": "5b98a9f313e85e2c1ef884b35a3082877f581870927b538e7cf0cd759622e7cf"
+    }
+  },
+  "mirror_pixel_iou": 0.5,
+  "wav_sha256": "a427eec914210bcccac7d033260b745cb5c5d7ecd2f96fc77f9dcdf046f58c6c",
+  "frame_fields": [
+    "marker",
+    "area",
+    "perimeter_0.1px",
+    "width",
+    "height",
+    "x",
+    "y",
+    "pad1",
+    "pad2",
+    "end"
+  ],
+  "authorization": false,
+  "final_invention": null
+}

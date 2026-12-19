@@ -1,0 +1,64 @@
+{
+  "record": "GPOS_DataSteward_RECOVERY03_Grandpa_Automatic_XLSX_Field06",
+  "date": "2026-11-22",
+  "evidence_tier": "uploaded real Grandpa R03 generated XLSX, independent local examination; Excel native viewer not demonstrated",
+  "output_name": "13_dirty_pub_orders_27257_26414_GreenGrid.xlsx",
+  "output_sha256": "565b877b9a646b64cbf0b0eb5cedda04633612eb8258bdf595bc2929ae7d7641",
+  "frozen_reference_name": "GPOS_DataSteward_ArtLine_GreenGrid_v3_Compact_2026-11-22.xlsx",
+  "frozen_reference_sha256": "3d33fe7aff7c3db2e9f747bf88662cbee3da04ddf7f54054538f656afc71a0b0",
+  "xlsx_zip_integrity": "PASS",
+  "sheets": [
+    "01 Orders",
+    "02 Needs review",
+    "03 Changes"
+  ],
+  "expected_data_rows": 13,
+  "expected_review_items": 9,
+  "expected_changes": 3,
+  "formula_elements": 0,
+  "geometry_comparison": [
+    {
+      "sheet": 1,
+      "column_widths_equal": true,
+      "row_heights_equal": true
+    },
+    {
+      "sheet": 2,
+      "column_widths_equal": true,
+      "row_heights_equal": true
+    },
+    {
+      "sheet": 3,
+      "column_widths_equal": true,
+      "row_heights_equal": true
+    }
+  ],
+  "template_style_workbook_theme_same_bytes": {
+    "xl/styles.xml": true,
+    "xl/workbook.xml": true,
+    "xl/theme/theme1.xml": true
+  },
+  "exceptional_cell_style_differences": [
+    {
+      "sheet": 1,
+      "cell": "D14",
+      "frozen_style": "81",
+      "generated_style": "62"
+    },
+    {
+      "sheet": 1,
+      "cell": "G10",
+      "frozen_style": "70",
+      "generated_style": "22"
+    },
+    {
+      "sheet": 1,
+      "cell": "G13",
+      "frozen_style": "82",
+      "generated_style": "27"
+    }
+  ],
+  "matching_report_json_for_this_run": "NOT_UPLOADED",
+  "safety_note": "Generated workbook retains exact text values and hides dangerous formula as plain label; no downstream Excel formula-safety certification",
+  "scope_verdict": "PASS three-tab export content and frozen column/row geometry; YELLOW three localized cell-style changes and no matching JSON or native Excel proof; no commercial release"
+}

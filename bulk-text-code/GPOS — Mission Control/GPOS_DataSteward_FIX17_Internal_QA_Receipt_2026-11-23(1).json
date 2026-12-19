@@ -1,0 +1,256 @@
+{
+  "schema": "gpos/data-steward/fix17-internal-final-review/1",
+  "date": "2026-11-23",
+  "state": "workbook presentation inspection only, NOT customer release",
+  "owner_visual": "accepted in conversation, viewer context not proven to be native Excel",
+  "results": {
+    "Real retail": {
+      "filename": "GPOS_DataSteward_FIX17_Real_Data_RESTRAINED_OWNER_REVIEW.xlsx",
+      "sha256": "3c0c4c6d4b8568afb7624ed43376ba603e17525127a226e3694e3d3c76ea2aaa",
+      "protected_parent": "GPOS_DataSteward_FIX14_Real_Data_Presentation_CANDIDATE_2026-11-23.xlsx",
+      "protected_parent_sha256": "9b7b0bfe292ed2c0bf80522168bb90f91d9c503c936413e09d99c0d30fef058d",
+      "checks": {
+        "xlsx_zip_crc": {
+          "pass": true
+        },
+        "four_expected_sheets": {
+          "pass": true,
+          "detail": [
+            "01 Orders",
+            "02 Needs review",
+            "03 Changes",
+            "04 Report guide"
+          ]
+        },
+        "no_executable_formulas": {
+          "pass": true
+        },
+        "no_macros_links_or_embedded_objects": {
+          "pass": true
+        },
+        "no_external_relationships": {
+          "pass": true
+        },
+        "three_original_tabs_exact_values": {
+          "pass": true
+        },
+        "three_original_tabs_original_geometry": {
+          "pass": true
+        },
+        "three_original_tabs_fonts_fills_borders_number_formats": {
+          "pass": true,
+          "detail": []
+        },
+        "alignment_changes_only_amount_notes_one_indent": {
+          "pass": true,
+          "detail": {
+            "count": 26,
+            "cells": [
+              "D13",
+              "D3",
+              "D2",
+              "D4",
+              "D11",
+              "G13",
+              "G9",
+              "G4",
+              "G7",
+              "G11",
+              "D10",
+              "D8",
+              "G8",
+              "D12",
+              "G5",
+              "D14",
+              "D5",
+              "D6",
+              "G6",
+              "G12",
+              "G14",
+              "D7",
+              "G10",
+              "G3",
+              "G2",
+              "D9"
+            ]
+          }
+        },
+        "currency_column_alignment_unchanged": {
+          "pass": true
+        },
+        "historical_practice_row_count": {
+          "pass": true,
+          "detail": {
+            "observed": 14,
+            "expected": 14
+          }
+        },
+        "change_log_record_count": {
+          "pass": true,
+          "detail": {
+            "observed": 4,
+            "expected": 4
+          }
+        },
+        "review_finding_count": {
+          "pass": true,
+          "detail": {
+            "observed": 0,
+            "expected": 0
+          }
+        },
+        "guide_seven_scope_and_limit_rows": {
+          "pass": true
+        },
+        "guide_explicit_unverified_financial_legal_status": {
+          "pass": true
+        },
+        "guide_commercial_hold": {
+          "pass": true
+        },
+        "guide_refers_to_separate_json_receipt": {
+          "pass": true
+        }
+      },
+      "passed": 17,
+      "total": 17
+    },
+    "Pub safety": {
+      "filename": "GPOS_DataSteward_FIX17_Pub_Safety_RESTRAINED_OWNER_REVIEW.xlsx",
+      "sha256": "46eb76bf8ce53989df170e57fd046fba86f112e45900d47c1ebe2995e1390d70",
+      "protected_parent": "GPOS_DataSteward_FIX14_Pub_Safety_Presentation_CANDIDATE_2026-11-23.xlsx",
+      "protected_parent_sha256": "381c82de19a47e799afd90afdadc568a08fbf62b16ae8aff2c4f17dc6aa32b0f",
+      "checks": {
+        "xlsx_zip_crc": {
+          "pass": true
+        },
+        "four_expected_sheets": {
+          "pass": true,
+          "detail": [
+            "01 Orders",
+            "02 Needs review",
+            "03 Changes",
+            "04 Report guide"
+          ]
+        },
+        "no_executable_formulas": {
+          "pass": true
+        },
+        "no_macros_links_or_embedded_objects": {
+          "pass": true
+        },
+        "no_external_relationships": {
+          "pass": true
+        },
+        "three_original_tabs_exact_values": {
+          "pass": true
+        },
+        "three_original_tabs_original_geometry": {
+          "pass": true
+        },
+        "three_original_tabs_fonts_fills_borders_number_formats": {
+          "pass": true,
+          "detail": []
+        },
+        "alignment_changes_only_amount_notes_one_indent": {
+          "pass": true,
+          "detail": {
+            "count": 25,
+            "cells": [
+              "D3",
+              "D2",
+              "D4",
+              "D11",
+              "G13",
+              "G9",
+              "G4",
+              "G7",
+              "G11",
+              "D10",
+              "D8",
+              "G8",
+              "D12",
+              "G5",
+              "D14",
+              "D5",
+              "D6",
+              "G6",
+              "G12",
+              "G14",
+              "D7",
+              "G10",
+              "G3",
+              "G2",
+              "D9"
+            ]
+          }
+        },
+        "currency_column_alignment_unchanged": {
+          "pass": true
+        },
+        "historical_practice_row_count": {
+          "pass": true,
+          "detail": {
+            "observed": 13,
+            "expected": 13
+          }
+        },
+        "change_log_record_count": {
+          "pass": true,
+          "detail": {
+            "observed": 3,
+            "expected": 3
+          }
+        },
+        "review_finding_count": {
+          "pass": true,
+          "detail": {
+            "observed": 9,
+            "expected": 9
+          }
+        },
+        "guide_seven_scope_and_limit_rows": {
+          "pass": true
+        },
+        "guide_explicit_unverified_financial_legal_status": {
+          "pass": true
+        },
+        "guide_commercial_hold": {
+          "pass": true
+        },
+        "guide_refers_to_separate_json_receipt": {
+          "pass": true
+        }
+      },
+      "passed": 17,
+      "total": 17
+    }
+  },
+  "qualifications": {
+    "static_file_and_spreadsheet_checks": "completed",
+    "owner_visual_review": "accepted by Owner (viewer; native Excel not independently witnessed)",
+    "chef_moe_visual_lenses": "internal review using available report previews and Owner feedback; not autonomous independent agents",
+    "native_excel_visual_validation": "not performed by assistant",
+    "engine_regression_for_fix17": "not performed (FIX17 workbook-only)",
+    "grandpa_windows_native_export": "not performed for FIX17",
+    "three_evidence_servants_native_qualification": "not performed",
+    "matched_json_receipt_delivery": "not checked for future customer release",
+    "jurisdictional_legal_signoff": "not performed",
+    "michelin_external_inspection": "not invoked",
+    "customer_release": "HOLD"
+  },
+  "open_findings": [
+    {
+      "severity": "YELLOW",
+      "item": "Verify that future delivered workbook bundles include the matching JSON evidence receipt named by Report Guide."
+    },
+    {
+      "severity": "YELLOW",
+      "item": "For customer-facing usage, clarify that source Status values such as Paid are recorded claims, not independent settlement verification."
+    },
+    {
+      "severity": "PURPLE",
+      "item": "Native Grandpa Excel/workflow qualification and eventual external guest/commercial release require separate Owner gates."
+    }
+  ]
+}

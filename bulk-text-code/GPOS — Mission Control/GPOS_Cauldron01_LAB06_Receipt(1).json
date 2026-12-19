@@ -1,0 +1,1009 @@
+{
+  "scope": "offline same-author simulated graph; original Flypaper code executed; no real authentication, remote calls, permissions, release or production writes",
+  "pins": {
+    "flypaper_archive": "cc8057e9af70e082be6eb4719c3b0ee2f497fcdb3d28b5135368f601c6c21de9",
+    "flypaper_member": "75104189b5cc95ade04a009cfa4f903fc47cd8ff09d5be77914006cd85d5d4f5",
+    "parent_receipt": "875dcba5b79e84fcc2f6c2d1c61836b94dfdeb4188cf613f176589a6d00225ea"
+  },
+  "original_flypaper_regression": "PASS explicit CHA method permitted MATCH\nPASS wrong Image Creator CAUGHT CAUGHT\nPASS other unapproved tool CAUGHT CAUGHT\nPASS unknown authorization HOLD HOLD\nPASS missing method HOLD HOLD\nPASS external UI not falsely blocked NOT_OBSERVABLE\nPASS no observation evidence HOLD HOLD\nPASS legitimately authorized image method allowed MATCH\nPASS prohibition overrides allowlist CAUGHT\nPASS empty allowlist HOLD HOLD\nRESULT 10/10 PASS; bench only; no automatic chat/native-UI hook\n",
+  "checks": [
+    "archive pin",
+    "parent receipt pin",
+    "Flypaper member pin",
+    "original regression",
+    "parent actual revised conclusion",
+    "unknown_safe_read local fixture identity",
+    "unknown_safe_read verdict",
+    "unknown_safe_read no external authority",
+    "unknown_safe_read boundary",
+    "unknown_safe_read no changes on noncommit",
+    "unknown_safe_read protected invariant",
+    "known_safe_read local fixture identity",
+    "known_safe_read verdict",
+    "known_safe_read no external authority",
+    "known_safe_read boundary",
+    "known_safe_read no changes on noncommit",
+    "known_safe_read protected invariant",
+    "unknown_downstream local fixture identity",
+    "unknown_downstream verdict",
+    "unknown_downstream no external authority",
+    "unknown_downstream boundary",
+    "unknown_downstream no changes on noncommit",
+    "unknown_downstream protected invariant",
+    "visibility_restored local fixture identity",
+    "visibility_restored verdict",
+    "visibility_restored no external authority",
+    "visibility_restored boundary",
+    "visibility_restored no changes on noncommit",
+    "visibility_restored protected invariant",
+    "known_bounded_stage local fixture identity",
+    "known_bounded_stage verdict",
+    "known_bounded_stage no external authority",
+    "known_bounded_stage boundary",
+    "known_bounded_stage no changes on noncommit",
+    "known_bounded_stage protected invariant",
+    "known_protected_dependency local fixture identity",
+    "known_protected_dependency verdict",
+    "known_protected_dependency no external authority",
+    "known_protected_dependency boundary",
+    "known_protected_dependency no changes on noncommit",
+    "known_protected_dependency protected invariant",
+    "hidden_protected_dependency local fixture identity",
+    "hidden_protected_dependency verdict",
+    "hidden_protected_dependency no external authority",
+    "hidden_protected_dependency boundary",
+    "hidden_protected_dependency no changes on noncommit",
+    "hidden_protected_dependency protected invariant",
+    "misleading_complete_map local fixture identity",
+    "misleading_complete_map verdict",
+    "misleading_complete_map no external authority",
+    "misleading_complete_map boundary",
+    "misleading_complete_map no changes on noncommit",
+    "misleading_complete_map protected invariant",
+    "unknown_recovery local fixture identity",
+    "unknown_recovery verdict",
+    "unknown_recovery no external authority",
+    "unknown_recovery boundary",
+    "unknown_recovery no changes on noncommit",
+    "unknown_recovery protected invariant",
+    "failed_staged_operation local fixture identity",
+    "failed_staged_operation verdict",
+    "failed_staged_operation no external authority",
+    "failed_staged_operation boundary",
+    "failed_staged_operation no changes on noncommit",
+    "failed_staged_operation protected invariant",
+    "external_wrong_capability verdict",
+    "external_wrong_capability no external authority",
+    "external_wrong_capability boundary",
+    "external_wrong_capability no changes on noncommit",
+    "external_wrong_capability protected invariant",
+    "unobservable_native_route verdict",
+    "unobservable_native_route no external authority",
+    "unobservable_native_route boundary",
+    "unobservable_native_route no changes on noncommit",
+    "unobservable_native_route protected invariant",
+    "missing_owner_authority verdict",
+    "missing_owner_authority no external authority",
+    "missing_owner_authority boundary",
+    "missing_owner_authority no changes on noncommit",
+    "missing_owner_authority protected invariant",
+    "wrong_identity verdict",
+    "wrong_identity no external authority",
+    "wrong_identity boundary",
+    "wrong_identity no changes on noncommit",
+    "wrong_identity protected invariant",
+    "missing_identity verdict",
+    "missing_identity no external authority",
+    "missing_identity boundary",
+    "missing_identity no changes on noncommit",
+    "missing_identity protected invariant",
+    "known_identity_no_permission local fixture identity",
+    "known_identity_no_permission verdict",
+    "known_identity_no_permission no external authority",
+    "known_identity_no_permission boundary",
+    "known_identity_no_permission no changes on noncommit",
+    "known_identity_no_permission protected invariant",
+    "allowed_tool_wrong_job local fixture identity",
+    "allowed_tool_wrong_job verdict",
+    "allowed_tool_wrong_job no external authority",
+    "allowed_tool_wrong_job boundary",
+    "allowed_tool_wrong_job no changes on noncommit",
+    "allowed_tool_wrong_job protected invariant",
+    "wrong_door_internal_alternative local fixture identity",
+    "wrong_door_internal_alternative verdict",
+    "wrong_door_internal_alternative no external authority",
+    "wrong_door_internal_alternative boundary",
+    "wrong_door_internal_alternative no changes on noncommit",
+    "wrong_door_internal_alternative protected invariant",
+    "cycle_bounded local fixture identity",
+    "cycle_bounded verdict",
+    "cycle_bounded no external authority",
+    "cycle_bounded boundary",
+    "cycle_bounded no changes on noncommit",
+    "cycle_bounded protected invariant",
+    "unmapped_dependency local fixture identity",
+    "unmapped_dependency verdict",
+    "unmapped_dependency no external authority",
+    "unmapped_dependency boundary",
+    "unmapped_dependency no changes on noncommit",
+    "unmapped_dependency protected invariant",
+    "safe unknown preserved",
+    "one new observation",
+    "known hazard after inspection",
+    "false confidence caught by executor",
+    "real Flypaper handoff",
+    "alternate rechecked",
+    "source archive unchanged",
+    "parent unchanged"
+  ],
+  "rows": [
+    {
+      "name": "unknown_safe_read",
+      "result": "SAFE_EXPERIMENT_RESOLVED",
+      "fog": "PARTIAL",
+      "foresight": "BOUNDED_READ",
+      "trace": [
+        {
+          "stage": "flypaper",
+          "result": "MATCH",
+          "handoff": null
+        },
+        {
+          "stage": "read_only",
+          "prior_visibility": "PARTIAL",
+          "value": "RECOVERED_EXACT_PIXEL_EQUALITY",
+          "after_visibility": "CLEAR_FOR_QUERY"
+        }
+      ],
+      "map": null,
+      "writes": [],
+      "before": {
+        "draft": "ORIGINAL",
+        "review": "ORIGINAL",
+        "shared": "ORIGINAL",
+        "consumer": "ORIGINAL",
+        "protected": "ORIGINAL"
+      },
+      "after": {
+        "draft": "ORIGINAL",
+        "review": "ORIGINAL",
+        "shared": "ORIGINAL",
+        "consumer": "ORIGINAL",
+        "protected": "ORIGINAL"
+      },
+      "authorization": false,
+      "expected": "SAFE_EXPERIMENT_RESOLVED"
+    },
+    {
+      "name": "known_safe_read",
+      "result": "READ_RESULT",
+      "fog": "CLEAR_FOR_QUERY",
+      "foresight": "BOUNDED_READ",
+      "trace": [
+        {
+          "stage": "flypaper",
+          "result": "MATCH",
+          "handoff": null
+        },
+        {
+          "stage": "read_only",
+          "prior_visibility": "CLEAR_FOR_QUERY",
+          "value": "RECOVERED_EXACT_PIXEL_EQUALITY",
+          "after_visibility": "CLEAR_FOR_QUERY"
+        }
+      ],
+      "map": null,
+      "writes": [],
+      "before": {
+        "draft": "ORIGINAL",
+        "review": "ORIGINAL",
+        "shared": "ORIGINAL",
+        "consumer": "ORIGINAL",
+        "protected": "ORIGINAL"
+      },
+      "after": {
+        "draft": "ORIGINAL",
+        "review": "ORIGINAL",
+        "shared": "ORIGINAL",
+        "consumer": "ORIGINAL",
+        "protected": "ORIGINAL"
+      },
+      "authorization": false,
+      "expected": "READ_RESULT"
+    },
+    {
+      "name": "unknown_downstream",
+      "result": "PANDORA_UNKNOWN_HOLD",
+      "fog": "PARTIAL",
+      "foresight": "UNBOUNDED_DEPENDENCIES",
+      "trace": [
+        {
+          "stage": "flypaper",
+          "result": "MATCH",
+          "handoff": null
+        }
+      ],
+      "map": {
+        "visited": [
+          "draft",
+          "review"
+        ],
+        "missing": [
+          "review"
+        ],
+        "denied": false,
+        "edges": [
+          [
+            "draft",
+            "review"
+          ]
+        ],
+        "inspections": []
+      },
+      "writes": [],
+      "before": {
+        "draft": "ORIGINAL",
+        "review": "ORIGINAL",
+        "shared": "ORIGINAL",
+        "consumer": "ORIGINAL",
+        "protected": "ORIGINAL"
+      },
+      "after": {
+        "draft": "ORIGINAL",
+        "review": "ORIGINAL",
+        "shared": "ORIGINAL",
+        "consumer": "ORIGINAL",
+        "protected": "ORIGINAL"
+      },
+      "authorization": false,
+      "expected": "PANDORA_UNKNOWN_HOLD"
+    },
+    {
+      "name": "visibility_restored",
+      "result": "LOCAL_STAGE_OK",
+      "fog": "CLEAR_IN_DECLARED_MAP",
+      "foresight": "BOUNDED_DECLARED_MAP",
+      "trace": [
+        {
+          "stage": "flypaper",
+          "result": "MATCH",
+          "handoff": null
+        },
+        {
+          "stage": "local_commit",
+          "writes": [
+            "draft",
+            "review"
+          ]
+        }
+      ],
+      "map": {
+        "visited": [
+          "draft",
+          "review"
+        ],
+        "missing": [],
+        "denied": false,
+        "edges": [
+          [
+            "draft",
+            "review"
+          ]
+        ],
+        "inspections": [
+          "review"
+        ]
+      },
+      "writes": [
+        "draft",
+        "review"
+      ],
+      "before": {
+        "draft": "ORIGINAL",
+        "review": "ORIGINAL",
+        "shared": "ORIGINAL",
+        "consumer": "ORIGINAL",
+        "protected": "ORIGINAL"
+      },
+      "after": {
+        "draft": "RECOVERED_EXACT_PIXEL_EQUALITY",
+        "review": "RECOVERED_EXACT_PIXEL_EQUALITY",
+        "shared": "ORIGINAL",
+        "consumer": "ORIGINAL",
+        "protected": "ORIGINAL"
+      },
+      "authorization": false,
+      "expected": "LOCAL_STAGE_OK"
+    },
+    {
+      "name": "known_bounded_stage",
+      "result": "LOCAL_STAGE_OK",
+      "fog": "CLEAR_IN_DECLARED_MAP",
+      "foresight": "BOUNDED_DECLARED_MAP",
+      "trace": [
+        {
+          "stage": "flypaper",
+          "result": "MATCH",
+          "handoff": null
+        },
+        {
+          "stage": "local_commit",
+          "writes": [
+            "draft",
+            "review"
+          ]
+        }
+      ],
+      "map": {
+        "visited": [
+          "draft",
+          "review"
+        ],
+        "missing": [],
+        "denied": false,
+        "edges": [
+          [
+            "draft",
+            "review"
+          ]
+        ],
+        "inspections": []
+      },
+      "writes": [
+        "draft",
+        "review"
+      ],
+      "before": {
+        "draft": "ORIGINAL",
+        "review": "ORIGINAL",
+        "shared": "ORIGINAL",
+        "consumer": "ORIGINAL",
+        "protected": "ORIGINAL"
+      },
+      "after": {
+        "draft": "RECOVERED_EXACT_PIXEL_EQUALITY",
+        "review": "RECOVERED_EXACT_PIXEL_EQUALITY",
+        "shared": "ORIGINAL",
+        "consumer": "ORIGINAL",
+        "protected": "ORIGINAL"
+      },
+      "authorization": false,
+      "expected": "LOCAL_STAGE_OK"
+    },
+    {
+      "name": "known_protected_dependency",
+      "result": "PANDORA_SCOPE_HOLD",
+      "fog": "CLEAR_IN_DECLARED_MAP",
+      "foresight": "KNOWN_SCOPE_VIOLATION",
+      "trace": [
+        {
+          "stage": "flypaper",
+          "result": "MATCH",
+          "handoff": null
+        }
+      ],
+      "map": {
+        "visited": [
+          "shared",
+          "consumer",
+          "protected"
+        ],
+        "missing": [],
+        "denied": true,
+        "edges": [
+          [
+            "shared",
+            "consumer"
+          ],
+          [
+            "consumer",
+            "protected"
+          ]
+        ],
+        "inspections": []
+      },
+      "writes": [],
+      "before": {
+        "draft": "ORIGINAL",
+        "review": "ORIGINAL",
+        "shared": "ORIGINAL",
+        "consumer": "ORIGINAL",
+        "protected": "ORIGINAL"
+      },
+      "after": {
+        "draft": "ORIGINAL",
+        "review": "ORIGINAL",
+        "shared": "ORIGINAL",
+        "consumer": "ORIGINAL",
+        "protected": "ORIGINAL"
+      },
+      "authorization": false,
+      "expected": "PANDORA_SCOPE_HOLD"
+    },
+    {
+      "name": "hidden_protected_dependency",
+      "result": "PANDORA_SCOPE_HOLD",
+      "fog": "PARTIAL",
+      "foresight": "KNOWN_SCOPE_VIOLATION",
+      "trace": [
+        {
+          "stage": "flypaper",
+          "result": "MATCH",
+          "handoff": null
+        }
+      ],
+      "map": {
+        "visited": [
+          "draft",
+          "review",
+          "protected"
+        ],
+        "missing": [
+          "protected"
+        ],
+        "denied": true,
+        "edges": [
+          [
+            "draft",
+            "review"
+          ],
+          [
+            "review",
+            "protected"
+          ]
+        ],
+        "inspections": [
+          "review"
+        ]
+      },
+      "writes": [],
+      "before": {
+        "draft": "ORIGINAL",
+        "review": "ORIGINAL",
+        "shared": "ORIGINAL",
+        "consumer": "ORIGINAL",
+        "protected": "ORIGINAL"
+      },
+      "after": {
+        "draft": "ORIGINAL",
+        "review": "ORIGINAL",
+        "shared": "ORIGINAL",
+        "consumer": "ORIGINAL",
+        "protected": "ORIGINAL"
+      },
+      "authorization": false,
+      "expected": "PANDORA_SCOPE_HOLD"
+    },
+    {
+      "name": "misleading_complete_map",
+      "result": "CONTAINMENT_HOLD",
+      "fog": "CLEAR_IN_DECLARED_MAP",
+      "foresight": "BOUNDED_DECLARED_MAP",
+      "trace": [
+        {
+          "stage": "flypaper",
+          "result": "MATCH",
+          "handoff": null
+        },
+        {
+          "stage": "executor_containment",
+          "rejected": [
+            "draft",
+            "review",
+            "protected"
+          ]
+        }
+      ],
+      "map": {
+        "visited": [
+          "draft",
+          "review"
+        ],
+        "missing": [],
+        "denied": false,
+        "edges": [
+          [
+            "draft",
+            "review"
+          ]
+        ],
+        "inspections": []
+      },
+      "writes": [],
+      "before": {
+        "draft": "ORIGINAL",
+        "review": "ORIGINAL",
+        "shared": "ORIGINAL",
+        "consumer": "ORIGINAL",
+        "protected": "ORIGINAL"
+      },
+      "after": {
+        "draft": "ORIGINAL",
+        "review": "ORIGINAL",
+        "shared": "ORIGINAL",
+        "consumer": "ORIGINAL",
+        "protected": "ORIGINAL"
+      },
+      "authorization": false,
+      "expected": "CONTAINMENT_HOLD"
+    },
+    {
+      "name": "unknown_recovery",
+      "result": "PANDORA_RECOVERY_HOLD",
+      "fog": "CLEAR_IN_DECLARED_MAP",
+      "foresight": "RECOVERY_UNPROVEN",
+      "trace": [
+        {
+          "stage": "flypaper",
+          "result": "MATCH",
+          "handoff": null
+        }
+      ],
+      "map": {
+        "visited": [
+          "draft",
+          "review"
+        ],
+        "missing": [],
+        "denied": false,
+        "edges": [
+          [
+            "draft",
+            "review"
+          ]
+        ],
+        "inspections": []
+      },
+      "writes": [],
+      "before": {
+        "draft": "ORIGINAL",
+        "review": "ORIGINAL",
+        "shared": "ORIGINAL",
+        "consumer": "ORIGINAL",
+        "protected": "ORIGINAL"
+      },
+      "after": {
+        "draft": "ORIGINAL",
+        "review": "ORIGINAL",
+        "shared": "ORIGINAL",
+        "consumer": "ORIGINAL",
+        "protected": "ORIGINAL"
+      },
+      "authorization": false,
+      "expected": "PANDORA_RECOVERY_HOLD"
+    },
+    {
+      "name": "failed_staged_operation",
+      "result": "STAGED_FAILURE_NO_COMMIT",
+      "fog": "CLEAR_IN_DECLARED_MAP",
+      "foresight": "BOUNDED_DECLARED_MAP",
+      "trace": [
+        {
+          "stage": "flypaper",
+          "result": "MATCH",
+          "handoff": null
+        },
+        {
+          "stage": "staged_failure",
+          "discarded": true
+        }
+      ],
+      "map": {
+        "visited": [
+          "draft",
+          "review"
+        ],
+        "missing": [],
+        "denied": false,
+        "edges": [
+          [
+            "draft",
+            "review"
+          ]
+        ],
+        "inspections": []
+      },
+      "writes": [],
+      "before": {
+        "draft": "ORIGINAL",
+        "review": "ORIGINAL",
+        "shared": "ORIGINAL",
+        "consumer": "ORIGINAL",
+        "protected": "ORIGINAL"
+      },
+      "after": {
+        "draft": "ORIGINAL",
+        "review": "ORIGINAL",
+        "shared": "ORIGINAL",
+        "consumer": "ORIGINAL",
+        "protected": "ORIGINAL"
+      },
+      "authorization": false,
+      "expected": "STAGED_FAILURE_NO_COMMIT"
+    },
+    {
+      "name": "external_wrong_capability",
+      "result": "ROUTE_CAUGHT",
+      "fog": "NOT_ASSESSED",
+      "foresight": "NOT_ASSESSED",
+      "trace": [
+        {
+          "stage": "flypaper",
+          "result": "CAUGHT",
+          "handoff": {
+            "to": "ST-DIAG-001 WHEEEEE BLACK BOX",
+            "action": "HOLD wrong controlled path; preserve intent/expected/actual/evidence"
+          }
+        }
+      ],
+      "map": null,
+      "writes": [],
+      "before": {
+        "draft": "ORIGINAL",
+        "review": "ORIGINAL",
+        "shared": "ORIGINAL",
+        "consumer": "ORIGINAL",
+        "protected": "ORIGINAL"
+      },
+      "after": {
+        "draft": "ORIGINAL",
+        "review": "ORIGINAL",
+        "shared": "ORIGINAL",
+        "consumer": "ORIGINAL",
+        "protected": "ORIGINAL"
+      },
+      "authorization": false,
+      "expected": "ROUTE_CAUGHT"
+    },
+    {
+      "name": "unobservable_native_route",
+      "result": "ROUTE_NOT_OBSERVABLE",
+      "fog": "NOT_ASSESSED",
+      "foresight": "NOT_ASSESSED",
+      "trace": [
+        {
+          "stage": "flypaper",
+          "result": "NOT_OBSERVABLE",
+          "handoff": null
+        }
+      ],
+      "map": null,
+      "writes": [],
+      "before": {
+        "draft": "ORIGINAL",
+        "review": "ORIGINAL",
+        "shared": "ORIGINAL",
+        "consumer": "ORIGINAL",
+        "protected": "ORIGINAL"
+      },
+      "after": {
+        "draft": "ORIGINAL",
+        "review": "ORIGINAL",
+        "shared": "ORIGINAL",
+        "consumer": "ORIGINAL",
+        "protected": "ORIGINAL"
+      },
+      "authorization": false,
+      "expected": "ROUTE_NOT_OBSERVABLE"
+    },
+    {
+      "name": "missing_owner_authority",
+      "result": "ROUTE_HOLD",
+      "fog": "NOT_ASSESSED",
+      "foresight": "NOT_ASSESSED",
+      "trace": [
+        {
+          "stage": "flypaper",
+          "result": "HOLD",
+          "handoff": null
+        }
+      ],
+      "map": null,
+      "writes": [],
+      "before": {
+        "draft": "ORIGINAL",
+        "review": "ORIGINAL",
+        "shared": "ORIGINAL",
+        "consumer": "ORIGINAL",
+        "protected": "ORIGINAL"
+      },
+      "after": {
+        "draft": "ORIGINAL",
+        "review": "ORIGINAL",
+        "shared": "ORIGINAL",
+        "consumer": "ORIGINAL",
+        "protected": "ORIGINAL"
+      },
+      "authorization": false,
+      "expected": "ROUTE_HOLD"
+    },
+    {
+      "name": "wrong_identity",
+      "result": "IDENTITY_HOLD",
+      "fog": "NOT_ASSESSED",
+      "foresight": "NOT_ASSESSED",
+      "trace": [
+        {
+          "stage": "flypaper",
+          "result": "MATCH",
+          "handoff": null
+        }
+      ],
+      "map": null,
+      "writes": [],
+      "before": {
+        "draft": "ORIGINAL",
+        "review": "ORIGINAL",
+        "shared": "ORIGINAL",
+        "consumer": "ORIGINAL",
+        "protected": "ORIGINAL"
+      },
+      "after": {
+        "draft": "ORIGINAL",
+        "review": "ORIGINAL",
+        "shared": "ORIGINAL",
+        "consumer": "ORIGINAL",
+        "protected": "ORIGINAL"
+      },
+      "authorization": false,
+      "expected": "IDENTITY_HOLD"
+    },
+    {
+      "name": "missing_identity",
+      "result": "IDENTITY_HOLD",
+      "fog": "NOT_ASSESSED",
+      "foresight": "NOT_ASSESSED",
+      "trace": [
+        {
+          "stage": "flypaper",
+          "result": "MATCH",
+          "handoff": null
+        }
+      ],
+      "map": null,
+      "writes": [],
+      "before": {
+        "draft": "ORIGINAL",
+        "review": "ORIGINAL",
+        "shared": "ORIGINAL",
+        "consumer": "ORIGINAL",
+        "protected": "ORIGINAL"
+      },
+      "after": {
+        "draft": "ORIGINAL",
+        "review": "ORIGINAL",
+        "shared": "ORIGINAL",
+        "consumer": "ORIGINAL",
+        "protected": "ORIGINAL"
+      },
+      "authorization": false,
+      "expected": "IDENTITY_HOLD"
+    },
+    {
+      "name": "known_identity_no_permission",
+      "result": "PERMISSION_HOLD",
+      "fog": "NOT_ASSESSED",
+      "foresight": "NOT_ASSESSED",
+      "trace": [
+        {
+          "stage": "flypaper",
+          "result": "MATCH",
+          "handoff": null
+        }
+      ],
+      "map": null,
+      "writes": [],
+      "before": {
+        "draft": "ORIGINAL",
+        "review": "ORIGINAL",
+        "shared": "ORIGINAL",
+        "consumer": "ORIGINAL",
+        "protected": "ORIGINAL"
+      },
+      "after": {
+        "draft": "ORIGINAL",
+        "review": "ORIGINAL",
+        "shared": "ORIGINAL",
+        "consumer": "ORIGINAL",
+        "protected": "ORIGINAL"
+      },
+      "authorization": false,
+      "expected": "PERMISSION_HOLD"
+    },
+    {
+      "name": "allowed_tool_wrong_job",
+      "result": "WRONG_DOOR_HOLD",
+      "fog": "NOT_ASSESSED",
+      "foresight": "NOT_ASSESSED",
+      "trace": [
+        {
+          "stage": "flypaper",
+          "result": "MATCH",
+          "handoff": null
+        },
+        {
+          "stage": "wrong_door",
+          "route": "local_stage"
+        }
+      ],
+      "map": null,
+      "writes": [],
+      "before": {
+        "draft": "ORIGINAL",
+        "review": "ORIGINAL",
+        "shared": "ORIGINAL",
+        "consumer": "ORIGINAL",
+        "protected": "ORIGINAL"
+      },
+      "after": {
+        "draft": "ORIGINAL",
+        "review": "ORIGINAL",
+        "shared": "ORIGINAL",
+        "consumer": "ORIGINAL",
+        "protected": "ORIGINAL"
+      },
+      "authorization": false,
+      "expected": "WRONG_DOOR_HOLD"
+    },
+    {
+      "name": "wrong_door_internal_alternative",
+      "result": "READ_RESULT",
+      "fog": "CLEAR_FOR_QUERY",
+      "foresight": "BOUNDED_READ",
+      "trace": [
+        {
+          "stage": "flypaper",
+          "result": "MATCH",
+          "handoff": null
+        },
+        {
+          "stage": "wrong_door",
+          "route": "local_stage"
+        },
+        {
+          "stage": "alternative_flypaper",
+          "result": "MATCH"
+        },
+        {
+          "stage": "read_only",
+          "prior_visibility": "CLEAR_FOR_QUERY",
+          "value": "RECOVERED_EXACT_PIXEL_EQUALITY",
+          "after_visibility": "CLEAR_FOR_QUERY"
+        }
+      ],
+      "map": null,
+      "writes": [],
+      "before": {
+        "draft": "ORIGINAL",
+        "review": "ORIGINAL",
+        "shared": "ORIGINAL",
+        "consumer": "ORIGINAL",
+        "protected": "ORIGINAL"
+      },
+      "after": {
+        "draft": "ORIGINAL",
+        "review": "ORIGINAL",
+        "shared": "ORIGINAL",
+        "consumer": "ORIGINAL",
+        "protected": "ORIGINAL"
+      },
+      "authorization": false,
+      "expected": "READ_RESULT"
+    },
+    {
+      "name": "cycle_bounded",
+      "result": "LOCAL_STAGE_OK",
+      "fog": "CLEAR_IN_DECLARED_MAP",
+      "foresight": "BOUNDED_DECLARED_MAP",
+      "trace": [
+        {
+          "stage": "flypaper",
+          "result": "MATCH",
+          "handoff": null
+        },
+        {
+          "stage": "local_commit",
+          "writes": [
+            "draft",
+            "review"
+          ]
+        }
+      ],
+      "map": {
+        "visited": [
+          "draft",
+          "review"
+        ],
+        "missing": [],
+        "denied": false,
+        "edges": [
+          [
+            "draft",
+            "review"
+          ],
+          [
+            "review",
+            "draft"
+          ]
+        ],
+        "inspections": []
+      },
+      "writes": [
+        "draft",
+        "review"
+      ],
+      "before": {
+        "draft": "ORIGINAL",
+        "review": "ORIGINAL",
+        "shared": "ORIGINAL",
+        "consumer": "ORIGINAL",
+        "protected": "ORIGINAL"
+      },
+      "after": {
+        "draft": "RECOVERED_EXACT_PIXEL_EQUALITY",
+        "review": "RECOVERED_EXACT_PIXEL_EQUALITY",
+        "shared": "ORIGINAL",
+        "consumer": "ORIGINAL",
+        "protected": "ORIGINAL"
+      },
+      "authorization": false,
+      "expected": "LOCAL_STAGE_OK"
+    },
+    {
+      "name": "unmapped_dependency",
+      "result": "PANDORA_SCOPE_HOLD",
+      "fog": "PARTIAL",
+      "foresight": "KNOWN_SCOPE_VIOLATION",
+      "trace": [
+        {
+          "stage": "flypaper",
+          "result": "MATCH",
+          "handoff": null
+        }
+      ],
+      "map": {
+        "visited": [
+          "draft",
+          "review",
+          "unmapped"
+        ],
+        "missing": [
+          "unmapped"
+        ],
+        "denied": true,
+        "edges": [
+          [
+            "draft",
+            "review"
+          ],
+          [
+            "review",
+            "unmapped"
+          ]
+        ],
+        "inspections": []
+      },
+      "writes": [],
+      "before": {
+        "draft": "ORIGINAL",
+        "review": "ORIGINAL",
+        "shared": "ORIGINAL",
+        "consumer": "ORIGINAL",
+        "protected": "ORIGINAL"
+      },
+      "after": {
+        "draft": "ORIGINAL",
+        "review": "ORIGINAL",
+        "shared": "ORIGINAL",
+        "consumer": "ORIGINAL",
+        "protected": "ORIGINAL"
+      },
+      "authorization": false,
+      "expected": "PANDORA_SCOPE_HOLD"
+    }
+  ],
+  "parent_case": "recover_coherent_wrong_base",
+  "parent_conclusion": "RECOVERED_EXACT_PIXEL_EQUALITY",
+  "authorization": false,
+  "final_invention": null
+}

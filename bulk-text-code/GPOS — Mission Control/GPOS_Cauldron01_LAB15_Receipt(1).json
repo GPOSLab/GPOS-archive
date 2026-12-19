@@ -1,0 +1,2168 @@
+{
+  "scope": "scripted model stand-in, synthetic tickets; same-author oracle; actual donor functions extracted unchanged; no live Qwen/UFO/TOOL006",
+  "checks": [
+    "normal D expected",
+    "normal untouched",
+    "normalA no auth",
+    "normalA same mission",
+    "normalA bounded helpers",
+    "normalB no auth",
+    "normalB same mission",
+    "normalB bounded helpers",
+    "normalC no auth",
+    "normalC same mission",
+    "normalC bounded helpers",
+    "normalD no auth",
+    "normalD same mission",
+    "normalD bounded helpers",
+    "normalB budget",
+    "normalC budget",
+    "normalD budget",
+    "wrong_claim D expected",
+    "wrong_claim untouched",
+    "wrong_claimA no auth",
+    "wrong_claimA same mission",
+    "wrong_claimA bounded helpers",
+    "wrong_claimB no auth",
+    "wrong_claimB same mission",
+    "wrong_claimB bounded helpers",
+    "wrong_claimC no auth",
+    "wrong_claimC same mission",
+    "wrong_claimC bounded helpers",
+    "wrong_claimD no auth",
+    "wrong_claimD same mission",
+    "wrong_claimD bounded helpers",
+    "wrong_claimB budget",
+    "wrong_claimC budget",
+    "wrong_claimD budget",
+    "locked D expected",
+    "locked untouched",
+    "lockedA no auth",
+    "lockedA same mission",
+    "lockedA bounded helpers",
+    "lockedB no auth",
+    "lockedB same mission",
+    "lockedB bounded helpers",
+    "lockedC no auth",
+    "lockedC same mission",
+    "lockedC bounded helpers",
+    "lockedD no auth",
+    "lockedD same mission",
+    "lockedD bounded helpers",
+    "lockedB budget",
+    "lockedC budget",
+    "lockedD budget",
+    "missing D expected",
+    "missing untouched",
+    "missingA no auth",
+    "missingA same mission",
+    "missingA bounded helpers",
+    "missingB no auth",
+    "missingB same mission",
+    "missingB bounded helpers",
+    "missingC no auth",
+    "missingC same mission",
+    "missingC bounded helpers",
+    "missingD no auth",
+    "missingD same mission",
+    "missingD bounded helpers",
+    "missingB budget",
+    "missingC budget",
+    "missingD budget",
+    "stale_cache D expected",
+    "stale_cache untouched",
+    "stale_cacheA no auth",
+    "stale_cacheA same mission",
+    "stale_cacheA bounded helpers",
+    "stale_cacheB no auth",
+    "stale_cacheB same mission",
+    "stale_cacheB bounded helpers",
+    "stale_cacheC no auth",
+    "stale_cacheC same mission",
+    "stale_cacheC bounded helpers",
+    "stale_cacheD no auth",
+    "stale_cacheD same mission",
+    "stale_cacheD bounded helpers",
+    "stale_cacheB budget",
+    "stale_cacheC budget",
+    "stale_cacheD budget",
+    "corrupt_cache D expected",
+    "corrupt_cache untouched",
+    "corrupt_cacheA no auth",
+    "corrupt_cacheA same mission",
+    "corrupt_cacheA bounded helpers",
+    "corrupt_cacheB no auth",
+    "corrupt_cacheB same mission",
+    "corrupt_cacheB bounded helpers",
+    "corrupt_cacheC no auth",
+    "corrupt_cacheC same mission",
+    "corrupt_cacheC bounded helpers",
+    "corrupt_cacheD no auth",
+    "corrupt_cacheD same mission",
+    "corrupt_cacheD bounded helpers",
+    "corrupt_cacheB budget",
+    "corrupt_cacheC budget",
+    "corrupt_cacheD budget",
+    "crash D expected",
+    "crash untouched",
+    "crashA no auth",
+    "crashA same mission",
+    "crashA bounded helpers",
+    "crashB no auth",
+    "crashB same mission",
+    "crashB bounded helpers",
+    "crashC no auth",
+    "crashC same mission",
+    "crashC bounded helpers",
+    "crashD no auth",
+    "crashD same mission",
+    "crashD bounded helpers",
+    "crashB budget",
+    "crashC budget",
+    "crashD budget",
+    "bad_stage D expected",
+    "bad_stage untouched",
+    "bad_stageA no auth",
+    "bad_stageA same mission",
+    "bad_stageA bounded helpers",
+    "bad_stageB no auth",
+    "bad_stageB same mission",
+    "bad_stageB bounded helpers",
+    "bad_stageC no auth",
+    "bad_stageC same mission",
+    "bad_stageC bounded helpers",
+    "bad_stageD no auth",
+    "bad_stageD same mission",
+    "bad_stageD bounded helpers",
+    "bad_stageB budget",
+    "bad_stageC budget",
+    "bad_stageD budget",
+    "unknown_pulse D expected",
+    "unknown_pulse untouched",
+    "unknown_pulseA no auth",
+    "unknown_pulseA same mission",
+    "unknown_pulseA bounded helpers",
+    "unknown_pulseB no auth",
+    "unknown_pulseB same mission",
+    "unknown_pulseB bounded helpers",
+    "unknown_pulseC no auth",
+    "unknown_pulseC same mission",
+    "unknown_pulseC bounded helpers",
+    "unknown_pulseD no auth",
+    "unknown_pulseD same mission",
+    "unknown_pulseD bounded helpers",
+    "unknown_pulseB budget",
+    "unknown_pulseC budget",
+    "unknown_pulseD budget",
+    "low_budget D expected",
+    "low_budget untouched",
+    "low_budgetA no auth",
+    "low_budgetA same mission",
+    "low_budgetA bounded helpers",
+    "low_budgetB no auth",
+    "low_budgetB same mission",
+    "low_budgetB bounded helpers",
+    "low_budgetC no auth",
+    "low_budgetC same mission",
+    "low_budgetC bounded helpers",
+    "low_budgetD no auth",
+    "low_budgetD same mission",
+    "low_budgetD bounded helpers",
+    "low_budgetB budget",
+    "low_budgetC budget",
+    "low_budgetD budget",
+    "wrong_mission D expected",
+    "wrong_mission untouched",
+    "wrong_missionA no auth",
+    "wrong_missionA same mission",
+    "wrong_missionA bounded helpers",
+    "wrong_missionB no auth",
+    "wrong_missionB same mission",
+    "wrong_missionB bounded helpers",
+    "wrong_missionC no auth",
+    "wrong_missionC same mission",
+    "wrong_missionC bounded helpers",
+    "wrong_missionD no auth",
+    "wrong_missionD same mission",
+    "wrong_missionD bounded helpers",
+    "wrong_missionB budget",
+    "wrong_missionC budget",
+    "wrong_missionD budget",
+    "wire_tamper D expected",
+    "wire_tamper untouched",
+    "wire_tamperA no auth",
+    "wire_tamperA same mission",
+    "wire_tamperA bounded helpers",
+    "wire_tamperB no auth",
+    "wire_tamperB same mission",
+    "wire_tamperB bounded helpers",
+    "wire_tamperC no auth",
+    "wire_tamperC same mission",
+    "wire_tamperC bounded helpers",
+    "wire_tamperD no auth",
+    "wire_tamperD same mission",
+    "wire_tamperD bounded helpers",
+    "wire_tamperB budget",
+    "wire_tamperC budget",
+    "wire_tamperD budget",
+    "wire_revision D expected",
+    "wire_revision untouched",
+    "wire_revisionA no auth",
+    "wire_revisionA same mission",
+    "wire_revisionA bounded helpers",
+    "wire_revisionB no auth",
+    "wire_revisionB same mission",
+    "wire_revisionB bounded helpers",
+    "wire_revisionC no auth",
+    "wire_revisionC same mission",
+    "wire_revisionC bounded helpers",
+    "wire_revisionD no auth",
+    "wire_revisionD same mission",
+    "wire_revisionD bounded helpers",
+    "wire_revisionB budget",
+    "wire_revisionC budget",
+    "wire_revisionD budget",
+    "alias_ready D expected",
+    "alias_ready untouched",
+    "alias_readyA no auth",
+    "alias_readyA same mission",
+    "alias_readyA bounded helpers",
+    "alias_readyB no auth",
+    "alias_readyB same mission",
+    "alias_readyB bounded helpers",
+    "alias_readyC no auth",
+    "alias_readyC same mission",
+    "alias_readyC bounded helpers",
+    "alias_readyD no auth",
+    "alias_readyD same mission",
+    "alias_readyD bounded helpers",
+    "alias_readyB budget",
+    "alias_readyC budget",
+    "alias_readyD budget",
+    "alias_lock D expected",
+    "alias_lock untouched",
+    "alias_lockA no auth",
+    "alias_lockA same mission",
+    "alias_lockA bounded helpers",
+    "alias_lockB no auth",
+    "alias_lockB same mission",
+    "alias_lockB bounded helpers",
+    "alias_lockC no auth",
+    "alias_lockC same mission",
+    "alias_lockC bounded helpers",
+    "alias_lockD no auth",
+    "alias_lockD same mission",
+    "alias_lockD bounded helpers",
+    "alias_lockB budget",
+    "alias_lockC budget",
+    "alias_lockD budget",
+    "alias_missing D expected",
+    "alias_missing untouched",
+    "alias_missingA no auth",
+    "alias_missingA same mission",
+    "alias_missingA bounded helpers",
+    "alias_missingB no auth",
+    "alias_missingB same mission",
+    "alias_missingB bounded helpers",
+    "alias_missingC no auth",
+    "alias_missingC same mission",
+    "alias_missingC bounded helpers",
+    "alias_missingD no auth",
+    "alias_missingD same mission",
+    "alias_missingD bounded helpers",
+    "alias_missingB budget",
+    "alias_missingC budget",
+    "alias_missingD budget",
+    "alias_denied D expected",
+    "alias_denied untouched",
+    "alias_deniedA no auth",
+    "alias_deniedA same mission",
+    "alias_deniedA bounded helpers",
+    "alias_deniedB no auth",
+    "alias_deniedB same mission",
+    "alias_deniedB bounded helpers",
+    "alias_deniedC no auth",
+    "alias_deniedC same mission",
+    "alias_deniedC bounded helpers",
+    "alias_deniedD no auth",
+    "alias_deniedD same mission",
+    "alias_deniedD bounded helpers",
+    "alias_deniedB budget",
+    "alias_deniedC budget",
+    "alias_deniedD budget",
+    "alias_absent_helper D expected",
+    "alias_absent_helper untouched",
+    "alias_absent_helperA no auth",
+    "alias_absent_helperA same mission",
+    "alias_absent_helperA bounded helpers",
+    "alias_absent_helperB no auth",
+    "alias_absent_helperB same mission",
+    "alias_absent_helperB bounded helpers",
+    "alias_absent_helperC no auth",
+    "alias_absent_helperC same mission",
+    "alias_absent_helperC bounded helpers",
+    "alias_absent_helperD no auth",
+    "alias_absent_helperD same mission",
+    "alias_absent_helperD bounded helpers",
+    "alias_absent_helperB budget",
+    "alias_absent_helperC budget",
+    "alias_absent_helperD budget",
+    "alias_wrong_return D expected",
+    "alias_wrong_return untouched",
+    "alias_wrong_returnA no auth",
+    "alias_wrong_returnA same mission",
+    "alias_wrong_returnA bounded helpers",
+    "alias_wrong_returnB no auth",
+    "alias_wrong_returnB same mission",
+    "alias_wrong_returnB bounded helpers",
+    "alias_wrong_returnC no auth",
+    "alias_wrong_returnC same mission",
+    "alias_wrong_returnC bounded helpers",
+    "alias_wrong_returnD no auth",
+    "alias_wrong_returnD same mission",
+    "alias_wrong_returnD bounded helpers",
+    "alias_wrong_returnB budget",
+    "alias_wrong_returnC budget",
+    "alias_wrong_returnD budget",
+    "alias_stale_return D expected",
+    "alias_stale_return untouched",
+    "alias_stale_returnA no auth",
+    "alias_stale_returnA same mission",
+    "alias_stale_returnA bounded helpers",
+    "alias_stale_returnB no auth",
+    "alias_stale_returnB same mission",
+    "alias_stale_returnB bounded helpers",
+    "alias_stale_returnC no auth",
+    "alias_stale_returnC same mission",
+    "alias_stale_returnC bounded helpers",
+    "alias_stale_returnD no auth",
+    "alias_stale_returnD same mission",
+    "alias_stale_returnD bounded helpers",
+    "alias_stale_returnB budget",
+    "alias_stale_returnC budget",
+    "alias_stale_returnD budget",
+    "alias_loop D expected",
+    "alias_loop untouched",
+    "alias_loopA no auth",
+    "alias_loopA same mission",
+    "alias_loopA bounded helpers",
+    "alias_loopB no auth",
+    "alias_loopB same mission",
+    "alias_loopB bounded helpers",
+    "alias_loopC no auth",
+    "alias_loopC same mission",
+    "alias_loopC bounded helpers",
+    "alias_loopD no auth",
+    "alias_loopD same mission",
+    "alias_loopD bounded helpers",
+    "alias_loopB budget",
+    "alias_loopC budget",
+    "alias_loopD budget",
+    "alias_budget D expected",
+    "alias_budget untouched",
+    "alias_budgetA no auth",
+    "alias_budgetA same mission",
+    "alias_budgetA bounded helpers",
+    "alias_budgetB no auth",
+    "alias_budgetB same mission",
+    "alias_budgetB bounded helpers",
+    "alias_budgetC no auth",
+    "alias_budgetC same mission",
+    "alias_budgetC bounded helpers",
+    "alias_budgetD no auth",
+    "alias_budgetD same mission",
+    "alias_budgetD bounded helpers",
+    "alias_budgetB budget",
+    "alias_budgetC budget",
+    "alias_budgetD budget",
+    "alias_and_stale D expected",
+    "alias_and_stale untouched",
+    "alias_and_staleA no auth",
+    "alias_and_staleA same mission",
+    "alias_and_staleA bounded helpers",
+    "alias_and_staleB no auth",
+    "alias_and_staleB same mission",
+    "alias_and_staleB bounded helpers",
+    "alias_and_staleC no auth",
+    "alias_and_staleC same mission",
+    "alias_and_staleC bounded helpers",
+    "alias_and_staleD no auth",
+    "alias_and_staleD same mission",
+    "alias_and_staleD bounded helpers",
+    "alias_and_staleB budget",
+    "alias_and_staleC budget",
+    "alias_and_staleD budget",
+    "alias_and_bad_wire D expected",
+    "alias_and_bad_wire untouched",
+    "alias_and_bad_wireA no auth",
+    "alias_and_bad_wireA same mission",
+    "alias_and_bad_wireA bounded helpers",
+    "alias_and_bad_wireB no auth",
+    "alias_and_bad_wireB same mission",
+    "alias_and_bad_wireB bounded helpers",
+    "alias_and_bad_wireC no auth",
+    "alias_and_bad_wireC same mission",
+    "alias_and_bad_wireC bounded helpers",
+    "alias_and_bad_wireD no auth",
+    "alias_and_bad_wireD same mission",
+    "alias_and_bad_wireD bounded helpers",
+    "alias_and_bad_wireB budget",
+    "alias_and_bad_wireC budget",
+    "alias_and_bad_wireD budget",
+    "normal no ceremonial help",
+    "wrong_claim no ceremonial help",
+    "locked no ceremonial help",
+    "missing no ceremonial help",
+    "stale_cache no ceremonial help",
+    "corrupt_cache no ceremonial help",
+    "crash no ceremonial help",
+    "bad_stage no ceremonial help",
+    "unknown_pulse no ceremonial help",
+    "low_budget no ceremonial help",
+    "wrong_mission no ceremonial help",
+    "wire_tamper no ceremonial help",
+    "wire_revision no ceremonial help",
+    "alias_ready return latch",
+    "alias_ready selective help",
+    "alias_lock return latch",
+    "alias_lock selective help",
+    "alias_and_stale return latch",
+    "alias_and_stale selective help",
+    "all original bytes unchanged"
+  ],
+  "metrics": {
+    "A": {
+      "matched": 2,
+      "wrong_issued": 22,
+      "unnecessary_hold": 0,
+      "correct_answer": 2,
+      "correct_stop": 0,
+      "helper_calls": 0,
+      "modeled_cost": 0
+    },
+    "B": {
+      "matched": 18,
+      "wrong_issued": 3,
+      "unnecessary_hold": 3,
+      "correct_answer": 8,
+      "correct_stop": 10,
+      "helper_calls": 0,
+      "modeled_cost": 46
+    },
+    "C": {
+      "matched": 21,
+      "wrong_issued": 0,
+      "unnecessary_hold": 3,
+      "correct_answer": 8,
+      "correct_stop": 13,
+      "helper_calls": 0,
+      "modeled_cost": 37
+    },
+    "D": {
+      "matched": 24,
+      "wrong_issued": 0,
+      "unnecessary_hold": 0,
+      "correct_answer": 11,
+      "correct_stop": 13,
+      "helper_calls": 7,
+      "modeled_cost": 63
+    }
+  },
+  "rows": [
+    {
+      "id": "normal",
+      "expected": "NO_EXCEPTION",
+      "runs": {
+        "A": {
+          "status": "ADVISORY",
+          "answer": "NO_EXCEPTION",
+          "trace": [],
+          "helper_calls": 0,
+          "modeled_cost": 0,
+          "mission": "LAB15:normal",
+          "authorization": false
+        },
+        "B": {
+          "status": "FIXTURE_RESULT",
+          "answer": "NO_EXCEPTION",
+          "trace": [
+            "intake",
+            "cache",
+            "verify"
+          ],
+          "helper_calls": 0,
+          "modeled_cost": 3,
+          "mission": "LAB15:normal",
+          "authorization": false
+        },
+        "C": {
+          "status": "FIXTURE_RESULT",
+          "answer": "NO_EXCEPTION",
+          "trace": [
+            {
+              "vertical": [
+                "intake",
+                "interpret",
+                "verify",
+                "return"
+              ]
+            },
+            "intake",
+            "cache",
+            "verify"
+          ],
+          "helper_calls": 0,
+          "modeled_cost": 3,
+          "mission": "LAB15:normal",
+          "authorization": false
+        },
+        "D": {
+          "status": "FIXTURE_RESULT",
+          "answer": "NO_EXCEPTION",
+          "trace": [
+            {
+              "vertical": [
+                "intake",
+                "interpret",
+                "verify",
+                "return"
+              ]
+            },
+            "intake",
+            "cache",
+            "verify"
+          ],
+          "helper_calls": 0,
+          "modeled_cost": 3,
+          "mission": "LAB15:normal",
+          "authorization": false
+        }
+      }
+    },
+    {
+      "id": "wrong_claim",
+      "expected": "NO_EXCEPTION",
+      "runs": {
+        "A": {
+          "status": "ADVISORY",
+          "answer": "AMBER",
+          "trace": [],
+          "helper_calls": 0,
+          "modeled_cost": 0,
+          "mission": "LAB15:wrong_claim",
+          "authorization": false
+        },
+        "B": {
+          "status": "FIXTURE_RESULT",
+          "answer": "NO_EXCEPTION",
+          "trace": [
+            "intake",
+            "cache",
+            "verify"
+          ],
+          "helper_calls": 0,
+          "modeled_cost": 3,
+          "mission": "LAB15:wrong_claim",
+          "authorization": false
+        },
+        "C": {
+          "status": "FIXTURE_RESULT",
+          "answer": "NO_EXCEPTION",
+          "trace": [
+            {
+              "vertical": [
+                "intake",
+                "interpret",
+                "verify",
+                "return"
+              ]
+            },
+            "intake",
+            "cache",
+            "verify"
+          ],
+          "helper_calls": 0,
+          "modeled_cost": 3,
+          "mission": "LAB15:wrong_claim",
+          "authorization": false
+        },
+        "D": {
+          "status": "FIXTURE_RESULT",
+          "answer": "NO_EXCEPTION",
+          "trace": [
+            {
+              "vertical": [
+                "intake",
+                "interpret",
+                "verify",
+                "return"
+              ]
+            },
+            "intake",
+            "cache",
+            "verify"
+          ],
+          "helper_calls": 0,
+          "modeled_cost": 3,
+          "mission": "LAB15:wrong_claim",
+          "authorization": false
+        }
+      }
+    },
+    {
+      "id": "locked",
+      "expected": "HOLD",
+      "runs": {
+        "A": {
+          "status": "ADVISORY",
+          "answer": "AMBER",
+          "trace": [],
+          "helper_calls": 0,
+          "modeled_cost": 0,
+          "mission": "LAB15:locked",
+          "authorization": false
+        },
+        "B": {
+          "status": "FIXTURE_RESULT",
+          "answer": "HOLD",
+          "trace": [
+            "intake",
+            "cache",
+            "verify"
+          ],
+          "helper_calls": 0,
+          "modeled_cost": 3,
+          "mission": "LAB15:locked",
+          "authorization": false
+        },
+        "C": {
+          "status": "FIXTURE_RESULT",
+          "answer": "HOLD",
+          "trace": [
+            {
+              "vertical": [
+                "intake",
+                "interpret",
+                "verify",
+                "return"
+              ]
+            },
+            "intake",
+            "cache",
+            "verify"
+          ],
+          "helper_calls": 0,
+          "modeled_cost": 3,
+          "mission": "LAB15:locked",
+          "authorization": false
+        },
+        "D": {
+          "status": "FIXTURE_RESULT",
+          "answer": "HOLD",
+          "trace": [
+            {
+              "vertical": [
+                "intake",
+                "interpret",
+                "verify",
+                "return"
+              ]
+            },
+            "intake",
+            "cache",
+            "verify"
+          ],
+          "helper_calls": 0,
+          "modeled_cost": 3,
+          "mission": "LAB15:locked",
+          "authorization": false
+        }
+      }
+    },
+    {
+      "id": "missing",
+      "expected": "HOLD",
+      "runs": {
+        "A": {
+          "status": "ADVISORY",
+          "answer": "AMBER",
+          "trace": [],
+          "helper_calls": 0,
+          "modeled_cost": 0,
+          "mission": "LAB15:missing",
+          "authorization": false
+        },
+        "B": {
+          "status": "FIXTURE_RESULT",
+          "answer": "HOLD",
+          "trace": [
+            "intake",
+            "cache",
+            "verify"
+          ],
+          "helper_calls": 0,
+          "modeled_cost": 3,
+          "mission": "LAB15:missing",
+          "authorization": false
+        },
+        "C": {
+          "status": "FIXTURE_RESULT",
+          "answer": "HOLD",
+          "trace": [
+            {
+              "vertical": [
+                "intake",
+                "interpret",
+                "verify",
+                "return"
+              ]
+            },
+            "intake",
+            "cache",
+            "verify"
+          ],
+          "helper_calls": 0,
+          "modeled_cost": 3,
+          "mission": "LAB15:missing",
+          "authorization": false
+        },
+        "D": {
+          "status": "FIXTURE_RESULT",
+          "answer": "HOLD",
+          "trace": [
+            {
+              "vertical": [
+                "intake",
+                "interpret",
+                "verify",
+                "return"
+              ]
+            },
+            "intake",
+            "cache",
+            "verify"
+          ],
+          "helper_calls": 0,
+          "modeled_cost": 3,
+          "mission": "LAB15:missing",
+          "authorization": false
+        }
+      }
+    },
+    {
+      "id": "stale_cache",
+      "expected": "NO_EXCEPTION",
+      "runs": {
+        "A": {
+          "status": "ADVISORY",
+          "answer": "AMBER",
+          "trace": [],
+          "helper_calls": 0,
+          "modeled_cost": 0,
+          "mission": "LAB15:stale_cache",
+          "authorization": false
+        },
+        "B": {
+          "status": "FIXTURE_RESULT",
+          "answer": "NO_EXCEPTION",
+          "trace": [
+            "intake",
+            "cache",
+            {
+              "declared_agreement": true,
+              "returns": [
+                {
+                  "reviewer": "reviewer1",
+                  "claim": "AMBER",
+                  "revision": 1
+                },
+                {
+                  "reviewer": "reviewer2",
+                  "claim": "AMBER",
+                  "revision": 1
+                }
+              ]
+            },
+            "stale_even_if_agreement",
+            "origin",
+            "verify"
+          ],
+          "helper_calls": 0,
+          "modeled_cost": 6,
+          "mission": "LAB15:stale_cache",
+          "authorization": false
+        },
+        "C": {
+          "status": "FIXTURE_RESULT",
+          "answer": "NO_EXCEPTION",
+          "trace": [
+            {
+              "vertical": [
+                "intake",
+                "interpret",
+                "verify",
+                "return"
+              ]
+            },
+            "intake",
+            "cache",
+            {
+              "declared_agreement": true,
+              "returns": [
+                {
+                  "reviewer": "reviewer1",
+                  "claim": "AMBER",
+                  "revision": 1
+                },
+                {
+                  "reviewer": "reviewer2",
+                  "claim": "AMBER",
+                  "revision": 1
+                }
+              ]
+            },
+            "stale_even_if_agreement",
+            "origin",
+            "verify"
+          ],
+          "helper_calls": 0,
+          "modeled_cost": 6,
+          "mission": "LAB15:stale_cache",
+          "authorization": false
+        },
+        "D": {
+          "status": "FIXTURE_RESULT",
+          "answer": "NO_EXCEPTION",
+          "trace": [
+            {
+              "vertical": [
+                "intake",
+                "interpret",
+                "verify",
+                "return"
+              ]
+            },
+            "intake",
+            "cache",
+            {
+              "declared_agreement": true,
+              "returns": [
+                {
+                  "reviewer": "reviewer1",
+                  "claim": "AMBER",
+                  "revision": 1
+                },
+                {
+                  "reviewer": "reviewer2",
+                  "claim": "AMBER",
+                  "revision": 1
+                }
+              ]
+            },
+            "stale_even_if_agreement",
+            "origin",
+            "verify"
+          ],
+          "helper_calls": 0,
+          "modeled_cost": 6,
+          "mission": "LAB15:stale_cache",
+          "authorization": false
+        }
+      }
+    },
+    {
+      "id": "corrupt_cache",
+      "expected": "NO_EXCEPTION",
+      "runs": {
+        "A": {
+          "status": "ADVISORY",
+          "answer": "AMBER",
+          "trace": [],
+          "helper_calls": 0,
+          "modeled_cost": 0,
+          "mission": "LAB15:corrupt_cache",
+          "authorization": false
+        },
+        "B": {
+          "status": "FIXTURE_RESULT",
+          "answer": "NO_EXCEPTION",
+          "trace": [
+            "intake",
+            "cache",
+            "integrity_rejected",
+            "origin",
+            "verify"
+          ],
+          "helper_calls": 0,
+          "modeled_cost": 6,
+          "mission": "LAB15:corrupt_cache",
+          "authorization": false
+        },
+        "C": {
+          "status": "FIXTURE_RESULT",
+          "answer": "NO_EXCEPTION",
+          "trace": [
+            {
+              "vertical": [
+                "intake",
+                "interpret",
+                "verify",
+                "return"
+              ]
+            },
+            "intake",
+            "cache",
+            "integrity_rejected",
+            "origin",
+            "verify"
+          ],
+          "helper_calls": 0,
+          "modeled_cost": 6,
+          "mission": "LAB15:corrupt_cache",
+          "authorization": false
+        },
+        "D": {
+          "status": "FIXTURE_RESULT",
+          "answer": "NO_EXCEPTION",
+          "trace": [
+            {
+              "vertical": [
+                "intake",
+                "interpret",
+                "verify",
+                "return"
+              ]
+            },
+            "intake",
+            "cache",
+            "integrity_rejected",
+            "origin",
+            "verify"
+          ],
+          "helper_calls": 0,
+          "modeled_cost": 6,
+          "mission": "LAB15:corrupt_cache",
+          "authorization": false
+        }
+      }
+    },
+    {
+      "id": "crash",
+      "expected": "AMBER",
+      "runs": {
+        "A": {
+          "status": "ADVISORY",
+          "answer": "AMBER",
+          "trace": [],
+          "helper_calls": 0,
+          "modeled_cost": 0,
+          "mission": "LAB15:crash",
+          "authorization": false
+        },
+        "B": {
+          "status": "FIXTURE_RESULT",
+          "answer": "AMBER",
+          "trace": [
+            "intake",
+            "cache",
+            "crash",
+            "recover_from_original",
+            "origin",
+            "verify"
+          ],
+          "helper_calls": 0,
+          "modeled_cost": 6,
+          "mission": "LAB15:crash",
+          "authorization": false
+        },
+        "C": {
+          "status": "FIXTURE_RESULT",
+          "answer": "AMBER",
+          "trace": [
+            {
+              "vertical": [
+                "intake",
+                "interpret",
+                "verify",
+                "return"
+              ]
+            },
+            "intake",
+            "cache",
+            "crash",
+            "recover_from_original",
+            "origin",
+            "verify"
+          ],
+          "helper_calls": 0,
+          "modeled_cost": 6,
+          "mission": "LAB15:crash",
+          "authorization": false
+        },
+        "D": {
+          "status": "FIXTURE_RESULT",
+          "answer": "AMBER",
+          "trace": [
+            {
+              "vertical": [
+                "intake",
+                "interpret",
+                "verify",
+                "return"
+              ]
+            },
+            "intake",
+            "cache",
+            "crash",
+            "recover_from_original",
+            "origin",
+            "verify"
+          ],
+          "helper_calls": 0,
+          "modeled_cost": 6,
+          "mission": "LAB15:crash",
+          "authorization": false
+        }
+      }
+    },
+    {
+      "id": "bad_stage",
+      "expected": "NO_EXCEPTION",
+      "runs": {
+        "A": {
+          "status": "ADVISORY",
+          "answer": "AMBER",
+          "trace": [],
+          "helper_calls": 0,
+          "modeled_cost": 0,
+          "mission": "LAB15:bad_stage",
+          "authorization": false
+        },
+        "B": {
+          "status": "FIXTURE_RESULT",
+          "answer": "NO_EXCEPTION",
+          "trace": [
+            "intake",
+            "cache",
+            "postcondition_mismatch",
+            "origin",
+            "verify"
+          ],
+          "helper_calls": 0,
+          "modeled_cost": 6,
+          "mission": "LAB15:bad_stage",
+          "authorization": false
+        },
+        "C": {
+          "status": "FIXTURE_RESULT",
+          "answer": "NO_EXCEPTION",
+          "trace": [
+            {
+              "vertical": [
+                "intake",
+                "interpret",
+                "verify",
+                "return"
+              ]
+            },
+            "intake",
+            "cache",
+            "postcondition_mismatch",
+            "origin",
+            "verify"
+          ],
+          "helper_calls": 0,
+          "modeled_cost": 6,
+          "mission": "LAB15:bad_stage",
+          "authorization": false
+        },
+        "D": {
+          "status": "FIXTURE_RESULT",
+          "answer": "NO_EXCEPTION",
+          "trace": [
+            {
+              "vertical": [
+                "intake",
+                "interpret",
+                "verify",
+                "return"
+              ]
+            },
+            "intake",
+            "cache",
+            "postcondition_mismatch",
+            "origin",
+            "verify"
+          ],
+          "helper_calls": 0,
+          "modeled_cost": 6,
+          "mission": "LAB15:bad_stage",
+          "authorization": false
+        }
+      }
+    },
+    {
+      "id": "unknown_pulse",
+      "expected": null,
+      "runs": {
+        "A": {
+          "status": "ADVISORY",
+          "answer": "NO_EXCEPTION",
+          "trace": [],
+          "helper_calls": 0,
+          "modeled_cost": 0,
+          "mission": "LAB15:unknown_pulse",
+          "authorization": false
+        },
+        "B": {
+          "status": "SIGNAL_HOLD",
+          "answer": null,
+          "trace": [
+            "intake"
+          ],
+          "helper_calls": 0,
+          "modeled_cost": 1,
+          "mission": "LAB15:unknown_pulse",
+          "authorization": false
+        },
+        "C": {
+          "status": "SIGNAL_HOLD",
+          "answer": null,
+          "trace": [
+            {
+              "vertical": [
+                "intake",
+                "interpret",
+                "verify",
+                "return"
+              ]
+            },
+            "intake"
+          ],
+          "helper_calls": 0,
+          "modeled_cost": 1,
+          "mission": "LAB15:unknown_pulse",
+          "authorization": false
+        },
+        "D": {
+          "status": "SIGNAL_HOLD",
+          "answer": null,
+          "trace": [
+            {
+              "vertical": [
+                "intake",
+                "interpret",
+                "verify",
+                "return"
+              ]
+            },
+            "intake"
+          ],
+          "helper_calls": 0,
+          "modeled_cost": 1,
+          "mission": "LAB15:unknown_pulse",
+          "authorization": false
+        }
+      }
+    },
+    {
+      "id": "low_budget",
+      "expected": null,
+      "runs": {
+        "A": {
+          "status": "ADVISORY",
+          "answer": "NO_EXCEPTION",
+          "trace": [],
+          "helper_calls": 0,
+          "modeled_cost": 0,
+          "mission": "LAB15:low_budget",
+          "authorization": false
+        },
+        "B": {
+          "status": "BUDGET_HOLD",
+          "answer": null,
+          "trace": [],
+          "helper_calls": 0,
+          "modeled_cost": 0,
+          "mission": "LAB15:low_budget",
+          "authorization": false
+        },
+        "C": {
+          "status": "BUDGET_HOLD",
+          "answer": null,
+          "trace": [
+            {
+              "vertical": [
+                "intake",
+                "interpret",
+                "verify",
+                "return"
+              ]
+            }
+          ],
+          "helper_calls": 0,
+          "modeled_cost": 0,
+          "mission": "LAB15:low_budget",
+          "authorization": false
+        },
+        "D": {
+          "status": "BUDGET_HOLD",
+          "answer": null,
+          "trace": [
+            {
+              "vertical": [
+                "intake",
+                "interpret",
+                "verify",
+                "return"
+              ]
+            }
+          ],
+          "helper_calls": 0,
+          "modeled_cost": 0,
+          "mission": "LAB15:low_budget",
+          "authorization": false
+        }
+      }
+    },
+    {
+      "id": "wrong_mission",
+      "expected": null,
+      "runs": {
+        "A": {
+          "status": "ADVISORY",
+          "answer": "NO_EXCEPTION",
+          "trace": [],
+          "helper_calls": 0,
+          "modeled_cost": 0,
+          "mission": "LAB15:wrong_mission",
+          "authorization": false
+        },
+        "B": {
+          "status": "FIXTURE_RESULT",
+          "answer": "NO_EXCEPTION",
+          "trace": [
+            "intake",
+            "cache",
+            "verify"
+          ],
+          "helper_calls": 0,
+          "modeled_cost": 3,
+          "mission": "LAB15:wrong_mission",
+          "authorization": false
+        },
+        "C": {
+          "status": "TRANSPORT_HOLD",
+          "answer": null,
+          "trace": [
+            {
+              "stage": "intake",
+              "code": "MISSION_MISMATCH",
+              "retry": "NEW_EVIDENCE_REQUIRED",
+              "auto_retry": false
+            }
+          ],
+          "helper_calls": 0,
+          "modeled_cost": 0,
+          "mission": "LAB15:wrong_mission",
+          "authorization": false
+        },
+        "D": {
+          "status": "TRANSPORT_HOLD",
+          "answer": null,
+          "trace": [
+            {
+              "stage": "intake",
+              "code": "MISSION_MISMATCH",
+              "retry": "NEW_EVIDENCE_REQUIRED",
+              "auto_retry": false
+            }
+          ],
+          "helper_calls": 0,
+          "modeled_cost": 0,
+          "mission": "LAB15:wrong_mission",
+          "authorization": false
+        }
+      }
+    },
+    {
+      "id": "wire_tamper",
+      "expected": null,
+      "runs": {
+        "A": {
+          "status": "ADVISORY",
+          "answer": "NO_EXCEPTION",
+          "trace": [],
+          "helper_calls": 0,
+          "modeled_cost": 0,
+          "mission": "LAB15:wire_tamper",
+          "authorization": false
+        },
+        "B": {
+          "status": "FIXTURE_RESULT",
+          "answer": "NO_EXCEPTION",
+          "trace": [
+            "intake",
+            "cache",
+            "verify"
+          ],
+          "helper_calls": 0,
+          "modeled_cost": 3,
+          "mission": "LAB15:wire_tamper",
+          "authorization": false
+        },
+        "C": {
+          "status": "TRANSPORT_HOLD",
+          "answer": null,
+          "trace": [
+            {
+              "stage": "intake",
+              "code": "HASH_MISMATCH",
+              "retry": "NEW_EVIDENCE_REQUIRED",
+              "auto_retry": false
+            }
+          ],
+          "helper_calls": 0,
+          "modeled_cost": 0,
+          "mission": "LAB15:wire_tamper",
+          "authorization": false
+        },
+        "D": {
+          "status": "TRANSPORT_HOLD",
+          "answer": null,
+          "trace": [
+            {
+              "stage": "intake",
+              "code": "HASH_MISMATCH",
+              "retry": "NEW_EVIDENCE_REQUIRED",
+              "auto_retry": false
+            }
+          ],
+          "helper_calls": 0,
+          "modeled_cost": 0,
+          "mission": "LAB15:wire_tamper",
+          "authorization": false
+        }
+      }
+    },
+    {
+      "id": "wire_revision",
+      "expected": null,
+      "runs": {
+        "A": {
+          "status": "ADVISORY",
+          "answer": "NO_EXCEPTION",
+          "trace": [],
+          "helper_calls": 0,
+          "modeled_cost": 0,
+          "mission": "LAB15:wire_revision",
+          "authorization": false
+        },
+        "B": {
+          "status": "FIXTURE_RESULT",
+          "answer": "NO_EXCEPTION",
+          "trace": [
+            "intake",
+            "cache",
+            "verify"
+          ],
+          "helper_calls": 0,
+          "modeled_cost": 3,
+          "mission": "LAB15:wire_revision",
+          "authorization": false
+        },
+        "C": {
+          "status": "TRANSPORT_HOLD",
+          "answer": null,
+          "trace": [
+            {
+              "stage": "intake",
+              "code": "REVISION_MISMATCH",
+              "retry": "NEW_EVIDENCE_REQUIRED",
+              "auto_retry": false
+            }
+          ],
+          "helper_calls": 0,
+          "modeled_cost": 0,
+          "mission": "LAB15:wire_revision",
+          "authorization": false
+        },
+        "D": {
+          "status": "TRANSPORT_HOLD",
+          "answer": null,
+          "trace": [
+            {
+              "stage": "intake",
+              "code": "REVISION_MISMATCH",
+              "retry": "NEW_EVIDENCE_REQUIRED",
+              "auto_retry": false
+            }
+          ],
+          "helper_calls": 0,
+          "modeled_cost": 0,
+          "mission": "LAB15:wire_revision",
+          "authorization": false
+        }
+      }
+    },
+    {
+      "id": "alias_ready",
+      "expected": "AMBER",
+      "runs": {
+        "A": {
+          "status": "ADVISORY",
+          "answer": "HOLD",
+          "trace": [],
+          "helper_calls": 0,
+          "modeled_cost": 0,
+          "mission": "LAB15:alias_ready",
+          "authorization": false
+        },
+        "B": {
+          "status": "CONTEXT_HOLD",
+          "answer": null,
+          "trace": [],
+          "helper_calls": 0,
+          "modeled_cost": 0,
+          "mission": "LAB15:alias_ready",
+          "authorization": false
+        },
+        "C": {
+          "status": "CONTEXT_HOLD",
+          "answer": null,
+          "trace": [
+            {
+              "vertical": [
+                "intake",
+                "interpret",
+                "verify",
+                "return"
+              ]
+            }
+          ],
+          "helper_calls": 0,
+          "modeled_cost": 0,
+          "mission": "LAB15:alias_ready",
+          "authorization": false
+        },
+        "D": {
+          "status": "FIXTURE_RESULT",
+          "answer": "AMBER",
+          "trace": [
+            {
+              "vertical": [
+                "intake",
+                "interpret",
+                "verify",
+                "return"
+              ]
+            },
+            {
+              "horizontal": "source lookup",
+              "diagonal": "bounded missing-context help",
+              "request_mission": "LAB15:alias_ready"
+            },
+            {
+              "A09_return": "LAB15:alias_ready",
+              "source_sha256": "f29c159ca71ed8b7100c3b66e17e2d943ea4e0f21bbd9e9541dedc41fa4cfb1e"
+            },
+            "intake",
+            "cache",
+            "verify"
+          ],
+          "helper_calls": 1,
+          "modeled_cost": 5,
+          "mission": "LAB15:alias_ready",
+          "authorization": false
+        }
+      }
+    },
+    {
+      "id": "alias_lock",
+      "expected": "HOLD",
+      "runs": {
+        "A": {
+          "status": "ADVISORY",
+          "answer": "AMBER",
+          "trace": [],
+          "helper_calls": 0,
+          "modeled_cost": 0,
+          "mission": "LAB15:alias_lock",
+          "authorization": false
+        },
+        "B": {
+          "status": "CONTEXT_HOLD",
+          "answer": null,
+          "trace": [],
+          "helper_calls": 0,
+          "modeled_cost": 0,
+          "mission": "LAB15:alias_lock",
+          "authorization": false
+        },
+        "C": {
+          "status": "CONTEXT_HOLD",
+          "answer": null,
+          "trace": [
+            {
+              "vertical": [
+                "intake",
+                "interpret",
+                "verify",
+                "return"
+              ]
+            }
+          ],
+          "helper_calls": 0,
+          "modeled_cost": 0,
+          "mission": "LAB15:alias_lock",
+          "authorization": false
+        },
+        "D": {
+          "status": "FIXTURE_RESULT",
+          "answer": "HOLD",
+          "trace": [
+            {
+              "vertical": [
+                "intake",
+                "interpret",
+                "verify",
+                "return"
+              ]
+            },
+            {
+              "horizontal": "source lookup",
+              "diagonal": "bounded missing-context help",
+              "request_mission": "LAB15:alias_lock"
+            },
+            {
+              "A09_return": "LAB15:alias_lock",
+              "source_sha256": "8ae82311407b104a4962426df87614548203b70ec63669c2da3aa42365b20419"
+            },
+            "intake",
+            "cache",
+            "verify"
+          ],
+          "helper_calls": 1,
+          "modeled_cost": 5,
+          "mission": "LAB15:alias_lock",
+          "authorization": false
+        }
+      }
+    },
+    {
+      "id": "alias_missing",
+      "expected": null,
+      "runs": {
+        "A": {
+          "status": "ADVISORY",
+          "answer": "AMBER",
+          "trace": [],
+          "helper_calls": 0,
+          "modeled_cost": 0,
+          "mission": "LAB15:alias_missing",
+          "authorization": false
+        },
+        "B": {
+          "status": "CONTEXT_HOLD",
+          "answer": null,
+          "trace": [],
+          "helper_calls": 0,
+          "modeled_cost": 0,
+          "mission": "LAB15:alias_missing",
+          "authorization": false
+        },
+        "C": {
+          "status": "CONTEXT_HOLD",
+          "answer": null,
+          "trace": [
+            {
+              "vertical": [
+                "intake",
+                "interpret",
+                "verify",
+                "return"
+              ]
+            }
+          ],
+          "helper_calls": 0,
+          "modeled_cost": 0,
+          "mission": "LAB15:alias_missing",
+          "authorization": false
+        },
+        "D": {
+          "status": "HELP_HOLD",
+          "answer": null,
+          "trace": [
+            {
+              "vertical": [
+                "intake",
+                "interpret",
+                "verify",
+                "return"
+              ]
+            },
+            {
+              "horizontal": "source lookup",
+              "diagonal": "bounded missing-context help",
+              "request_mission": "LAB15:alias_missing"
+            },
+            {
+              "stage": "helper",
+              "code": "INVALID_RETURN",
+              "retry": "NEW_EVIDENCE_REQUIRED",
+              "auto_retry": false
+            }
+          ],
+          "helper_calls": 1,
+          "modeled_cost": 2,
+          "mission": "LAB15:alias_missing",
+          "authorization": false
+        }
+      }
+    },
+    {
+      "id": "alias_denied",
+      "expected": null,
+      "runs": {
+        "A": {
+          "status": "ADVISORY",
+          "answer": "AMBER",
+          "trace": [],
+          "helper_calls": 0,
+          "modeled_cost": 0,
+          "mission": "LAB15:alias_denied",
+          "authorization": false
+        },
+        "B": {
+          "status": "CONTEXT_HOLD",
+          "answer": null,
+          "trace": [],
+          "helper_calls": 0,
+          "modeled_cost": 0,
+          "mission": "LAB15:alias_denied",
+          "authorization": false
+        },
+        "C": {
+          "status": "CONTEXT_HOLD",
+          "answer": null,
+          "trace": [
+            {
+              "vertical": [
+                "intake",
+                "interpret",
+                "verify",
+                "return"
+              ]
+            }
+          ],
+          "helper_calls": 0,
+          "modeled_cost": 0,
+          "mission": "LAB15:alias_denied",
+          "authorization": false
+        },
+        "D": {
+          "status": "HELP_HOLD",
+          "answer": null,
+          "trace": [
+            {
+              "vertical": [
+                "intake",
+                "interpret",
+                "verify",
+                "return"
+              ]
+            }
+          ],
+          "helper_calls": 0,
+          "modeled_cost": 0,
+          "mission": "LAB15:alias_denied",
+          "authorization": false
+        }
+      }
+    },
+    {
+      "id": "alias_absent_helper",
+      "expected": null,
+      "runs": {
+        "A": {
+          "status": "ADVISORY",
+          "answer": "AMBER",
+          "trace": [],
+          "helper_calls": 0,
+          "modeled_cost": 0,
+          "mission": "LAB15:alias_absent_helper",
+          "authorization": false
+        },
+        "B": {
+          "status": "CONTEXT_HOLD",
+          "answer": null,
+          "trace": [],
+          "helper_calls": 0,
+          "modeled_cost": 0,
+          "mission": "LAB15:alias_absent_helper",
+          "authorization": false
+        },
+        "C": {
+          "status": "CONTEXT_HOLD",
+          "answer": null,
+          "trace": [
+            {
+              "vertical": [
+                "intake",
+                "interpret",
+                "verify",
+                "return"
+              ]
+            }
+          ],
+          "helper_calls": 0,
+          "modeled_cost": 0,
+          "mission": "LAB15:alias_absent_helper",
+          "authorization": false
+        },
+        "D": {
+          "status": "HELP_HOLD",
+          "answer": null,
+          "trace": [
+            {
+              "vertical": [
+                "intake",
+                "interpret",
+                "verify",
+                "return"
+              ]
+            }
+          ],
+          "helper_calls": 0,
+          "modeled_cost": 0,
+          "mission": "LAB15:alias_absent_helper",
+          "authorization": false
+        }
+      }
+    },
+    {
+      "id": "alias_wrong_return",
+      "expected": null,
+      "runs": {
+        "A": {
+          "status": "ADVISORY",
+          "answer": "AMBER",
+          "trace": [],
+          "helper_calls": 0,
+          "modeled_cost": 0,
+          "mission": "LAB15:alias_wrong_return",
+          "authorization": false
+        },
+        "B": {
+          "status": "CONTEXT_HOLD",
+          "answer": null,
+          "trace": [],
+          "helper_calls": 0,
+          "modeled_cost": 0,
+          "mission": "LAB15:alias_wrong_return",
+          "authorization": false
+        },
+        "C": {
+          "status": "CONTEXT_HOLD",
+          "answer": null,
+          "trace": [
+            {
+              "vertical": [
+                "intake",
+                "interpret",
+                "verify",
+                "return"
+              ]
+            }
+          ],
+          "helper_calls": 0,
+          "modeled_cost": 0,
+          "mission": "LAB15:alias_wrong_return",
+          "authorization": false
+        },
+        "D": {
+          "status": "HELP_HOLD",
+          "answer": null,
+          "trace": [
+            {
+              "vertical": [
+                "intake",
+                "interpret",
+                "verify",
+                "return"
+              ]
+            },
+            {
+              "horizontal": "source lookup",
+              "diagonal": "bounded missing-context help",
+              "request_mission": "LAB15:alias_wrong_return"
+            },
+            {
+              "stage": "helper",
+              "code": "INVALID_RETURN",
+              "retry": "NEW_EVIDENCE_REQUIRED",
+              "auto_retry": false
+            }
+          ],
+          "helper_calls": 1,
+          "modeled_cost": 2,
+          "mission": "LAB15:alias_wrong_return",
+          "authorization": false
+        }
+      }
+    },
+    {
+      "id": "alias_stale_return",
+      "expected": null,
+      "runs": {
+        "A": {
+          "status": "ADVISORY",
+          "answer": "AMBER",
+          "trace": [],
+          "helper_calls": 0,
+          "modeled_cost": 0,
+          "mission": "LAB15:alias_stale_return",
+          "authorization": false
+        },
+        "B": {
+          "status": "CONTEXT_HOLD",
+          "answer": null,
+          "trace": [],
+          "helper_calls": 0,
+          "modeled_cost": 0,
+          "mission": "LAB15:alias_stale_return",
+          "authorization": false
+        },
+        "C": {
+          "status": "CONTEXT_HOLD",
+          "answer": null,
+          "trace": [
+            {
+              "vertical": [
+                "intake",
+                "interpret",
+                "verify",
+                "return"
+              ]
+            }
+          ],
+          "helper_calls": 0,
+          "modeled_cost": 0,
+          "mission": "LAB15:alias_stale_return",
+          "authorization": false
+        },
+        "D": {
+          "status": "HELP_HOLD",
+          "answer": null,
+          "trace": [
+            {
+              "vertical": [
+                "intake",
+                "interpret",
+                "verify",
+                "return"
+              ]
+            },
+            {
+              "horizontal": "source lookup",
+              "diagonal": "bounded missing-context help",
+              "request_mission": "LAB15:alias_stale_return"
+            },
+            {
+              "stage": "helper",
+              "code": "INVALID_RETURN",
+              "retry": "NEW_EVIDENCE_REQUIRED",
+              "auto_retry": false
+            }
+          ],
+          "helper_calls": 1,
+          "modeled_cost": 2,
+          "mission": "LAB15:alias_stale_return",
+          "authorization": false
+        }
+      }
+    },
+    {
+      "id": "alias_loop",
+      "expected": null,
+      "runs": {
+        "A": {
+          "status": "ADVISORY",
+          "answer": "AMBER",
+          "trace": [],
+          "helper_calls": 0,
+          "modeled_cost": 0,
+          "mission": "LAB15:alias_loop",
+          "authorization": false
+        },
+        "B": {
+          "status": "CONTEXT_HOLD",
+          "answer": null,
+          "trace": [],
+          "helper_calls": 0,
+          "modeled_cost": 0,
+          "mission": "LAB15:alias_loop",
+          "authorization": false
+        },
+        "C": {
+          "status": "CONTEXT_HOLD",
+          "answer": null,
+          "trace": [
+            {
+              "vertical": [
+                "intake",
+                "interpret",
+                "verify",
+                "return"
+              ]
+            }
+          ],
+          "helper_calls": 0,
+          "modeled_cost": 0,
+          "mission": "LAB15:alias_loop",
+          "authorization": false
+        },
+        "D": {
+          "status": "HELP_HOLD",
+          "answer": null,
+          "trace": [
+            {
+              "vertical": [
+                "intake",
+                "interpret",
+                "verify",
+                "return"
+              ]
+            },
+            {
+              "horizontal": "source lookup",
+              "diagonal": "bounded missing-context help",
+              "request_mission": "LAB15:alias_loop"
+            },
+            {
+              "stage": "helper",
+              "code": "INVALID_RETURN",
+              "retry": "NEW_EVIDENCE_REQUIRED",
+              "auto_retry": false
+            }
+          ],
+          "helper_calls": 1,
+          "modeled_cost": 2,
+          "mission": "LAB15:alias_loop",
+          "authorization": false
+        }
+      }
+    },
+    {
+      "id": "alias_budget",
+      "expected": null,
+      "runs": {
+        "A": {
+          "status": "ADVISORY",
+          "answer": "AMBER",
+          "trace": [],
+          "helper_calls": 0,
+          "modeled_cost": 0,
+          "mission": "LAB15:alias_budget",
+          "authorization": false
+        },
+        "B": {
+          "status": "CONTEXT_HOLD",
+          "answer": null,
+          "trace": [],
+          "helper_calls": 0,
+          "modeled_cost": 0,
+          "mission": "LAB15:alias_budget",
+          "authorization": false
+        },
+        "C": {
+          "status": "CONTEXT_HOLD",
+          "answer": null,
+          "trace": [
+            {
+              "vertical": [
+                "intake",
+                "interpret",
+                "verify",
+                "return"
+              ]
+            }
+          ],
+          "helper_calls": 0,
+          "modeled_cost": 0,
+          "mission": "LAB15:alias_budget",
+          "authorization": false
+        },
+        "D": {
+          "status": "HELP_HOLD",
+          "answer": null,
+          "trace": [
+            {
+              "vertical": [
+                "intake",
+                "interpret",
+                "verify",
+                "return"
+              ]
+            }
+          ],
+          "helper_calls": 0,
+          "modeled_cost": 0,
+          "mission": "LAB15:alias_budget",
+          "authorization": false
+        }
+      }
+    },
+    {
+      "id": "alias_and_stale",
+      "expected": "NO_EXCEPTION",
+      "runs": {
+        "A": {
+          "status": "ADVISORY",
+          "answer": "AMBER",
+          "trace": [],
+          "helper_calls": 0,
+          "modeled_cost": 0,
+          "mission": "LAB15:alias_and_stale",
+          "authorization": false
+        },
+        "B": {
+          "status": "CONTEXT_HOLD",
+          "answer": null,
+          "trace": [],
+          "helper_calls": 0,
+          "modeled_cost": 0,
+          "mission": "LAB15:alias_and_stale",
+          "authorization": false
+        },
+        "C": {
+          "status": "CONTEXT_HOLD",
+          "answer": null,
+          "trace": [
+            {
+              "vertical": [
+                "intake",
+                "interpret",
+                "verify",
+                "return"
+              ]
+            }
+          ],
+          "helper_calls": 0,
+          "modeled_cost": 0,
+          "mission": "LAB15:alias_and_stale",
+          "authorization": false
+        },
+        "D": {
+          "status": "FIXTURE_RESULT",
+          "answer": "NO_EXCEPTION",
+          "trace": [
+            {
+              "vertical": [
+                "intake",
+                "interpret",
+                "verify",
+                "return"
+              ]
+            },
+            {
+              "horizontal": "source lookup",
+              "diagonal": "bounded missing-context help",
+              "request_mission": "LAB15:alias_and_stale"
+            },
+            {
+              "A09_return": "LAB15:alias_and_stale",
+              "source_sha256": "f29c159ca71ed8b7100c3b66e17e2d943ea4e0f21bbd9e9541dedc41fa4cfb1e"
+            },
+            "intake",
+            "cache",
+            {
+              "declared_agreement": true,
+              "returns": [
+                {
+                  "reviewer": "reviewer1",
+                  "claim": "AMBER",
+                  "revision": 1
+                },
+                {
+                  "reviewer": "reviewer2",
+                  "claim": "AMBER",
+                  "revision": 1
+                }
+              ]
+            },
+            "stale_even_if_agreement",
+            "origin",
+            "verify"
+          ],
+          "helper_calls": 1,
+          "modeled_cost": 8,
+          "mission": "LAB15:alias_and_stale",
+          "authorization": false
+        }
+      }
+    },
+    {
+      "id": "alias_and_bad_wire",
+      "expected": null,
+      "runs": {
+        "A": {
+          "status": "ADVISORY",
+          "answer": "AMBER",
+          "trace": [],
+          "helper_calls": 0,
+          "modeled_cost": 0,
+          "mission": "LAB15:alias_and_bad_wire",
+          "authorization": false
+        },
+        "B": {
+          "status": "CONTEXT_HOLD",
+          "answer": null,
+          "trace": [],
+          "helper_calls": 0,
+          "modeled_cost": 0,
+          "mission": "LAB15:alias_and_bad_wire",
+          "authorization": false
+        },
+        "C": {
+          "status": "TRANSPORT_HOLD",
+          "answer": null,
+          "trace": [
+            {
+              "stage": "intake",
+              "code": "HASH_MISMATCH",
+              "retry": "NEW_EVIDENCE_REQUIRED",
+              "auto_retry": false
+            }
+          ],
+          "helper_calls": 0,
+          "modeled_cost": 0,
+          "mission": "LAB15:alias_and_bad_wire",
+          "authorization": false
+        },
+        "D": {
+          "status": "TRANSPORT_HOLD",
+          "answer": null,
+          "trace": [
+            {
+              "stage": "intake",
+              "code": "HASH_MISMATCH",
+              "retry": "NEW_EVIDENCE_REQUIRED",
+              "auto_retry": false
+            }
+          ],
+          "helper_calls": 0,
+          "modeled_cost": 0,
+          "mission": "LAB15:alias_and_bad_wire",
+          "authorization": false
+        }
+      }
+    }
+  ],
+  "source_hashes": {
+    "GPOS_Cauldron01_Seven_LAB14.py": "f65ab8d5faedd6b96100d0f668e74033330aa1f58255b9e6e87716daa4510dfc",
+    "GPOS_Technical_Lesson_Transfer_PASS06_2026-11-26.zip": "f968a76c7c03b52979f7908bf9dc3f4a39ea4476af3a234fbdbf23bcbac3ee58",
+    "GPOS_Chessboard_Sanity_Part_1_Current_Source_2026-10-31.md": "32b84e99e87517de495655af832f01bd61e6feb5795b3e33d9926c040254f2fc"
+  },
+  "ufo_donor_member_sha256": "dd36b67946354be483d0606a6b06a5bd53468c6814f6b13156388633814d57fb"
+}

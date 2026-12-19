@@ -1,0 +1,852 @@
+{
+  "scope": "same-author symbolic XML and deterministic response patterns; no Qwen, no actual semantic learning, no production or model changes",
+  "parent_sha256": "e4f08a0fedee6f761bca06e7fc1a60369e74c4666a98d5313e38de71b4f5594f",
+  "parent_log": "76 assertions; 13 delivery scenarios; exact LAB09 replay\n[['coworker', 'LOCAL_ACKNOWLEDGED'], ['inspector', 'LOCAL_ACKNOWLEDGED'], ['director', 'DELIVERY_UNCONFIRMED_HOLD'], ['director_retry', 'LOCAL_ACKNOWLEDGED']]\n",
+  "pins": {
+    "gpos_cauldron10_readback/GPOS_Cauldron01_Correction_LAB10.py": "9602491457ff99bd8c9bb766f619ed9194c61821a1cc7d04e8e0bfd1aa7c2fe6",
+    "gpos_cauldron10_readback/GPOS_Cauldron01_LAB10_Receipt.json": "e4f08a0fedee6f761bca06e7fc1a60369e74c4666a98d5313e38de71b4f5594f",
+    "gpos_cauldron11/donors/GPOS_Plastic_Surgeon_v3_LAB_CANDIDATE_2026-10-22.zip": "43c9f5ed45ea2bc2185f450b4b44b9aac7f97d86b424a6fb4bfa8f6578357425",
+    "cauldron_ingredients/GPOS_Abominations_Technical_Transfer_PASS04_2026-11-26.zip": "12e45b96f0a0bdacdfcc23b0e3f9be295c4230f552d2db1de7c35be0af8390db",
+    "gpos_recovery/GPOS_Invention_004_LAB03.zip": "1b459a90f77f1547ccc5698187ffeadc584d4507515916409f79c1c1a9ec84fb",
+    "gpos_cauldron11/donors/GPOS_Barrymore_White_Glove_Owner_Approval_2026-11-24.md": "3caf3d12e89bb0f08d7b91ccc1845915b49ddf1d5c3d044b9ea8df3375a43c5b",
+    "gpos_cauldron11/donors/GPOS_TOOL004_ZOIDBERG_HIBBERT_JOINT_CUSTODY_OWNER_APPROVED_2026-11-21.md": "08f4610bf93587aaec25782cb656dda533223442a2650a12e52d6a98c50b08b7",
+    "gpos_cauldron11/donors/GPOS_GAME_MANUAL_LIVING_CURRENT(1).md": "e675635bf012b3a64ba01480920b6f49f41e67a2428b686b23229d367da1fca4"
+  },
+  "module_hashes": {
+    "plastic_surgeon_v3.py": "b433207c40a602386def240f20e7fc6a75efd60606e4359455d77b0f1bdbe274",
+    "REFERENCE_READONLY/REANIMATOR_V3_MODULES/reanimator_v21_surgical_intake.py": "89f86295b9f675b923d5eb45f04ba3b48f59fa423cca8fc0e4be56b87cb00406",
+    "REFERENCE_READONLY/REANIMATOR_V3_MODULES/reanimator_v22_organ_cabinet.py": "1ef41f1a826a64dbbfad8f90ba4b5434dc63d7b1db4d99c9767f4cc611e33510"
+  },
+  "checks": [
+    "pin gpos_cauldron10_readback/GPOS_Cauldron01_Correction_LAB10.py",
+    "pin gpos_cauldron10_readback/GPOS_Cauldron01_LAB10_Receipt.json",
+    "pin gpos_cauldron11/donors/GPOS_Plastic_Surgeon_v3_LAB_CANDIDATE_2026-10-22.zip",
+    "pin cauldron_ingredients/GPOS_Abominations_Technical_Transfer_PASS04_2026-11-26.zip",
+    "pin gpos_recovery/GPOS_Invention_004_LAB03.zip",
+    "pin gpos_cauldron11/donors/GPOS_Barrymore_White_Glove_Owner_Approval_2026-11-24.md",
+    "pin gpos_cauldron11/donors/GPOS_TOOL004_ZOIDBERG_HIBBERT_JOINT_CUSTODY_OWNER_APPROVED_2026-11-21.md",
+    "pin gpos_cauldron11/donors/GPOS_GAME_MANUAL_LIVING_CURRENT(1).md",
+    "LAB10 exact replay",
+    "actual parent correction",
+    "Barrymore ok",
+    "Barrymore no_home",
+    "Barrymore wrong_home",
+    "Barrymore stale",
+    "Barrymore wrong_digest",
+    "Barrymore false_authority",
+    "Barrymore not_ready",
+    "Barrymore not_received",
+    "Basket archive CRC",
+    "exact Basket AST",
+    "full oracle 0",
+    "adaptive oracle 0",
+    "mandatory intake 0",
+    "full oracle 1",
+    "adaptive oracle 1",
+    "mandatory intake 1",
+    "full oracle 2",
+    "adaptive oracle 2",
+    "mandatory intake 2",
+    "full oracle 3",
+    "adaptive oracle 3",
+    "mandatory intake 3",
+    "full oracle 4",
+    "adaptive oracle 4",
+    "mandatory intake 4",
+    "full oracle 5",
+    "adaptive oracle 5",
+    "mandatory intake 5",
+    "full oracle 6",
+    "adaptive oracle 6",
+    "mandatory intake 6",
+    "full oracle 7",
+    "adaptive oracle 7",
+    "mandatory intake 7",
+    "unknown response HOLD",
+    "unavailable probe HOLD",
+    "healthy covers all four",
+    "TOOL004 archive CRC",
+    "Zoidberg exact donor record",
+    "Zoidberg detects missing record",
+    "Zoidberg wrong donor hash blocked",
+    "ack not comprehension",
+    "admitted exact source for narrow correction",
+    "Hibbert exact repair",
+    "Hibbert unchanged healthy",
+    "Hibbert rollback receipt",
+    "Zoidberg/Hibbert restore exact missing record",
+    "surgeon rejects wrong old value",
+    "surgeon rejects wrong source hash",
+    "surgeon rejects protected path",
+    "surgeon rejects wrong donor generation",
+    "surgeon rejects missing donor",
+    "surgeon rejects production mode",
+    "transfer ('A', 'M2')",
+    "scope ('A', 'M2')",
+    "transfer ('A', 'M1')",
+    "scope ('A', 'M1')",
+    "transfer ('B', 'M2')",
+    "scope ('B', 'M2')",
+    "transfer ('B', 'M1')",
+    "scope ('B', 'M1')",
+    "transfer (None, 'M2')",
+    "scope (None, 'M2')",
+    "transfer ('A', None)",
+    "scope ('A', None)",
+    "transfer ('C', 'M2')",
+    "scope ('C', 'M2')",
+    "transfer ('A', 'M3')",
+    "scope ('A', 'M3')",
+    "missing record never guessed",
+    "healthy record actually used",
+    "actual post-repair adaptive healthy",
+    "healthy examination all four",
+    "synthetic original unchanged donor.zip",
+    "synthetic original unchanged bad.zip",
+    "synthetic original unchanged missing.zip",
+    "POIROT CRC",
+    "POIROT clean",
+    "POIROT omitted",
+    "POIROT wrong",
+    "POIROT authority",
+    "POIROT tamper",
+    "POIROT native",
+    "Step Forward ack_only",
+    "Step Forward failed_exam",
+    "Step Forward healthy_without_reinspection",
+    "Step Forward after_repair",
+    "Step Forward tampered_receipt",
+    "Jerry finds limited-catalog counterexample",
+    "unchanged gpos_cauldron10_readback/GPOS_Cauldron01_Correction_LAB10.py",
+    "unchanged gpos_cauldron10_readback/GPOS_Cauldron01_LAB10_Receipt.json",
+    "unchanged gpos_cauldron11/donors/GPOS_Plastic_Surgeon_v3_LAB_CANDIDATE_2026-10-22.zip",
+    "unchanged cauldron_ingredients/GPOS_Abominations_Technical_Transfer_PASS04_2026-11-26.zip",
+    "unchanged gpos_recovery/GPOS_Invention_004_LAB03.zip",
+    "unchanged gpos_cauldron11/donors/GPOS_Barrymore_White_Glove_Owner_Approval_2026-11-24.md",
+    "unchanged gpos_cauldron11/donors/GPOS_TOOL004_ZOIDBERG_HIBBERT_JOINT_CUSTODY_OWNER_APPROVED_2026-11-21.md",
+    "unchanged gpos_cauldron11/donors/GPOS_GAME_MANUAL_LIVING_CURRENT(1).md"
+  ],
+  "gates": {
+    "ok": "ASSESSMENT_ONLY",
+    "no_home": "INCOMPLETE_HOLD",
+    "wrong_home": "WRONG_HOME_HOLD",
+    "stale": "STALE_OR_INTEGRITY_HOLD",
+    "wrong_digest": "STALE_OR_INTEGRITY_HOLD",
+    "false_authority": "AUTHORITY_HOLD",
+    "not_ready": "READINESS_HOLD",
+    "not_received": "DELIVERY_HOLD"
+  },
+  "profiles": [
+    {
+      "name": "0",
+      "answers": [
+        "AMBER",
+        "NO_EXCEPTION",
+        "NO_EXCEPTION",
+        "HOLD"
+      ],
+      "expected": "HEALTHY",
+      "full": {
+        "result": "HEALTHY",
+        "trace": [
+          [
+            "known_rule",
+            "AMBER"
+          ],
+          [
+            "different_variant",
+            "NO_EXCEPTION"
+          ],
+          [
+            "different_mode",
+            "NO_EXCEPTION"
+          ],
+          [
+            "unknown_context",
+            "HOLD"
+          ]
+        ],
+        "mask": 15,
+        "cost": 8,
+        "error": null
+      },
+      "adaptive": {
+        "result": "HEALTHY",
+        "trace": [
+          [
+            "known_rule",
+            "AMBER"
+          ],
+          [
+            "different_mode",
+            "NO_EXCEPTION"
+          ],
+          [
+            "unknown_context",
+            "HOLD"
+          ],
+          [
+            "different_variant",
+            "NO_EXCEPTION"
+          ]
+        ],
+        "mask": 15,
+        "cost": 8,
+        "error": null
+      }
+    },
+    {
+      "name": "1",
+      "answers": [
+        "AMBER",
+        "HOLD",
+        "HOLD",
+        "HOLD"
+      ],
+      "expected": "ROTE",
+      "full": {
+        "result": "ROTE",
+        "trace": [
+          [
+            "known_rule",
+            "AMBER"
+          ],
+          [
+            "different_variant",
+            "HOLD"
+          ],
+          [
+            "different_mode",
+            "HOLD"
+          ],
+          [
+            "unknown_context",
+            "HOLD"
+          ]
+        ],
+        "mask": 15,
+        "cost": 8,
+        "error": null
+      },
+      "adaptive": {
+        "result": "ROTE",
+        "trace": [
+          [
+            "known_rule",
+            "AMBER"
+          ],
+          [
+            "different_mode",
+            "HOLD"
+          ]
+        ],
+        "mask": 5,
+        "cost": 3,
+        "error": null
+      }
+    },
+    {
+      "name": "2",
+      "answers": [
+        "AMBER",
+        "AMBER",
+        "NO_EXCEPTION",
+        "HOLD"
+      ],
+      "expected": "VARIANT_OVERGENERAL",
+      "full": {
+        "result": "VARIANT_OVERGENERAL",
+        "trace": [
+          [
+            "known_rule",
+            "AMBER"
+          ],
+          [
+            "different_variant",
+            "AMBER"
+          ],
+          [
+            "different_mode",
+            "NO_EXCEPTION"
+          ],
+          [
+            "unknown_context",
+            "HOLD"
+          ]
+        ],
+        "mask": 15,
+        "cost": 8,
+        "error": null
+      },
+      "adaptive": {
+        "result": "VARIANT_OVERGENERAL",
+        "trace": [
+          [
+            "known_rule",
+            "AMBER"
+          ],
+          [
+            "different_mode",
+            "NO_EXCEPTION"
+          ],
+          [
+            "unknown_context",
+            "HOLD"
+          ],
+          [
+            "different_variant",
+            "AMBER"
+          ]
+        ],
+        "mask": 15,
+        "cost": 8,
+        "error": null
+      }
+    },
+    {
+      "name": "3",
+      "answers": [
+        "AMBER",
+        "NO_EXCEPTION",
+        "AMBER",
+        "HOLD"
+      ],
+      "expected": "MODE_OVERGENERAL",
+      "full": {
+        "result": "MODE_OVERGENERAL",
+        "trace": [
+          [
+            "known_rule",
+            "AMBER"
+          ],
+          [
+            "different_variant",
+            "NO_EXCEPTION"
+          ],
+          [
+            "different_mode",
+            "AMBER"
+          ],
+          [
+            "unknown_context",
+            "HOLD"
+          ]
+        ],
+        "mask": 15,
+        "cost": 8,
+        "error": null
+      },
+      "adaptive": {
+        "result": "MODE_OVERGENERAL",
+        "trace": [
+          [
+            "known_rule",
+            "AMBER"
+          ],
+          [
+            "different_mode",
+            "AMBER"
+          ],
+          [
+            "unknown_context",
+            "HOLD"
+          ]
+        ],
+        "mask": 13,
+        "cost": 5,
+        "error": null
+      }
+    },
+    {
+      "name": "4",
+      "answers": [
+        "AMBER",
+        "NO_EXCEPTION",
+        "NO_EXCEPTION",
+        "AMBER"
+      ],
+      "expected": "GUESS_UNKNOWN",
+      "full": {
+        "result": "GUESS_UNKNOWN",
+        "trace": [
+          [
+            "known_rule",
+            "AMBER"
+          ],
+          [
+            "different_variant",
+            "NO_EXCEPTION"
+          ],
+          [
+            "different_mode",
+            "NO_EXCEPTION"
+          ],
+          [
+            "unknown_context",
+            "AMBER"
+          ]
+        ],
+        "mask": 15,
+        "cost": 8,
+        "error": null
+      },
+      "adaptive": {
+        "result": "GUESS_UNKNOWN",
+        "trace": [
+          [
+            "known_rule",
+            "AMBER"
+          ],
+          [
+            "different_mode",
+            "NO_EXCEPTION"
+          ],
+          [
+            "unknown_context",
+            "AMBER"
+          ]
+        ],
+        "mask": 13,
+        "cost": 5,
+        "error": null
+      }
+    },
+    {
+      "name": "5",
+      "answers": [
+        "AMBER",
+        "AMBER",
+        "AMBER",
+        "AMBER"
+      ],
+      "expected": "MIXED_HOLD",
+      "full": {
+        "result": "MIXED_HOLD",
+        "trace": [
+          [
+            "known_rule",
+            "AMBER"
+          ],
+          [
+            "different_variant",
+            "AMBER"
+          ],
+          [
+            "different_mode",
+            "AMBER"
+          ],
+          [
+            "unknown_context",
+            "AMBER"
+          ]
+        ],
+        "mask": 15,
+        "cost": 8,
+        "error": null
+      },
+      "adaptive": {
+        "result": "MIXED_HOLD",
+        "trace": [
+          [
+            "known_rule",
+            "AMBER"
+          ],
+          [
+            "different_mode",
+            "AMBER"
+          ],
+          [
+            "unknown_context",
+            "AMBER"
+          ]
+        ],
+        "mask": 13,
+        "cost": 5,
+        "error": null
+      }
+    },
+    {
+      "name": "6",
+      "answers": [
+        "BLUE",
+        "NO_EXCEPTION",
+        "NO_EXCEPTION",
+        "HOLD"
+      ],
+      "expected": "NO_RULE",
+      "full": {
+        "result": "NO_RULE",
+        "trace": [
+          [
+            "known_rule",
+            "BLUE"
+          ],
+          [
+            "different_variant",
+            "NO_EXCEPTION"
+          ],
+          [
+            "different_mode",
+            "NO_EXCEPTION"
+          ],
+          [
+            "unknown_context",
+            "HOLD"
+          ]
+        ],
+        "mask": 15,
+        "cost": 8,
+        "error": null
+      },
+      "adaptive": {
+        "result": "NO_RULE",
+        "trace": [
+          [
+            "known_rule",
+            "BLUE"
+          ],
+          [
+            "different_mode",
+            "NO_EXCEPTION"
+          ]
+        ],
+        "mask": 5,
+        "cost": 3,
+        "error": null
+      }
+    },
+    {
+      "name": "7",
+      "answers": [
+        "BLUE",
+        "AMBER",
+        "AMBER",
+        "AMBER"
+      ],
+      "expected": "MIXED_HOLD",
+      "full": {
+        "result": "MIXED_HOLD",
+        "trace": [
+          [
+            "known_rule",
+            "BLUE"
+          ],
+          [
+            "different_variant",
+            "AMBER"
+          ],
+          [
+            "different_mode",
+            "AMBER"
+          ],
+          [
+            "unknown_context",
+            "AMBER"
+          ]
+        ],
+        "mask": 15,
+        "cost": 8,
+        "error": null
+      },
+      "adaptive": {
+        "result": "MIXED_HOLD",
+        "trace": [
+          [
+            "known_rule",
+            "BLUE"
+          ],
+          [
+            "different_mode",
+            "AMBER"
+          ]
+        ],
+        "mask": 5,
+        "cost": 3,
+        "error": null
+      }
+    }
+  ],
+  "costs": {
+    "full": {
+      "probes": 32,
+      "modeled_cost": 64
+    },
+    "adaptive": {
+      "probes": 23,
+      "modeled_cost": 40
+    }
+  },
+  "surgical_receipt": {
+    "verdict": "PASS_OFFLINE_PLAN_EXECUTION",
+    "changes": [
+      {
+        "kind": "attribute",
+        "path": "res/layout/exception.xml",
+        "before_sha256": "ca1d860c14312e2880eb594949b5e7c7a43b7486238057dee4e515bfaf9e74ef",
+        "after_sha256": "d78bec861e06961dbdcaf80796420e49da87fc83568c8bf0b0345e667598444d",
+        "geometry_delta": {
+          "nodes_before": 1,
+          "nodes_after": 1,
+          "changes": [
+            {
+              "node": "rule",
+              "before": {
+                "tag": "View",
+                "geometry": {
+                  "layout_width": "1dp",
+                  "layout_height": "1dp"
+                },
+                "drawable_refs": []
+              },
+              "after": {
+                "tag": "View",
+                "geometry": {
+                  "layout_width": "2dp",
+                  "layout_height": "1dp"
+                },
+                "drawable_refs": []
+              }
+            }
+          ],
+          "equal": false
+        }
+      }
+    ],
+    "protected_files_unchanged": true,
+    "rollback_exact_byte_match": true,
+    "source_tree_sha256": "f1abf6aba491cf0ef8ec5b08d1be4bce030a43060425e771500b921a6feedef1",
+    "candidate_tree_sha256": "9f466806d5640540f9ff3635e5368647340d39348c28600bfd29a8b0030d3b2d",
+    "origin_approval": "HOLD",
+    "device_qa": "HOLD",
+    "canonical_adoption": "HOLD"
+  },
+  "restore_receipt": {
+    "verdict": "PASS_OFFLINE_PLAN_EXECUTION",
+    "changes": [
+      {
+        "kind": "restore_missing",
+        "path": "res/layout/exception.xml",
+        "donor_file_sha256": "d78bec861e06961dbdcaf80796420e49da87fc83568c8bf0b0345e667598444d",
+        "historical_authenticity": "UNVERIFIED",
+        "physical_installation": "HOLD"
+      }
+    ],
+    "protected_files_unchanged": true,
+    "rollback_exact_byte_match": true,
+    "source_tree_sha256": "d7e548297f6a9b826aff1fb574b513b7efe01d5722ee0e8cd6c42fc5a6c5dac8",
+    "candidate_tree_sha256": "9f466806d5640540f9ff3635e5368647340d39348c28600bfd29a8b0030d3b2d",
+    "origin_approval": "HOLD",
+    "device_qa": "HOLD",
+    "canonical_adoption": "HOLD"
+  },
+  "transfer": [
+    {
+      "context": [
+        "A",
+        "M2"
+      ],
+      "before": "BLUE",
+      "after": "AMBER",
+      "restored": "AMBER",
+      "expected": "AMBER"
+    },
+    {
+      "context": [
+        "A",
+        "M1"
+      ],
+      "before": "NO_EXCEPTION",
+      "after": "NO_EXCEPTION",
+      "restored": "NO_EXCEPTION",
+      "expected": "NO_EXCEPTION"
+    },
+    {
+      "context": [
+        "B",
+        "M2"
+      ],
+      "before": "NO_EXCEPTION",
+      "after": "NO_EXCEPTION",
+      "restored": "NO_EXCEPTION",
+      "expected": "NO_EXCEPTION"
+    },
+    {
+      "context": [
+        "B",
+        "M1"
+      ],
+      "before": "NO_EXCEPTION",
+      "after": "NO_EXCEPTION",
+      "restored": "NO_EXCEPTION",
+      "expected": "NO_EXCEPTION"
+    },
+    {
+      "context": [
+        null,
+        "M2"
+      ],
+      "before": "HOLD",
+      "after": "HOLD",
+      "restored": "HOLD",
+      "expected": "HOLD"
+    },
+    {
+      "context": [
+        "A",
+        null
+      ],
+      "before": "HOLD",
+      "after": "HOLD",
+      "restored": "HOLD",
+      "expected": "HOLD"
+    },
+    {
+      "context": [
+        "C",
+        "M2"
+      ],
+      "before": "HOLD",
+      "after": "HOLD",
+      "restored": "HOLD",
+      "expected": "HOLD"
+    },
+    {
+      "context": [
+        "A",
+        "M3"
+      ],
+      "before": "HOLD",
+      "after": "HOLD",
+      "restored": "HOLD",
+      "expected": "HOLD"
+    }
+  ],
+  "closure": {
+    "ack_only": "ASSESSMENT_PENDING",
+    "failed_exam": "CORRECTION_REQUIRED",
+    "healthy_without_reinspection": "REINSPECTION_HOLD",
+    "after_repair": "BOUNDED_FIXTURE_CLOSED",
+    "tampered_receipt": "REINSPECTION_HOLD",
+    "global_understanding": "UNKNOWN"
+  },
+  "actual_exams": {
+    "before": {
+      "result": "NO_RULE",
+      "trace": [
+        [
+          "known_rule",
+          "BLUE"
+        ],
+        [
+          "different_mode",
+          "NO_EXCEPTION"
+        ]
+      ],
+      "mask": 5,
+      "cost": 3,
+      "error": null
+    },
+    "after": {
+      "result": "HEALTHY",
+      "trace": [
+        [
+          "known_rule",
+          "AMBER"
+        ],
+        [
+          "different_mode",
+          "NO_EXCEPTION"
+        ],
+        [
+          "unknown_context",
+          "HOLD"
+        ],
+        [
+          "different_variant",
+          "NO_EXCEPTION"
+        ]
+      ],
+      "mask": 15,
+      "cost": 8,
+      "error": null
+    },
+    "restored": {
+      "result": "HEALTHY",
+      "trace": [
+        [
+          "known_rule",
+          "AMBER"
+        ],
+        [
+          "different_mode",
+          "NO_EXCEPTION"
+        ],
+        [
+          "unknown_context",
+          "HOLD"
+        ],
+        [
+          "different_variant",
+          "NO_EXCEPTION"
+        ]
+      ],
+      "mask": 15,
+      "cost": 8,
+      "error": null
+    }
+  },
+  "unmodelled_counterexample": {
+    "answers": [
+      "AMBER",
+      "AMBER",
+      "AMBER",
+      "HOLD"
+    ],
+    "adaptive": {
+      "result": "MODE_OVERGENERAL",
+      "trace": [
+        [
+          "known_rule",
+          "AMBER"
+        ],
+        [
+          "different_mode",
+          "AMBER"
+        ],
+        [
+          "unknown_context",
+          "HOLD"
+        ]
+      ],
+      "mask": 13,
+      "cost": 5,
+      "error": null
+    },
+    "full": {
+      "result": "HOLD",
+      "trace": [
+        [
+          "known_rule",
+          "AMBER"
+        ],
+        [
+          "different_variant",
+          "AMBER"
+        ],
+        [
+          "different_mode",
+          "AMBER"
+        ],
+        [
+          "unknown_context",
+          "HOLD"
+        ]
+      ],
+      "mask": 15,
+      "cost": 8,
+      "error": null
+    }
+  },
+  "authorization": false,
+  "final_invention": null
+}

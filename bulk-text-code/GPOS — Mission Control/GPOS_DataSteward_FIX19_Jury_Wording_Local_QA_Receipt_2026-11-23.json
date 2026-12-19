@@ -1,0 +1,94 @@
+{
+  "name": "GPOS Data Steward FIX19 — 13 Jury reporting defect surgical repair / local engineering QA",
+  "date": "2026-11-23",
+  "source_parent": "FIX18 Windows trial source; isolated COPY not overwrite",
+  "root_cause_repairs": [
+    {
+      "issue": "F01 changed cell count versus ledger operation count",
+      "sheet": "03 Changes",
+      "dirty13_cell": "A10",
+      "new_display": "6 cells changed; 7 operations recorded."
+    },
+    {
+      "issue": "F02 false generic hyperlink explanation",
+      "sheet": "03 Changes",
+      "dirty13_cells": [
+        "E3",
+        "E6",
+        "E7",
+        "E8"
+      ],
+      "new_display": "Formula-like text prefixed with apostrophe; downstream safety unverified."
+    }
+  ],
+  "actual_gpa_uploaded_baseline": {
+    "name": "GPOS_Simpsons_Jury_Dirty13_EXPORT_17437_4596_GreenGrid.xlsx",
+    "sha256": "097900a3f9598250e31ec1fb09149fddbbc8223124cc8b785d766bc91279b664"
+  },
+  "new_local_sample": {
+    "name": "GreenGrid.xlsx",
+    "sha256": "0618a76fd3d24337a99b9cf1c10bbb779dc7d7d926027caedc36368f29b874ee"
+  },
+  "scope_comparison": {
+    "changed_xlsx_member": [
+      "xl/worksheets/sheet3.xml"
+    ],
+    "changed_cells": [
+      "A10",
+      "E3",
+      "E6",
+      "E7",
+      "E8"
+    ],
+    "all_other_xlsx_member_bytes_unchanged": true,
+    "other_sheets_unchanged": true,
+    "column_widths_row_heights_styles_unchanged": true,
+    "original_audit_before_after_unchanged": true,
+    "csv_ledger_review_bytes_match_grandpa": true,
+    "summary_platform_path_only_difference": true
+  },
+  "checks": {
+    "go_test": "PASS",
+    "go_vet": "PASS",
+    "windows_build": "PE32+ x64 BUILT not natively executed",
+    "xlsx_xml_integrity": "PASS",
+    "formula_nodes": 0,
+    "zip_manifest_files_checked": 13,
+    "dirty13": {
+      "outcome": "EXPORTED",
+      "records": 13,
+      "issues": 16,
+      "cells_changed": 6,
+      "ledger_events": 7,
+      "formula_guards": 4,
+      "applied_trims": 3,
+      "review_required": 13
+    },
+    "post_trim_collision_local": {
+      "outcome": "HOLD",
+      "exit_code": 3,
+      "clean_files_created": 0,
+      "issue_code": "POST_TRIM_DUPLICATE_ID"
+    }
+  },
+  "delivery": {
+    "windows_zip": "GPOS_DataSteward_FIX19_Grandpa_Windows_CMD_Jury_Fixes_2026-11-23.zip",
+    "windows_zip_sha256": "b8a1d649e5ee993a12c96877568efb76468dac05cceadc596755a01f5710bec5",
+    "source_zip": "GPOS_DataSteward_FIX19_Source_and_QA_2026-11-23.zip",
+    "source_zip_sha256": "9fc0507579ce2f423fec490aad813ab20ccf4170b5ee3dbd5e870ae5e8975fa9",
+    "windows_executable": "FIX019/DataSteward_RECOVERY03_FIX19_win64.exe",
+    "windows_executable_sha256": "4800885d7e14e8ae77cf444df3008ad72322275a2a319d8f87c1bafac19edc47"
+  },
+  "not_qualified": [
+    "native FIX19 Grandpa run",
+    "native Excel wording and exact-number display",
+    "Grandpa FIX19 collision HOLD refusal",
+    "downstream spreadsheet safety in third-party apps",
+    "real customer-data privacy/consent/contracts",
+    "financial settlement/tax/accounting correctness",
+    "commercial release",
+    "autonomous actual 13 independent juror runs"
+  ],
+  "originals_modified": false,
+  "no_bone_xp_awarded": true
+}

@@ -1,0 +1,30 @@
+{
+  "artifact": "GPOS_Art_School_Private_Plugin_v0.1.0_2026-11-17.zip",
+  "package_sha256": "1cc248b11ba4cc02d7a1e01073338755532c533d8f51208782271cb27df64b3e",
+  "package_size_bytes": 11176,
+  "contents": [
+    "README.md",
+    "SHA256SUMS.txt",
+    "plugin.json",
+    "skills/gpos-art-school/SKILL.md",
+    "skills/gpos-art-school/references/first-lesson-bunny-023.md",
+    "skills/gpos-art-school/references/qualification-and-sources.md",
+    "skills/gpos-art-school/references/routing-and-negative-tests.md"
+  ],
+  "local_checks": {
+    "zip_crc": true,
+    "portable_manifest_valid_json": true,
+    "skill_yaml_frontmatter": true,
+    "required_skill_files_present": true,
+    "sha256_manifest_matches": true,
+    "does_not_bundle_external_mcp_or_protected_engine": true,
+    "currentness_and_gates": true,
+    "human_approval_required": true,
+    "explicit_not_installed": true
+  },
+  "passed": 9,
+  "total": 9,
+  "runtime_status": "NOT_INSTALLED_NOT_CONNECTED",
+  "scope": "PACKAGED_INSTRUCTION_ONLY",
+  "tested": "local ZIP integrity, manifest structure and evidence/control text only; NO ChatGPT installation/invocation/Art Fairy execution test"
+}

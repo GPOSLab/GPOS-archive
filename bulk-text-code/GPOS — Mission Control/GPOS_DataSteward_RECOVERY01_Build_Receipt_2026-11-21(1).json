@@ -1,0 +1,46 @@
+{
+  "date": "2026-11-21",
+  "workstream": "GPOS Data Steward",
+  "branch": "RECOVERY01",
+  "not_original_source": "RC04/P02 source not recovered",
+  "windows_executable_sha256": "5da766d896c0be524004b7fb88034e46a67f888b57e3e51413704dd09e68f870",
+  "local_go_tests": 18,
+  "csv_audits_pass": 10,
+  "csv_exports_verified": 9,
+  "csv_expected_export_hold": 1,
+  "xlsx_audits_pass": 2,
+  "xlsx_positive_export": 1,
+  "xlsx_formula_expected_hold": 1,
+  "actual_windows_field_test": "NOT_RUN",
+  "original_C_LIGHT": "UNCHANGED_OWNER_HOLD",
+  "packages": [
+    {
+      "file": "GPOS_DataSteward_RECOVERY01_Source_2026-11-21.zip",
+      "sha256": "be54059f2a349d446761fc85c19960f669e06ffd72d8b4e21ea13a94f2e33da9",
+      "size_bytes": 13963,
+      "members": 8,
+      "CRC_and_manifest": "PASS"
+    },
+    {
+      "file": "GPOS_DataSteward_RECOVERY01_Practice_Files_2026-11-21.zip",
+      "sha256": "e2172453d6c8dd70a2df9df72bace161e5e7832bd958f260d83a4c9b8b3da097",
+      "size_bytes": 14080,
+      "members": 14,
+      "CRC_and_manifest": "PASS"
+    },
+    {
+      "file": "GPOS_DataSteward_RECOVERY01_Windows_Trial_Kit_2026-11-21.zip",
+      "sha256": "f0a8320cc0852954a7e1d154ac23b5e24ba2e723f69027927d17589cda262018",
+      "size_bytes": 1180219,
+      "members": 18,
+      "CRC_and_manifest": "PASS"
+    },
+    {
+      "file": "GPOS_DataSteward_RECOVERY01_ALL_IN_ONE_2026-11-21.zip",
+      "sha256": "4179a6ff709c02295960c5d500558561bab62acf7fffc7219a3153ca89ff7631",
+      "size_bytes": 1203138,
+      "members": 4,
+      "CRC_and_manifest": "PASS"
+    }
+  ]
+}

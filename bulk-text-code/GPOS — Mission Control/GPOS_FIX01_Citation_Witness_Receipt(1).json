@@ -1,0 +1,78 @@
+{
+  "scope": "isolated local receipt-derived test; actual original Librarian read_snapshot and catalog executed",
+  "source_archive_sha256": "0f5baed734cdd9cdbde4a640fa65c465b17b2944250663e21bf19fc96cbf612f",
+  "field_receipt_id": "GPOS-OWNER-21d3662efe014108a763493d9a97db77",
+  "field_receipt_raw_bytes_available": false,
+  "field_quote_hashes_matched": 4,
+  "known_mismatch": "Chessboard 211 lacks proportionate postcondition; Front Door 15 contains it",
+  "results": [
+    {
+      "case": "both actual lines",
+      "expected": "PASS_EXACT_ADMITTED_LINES_ONLY",
+      "actual": "PASS_EXACT_ADMITTED_LINES_ONLY"
+    },
+    {
+      "case": "old prose answer is not a verified citation return",
+      "expected": "RETURN_SCHEMA",
+      "actual": "RETURN_SCHEMA"
+    },
+    {
+      "case": "wrong mission",
+      "expected": "WRONG_CONTEXT",
+      "actual": "WRONG_CONTEXT"
+    },
+    {
+      "case": "wrong context",
+      "expected": "WRONG_CONTEXT",
+      "actual": "WRONG_CONTEXT"
+    },
+    {
+      "case": "wrong document",
+      "expected": "NOT_ADMITTED_REFERENCE",
+      "actual": "NOT_ADMITTED_REFERENCE"
+    },
+    {
+      "case": "wrong line",
+      "expected": "NOT_ADMITTED_REFERENCE",
+      "actual": "NOT_ADMITTED_REFERENCE"
+    },
+    {
+      "case": "duplicate ref",
+      "expected": "DUPLICATE_REFERENCE",
+      "actual": "DUPLICATE_REFERENCE"
+    },
+    {
+      "case": "extra claim",
+      "expected": "REFERENCE_SCHEMA",
+      "actual": "REFERENCE_SCHEMA"
+    },
+    {
+      "case": "bool line",
+      "expected": "REFERENCE_SCHEMA",
+      "actual": "REFERENCE_SCHEMA"
+    },
+    {
+      "case": "empty refs",
+      "expected": "REFERENCE_COUNT",
+      "actual": "REFERENCE_COUNT"
+    },
+    {
+      "case": "quote tamper",
+      "expected": "LINE_DIGEST",
+      "actual": "LINE_DIGEST"
+    },
+    {
+      "case": "false currentness",
+      "expected": "SOURCE_SCOPE",
+      "actual": "SOURCE_SCOPE"
+    },
+    {
+      "case": "truncated line flag",
+      "expected": "LINE_FORMAT",
+      "actual": "LINE_FORMAT"
+    }
+  ],
+  "semantic_support": "NOT_VERIFIED",
+  "native_integration": "NOT_RUN",
+  "owner_gate": "HOLD_UNPROVEN_ACTION"
+}

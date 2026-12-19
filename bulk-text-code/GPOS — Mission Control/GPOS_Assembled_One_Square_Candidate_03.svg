@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<title>GPOS workshop assembled-square candidate 03 — interlocking edges</title>
+<desc>Four separate green irregular panels fitted edge to edge, forming one exact square. G P O S lettering. A manual vector construction; not a released GPOS asset.</desc>
+<rect width="512" height="512" fill="#020E0A"/>
+<g transform="translate(18 18) scale(0.9296875)">
+<path d="M 0,0 L 250,0 L 252,70 L 236,94 L 257,118 L 247,161 L 265,185 L 247,219 L 256,258 L 219,267 L 181,248 L 151,267 L 110,256 L 86,272 L 60,260 L 0,264 Z" fill="#1C4B37"/><path d="M 250,0 L 512,0 L 512,249 L 446,257 L 404,250 L 375,271 L 335,254 L 310,265 L 281,245 L 256,258 L 247,219 L 265,185 L 247,161 L 257,118 L 236,94 L 252,70 L 250,0 Z" fill="#296A4C"/><path d="M 0,264 L 60,260 L 86,272 L 110,256 L 151,267 L 181,248 L 219,267 L 256,258 L 260,290 L 242,309 L 266,348 L 245,386 L 266,414 L 254,450 L 263,512 L 0,512 Z" fill="#37885F"/><path d="M 256,258 L 281,245 L 310,265 L 335,254 L 375,271 L 404,250 L 446,257 L 512,249 L 512,512 L 263,512 L 254,450 L 266,414 L 245,386 L 266,348 L 242,309 L 260,290 Z" fill="#48A672"/>
+<g fill="none" stroke="#020E0A" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+<path d="M 250,0 L 252,70 L 236,94 L 257,118 L 247,161 L 265,185 L 247,219 L 256,258 L 260,290 L 242,309 L 266,348 L 245,386 L 266,414 L 254,450 L 263,512"/>
+<path d="M 0,264 L 60,260 L 86,272 L 110,256 L 151,267 L 181,248 L 219,267 L 256,258 L 281,245 L 310,265 L 335,254 L 375,271 L 404,250 L 446,257 L 512,249"/>
+</g>
+<g fill="#C2FFC6" font-family="DejaVu Sans, Arial, sans-serif" font-size="159" font-weight="600" text-anchor="middle">
+<text x="124" y="180">G</text>
+<text x="385" y="180">O</text>
+<text x="124" y="440">P</text>
+<text x="384" y="440">S</text>
+</g>
+</g>
+<rect x="18" y="18" width="476" height="476" fill="none" stroke="#6FAA7E" stroke-width="2"/>
+</svg>

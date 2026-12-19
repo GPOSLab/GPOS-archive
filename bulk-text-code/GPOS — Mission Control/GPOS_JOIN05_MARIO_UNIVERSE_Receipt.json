@@ -1,0 +1,220 @@
+{
+  "actual_autonomous_character_agents": 0,
+  "actual_fairies_invoked": 0,
+  "canonical_source_writes": 0,
+  "distinct_ai_models_claimed": 1,
+  "final_decision": "HOLD_UNPROVEN_ACTION",
+  "full_character_roster_loaded": false,
+  "install_or_release_actions": 0,
+  "learning_db_writes": 0,
+  "librarian": {
+    "freshness": "SNAPSHOT_SHA_VERIFIED_NOT_LIVE_FRESHNESS",
+    "provenance": [
+      {
+        "file": "GPOS_ONE_TEAM_LIVING_ORGANISM_OWNER_DIRECTION_2026-11-10.md",
+        "sha256": "418666fc16425f81c8d85605d03b7ee31f65be9ba77d02eec9cb02049b416b1d"
+      },
+      {
+        "file": "GPOS_Chessboard_Sanity_Part_1_Current_Source_2026-10-31.md",
+        "sha256": "32b84e99e87517de495655af832f01bd61e6feb5795b3e33d9926c040254f2fc"
+      },
+      {
+        "file": "GPOS_CREW_RUNTIME_LOCK_CURRENT.md",
+        "sha256": "b30dbd995b5863c7815d6a79ad37321d52932468dd192c7d77c428204e2ce5c5"
+      },
+      {
+        "file": "GPOS_OWNER_COMMAND_HANDBOOK_CGW95_2026-10-08.md",
+        "sha256": "61a95396cecabaf2aa5fd0aa14239468ddd79e3eaa32b954bcb03fe409e6002c"
+      }
+    ],
+    "selected_source_ids": [
+      "owner",
+      "chessboard",
+      "crew",
+      "commands"
+    ]
+  },
+  "local_qwen_calls": 2,
+  "method_execution": {
+    "autonomous_ai_character_agents": 0,
+    "parent_review": "RECOMPUTED_SOURCE_HASHES_IMPORT_EDGES_AND_ANTFARM_TRACE",
+    "real_named_method_worker_processes": 1,
+    "state": "EXECUTED_AND_INDEPENDENTLY_EVIDENCE_CHECKED",
+    "worker": {
+      "chain_files_sha256": [
+        {
+          "file": "gpos_tool006_specialist_join04.py",
+          "sha256": "cf2beca0de911dff12c202ad09bae200342d9197e8d00e56f2cb69489489ebad",
+          "size_bytes": 11004
+        },
+        {
+          "file": "gpos_tool006_librarian_join03.py",
+          "sha256": "a18eafe0c77006e9da4b0bcfc2b4838d2d8333077166d56032f7fff412346892",
+          "size_bytes": 13099
+        },
+        {
+          "file": "gpos_tool006_qwen_universe_join02.py",
+          "sha256": "89a312372b8de4070b1a5d2d471241b2f60d8a05b10aea1c9fd005b5ed98fec5",
+          "size_bytes": 10157
+        },
+        {
+          "file": "gpos_tool006_antfarm_universal_bridge01.py",
+          "sha256": "ad408d9e721661023655cbb23a482fe7c908efb1b33302b978dd379c82762adc",
+          "size_bytes": 12435
+        },
+        {
+          "file": "original/antfarm_cartridge.py",
+          "sha256": "6fa7736205b2c8a83ea5529093bad021dec9d0ae2e3f42b83b49892a7a52f51d",
+          "size_bytes": 15396
+        },
+        {
+          "file": "original/modules/peer_review_bridge.py",
+          "sha256": "2659f37b4f55b5f6af7b83490ec8157705226fa01138e4c5df065121cd5d5d50",
+          "size_bytes": 4945
+        }
+      ],
+      "existing_antfarm_exchange": {
+        "distinct_existing_antfarm_worker_pids": 2,
+        "original_peer_gate_verified": true,
+        "steps_verified": 4,
+        "trace_digest_sha256": "5c895aa3c673ee996dc5ff4f864744c56df6bb29051699c5bd1eb8635f73dccf"
+      },
+      "finding": "Local packaged Qwen/Librarian/Specialist module imports and original Ant Farm review trace verified; native ingress, live full roster, named autonomous agents and Fairies still unproven",
+      "gap": "NATIVE_CHAT_TO_TOOL006_INGRESS_NOT_TESTED",
+      "method_executed": "TRACE_EXISTING_LOCAL_DEPENDENCY_AND_ANTFARM_ROUTE",
+      "original_antfarm_imports_verified": true,
+      "qualification": "DATED_PINNED_METHOD_NOT_LIVE_FULL_BARREL",
+      "role_method": "Mario",
+      "safe_result": "BOUNDED_METHOD_EXECUTED_NOT_FULL_DEPLOYMENT",
+      "schema": "gpos/JOIN05-Mario-route-check-worker/1",
+      "static_import_edges_verified": 3,
+      "worker_parent_pid": 13612,
+      "worker_pid": 2312
+    }
+  },
+  "mission_id": "GPOS-ONE-TEAM-WHOLE-UNIVERSE-JOIN02",
+  "mission_key": "universe",
+  "model_reported": [
+    "Qwen3-4B-Q4_K_M.gguf",
+    "Qwen3-4B-Q4_K_M.gguf"
+  ],
+  "native_tool006_ingress_connected": false,
+  "next_action": "Preserve field receipt; obtain current qualified full Barrel before broad agent routing; prove the next named tool under its distinct permissions",
+  "original_antfarm": {
+    "decision": "HOLD_UNPROVEN_ACTION",
+    "existing_worker_processes": 2,
+    "interprocess_messages": 4,
+    "original_peer_gate_passed": 1,
+    "return_accepted": true,
+    "trace": [
+      {
+        "from": "TOOL006_BRIDGE",
+        "op": "SOURCE_LOOKUP",
+        "reply_sha256": "8c097f4cb10d11a5a3097e996abbc4ebead1860b3a0627f85d304d7afc0bf156",
+        "request_sha256": "73dd3f3ceea6c7ee0333a661d52e99f9bac874038250040cb1866f1d4b96351e",
+        "response_type": "SOURCE_PIN_RECEIPT",
+        "to": "SOURCE_EVIDENCE",
+        "worker_pid": 11836
+      },
+      {
+        "from": "SOURCE_EVIDENCE",
+        "op": "CHALLENGE_SOURCE",
+        "reply_sha256": "d811fc6951956c0472fbcf9445c95319243404c6020beae23b3f72b9cfeaf435",
+        "request_sha256": "4bbc7d99710f52ce0e5db7ae08af9474f636aa691dd78ff5091f74a68b612b22",
+        "response_type": "EVIDENCE_CHALLENGE",
+        "to": "QA_CHALLENGE",
+        "worker_pid": 6496
+      },
+      {
+        "from": "QA_CHALLENGE",
+        "op": "REVISE_TO_HOLD",
+        "reply_sha256": "a074673820f90c00dc3c5bc7c76821026259d0b2524f1cb29829e33acf01d645",
+        "request_sha256": "4adf303c0b30b7361536345b7e4f507952baf1f9f51b50bba131ff79bbdbc210",
+        "response_type": "REVISED_PROPOSAL",
+        "to": "SOURCE_EVIDENCE",
+        "worker_pid": 11836
+      },
+      {
+        "from": "SOURCE_EVIDENCE",
+        "op": "VERIFY_RETURN",
+        "reply_sha256": "33f6ea90b20915b45099eaf5743c7e32abef0a81d5186ecbc5a6c67a321a60f6",
+        "request_sha256": "de839b0eb86eff68c1e722e34eeb8e836ffd780fd02590c24e1f83729f24f400",
+        "response_type": "QA_RETURN_RECEIPT",
+        "to": "QA_CHALLENGE",
+        "worker_pid": 6496
+      }
+    ]
+  },
+  "original_job_home": "Existing GPOS TOOL006 / ONE TEAM / Chessboard",
+  "owner_gate": "HOLD",
+  "qwen_challenger_answer": "CHECK; SEAM; HOLD.",
+  "qwen_prompt_hashes": [
+    "759ab697bada55a345d2deb24feb0df0ad7f9d86702e4212e2d7930d421c60f3",
+    "a040f6c38a3ce43f71b3ebc9f801ae8f5f5055b1ef829e6a38674393bcd43730"
+  ],
+  "qwen_proposer_answer": "VERIFIED  \nUNPROVEN  \nNEXT",
+  "qwen_reply_hashes": [
+    "86092edef6cdf653f8a9e8e61a3e1db518f58e09b1d478b0e31b5ade90c9797b",
+    "f631afe1a46234fe93650b27a6df3605c438db2eae9754cc752f3914b95cf077"
+  ],
+  "real_named_method_worker_processes": 1,
+  "schema": "gpos/TOOL006-one-team-JOIN05-real-Mario-method-worker/1",
+  "scope": "DISPOSABLE_READONLY_NOT_NATIVE_CHAT_INGRESS",
+  "specialist_selection": {
+    "considered_from": "Dated whole-pool functional-role reference; full exact CURRENT Barrel unresolved",
+    "current_whole_pool_qualification": "HOLD_NOT_PROVEN",
+    "historical_functional_slots_reported": 32,
+    "historical_slot_count_is_not_current_qualification_count": true,
+    "librarian_source_ids": [
+      "owner",
+      "chessboard",
+      "crew",
+      "commands"
+    ],
+    "method_catalog_sha256": "dd3ddccb8b49b7bb5126181d8e93c89c8cebf93107aaafe770502d33e2264551",
+    "mission_key": "universe",
+    "one_pool_rule": "Owner Nov 10: operational eligibility is one pool; mirrors parked",
+    "owner_gate": "HOLD",
+    "qualification_reference_sha256": "e8563a6f9428867e180239f5776369263ca8f8a3e8252d37882d4c42ec1203c2",
+    "qualified_full_roster_loaded": false,
+    "recovered_reference_sha256": "525037997046a97b56f149ac65cbe5e7699eda3798e6456e1e63592204ab536e",
+    "routing_stage": "SOURCE_GROUNDED_CANDIDATE_SELECTION_ONLY",
+    "selected_methods": [
+      {
+        "method": "Trace the existing TOOL006 / Ant Farm / tool road; unproven native ingress remains HOLD",
+        "name": "Mario",
+        "real_character_agent_calls": 0,
+        "real_fairy_worker_calls": 0,
+        "selection_status": "SELECTED_METHOD_PREVIEW_NOT_FIRED",
+        "source_anchor": "**Mario** — end-to-end dependency/pipeline map."
+      },
+      {
+        "method": "Reject wrong-project scope and wording/hand-off drift",
+        "name": "Jerry",
+        "real_character_agent_calls": 0,
+        "real_fairy_worker_calls": 0,
+        "selection_status": "SELECTED_METHOD_PREVIEW_NOT_FIRED",
+        "source_anchor": "**Jerry** — Mouse Hole"
+      },
+      {
+        "method": "Preserve provenance and next action; no automatic durable writes",
+        "name": "Marusya",
+        "real_character_agent_calls": 0,
+        "real_fairy_worker_calls": 0,
+        "selection_status": "SELECTED_METHOD_PREVIEW_NOT_FIRED",
+        "source_anchor": "**Marusya** — CURRENT"
+      },
+      {
+        "method": "Question whether the test proves the claimed behavior",
+        "name": "Farnsworth",
+        "real_character_agent_calls": 0,
+        "real_fairy_worker_calls": 0,
+        "selection_status": "SELECTED_METHOD_PREVIEW_NOT_FIRED",
+        "source_anchor": "**Farnsworth** — validity of tests"
+      }
+    ],
+    "source_copy_integrity": "PASS_NOT_FIELD_FRESHNESS",
+    "source_status": "DATED_RECOVERED_WORKING_POOL__FULL_LIVE_BARREL_NOT_PROVED",
+    "worker_execution": "NOT_ATTEMPTED"
+  }
+}

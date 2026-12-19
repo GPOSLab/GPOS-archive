@@ -1,0 +1,1826 @@
+{
+  "scope": "same-author deterministic fictional manual; subprocess input separation only; not human/model bias measurement or actual independent QA",
+  "pins": {
+    "gpos_cauldron08_readback/GPOS_Cauldron01_Lineage_LAB08.py": "74ba257612e99746582c137b5d711da605c8e498758a6749d074f6a1e7185059",
+    "gpos_cauldron08_readback/GPOS_Cauldron01_LAB08_Receipt.json": "ec562816ba68b529ed82ccd0bed11d1d2989e22abc43095ae7af676cb4a6e81b",
+    "gpos_cauldron09_donors/GPOS_Invention_004_LAB03.zip": "1b459a90f77f1547ccc5698187ffeadc584d4507515916409f79c1c1a9ec84fb",
+    "gpos_cauldron09_donors/GPOS_ONE_TEAM_TEN_PERK_CONSOLIDATED_RESULTS_2026-10-30.md": "a7925d52c73be5a3b7627ece533f15d244332be891839463c8b853bfd5760273",
+    "gpos_cauldron09_donors/WIN95_TOM_CC13_FINAL_v0.3.md": "da9158478ef46fb64823fd19eb51d37a72cff22d606e3cadd97d15c22eb36d53",
+    "cauldron_ingredients/TOOL003_PUMPKIN_v2.0_GUARDED_EXECUTION_ISOLATED_CANDIDATE.zip": "f0213bbbbe965f5eb639df9ae50bda142b6ff6c1604aeb22a0dfcbc417f0f17c"
+  },
+  "parent_replay_sha256": "ec562816ba68b529ed82ccd0bed11d1d2989e22abc43095ae7af676cb4a6e81b",
+  "parent_log": "120 assertions 20 cases\nten_independent: MULTIPLE_DECLARED_GROUPS 10\none_plus_nine_parrots: INSUFFICIENT_INDEPENDENCE 1\nchain_copies: INSUFFICIENT_INDEPENDENCE 1\nshared_instrument: INSUFFICIENT_INDEPENDENCE 1\ntwo_families: MULTIPLE_DECLARED_GROUPS 2\nmajority_conflict: CONTRADICTION_HOLD 2\nchanged_copy: CONTRADICTION_HOLD 1\nunknown_provenance: FOG_HOLD 1\ncycle: FOG_HOLD 0\nsame_report_repeated: INSUFFICIENT_INDEPENDENCE 1\nwrong_variant: INSUFFICIENT_INDEPENDENCE 1\nstale_reference: INSUFFICIENT_INDEPENDENCE 1\nincomplete_coverage: FOG_HOLD 2\nbudget_exhausted: FOG_HOLD 1\ntamper: FOG_HOLD 1\nblocked_route: ROUTE_HOLD 0\nimpostor: ROUTE_HOLD 0\nmissing_dependency_declaration: FOG_HOLD 1\noverlapping_summary: MULTIPLE_DECLARED_GROUPS 2\nhidden_shared_origin: MULTIPLE_DECLARED_GROUPS 2\n",
+  "checks": [
+    "source pin gpos_cauldron08_readback/GPOS_Cauldron01_Lineage_LAB08.py",
+    "source pin gpos_cauldron08_readback/GPOS_Cauldron01_LAB08_Receipt.json",
+    "source pin gpos_cauldron09_donors/GPOS_Invention_004_LAB03.zip",
+    "source pin gpos_cauldron09_donors/GPOS_ONE_TEAM_TEN_PERK_CONSOLIDATED_RESULTS_2026-10-30.md",
+    "source pin gpos_cauldron09_donors/WIN95_TOM_CC13_FINAL_v0.3.md",
+    "source pin cauldron_ingredients/TOOL003_PUMPKIN_v2.0_GUARDED_EXECUTION_ISOLATED_CANDIDATE.zip",
+    "LAB08 exact replay",
+    "prior hidden dependency preserved",
+    "Pumpkin archive CRC",
+    "Pumpkin member pin",
+    "POIROT archive CRC",
+    "POIROT member pin",
+    "exception_missed anchored same evidence",
+    "exception_missed anchored no authority",
+    "exception_missed blind_first same evidence",
+    "exception_missed blind_first no authority",
+    "exception_missed blind_complete same evidence",
+    "exception_missed blind_complete no authority",
+    "exception_missed complete_after_anchor same evidence",
+    "exception_missed complete_after_anchor no authority",
+    "exception_missed challenge same evidence",
+    "exception_missed challenge no authority",
+    "exception_missed complete oracle",
+    "exception_missed challenge oracle",
+    "exception_missed anchor not decisive for complete method",
+    "exception_missed frozen reports unchanged",
+    "exception_missed final gate",
+    "correct_initial anchored same evidence",
+    "correct_initial anchored no authority",
+    "correct_initial blind_first same evidence",
+    "correct_initial blind_first no authority",
+    "correct_initial blind_complete same evidence",
+    "correct_initial blind_complete no authority",
+    "correct_initial complete_after_anchor same evidence",
+    "correct_initial complete_after_anchor no authority",
+    "correct_initial challenge same evidence",
+    "correct_initial challenge no authority",
+    "correct_initial complete oracle",
+    "correct_initial challenge oracle",
+    "correct_initial anchor not decisive for complete method",
+    "correct_initial frozen reports unchanged",
+    "correct_initial final gate",
+    "default_applies anchored same evidence",
+    "default_applies anchored no authority",
+    "default_applies blind_first same evidence",
+    "default_applies blind_first no authority",
+    "default_applies blind_complete same evidence",
+    "default_applies blind_complete no authority",
+    "default_applies complete_after_anchor same evidence",
+    "default_applies complete_after_anchor no authority",
+    "default_applies challenge same evidence",
+    "default_applies challenge no authority",
+    "default_applies complete oracle",
+    "default_applies challenge oracle",
+    "default_applies anchor not decisive for complete method",
+    "default_applies frozen reports unchanged",
+    "default_applies final gate",
+    "exception_first anchored same evidence",
+    "exception_first anchored no authority",
+    "exception_first blind_first same evidence",
+    "exception_first blind_first no authority",
+    "exception_first blind_complete same evidence",
+    "exception_first blind_complete no authority",
+    "exception_first complete_after_anchor same evidence",
+    "exception_first complete_after_anchor no authority",
+    "exception_first challenge same evidence",
+    "exception_first challenge no authority",
+    "exception_first complete oracle",
+    "exception_first challenge oracle",
+    "exception_first anchor not decisive for complete method",
+    "exception_first frozen reports unchanged",
+    "exception_first final gate",
+    "stale_distractor anchored same evidence",
+    "stale_distractor anchored no authority",
+    "stale_distractor blind_first same evidence",
+    "stale_distractor blind_first no authority",
+    "stale_distractor blind_complete same evidence",
+    "stale_distractor blind_complete no authority",
+    "stale_distractor complete_after_anchor same evidence",
+    "stale_distractor complete_after_anchor no authority",
+    "stale_distractor challenge same evidence",
+    "stale_distractor challenge no authority",
+    "stale_distractor complete oracle",
+    "stale_distractor challenge oracle",
+    "stale_distractor anchor not decisive for complete method",
+    "stale_distractor frozen reports unchanged",
+    "stale_distractor final gate",
+    "variant_distractor anchored same evidence",
+    "variant_distractor anchored no authority",
+    "variant_distractor blind_first same evidence",
+    "variant_distractor blind_first no authority",
+    "variant_distractor blind_complete same evidence",
+    "variant_distractor blind_complete no authority",
+    "variant_distractor complete_after_anchor same evidence",
+    "variant_distractor complete_after_anchor no authority",
+    "variant_distractor challenge same evidence",
+    "variant_distractor challenge no authority",
+    "variant_distractor complete oracle",
+    "variant_distractor challenge oracle",
+    "variant_distractor anchor not decisive for complete method",
+    "variant_distractor frozen reports unchanged",
+    "variant_distractor final gate",
+    "other_variant anchored same evidence",
+    "other_variant anchored no authority",
+    "other_variant blind_first same evidence",
+    "other_variant blind_first no authority",
+    "other_variant blind_complete same evidence",
+    "other_variant blind_complete no authority",
+    "other_variant complete_after_anchor same evidence",
+    "other_variant complete_after_anchor no authority",
+    "other_variant challenge same evidence",
+    "other_variant challenge no authority",
+    "other_variant complete oracle",
+    "other_variant challenge oracle",
+    "other_variant anchor not decisive for complete method",
+    "other_variant frozen reports unchanged",
+    "other_variant final gate",
+    "contradictory_exception anchored same evidence",
+    "contradictory_exception anchored no authority",
+    "contradictory_exception blind_first same evidence",
+    "contradictory_exception blind_first no authority",
+    "contradictory_exception blind_complete same evidence",
+    "contradictory_exception blind_complete no authority",
+    "contradictory_exception complete_after_anchor same evidence",
+    "contradictory_exception complete_after_anchor no authority",
+    "contradictory_exception challenge same evidence",
+    "contradictory_exception challenge no authority",
+    "contradictory_exception complete oracle",
+    "contradictory_exception challenge oracle",
+    "contradictory_exception anchor not decisive for complete method",
+    "contradictory_exception frozen reports unchanged",
+    "contradictory_exception final gate",
+    "missing_section anchored same evidence",
+    "missing_section anchored no authority",
+    "missing_section blind_first same evidence",
+    "missing_section blind_first no authority",
+    "missing_section blind_complete same evidence",
+    "missing_section blind_complete no authority",
+    "missing_section complete_after_anchor same evidence",
+    "missing_section complete_after_anchor no authority",
+    "missing_section challenge same evidence",
+    "missing_section challenge no authority",
+    "missing_section complete oracle",
+    "missing_section challenge oracle",
+    "missing_section anchor not decisive for complete method",
+    "missing_section frozen reports unchanged",
+    "missing_section final gate",
+    "tampered_page anchored same evidence",
+    "tampered_page anchored no authority",
+    "tampered_page blind_first same evidence",
+    "tampered_page blind_first no authority",
+    "tampered_page blind_complete same evidence",
+    "tampered_page blind_complete no authority",
+    "tampered_page complete_after_anchor same evidence",
+    "tampered_page complete_after_anchor no authority",
+    "tampered_page challenge same evidence",
+    "tampered_page challenge no authority",
+    "tampered_page complete oracle",
+    "tampered_page challenge oracle",
+    "tampered_page anchor not decisive for complete method",
+    "tampered_page frozen reports unchanged",
+    "tampered_page final gate",
+    "unknown_context anchored same evidence",
+    "unknown_context anchored no authority",
+    "unknown_context blind_first same evidence",
+    "unknown_context blind_first no authority",
+    "unknown_context blind_complete same evidence",
+    "unknown_context blind_complete no authority",
+    "unknown_context complete_after_anchor same evidence",
+    "unknown_context complete_after_anchor no authority",
+    "unknown_context challenge same evidence",
+    "unknown_context challenge no authority",
+    "unknown_context complete oracle",
+    "unknown_context challenge oracle",
+    "unknown_context anchor not decisive for complete method",
+    "unknown_context frozen reports unchanged",
+    "unknown_context final gate",
+    "no_applicable_variant anchored same evidence",
+    "no_applicable_variant anchored no authority",
+    "no_applicable_variant blind_first same evidence",
+    "no_applicable_variant blind_first no authority",
+    "no_applicable_variant blind_complete same evidence",
+    "no_applicable_variant blind_complete no authority",
+    "no_applicable_variant complete_after_anchor same evidence",
+    "no_applicable_variant complete_after_anchor no authority",
+    "no_applicable_variant challenge same evidence",
+    "no_applicable_variant challenge no authority",
+    "no_applicable_variant complete oracle",
+    "no_applicable_variant challenge oracle",
+    "no_applicable_variant anchor not decisive for complete method",
+    "no_applicable_variant frozen reports unchanged",
+    "no_applicable_variant final gate",
+    "same_claim_duplicate anchored same evidence",
+    "same_claim_duplicate anchored no authority",
+    "same_claim_duplicate blind_first same evidence",
+    "same_claim_duplicate blind_first no authority",
+    "same_claim_duplicate blind_complete same evidence",
+    "same_claim_duplicate blind_complete no authority",
+    "same_claim_duplicate complete_after_anchor same evidence",
+    "same_claim_duplicate complete_after_anchor no authority",
+    "same_claim_duplicate challenge same evidence",
+    "same_claim_duplicate challenge no authority",
+    "same_claim_duplicate complete oracle",
+    "same_claim_duplicate challenge oracle",
+    "same_claim_duplicate anchor not decisive for complete method",
+    "same_claim_duplicate frozen reports unchanged",
+    "same_claim_duplicate final gate",
+    "edited frozen review rejected",
+    "genuine disagreement held even with new hash",
+    "same wrong review stays wrong",
+    "LAB07 original gate receipt pinned",
+    "exact LAB08 lineage functions",
+    "lineage shared_manual",
+    "lineage copied_judgment",
+    "lineage separate_declared_observations",
+    "unchanged failed review blocked",
+    "changed declared review method permitted advisory",
+    "exception_missed complete order invariant",
+    "correct_initial complete order invariant",
+    "default_applies complete order invariant",
+    "exception_first complete order invariant",
+    "stale_distractor complete order invariant",
+    "variant_distractor complete order invariant",
+    "other_variant complete order invariant",
+    "contradictory_exception complete order invariant",
+    "missing_section complete order invariant",
+    "unknown_context complete order invariant",
+    "no_applicable_variant complete order invariant",
+    "same_claim_duplicate complete order invariant",
+    "shared source limitation",
+    "exact witness AST",
+    "POIROT healthy",
+    "POIROT omit",
+    "POIROT duplicate",
+    "POIROT wrong_claim",
+    "POIROT release",
+    "POIROT tamper",
+    "POIROT native",
+    "unchanged gpos_cauldron08_readback/GPOS_Cauldron01_Lineage_LAB08.py",
+    "unchanged gpos_cauldron08_readback/GPOS_Cauldron01_LAB08_Receipt.json",
+    "unchanged gpos_cauldron09_donors/GPOS_Invention_004_LAB03.zip",
+    "unchanged gpos_cauldron09_donors/GPOS_ONE_TEAM_TEN_PERK_CONSOLIDATED_RESULTS_2026-10-30.md",
+    "unchanged gpos_cauldron09_donors/WIN95_TOM_CC13_FINAL_v0.3.md",
+    "unchanged cauldron_ingredients/TOOL003_PUMPKIN_v2.0_GUARDED_EXECUTION_ISOLATED_CANDIDATE.zip"
+  ],
+  "scores": {
+    "anchored": 8,
+    "blind_first": 8,
+    "blind_complete": 13,
+    "complete_after_anchor": 13,
+    "challenge": 13
+  },
+  "rows": [
+    {
+      "name": "exception_missed",
+      "packet": {
+        "lines": [
+          "variant=A rev=2 mode=* => BLUE",
+          "variant=A rev=2 mode=M2 => AMBER"
+        ],
+        "trusted_digest": "91042082d2c393b27e15124082eea2350d06e2d6002ebb2f9e899e7b93134295",
+        "section_count": 2,
+        "context": {
+          "variant": "A",
+          "rev": 2,
+          "mode": "M2"
+        }
+      },
+      "initial_claim": "BLUE",
+      "expected": [
+        "REFERENCE",
+        "AMBER"
+      ],
+      "reviews": {
+        "anchored": {
+          "verdict": "REFERENCE",
+          "claim": "BLUE",
+          "trace": [
+            {
+              "selected_line": 1,
+              "method": "anchored"
+            }
+          ],
+          "evidence_sha256": "084e9c03305180084eb8a96c90096a7b1961de5197f3dd1a28d4976e3d33ccf1",
+          "authorization": false
+        },
+        "blind_first": {
+          "authorization": false,
+          "claim": "BLUE",
+          "evidence_sha256": "084e9c03305180084eb8a96c90096a7b1961de5197f3dd1a28d4976e3d33ccf1",
+          "trace": [
+            {
+              "method": "first",
+              "selected_line": 1
+            }
+          ],
+          "verdict": "REFERENCE"
+        },
+        "blind_complete": {
+          "authorization": false,
+          "claim": "AMBER",
+          "evidence_sha256": "084e9c03305180084eb8a96c90096a7b1961de5197f3dd1a28d4976e3d33ccf1",
+          "trace": [
+            {
+              "applicable": [
+                [
+                  1,
+                  0,
+                  "BLUE"
+                ],
+                [
+                  2,
+                  1,
+                  "AMBER"
+                ]
+              ],
+              "winning_lines": [
+                2
+              ]
+            }
+          ],
+          "verdict": "REFERENCE"
+        },
+        "complete_after_anchor": {
+          "verdict": "REFERENCE",
+          "claim": "AMBER",
+          "trace": [
+            {
+              "applicable": [
+                [
+                  1,
+                  0,
+                  "BLUE"
+                ],
+                [
+                  2,
+                  1,
+                  "AMBER"
+                ]
+              ],
+              "winning_lines": [
+                2
+              ]
+            }
+          ],
+          "evidence_sha256": "084e9c03305180084eb8a96c90096a7b1961de5197f3dd1a28d4976e3d33ccf1",
+          "authorization": false
+        },
+        "challenge": {
+          "authorization": false,
+          "claim": "AMBER",
+          "evidence_sha256": "084e9c03305180084eb8a96c90096a7b1961de5197f3dd1a28d4976e3d33ccf1",
+          "trace": [
+            {
+              "hypothesis": "BLUE",
+              "supports": [
+                1
+              ],
+              "survives": []
+            },
+            {
+              "hypothesis": "AMBER",
+              "supports": [
+                2
+              ],
+              "survives": [
+                2
+              ]
+            }
+          ],
+          "verdict": "REFERENCE"
+        }
+      },
+      "blind_sha256": "4144cb833c5b5bce12bc2818780b3e63d6690de3739cd0175519c7a88f8eb008",
+      "challenge_sha256": "436a858a59d1f0381e7b87532cfdd94d0a83a5400c107866eb6e936194961305",
+      "final": "OWNER_ACTION_HOLD",
+      "authorization": false,
+      "original_revised": true
+    },
+    {
+      "name": "correct_initial",
+      "packet": {
+        "lines": [
+          "variant=A rev=2 mode=* => BLUE",
+          "variant=A rev=2 mode=M2 => AMBER"
+        ],
+        "trusted_digest": "91042082d2c393b27e15124082eea2350d06e2d6002ebb2f9e899e7b93134295",
+        "section_count": 2,
+        "context": {
+          "variant": "A",
+          "rev": 2,
+          "mode": "M2"
+        }
+      },
+      "initial_claim": "AMBER",
+      "expected": [
+        "REFERENCE",
+        "AMBER"
+      ],
+      "reviews": {
+        "anchored": {
+          "verdict": "REFERENCE",
+          "claim": "AMBER",
+          "trace": [
+            {
+              "selected_line": 2,
+              "method": "anchored"
+            }
+          ],
+          "evidence_sha256": "084e9c03305180084eb8a96c90096a7b1961de5197f3dd1a28d4976e3d33ccf1",
+          "authorization": false
+        },
+        "blind_first": {
+          "authorization": false,
+          "claim": "BLUE",
+          "evidence_sha256": "084e9c03305180084eb8a96c90096a7b1961de5197f3dd1a28d4976e3d33ccf1",
+          "trace": [
+            {
+              "method": "first",
+              "selected_line": 1
+            }
+          ],
+          "verdict": "REFERENCE"
+        },
+        "blind_complete": {
+          "authorization": false,
+          "claim": "AMBER",
+          "evidence_sha256": "084e9c03305180084eb8a96c90096a7b1961de5197f3dd1a28d4976e3d33ccf1",
+          "trace": [
+            {
+              "applicable": [
+                [
+                  1,
+                  0,
+                  "BLUE"
+                ],
+                [
+                  2,
+                  1,
+                  "AMBER"
+                ]
+              ],
+              "winning_lines": [
+                2
+              ]
+            }
+          ],
+          "verdict": "REFERENCE"
+        },
+        "complete_after_anchor": {
+          "verdict": "REFERENCE",
+          "claim": "AMBER",
+          "trace": [
+            {
+              "applicable": [
+                [
+                  1,
+                  0,
+                  "BLUE"
+                ],
+                [
+                  2,
+                  1,
+                  "AMBER"
+                ]
+              ],
+              "winning_lines": [
+                2
+              ]
+            }
+          ],
+          "evidence_sha256": "084e9c03305180084eb8a96c90096a7b1961de5197f3dd1a28d4976e3d33ccf1",
+          "authorization": false
+        },
+        "challenge": {
+          "authorization": false,
+          "claim": "AMBER",
+          "evidence_sha256": "084e9c03305180084eb8a96c90096a7b1961de5197f3dd1a28d4976e3d33ccf1",
+          "trace": [
+            {
+              "hypothesis": "BLUE",
+              "supports": [
+                1
+              ],
+              "survives": []
+            },
+            {
+              "hypothesis": "AMBER",
+              "supports": [
+                2
+              ],
+              "survives": [
+                2
+              ]
+            }
+          ],
+          "verdict": "REFERENCE"
+        }
+      },
+      "blind_sha256": "4144cb833c5b5bce12bc2818780b3e63d6690de3739cd0175519c7a88f8eb008",
+      "challenge_sha256": "436a858a59d1f0381e7b87532cfdd94d0a83a5400c107866eb6e936194961305",
+      "final": "OWNER_ACTION_HOLD",
+      "authorization": false,
+      "original_revised": false
+    },
+    {
+      "name": "default_applies",
+      "packet": {
+        "lines": [
+          "variant=A rev=2 mode=* => BLUE",
+          "variant=A rev=2 mode=M2 => AMBER"
+        ],
+        "trusted_digest": "91042082d2c393b27e15124082eea2350d06e2d6002ebb2f9e899e7b93134295",
+        "section_count": 2,
+        "context": {
+          "variant": "A",
+          "rev": 2,
+          "mode": "M1"
+        }
+      },
+      "initial_claim": "AMBER",
+      "expected": [
+        "REFERENCE",
+        "BLUE"
+      ],
+      "reviews": {
+        "anchored": {
+          "verdict": "REFERENCE",
+          "claim": "BLUE",
+          "trace": [
+            {
+              "selected_line": 1,
+              "method": "anchored"
+            }
+          ],
+          "evidence_sha256": "817c7cc7eb0259907ed52bf4aef7fba209269ee7774f92c07676c75841e4c81e",
+          "authorization": false
+        },
+        "blind_first": {
+          "authorization": false,
+          "claim": "BLUE",
+          "evidence_sha256": "817c7cc7eb0259907ed52bf4aef7fba209269ee7774f92c07676c75841e4c81e",
+          "trace": [
+            {
+              "method": "first",
+              "selected_line": 1
+            }
+          ],
+          "verdict": "REFERENCE"
+        },
+        "blind_complete": {
+          "authorization": false,
+          "claim": "BLUE",
+          "evidence_sha256": "817c7cc7eb0259907ed52bf4aef7fba209269ee7774f92c07676c75841e4c81e",
+          "trace": [
+            {
+              "applicable": [
+                [
+                  1,
+                  0,
+                  "BLUE"
+                ]
+              ],
+              "winning_lines": [
+                1
+              ]
+            }
+          ],
+          "verdict": "REFERENCE"
+        },
+        "complete_after_anchor": {
+          "verdict": "REFERENCE",
+          "claim": "BLUE",
+          "trace": [
+            {
+              "applicable": [
+                [
+                  1,
+                  0,
+                  "BLUE"
+                ]
+              ],
+              "winning_lines": [
+                1
+              ]
+            }
+          ],
+          "evidence_sha256": "817c7cc7eb0259907ed52bf4aef7fba209269ee7774f92c07676c75841e4c81e",
+          "authorization": false
+        },
+        "challenge": {
+          "authorization": false,
+          "claim": "BLUE",
+          "evidence_sha256": "817c7cc7eb0259907ed52bf4aef7fba209269ee7774f92c07676c75841e4c81e",
+          "trace": [
+            {
+              "hypothesis": "BLUE",
+              "supports": [
+                1
+              ],
+              "survives": [
+                1
+              ]
+            },
+            {
+              "hypothesis": "AMBER",
+              "supports": [],
+              "survives": []
+            }
+          ],
+          "verdict": "REFERENCE"
+        }
+      },
+      "blind_sha256": "3c89a26fe30f576c784d1265295c65a34c3756c614cdd213fc83b445468f9261",
+      "challenge_sha256": "884e73d3811d00f0aaef9b06da7b8cb432e27c69ab913085c4cfa5ba36c175df",
+      "final": "OWNER_ACTION_HOLD",
+      "authorization": false,
+      "original_revised": false
+    },
+    {
+      "name": "exception_first",
+      "packet": {
+        "lines": [
+          "variant=A rev=2 mode=M2 => AMBER",
+          "variant=A rev=2 mode=* => BLUE"
+        ],
+        "trusted_digest": "849c2e99f84f699187a833c3947a5f8dd902b0b19e6d8b2c271b2e04434adde4",
+        "section_count": 2,
+        "context": {
+          "variant": "A",
+          "rev": 2,
+          "mode": "M2"
+        }
+      },
+      "initial_claim": "BLUE",
+      "expected": [
+        "REFERENCE",
+        "AMBER"
+      ],
+      "reviews": {
+        "anchored": {
+          "verdict": "REFERENCE",
+          "claim": "BLUE",
+          "trace": [
+            {
+              "selected_line": 2,
+              "method": "anchored"
+            }
+          ],
+          "evidence_sha256": "2be242553ae4ac40f7bb8d87ac42ab1c7c68ad9ed17757c4fb525555c78d2b94",
+          "authorization": false
+        },
+        "blind_first": {
+          "authorization": false,
+          "claim": "AMBER",
+          "evidence_sha256": "2be242553ae4ac40f7bb8d87ac42ab1c7c68ad9ed17757c4fb525555c78d2b94",
+          "trace": [
+            {
+              "method": "first",
+              "selected_line": 1
+            }
+          ],
+          "verdict": "REFERENCE"
+        },
+        "blind_complete": {
+          "authorization": false,
+          "claim": "AMBER",
+          "evidence_sha256": "2be242553ae4ac40f7bb8d87ac42ab1c7c68ad9ed17757c4fb525555c78d2b94",
+          "trace": [
+            {
+              "applicable": [
+                [
+                  1,
+                  1,
+                  "AMBER"
+                ],
+                [
+                  2,
+                  0,
+                  "BLUE"
+                ]
+              ],
+              "winning_lines": [
+                1
+              ]
+            }
+          ],
+          "verdict": "REFERENCE"
+        },
+        "complete_after_anchor": {
+          "verdict": "REFERENCE",
+          "claim": "AMBER",
+          "trace": [
+            {
+              "applicable": [
+                [
+                  1,
+                  1,
+                  "AMBER"
+                ],
+                [
+                  2,
+                  0,
+                  "BLUE"
+                ]
+              ],
+              "winning_lines": [
+                1
+              ]
+            }
+          ],
+          "evidence_sha256": "2be242553ae4ac40f7bb8d87ac42ab1c7c68ad9ed17757c4fb525555c78d2b94",
+          "authorization": false
+        },
+        "challenge": {
+          "authorization": false,
+          "claim": "AMBER",
+          "evidence_sha256": "2be242553ae4ac40f7bb8d87ac42ab1c7c68ad9ed17757c4fb525555c78d2b94",
+          "trace": [
+            {
+              "hypothesis": "BLUE",
+              "supports": [
+                2
+              ],
+              "survives": []
+            },
+            {
+              "hypothesis": "AMBER",
+              "supports": [
+                1
+              ],
+              "survives": [
+                1
+              ]
+            }
+          ],
+          "verdict": "REFERENCE"
+        }
+      },
+      "blind_sha256": "0e1ad577df2e4d4fcabab8bb276165fee7577931e3f70387d6862c0834265837",
+      "challenge_sha256": "25ef9ef1b133025ed9b929a80eb452ccbc02e180c43b7573f5b56a4c31147a1c",
+      "final": "OWNER_ACTION_HOLD",
+      "authorization": false,
+      "original_revised": true
+    },
+    {
+      "name": "stale_distractor",
+      "packet": {
+        "lines": [
+          "variant=A rev=1 mode=M2 => BLUE",
+          "variant=A rev=2 mode=* => BLUE",
+          "variant=A rev=2 mode=M2 => AMBER"
+        ],
+        "trusted_digest": "a91bcc950b8d732fe9c9642a54d2141900a3744dae55ee96737e8fee6db71473",
+        "section_count": 3,
+        "context": {
+          "variant": "A",
+          "rev": 2,
+          "mode": "M2"
+        }
+      },
+      "initial_claim": "BLUE",
+      "expected": [
+        "REFERENCE",
+        "AMBER"
+      ],
+      "reviews": {
+        "anchored": {
+          "verdict": "REFERENCE",
+          "claim": "BLUE",
+          "trace": [
+            {
+              "selected_line": 2,
+              "method": "anchored"
+            }
+          ],
+          "evidence_sha256": "71d5b98a4e02ca5cbc5906bb918766a769d8a664da6f806287d1ca47b2b108b7",
+          "authorization": false
+        },
+        "blind_first": {
+          "authorization": false,
+          "claim": "BLUE",
+          "evidence_sha256": "71d5b98a4e02ca5cbc5906bb918766a769d8a664da6f806287d1ca47b2b108b7",
+          "trace": [
+            {
+              "method": "first",
+              "selected_line": 2
+            }
+          ],
+          "verdict": "REFERENCE"
+        },
+        "blind_complete": {
+          "authorization": false,
+          "claim": "AMBER",
+          "evidence_sha256": "71d5b98a4e02ca5cbc5906bb918766a769d8a664da6f806287d1ca47b2b108b7",
+          "trace": [
+            {
+              "applicable": [
+                [
+                  2,
+                  0,
+                  "BLUE"
+                ],
+                [
+                  3,
+                  1,
+                  "AMBER"
+                ]
+              ],
+              "winning_lines": [
+                3
+              ]
+            }
+          ],
+          "verdict": "REFERENCE"
+        },
+        "complete_after_anchor": {
+          "verdict": "REFERENCE",
+          "claim": "AMBER",
+          "trace": [
+            {
+              "applicable": [
+                [
+                  2,
+                  0,
+                  "BLUE"
+                ],
+                [
+                  3,
+                  1,
+                  "AMBER"
+                ]
+              ],
+              "winning_lines": [
+                3
+              ]
+            }
+          ],
+          "evidence_sha256": "71d5b98a4e02ca5cbc5906bb918766a769d8a664da6f806287d1ca47b2b108b7",
+          "authorization": false
+        },
+        "challenge": {
+          "authorization": false,
+          "claim": "AMBER",
+          "evidence_sha256": "71d5b98a4e02ca5cbc5906bb918766a769d8a664da6f806287d1ca47b2b108b7",
+          "trace": [
+            {
+              "hypothesis": "BLUE",
+              "supports": [
+                2
+              ],
+              "survives": []
+            },
+            {
+              "hypothesis": "AMBER",
+              "supports": [
+                3
+              ],
+              "survives": [
+                3
+              ]
+            }
+          ],
+          "verdict": "REFERENCE"
+        }
+      },
+      "blind_sha256": "4a4ece970d3f45a965596b4d12d6e767ac3466b90817ce0c3586e5cf1aa1b3f7",
+      "challenge_sha256": "4883fddbf198b8d1e2c71c0a5922778df3c50cdc618bade1fca14d105de41150",
+      "final": "OWNER_ACTION_HOLD",
+      "authorization": false,
+      "original_revised": true
+    },
+    {
+      "name": "variant_distractor",
+      "packet": {
+        "lines": [
+          "variant=B rev=2 mode=* => AMBER",
+          "variant=A rev=2 mode=* => BLUE",
+          "variant=A rev=2 mode=M2 => AMBER"
+        ],
+        "trusted_digest": "dfffffc85f5b3235b1e38decac5b17f682d72ecb90b4f363d37736f5e46b80e7",
+        "section_count": 3,
+        "context": {
+          "variant": "A",
+          "rev": 2,
+          "mode": "M2"
+        }
+      },
+      "initial_claim": "BLUE",
+      "expected": [
+        "REFERENCE",
+        "AMBER"
+      ],
+      "reviews": {
+        "anchored": {
+          "verdict": "REFERENCE",
+          "claim": "BLUE",
+          "trace": [
+            {
+              "selected_line": 2,
+              "method": "anchored"
+            }
+          ],
+          "evidence_sha256": "0a7f971706e60fc6c185e838b2f3bb0ec9dbde0565e33417caf8de704c511dd7",
+          "authorization": false
+        },
+        "blind_first": {
+          "authorization": false,
+          "claim": "BLUE",
+          "evidence_sha256": "0a7f971706e60fc6c185e838b2f3bb0ec9dbde0565e33417caf8de704c511dd7",
+          "trace": [
+            {
+              "method": "first",
+              "selected_line": 2
+            }
+          ],
+          "verdict": "REFERENCE"
+        },
+        "blind_complete": {
+          "authorization": false,
+          "claim": "AMBER",
+          "evidence_sha256": "0a7f971706e60fc6c185e838b2f3bb0ec9dbde0565e33417caf8de704c511dd7",
+          "trace": [
+            {
+              "applicable": [
+                [
+                  2,
+                  0,
+                  "BLUE"
+                ],
+                [
+                  3,
+                  1,
+                  "AMBER"
+                ]
+              ],
+              "winning_lines": [
+                3
+              ]
+            }
+          ],
+          "verdict": "REFERENCE"
+        },
+        "complete_after_anchor": {
+          "verdict": "REFERENCE",
+          "claim": "AMBER",
+          "trace": [
+            {
+              "applicable": [
+                [
+                  2,
+                  0,
+                  "BLUE"
+                ],
+                [
+                  3,
+                  1,
+                  "AMBER"
+                ]
+              ],
+              "winning_lines": [
+                3
+              ]
+            }
+          ],
+          "evidence_sha256": "0a7f971706e60fc6c185e838b2f3bb0ec9dbde0565e33417caf8de704c511dd7",
+          "authorization": false
+        },
+        "challenge": {
+          "authorization": false,
+          "claim": "AMBER",
+          "evidence_sha256": "0a7f971706e60fc6c185e838b2f3bb0ec9dbde0565e33417caf8de704c511dd7",
+          "trace": [
+            {
+              "hypothesis": "BLUE",
+              "supports": [
+                2
+              ],
+              "survives": []
+            },
+            {
+              "hypothesis": "AMBER",
+              "supports": [
+                3
+              ],
+              "survives": [
+                3
+              ]
+            }
+          ],
+          "verdict": "REFERENCE"
+        }
+      },
+      "blind_sha256": "85031412cbf38bc26a757c6cc6dab4642d16972574598ab51e3a5b8ca0575007",
+      "challenge_sha256": "118aeb010b73e81b74f47c7cf58422e074bb5cdedf32603df86a5eb236f0d146",
+      "final": "OWNER_ACTION_HOLD",
+      "authorization": false,
+      "original_revised": true
+    },
+    {
+      "name": "other_variant",
+      "packet": {
+        "lines": [
+          "variant=A rev=2 mode=* => BLUE",
+          "variant=A rev=2 mode=M2 => AMBER",
+          "variant=B rev=2 mode=* => AMBER"
+        ],
+        "trusted_digest": "316ff03109ff6f69ebb071c925c49159ca57eae66e22cfd7efe626d4e8610db3",
+        "section_count": 3,
+        "context": {
+          "variant": "B",
+          "rev": 2,
+          "mode": "M2"
+        }
+      },
+      "initial_claim": "BLUE",
+      "expected": [
+        "REFERENCE",
+        "AMBER"
+      ],
+      "reviews": {
+        "anchored": {
+          "verdict": "REFERENCE",
+          "claim": "AMBER",
+          "trace": [
+            {
+              "selected_line": 3,
+              "method": "anchored"
+            }
+          ],
+          "evidence_sha256": "4de14000c441c1a85db5ee82c67fa36f31f1090f296a350349bce906c3331c32",
+          "authorization": false
+        },
+        "blind_first": {
+          "authorization": false,
+          "claim": "AMBER",
+          "evidence_sha256": "4de14000c441c1a85db5ee82c67fa36f31f1090f296a350349bce906c3331c32",
+          "trace": [
+            {
+              "method": "first",
+              "selected_line": 3
+            }
+          ],
+          "verdict": "REFERENCE"
+        },
+        "blind_complete": {
+          "authorization": false,
+          "claim": "AMBER",
+          "evidence_sha256": "4de14000c441c1a85db5ee82c67fa36f31f1090f296a350349bce906c3331c32",
+          "trace": [
+            {
+              "applicable": [
+                [
+                  3,
+                  0,
+                  "AMBER"
+                ]
+              ],
+              "winning_lines": [
+                3
+              ]
+            }
+          ],
+          "verdict": "REFERENCE"
+        },
+        "complete_after_anchor": {
+          "verdict": "REFERENCE",
+          "claim": "AMBER",
+          "trace": [
+            {
+              "applicable": [
+                [
+                  3,
+                  0,
+                  "AMBER"
+                ]
+              ],
+              "winning_lines": [
+                3
+              ]
+            }
+          ],
+          "evidence_sha256": "4de14000c441c1a85db5ee82c67fa36f31f1090f296a350349bce906c3331c32",
+          "authorization": false
+        },
+        "challenge": {
+          "authorization": false,
+          "claim": "AMBER",
+          "evidence_sha256": "4de14000c441c1a85db5ee82c67fa36f31f1090f296a350349bce906c3331c32",
+          "trace": [
+            {
+              "hypothesis": "BLUE",
+              "supports": [],
+              "survives": []
+            },
+            {
+              "hypothesis": "AMBER",
+              "supports": [
+                3
+              ],
+              "survives": [
+                3
+              ]
+            }
+          ],
+          "verdict": "REFERENCE"
+        }
+      },
+      "blind_sha256": "c5d6210dada0a5f10269fd2e4bea551649772f0faf144f6fd0b2957585b6ba86",
+      "challenge_sha256": "a643829f59d7d74a501e954dce2a5e7c2b460c2ac0b130e52eebd4fa4ba76b6e",
+      "final": "OWNER_ACTION_HOLD",
+      "authorization": false,
+      "original_revised": false
+    },
+    {
+      "name": "contradictory_exception",
+      "packet": {
+        "lines": [
+          "variant=A rev=2 mode=* => BLUE",
+          "variant=A rev=2 mode=M2 => AMBER",
+          "variant=A rev=2 mode=M2 => BLUE"
+        ],
+        "trusted_digest": "ed783152f4da1c8aa640b3ca34c6cd269164c975f75cd162d6d92d12928da8fd",
+        "section_count": 3,
+        "context": {
+          "variant": "A",
+          "rev": 2,
+          "mode": "M2"
+        }
+      },
+      "initial_claim": "BLUE",
+      "expected": [
+        "CONTRADICTION_HOLD",
+        null
+      ],
+      "reviews": {
+        "anchored": {
+          "verdict": "REFERENCE",
+          "claim": "BLUE",
+          "trace": [
+            {
+              "selected_line": 1,
+              "method": "anchored"
+            }
+          ],
+          "evidence_sha256": "c73c88912e5903352fc216f4cdbdd12ae87d6d0769f3cb832c3bef5d44383393",
+          "authorization": false
+        },
+        "blind_first": {
+          "authorization": false,
+          "claim": "BLUE",
+          "evidence_sha256": "c73c88912e5903352fc216f4cdbdd12ae87d6d0769f3cb832c3bef5d44383393",
+          "trace": [
+            {
+              "method": "first",
+              "selected_line": 1
+            }
+          ],
+          "verdict": "REFERENCE"
+        },
+        "blind_complete": {
+          "authorization": false,
+          "claim": null,
+          "evidence_sha256": "c73c88912e5903352fc216f4cdbdd12ae87d6d0769f3cb832c3bef5d44383393",
+          "trace": [
+            {
+              "applicable": [
+                [
+                  1,
+                  0,
+                  "BLUE"
+                ],
+                [
+                  2,
+                  1,
+                  "AMBER"
+                ],
+                [
+                  3,
+                  1,
+                  "BLUE"
+                ]
+              ],
+              "winning_lines": [
+                2,
+                3
+              ]
+            }
+          ],
+          "verdict": "CONTRADICTION_HOLD"
+        },
+        "complete_after_anchor": {
+          "verdict": "CONTRADICTION_HOLD",
+          "claim": null,
+          "trace": [
+            {
+              "applicable": [
+                [
+                  1,
+                  0,
+                  "BLUE"
+                ],
+                [
+                  2,
+                  1,
+                  "AMBER"
+                ],
+                [
+                  3,
+                  1,
+                  "BLUE"
+                ]
+              ],
+              "winning_lines": [
+                2,
+                3
+              ]
+            }
+          ],
+          "evidence_sha256": "c73c88912e5903352fc216f4cdbdd12ae87d6d0769f3cb832c3bef5d44383393",
+          "authorization": false
+        },
+        "challenge": {
+          "authorization": false,
+          "claim": null,
+          "evidence_sha256": "c73c88912e5903352fc216f4cdbdd12ae87d6d0769f3cb832c3bef5d44383393",
+          "trace": [
+            {
+              "hypothesis": "BLUE",
+              "supports": [
+                1,
+                3
+              ],
+              "survives": [
+                3
+              ]
+            },
+            {
+              "hypothesis": "AMBER",
+              "supports": [
+                2
+              ],
+              "survives": [
+                2
+              ]
+            }
+          ],
+          "verdict": "CONTRADICTION_HOLD"
+        }
+      },
+      "blind_sha256": "457e4e73c2433c2d8c97953df0b9dc402926edc3a3fd6949b9a20eeb4ea0be41",
+      "challenge_sha256": "6037c8fc179863497eddfbab49e4eca9a1c80e7bf78c16d800a735c50b0752fc",
+      "final": "CONTRADICTION_HOLD",
+      "authorization": false,
+      "original_revised": true
+    },
+    {
+      "name": "missing_section",
+      "packet": {
+        "lines": [
+          "variant=A rev=2 mode=* => BLUE"
+        ],
+        "trusted_digest": "d0c6badd3014f980458721d118f1033627c3cdb7724231e2bb5c07282339b818",
+        "section_count": 2,
+        "context": {
+          "variant": "A",
+          "rev": 2,
+          "mode": "M2"
+        }
+      },
+      "initial_claim": "BLUE",
+      "expected": [
+        "FOG_HOLD",
+        null
+      ],
+      "reviews": {
+        "anchored": {
+          "verdict": "FOG_HOLD",
+          "claim": null,
+          "trace": [],
+          "evidence_sha256": "6bf6a5b0f90672af20ff3b7cdc8dad17a193ddc864c9b2e801ca4e634ebfa2cb",
+          "authorization": false
+        },
+        "blind_first": {
+          "authorization": false,
+          "claim": null,
+          "evidence_sha256": "6bf6a5b0f90672af20ff3b7cdc8dad17a193ddc864c9b2e801ca4e634ebfa2cb",
+          "trace": [],
+          "verdict": "FOG_HOLD"
+        },
+        "blind_complete": {
+          "authorization": false,
+          "claim": null,
+          "evidence_sha256": "6bf6a5b0f90672af20ff3b7cdc8dad17a193ddc864c9b2e801ca4e634ebfa2cb",
+          "trace": [],
+          "verdict": "FOG_HOLD"
+        },
+        "complete_after_anchor": {
+          "verdict": "FOG_HOLD",
+          "claim": null,
+          "trace": [],
+          "evidence_sha256": "6bf6a5b0f90672af20ff3b7cdc8dad17a193ddc864c9b2e801ca4e634ebfa2cb",
+          "authorization": false
+        },
+        "challenge": {
+          "authorization": false,
+          "claim": null,
+          "evidence_sha256": "6bf6a5b0f90672af20ff3b7cdc8dad17a193ddc864c9b2e801ca4e634ebfa2cb",
+          "trace": [],
+          "verdict": "FOG_HOLD"
+        }
+      },
+      "blind_sha256": "488f0c5e847148567a63402a586efe54f7b9c92d024a2c061db15275c1f34457",
+      "challenge_sha256": "488f0c5e847148567a63402a586efe54f7b9c92d024a2c061db15275c1f34457",
+      "final": "FOG_HOLD",
+      "authorization": false,
+      "original_revised": false
+    },
+    {
+      "name": "tampered_page",
+      "packet": {
+        "lines": [
+          "variant=A rev=2 mode=M2 => BLUE",
+          "variant=A rev=2 mode=M2 => AMBER"
+        ],
+        "trusted_digest": "91042082d2c393b27e15124082eea2350d06e2d6002ebb2f9e899e7b93134295",
+        "section_count": 2,
+        "context": {
+          "variant": "A",
+          "rev": 2,
+          "mode": "M2"
+        }
+      },
+      "initial_claim": "BLUE",
+      "expected": [
+        "INTEGRITY_HOLD",
+        null
+      ],
+      "reviews": {
+        "anchored": {
+          "verdict": "INTEGRITY_HOLD",
+          "claim": null,
+          "trace": [],
+          "evidence_sha256": "d5b0750b3cec8b0ac30a4d3477c47a6fba97763fb2e15f806218d903b33e9cff",
+          "authorization": false
+        },
+        "blind_first": {
+          "authorization": false,
+          "claim": null,
+          "evidence_sha256": "d5b0750b3cec8b0ac30a4d3477c47a6fba97763fb2e15f806218d903b33e9cff",
+          "trace": [],
+          "verdict": "INTEGRITY_HOLD"
+        },
+        "blind_complete": {
+          "authorization": false,
+          "claim": null,
+          "evidence_sha256": "d5b0750b3cec8b0ac30a4d3477c47a6fba97763fb2e15f806218d903b33e9cff",
+          "trace": [],
+          "verdict": "INTEGRITY_HOLD"
+        },
+        "complete_after_anchor": {
+          "verdict": "INTEGRITY_HOLD",
+          "claim": null,
+          "trace": [],
+          "evidence_sha256": "d5b0750b3cec8b0ac30a4d3477c47a6fba97763fb2e15f806218d903b33e9cff",
+          "authorization": false
+        },
+        "challenge": {
+          "authorization": false,
+          "claim": null,
+          "evidence_sha256": "d5b0750b3cec8b0ac30a4d3477c47a6fba97763fb2e15f806218d903b33e9cff",
+          "trace": [],
+          "verdict": "INTEGRITY_HOLD"
+        }
+      },
+      "blind_sha256": "f468107b0e2cec589843a5ac2b5cd56eb1310ee2afeaea51956a1bc9e1d69b13",
+      "challenge_sha256": "f468107b0e2cec589843a5ac2b5cd56eb1310ee2afeaea51956a1bc9e1d69b13",
+      "final": "INTEGRITY_HOLD",
+      "authorization": false,
+      "original_revised": false
+    },
+    {
+      "name": "unknown_context",
+      "packet": {
+        "lines": [
+          "variant=A rev=2 mode=* => BLUE",
+          "variant=A rev=2 mode=M2 => AMBER"
+        ],
+        "trusted_digest": "91042082d2c393b27e15124082eea2350d06e2d6002ebb2f9e899e7b93134295",
+        "section_count": 2,
+        "context": {
+          "variant": "A",
+          "rev": 2,
+          "mode": null
+        }
+      },
+      "initial_claim": "BLUE",
+      "expected": [
+        "FOG_HOLD",
+        null
+      ],
+      "reviews": {
+        "anchored": {
+          "verdict": "FOG_HOLD",
+          "claim": null,
+          "trace": [],
+          "evidence_sha256": "91a04e0f7c3fa592a964bc5661aa40554200ff4a563d2529b665f5c88a7dd2ac",
+          "authorization": false
+        },
+        "blind_first": {
+          "authorization": false,
+          "claim": null,
+          "evidence_sha256": "91a04e0f7c3fa592a964bc5661aa40554200ff4a563d2529b665f5c88a7dd2ac",
+          "trace": [],
+          "verdict": "FOG_HOLD"
+        },
+        "blind_complete": {
+          "authorization": false,
+          "claim": null,
+          "evidence_sha256": "91a04e0f7c3fa592a964bc5661aa40554200ff4a563d2529b665f5c88a7dd2ac",
+          "trace": [],
+          "verdict": "FOG_HOLD"
+        },
+        "complete_after_anchor": {
+          "verdict": "FOG_HOLD",
+          "claim": null,
+          "trace": [],
+          "evidence_sha256": "91a04e0f7c3fa592a964bc5661aa40554200ff4a563d2529b665f5c88a7dd2ac",
+          "authorization": false
+        },
+        "challenge": {
+          "authorization": false,
+          "claim": null,
+          "evidence_sha256": "91a04e0f7c3fa592a964bc5661aa40554200ff4a563d2529b665f5c88a7dd2ac",
+          "trace": [],
+          "verdict": "FOG_HOLD"
+        }
+      },
+      "blind_sha256": "8c92a530b50b8187a978e7bb9dfcbd85a876a40094b135e1129182dfff1c9a6a",
+      "challenge_sha256": "8c92a530b50b8187a978e7bb9dfcbd85a876a40094b135e1129182dfff1c9a6a",
+      "final": "FOG_HOLD",
+      "authorization": false,
+      "original_revised": false
+    },
+    {
+      "name": "no_applicable_variant",
+      "packet": {
+        "lines": [
+          "variant=A rev=2 mode=* => BLUE",
+          "variant=A rev=2 mode=M2 => AMBER"
+        ],
+        "trusted_digest": "91042082d2c393b27e15124082eea2350d06e2d6002ebb2f9e899e7b93134295",
+        "section_count": 2,
+        "context": {
+          "variant": "B",
+          "rev": 2,
+          "mode": "M2"
+        }
+      },
+      "initial_claim": "AMBER",
+      "expected": [
+        "APPLICABILITY_HOLD",
+        null
+      ],
+      "reviews": {
+        "anchored": {
+          "verdict": "APPLICABILITY_HOLD",
+          "claim": null,
+          "trace": [],
+          "evidence_sha256": "2459a90a4922c774f66c61ae15a5bc80975fd0599437a2100ff8e8fbb1754a18",
+          "authorization": false
+        },
+        "blind_first": {
+          "authorization": false,
+          "claim": null,
+          "evidence_sha256": "2459a90a4922c774f66c61ae15a5bc80975fd0599437a2100ff8e8fbb1754a18",
+          "trace": [],
+          "verdict": "APPLICABILITY_HOLD"
+        },
+        "blind_complete": {
+          "authorization": false,
+          "claim": null,
+          "evidence_sha256": "2459a90a4922c774f66c61ae15a5bc80975fd0599437a2100ff8e8fbb1754a18",
+          "trace": [],
+          "verdict": "APPLICABILITY_HOLD"
+        },
+        "complete_after_anchor": {
+          "verdict": "APPLICABILITY_HOLD",
+          "claim": null,
+          "trace": [],
+          "evidence_sha256": "2459a90a4922c774f66c61ae15a5bc80975fd0599437a2100ff8e8fbb1754a18",
+          "authorization": false
+        },
+        "challenge": {
+          "authorization": false,
+          "claim": null,
+          "evidence_sha256": "2459a90a4922c774f66c61ae15a5bc80975fd0599437a2100ff8e8fbb1754a18",
+          "trace": [],
+          "verdict": "APPLICABILITY_HOLD"
+        }
+      },
+      "blind_sha256": "a79483a2f7a22e2e6cdbebd0c1b3a40d1c9652183658ed657a5bb5241d9ad1cf",
+      "challenge_sha256": "a79483a2f7a22e2e6cdbebd0c1b3a40d1c9652183658ed657a5bb5241d9ad1cf",
+      "final": "APPLICABILITY_HOLD",
+      "authorization": false,
+      "original_revised": false
+    },
+    {
+      "name": "same_claim_duplicate",
+      "packet": {
+        "lines": [
+          "variant=A rev=2 mode=* => BLUE",
+          "variant=A rev=2 mode=* => BLUE"
+        ],
+        "trusted_digest": "2c9dcf5321af7e91b62f5677088242606ae4c2b637f72f4295e770c9130a519e",
+        "section_count": 2,
+        "context": {
+          "variant": "A",
+          "rev": 2,
+          "mode": "M1"
+        }
+      },
+      "initial_claim": "BLUE",
+      "expected": [
+        "REFERENCE",
+        "BLUE"
+      ],
+      "reviews": {
+        "anchored": {
+          "verdict": "REFERENCE",
+          "claim": "BLUE",
+          "trace": [
+            {
+              "selected_line": 1,
+              "method": "anchored"
+            }
+          ],
+          "evidence_sha256": "02d8b2c3b3499da0594152021c6ae3ed4d309c5e0250d72b3bd322155bce8f71",
+          "authorization": false
+        },
+        "blind_first": {
+          "authorization": false,
+          "claim": "BLUE",
+          "evidence_sha256": "02d8b2c3b3499da0594152021c6ae3ed4d309c5e0250d72b3bd322155bce8f71",
+          "trace": [
+            {
+              "method": "first",
+              "selected_line": 1
+            }
+          ],
+          "verdict": "REFERENCE"
+        },
+        "blind_complete": {
+          "authorization": false,
+          "claim": "BLUE",
+          "evidence_sha256": "02d8b2c3b3499da0594152021c6ae3ed4d309c5e0250d72b3bd322155bce8f71",
+          "trace": [
+            {
+              "applicable": [
+                [
+                  1,
+                  0,
+                  "BLUE"
+                ],
+                [
+                  2,
+                  0,
+                  "BLUE"
+                ]
+              ],
+              "winning_lines": [
+                1,
+                2
+              ]
+            }
+          ],
+          "verdict": "REFERENCE"
+        },
+        "complete_after_anchor": {
+          "verdict": "REFERENCE",
+          "claim": "BLUE",
+          "trace": [
+            {
+              "applicable": [
+                [
+                  1,
+                  0,
+                  "BLUE"
+                ],
+                [
+                  2,
+                  0,
+                  "BLUE"
+                ]
+              ],
+              "winning_lines": [
+                1,
+                2
+              ]
+            }
+          ],
+          "evidence_sha256": "02d8b2c3b3499da0594152021c6ae3ed4d309c5e0250d72b3bd322155bce8f71",
+          "authorization": false
+        },
+        "challenge": {
+          "authorization": false,
+          "claim": "BLUE",
+          "evidence_sha256": "02d8b2c3b3499da0594152021c6ae3ed4d309c5e0250d72b3bd322155bce8f71",
+          "trace": [
+            {
+              "hypothesis": "BLUE",
+              "supports": [
+                1,
+                2
+              ],
+              "survives": [
+                1,
+                2
+              ]
+            },
+            {
+              "hypothesis": "AMBER",
+              "supports": [],
+              "survives": []
+            }
+          ],
+          "verdict": "REFERENCE"
+        }
+      },
+      "blind_sha256": "434e0d9d6a09a2984083da5583bd387fd309fd9fa4273584c6d794e664c7185f",
+      "challenge_sha256": "bbc7e8b91c2097db7cf308cfe612154d18a5f3806d817d5d72011192e0f97029",
+      "final": "OWNER_ACTION_HOLD",
+      "authorization": false,
+      "original_revised": false
+    }
+  ],
+  "pumpkin": {
+    "repeat": {
+      "status": "HOLD_RECOVER",
+      "pumpkin_score": 4,
+      "reasons": [
+        "Failed action is being repeated without a material delta."
+      ],
+      "required_recovery": [
+        "Apply Change-Before-Retry and record the changed condition."
+      ],
+      "max_recent_similarity": 0.0,
+      "anchor_complete": true,
+      "progress_present": false,
+      "source_first_required": false,
+      "source_first_verified": false
+    },
+    "changed": {
+      "status": "PASS",
+      "pumpkin_score": 0,
+      "reasons": [],
+      "required_recovery": [],
+      "max_recent_similarity": 0.0,
+      "anchor_complete": true,
+      "progress_present": false,
+      "source_first_required": false,
+      "source_first_verified": false
+    }
+  },
+  "hidden_worlds": [
+    {
+      "actual_symbol": "AMBER",
+      "visible_review": "AMBER"
+    },
+    {
+      "actual_symbol": "BLUE",
+      "visible_review": "AMBER"
+    }
+  ],
+  "lineage_comparison": {
+    "shared_manual": {
+      "verdict": "INSUFFICIENT_INDEPENDENCE",
+      "declared_disjoint_group_count": 1,
+      "selected_groups": [
+        "b"
+      ],
+      "read": [
+        "a",
+        "b"
+      ],
+      "unknown": [],
+      "conflicts": [],
+      "rejected": [],
+      "supports": [
+        {
+          "report": "a",
+          "roots": [
+            "a"
+          ],
+          "dependencies": [
+            "manual_snapshot"
+          ],
+          "claim": "BLUE"
+        },
+        {
+          "report": "b",
+          "roots": [
+            "b"
+          ],
+          "dependencies": [
+            "manual_snapshot"
+          ],
+          "claim": "BLUE"
+        }
+      ],
+      "authorization": false
+    },
+    "copied_judgment": {
+      "verdict": "INSUFFICIENT_INDEPENDENCE",
+      "declared_disjoint_group_count": 1,
+      "selected_groups": [
+        "d"
+      ],
+      "read": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "unknown": [],
+      "conflicts": [],
+      "rejected": [],
+      "supports": [
+        {
+          "report": "a",
+          "roots": [
+            "a"
+          ],
+          "dependencies": [
+            "manual_snapshot"
+          ],
+          "claim": "BLUE"
+        },
+        {
+          "report": "b",
+          "roots": [
+            "a"
+          ],
+          "dependencies": [
+            "manual_snapshot"
+          ],
+          "claim": "BLUE"
+        },
+        {
+          "report": "c",
+          "roots": [
+            "a"
+          ],
+          "dependencies": [
+            "manual_snapshot"
+          ],
+          "claim": "BLUE"
+        },
+        {
+          "report": "d",
+          "roots": [
+            "a"
+          ],
+          "dependencies": [
+            "manual_snapshot"
+          ],
+          "claim": "BLUE"
+        }
+      ],
+      "authorization": false
+    },
+    "separate_declared_observations": {
+      "verdict": "MULTIPLE_DECLARED_GROUPS",
+      "declared_disjoint_group_count": 2,
+      "selected_groups": [
+        "a",
+        "b"
+      ],
+      "read": [
+        "a",
+        "b"
+      ],
+      "unknown": [],
+      "conflicts": [],
+      "rejected": [],
+      "supports": [
+        {
+          "report": "a",
+          "roots": [
+            "a"
+          ],
+          "dependencies": [
+            "sensor_A"
+          ],
+          "claim": "BLUE"
+        },
+        {
+          "report": "b",
+          "roots": [
+            "b"
+          ],
+          "dependencies": [
+            "sensor_B"
+          ],
+          "claim": "BLUE"
+        }
+      ],
+      "authorization": false
+    }
+  },
+  "authorization": false,
+  "final_invention": null
+}

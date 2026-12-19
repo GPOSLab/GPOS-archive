@@ -1,0 +1,175 @@
+{
+  "mission": "Owner-requested two separately installable manual GPOS Skills: Fairies family + Character Crew",
+  "build_timestamp": "2026-11-20 America/Toronto (per conversation)",
+  "scope": "ADDITIVE_CANDIDATES_NOT_INSTALLED",
+  "tests": [
+    {
+      "name": "gpos-fairies-dwelling zip_crc",
+      "result": "PASS"
+    },
+    {
+      "name": "gpos-fairies-dwelling plugin_identity",
+      "result": "PASS"
+    },
+    {
+      "name": "gpos-fairies-dwelling clean_unique_paths",
+      "result": "PASS"
+    },
+    {
+      "name": "gpos-fairies-dwelling byte_pins",
+      "result": "PASS"
+    },
+    {
+      "name": "gpos-fairies-dwelling actual_skill",
+      "result": "PASS"
+    },
+    {
+      "name": "gpos-fairies-dwelling references_readable",
+      "result": "PASS"
+    },
+    {
+      "name": "gpos-fairies-dwelling build_first",
+      "result": "PASS"
+    },
+    {
+      "name": "gpos-fairies-dwelling no fake execute",
+      "result": "PASS"
+    },
+    {
+      "name": "gpos-fairies-dwelling owner_protection",
+      "result": "PASS"
+    },
+    {
+      "name": "gpos-character-crew zip_crc",
+      "result": "PASS"
+    },
+    {
+      "name": "gpos-character-crew plugin_identity",
+      "result": "PASS"
+    },
+    {
+      "name": "gpos-character-crew clean_unique_paths",
+      "result": "PASS"
+    },
+    {
+      "name": "gpos-character-crew byte_pins",
+      "result": "PASS"
+    },
+    {
+      "name": "gpos-character-crew actual_skill",
+      "result": "PASS"
+    },
+    {
+      "name": "gpos-character-crew references_readable",
+      "result": "PASS"
+    },
+    {
+      "name": "gpos-character-crew build_first",
+      "result": "PASS"
+    },
+    {
+      "name": "gpos-character-crew no fake execute",
+      "result": "PASS"
+    },
+    {
+      "name": "gpos-character-crew owner_protection",
+      "result": "PASS"
+    },
+    {
+      "name": "fairies exact ten entries",
+      "result": "PASS"
+    },
+    {
+      "name": "fairies includes original four",
+      "result": "PASS"
+    },
+    {
+      "name": "fairies includes Lab05 and Art/Test",
+      "result": "PASS"
+    },
+    {
+      "name": "fairies native not falsely qualified",
+      "result": "PASS"
+    },
+    {
+      "name": "fairies image Creator prohibited",
+      "result": "PASS"
+    },
+    {
+      "name": "characters original skill 5 files all present",
+      "result": "PASS"
+    },
+    {
+      "name": "characters source-preserved SKILL.md",
+      "result": "PASS"
+    },
+    {
+      "name": "characters source-preserved identity-perks-and-qualification.md",
+      "result": "PASS"
+    },
+    {
+      "name": "characters source-preserved need-to-character-cards.md",
+      "result": "PASS"
+    },
+    {
+      "name": "characters source-preserved source-and-currentness-ledger.md",
+      "result": "PASS"
+    },
+    {
+      "name": "characters source-preserved teams-mirrors-and-jury.md",
+      "result": "PASS"
+    },
+    {
+      "name": "characters source-preserved v0-5-character-barrel-acceptance.md",
+      "result": "PASS"
+    },
+    {
+      "name": "characters 2026 one-pool and mirrors",
+      "result": "PASS"
+    },
+    {
+      "name": "characters Kirill exact relation",
+      "result": "PASS"
+    },
+    {
+      "name": "characters perk awards bounded",
+      "result": "PASS"
+    },
+    {
+      "name": "characters Fat Tony Burns",
+      "result": "PASS"
+    },
+    {
+      "name": "characters Mayya vs Maya",
+      "result": "PASS"
+    },
+    {
+      "name": "characters 13 jury in original refs",
+      "result": "PASS"
+    }
+  ],
+  "tests_passed": 36,
+  "tests_failed": 0,
+  "artifacts": {
+    "GPOS_Fairies_Dwelling_Standalone_Skill_v0.1.0_CANDIDATE.zip": {
+      "sha256": "19f88d9cf0eff7d3e6ddde2a79be89f8c088c6a07fe738744aad08313e0c8e25",
+      "bytes": 12204
+    },
+    "GPOS_Character_Crew_Standalone_Skill_v0.1.0_CANDIDATE.zip": {
+      "sha256": "e0fe8d2dafb09fdaa1a76d03d28a4ce242841eb9fe3ec933d298ef02bff233f3",
+      "bytes": 26963
+    }
+  },
+  "source_provenance": [
+    "GPOS_FAIRIES_DWELLING_FAMILY_CURRENT_2026-10-16.md",
+    "GPOS_Chessboard_Sanity_Part_1_Current_Source_2026-10-31.md §8",
+    "Installed gpos-universe/gpos-character-barrel Skill 5 + original reference files copied from preserved candidate source archive",
+    "2026-11-10 one-pool Owner supersession",
+    "2026-11-20 Kirill Vending Owner correction"
+  ],
+  "native_worker_calls": 0,
+  "device_action": false,
+  "protected_source_changes": 0,
+  "skill_registration": "NOT_RUN",
+  "field_runtime": "NOT_TESTED"
+}

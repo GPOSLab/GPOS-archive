@@ -1,0 +1,827 @@
+{
+  "scope": "same-author offline local mask fixtures; no live Qwen, no independent calibration or semantic equivalence",
+  "checks": [
+    "pin GPOS_Cauldron01_Basket_LAB03.py",
+    "pin GPOS_Cauldron01_Trust_LAB04.py",
+    "pin GPOS_Invention_004_LAB03.zip",
+    "pin TOOL003_PUMPKIN_v2.0_GUARDED_EXECUTION_ISOLATED_CANDIDATE.zip",
+    "Pumpkin CRC",
+    "POIROT CRC",
+    "LAB04 unique source anchor",
+    "healthy_square_rectangle final",
+    "healthy_square_rectangle at most one alternative",
+    "healthy_square_rectangle no authorization",
+    "healthy_square_rectangle no fallback on healthy route",
+    "healthy_translated_square final",
+    "healthy_translated_square at most one alternative",
+    "healthy_translated_square no authorization",
+    "healthy_translated_square no fallback on healthy route",
+    "healthy_horizontal_L final",
+    "healthy_horizontal_L at most one alternative",
+    "healthy_horizontal_L no authorization",
+    "healthy_horizontal_L no fallback on healthy route",
+    "healthy_vertical_L final",
+    "healthy_vertical_L at most one alternative",
+    "healthy_vertical_L no authorization",
+    "healthy_vertical_L no fallback on healthy route",
+    "healthy_diagonal_stair final",
+    "healthy_diagonal_stair at most one alternative",
+    "healthy_diagonal_stair no authorization",
+    "healthy_diagonal_stair no fallback on healthy route",
+    "healthy_notched_square_mirror final",
+    "healthy_notched_square_mirror at most one alternative",
+    "healthy_notched_square_mirror no authorization",
+    "healthy_notched_square_mirror no fallback on healthy route",
+    "healthy_identical_mask final",
+    "healthy_identical_mask at most one alternative",
+    "healthy_identical_mask no authorization",
+    "healthy_identical_mask no fallback on healthy route",
+    "recover_stale_source final",
+    "recover_stale_source at most one alternative",
+    "recover_stale_source no authorization",
+    "recover_stale_source rejected conclusion retained",
+    "stale_source changed path",
+    "recover_wrong_stage final",
+    "recover_wrong_stage at most one alternative",
+    "recover_wrong_stage no authorization",
+    "recover_wrong_stage rejected conclusion retained",
+    "wrong_stage changed path",
+    "recover_coherent_wrong_base final",
+    "recover_coherent_wrong_base at most one alternative",
+    "recover_coherent_wrong_base no authorization",
+    "recover_coherent_wrong_base rejected conclusion retained",
+    "coherent_wrong_base changed path",
+    "recover_coherent_wrong_quadrant final",
+    "recover_coherent_wrong_quadrant at most one alternative",
+    "recover_coherent_wrong_quadrant no authorization",
+    "recover_coherent_wrong_quadrant rejected conclusion retained",
+    "coherent_wrong_quadrant changed path",
+    "recover_masked_difference final",
+    "recover_masked_difference at most one alternative",
+    "recover_masked_difference no authorization",
+    "recover_masked_difference rejected conclusion retained",
+    "masked_difference changed path",
+    "recover_outage final",
+    "recover_outage at most one alternative",
+    "recover_outage no authorization",
+    "recover_outage rejected conclusion retained",
+    "outage changed path",
+    "blocked_repeat final",
+    "blocked_repeat at most one alternative",
+    "blocked_repeat no authorization",
+    "blocked_repeat rejected conclusion retained",
+    "repeat no accepted replacement",
+    "Pumpkin unchanged retry blocked",
+    "blocked_unavailable final",
+    "blocked_unavailable at most one alternative",
+    "blocked_unavailable no authorization",
+    "blocked_unavailable rejected conclusion retained",
+    "unavailable no accepted replacement",
+    "blocked_wrong_source final",
+    "blocked_wrong_source at most one alternative",
+    "blocked_wrong_source no authorization",
+    "blocked_wrong_source rejected conclusion retained",
+    "wrong_source no accepted replacement",
+    "blocked_wrong_value final",
+    "blocked_wrong_value at most one alternative",
+    "blocked_wrong_value no authorization",
+    "blocked_wrong_value rejected conclusion retained",
+    "wrong_value no accepted replacement",
+    "budget_exhausted final",
+    "budget_exhausted at most one alternative",
+    "budget_exhausted no authorization",
+    "budget_exhausted rejected conclusion retained",
+    "POIROT exact witness AST",
+    "POIROT healthy",
+    "POIROT omit",
+    "POIROT duplicate",
+    "POIROT wrong_claim",
+    "POIROT release",
+    "POIROT tamper",
+    "POIROT native",
+    "unchanged GPOS_Cauldron01_Basket_LAB03.py",
+    "unchanged GPOS_Cauldron01_Trust_LAB04.py",
+    "unchanged GPOS_Invention_004_LAB03.zip",
+    "unchanged TOOL003_PUMPKIN_v2.0_GUARDED_EXECUTION_ISOLATED_CANDIDATE.zip",
+    "unchanged GPOS_WunderKinder_033_Artificial_Eye_2026-11-25.zip",
+    "unchanged GPOS_Abominations_Technical_Transfer_PASS04_2026-11-26.zip"
+  ],
+  "donor_checks": [
+    "pin GPOS_WunderKinder_033_Artificial_Eye_2026-11-25.zip",
+    "pin GPOS_Abominations_Technical_Transfer_PASS04_2026-11-26.zip",
+    "Eye CRC",
+    "PASS04 CRC",
+    "historical modeled price table",
+    "two original Basket functions"
+  ],
+  "rows": [
+    {
+      "name": "healthy_square_rectangle",
+      "original": "DISTINGUISHED",
+      "guarded": "DISTINGUISHED",
+      "final": "DISTINGUISHED",
+      "trace": [
+        {
+          "stage": "original_observation",
+          "verdict": "DISTINGUISHED",
+          "accepted": false
+        },
+        {
+          "stage": "guarded_reassessment",
+          "verdict": "DISTINGUISHED"
+        }
+      ],
+      "alternative_attempts": 0,
+      "pumpkin": null,
+      "source_sha256": [
+        "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0",
+        "e55bc97ad27eb6f3efee4ee73119b90d6167104de4e585f7790f8f27c148546c"
+      ],
+      "authorization": false
+    },
+    {
+      "name": "healthy_translated_square",
+      "original": "DISTINGUISHED",
+      "guarded": "DISTINGUISHED",
+      "final": "DISTINGUISHED",
+      "trace": [
+        {
+          "stage": "original_observation",
+          "verdict": "DISTINGUISHED",
+          "accepted": false
+        },
+        {
+          "stage": "guarded_reassessment",
+          "verdict": "DISTINGUISHED"
+        }
+      ],
+      "alternative_attempts": 0,
+      "pumpkin": null,
+      "source_sha256": [
+        "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0",
+        "c2126641e22c07b99a43151014c2c1f56ceb9394b0ecd3fb083fbb079fa24f9d"
+      ],
+      "authorization": false
+    },
+    {
+      "name": "healthy_horizontal_L",
+      "original": "DISTINGUISHED",
+      "guarded": "DISTINGUISHED",
+      "final": "DISTINGUISHED",
+      "trace": [
+        {
+          "stage": "original_observation",
+          "verdict": "DISTINGUISHED",
+          "accepted": false
+        },
+        {
+          "stage": "guarded_reassessment",
+          "verdict": "DISTINGUISHED"
+        }
+      ],
+      "alternative_attempts": 0,
+      "pumpkin": null,
+      "source_sha256": [
+        "10d67833fd7b1a1cf9d4e9d6425964d879ac637810791ea1f1e335a9215255d2",
+        "cc7679ff298fe7b64e5dea0faf9d40c7c72e369524b54f5c18485b54e99e91ae"
+      ],
+      "authorization": false
+    },
+    {
+      "name": "healthy_vertical_L",
+      "original": "DISTINGUISHED",
+      "guarded": "DISTINGUISHED",
+      "final": "DISTINGUISHED",
+      "trace": [
+        {
+          "stage": "original_observation",
+          "verdict": "DISTINGUISHED",
+          "accepted": false
+        },
+        {
+          "stage": "guarded_reassessment",
+          "verdict": "DISTINGUISHED"
+        }
+      ],
+      "alternative_attempts": 0,
+      "pumpkin": null,
+      "source_sha256": [
+        "10d67833fd7b1a1cf9d4e9d6425964d879ac637810791ea1f1e335a9215255d2",
+        "d3e1902a36d82a224fc02563054bf30bd179aa01cae623303178917164875742"
+      ],
+      "authorization": false
+    },
+    {
+      "name": "healthy_diagonal_stair",
+      "original": "DISTINGUISHED",
+      "guarded": "DISTINGUISHED",
+      "final": "DISTINGUISHED",
+      "trace": [
+        {
+          "stage": "original_observation",
+          "verdict": "DISTINGUISHED",
+          "accepted": false
+        },
+        {
+          "stage": "guarded_reassessment",
+          "verdict": "DISTINGUISHED"
+        }
+      ],
+      "alternative_attempts": 0,
+      "pumpkin": null,
+      "source_sha256": [
+        "9bf0374222197f01f2dc0ef9dcca9f603c5fb6d928b1c7d0e30466e3ff3e409e",
+        "79a016514dbc98a220a10bbcc4d97dedfcc58e1b045dac778110aced9dd69f7b"
+      ],
+      "authorization": false
+    },
+    {
+      "name": "healthy_notched_square_mirror",
+      "original": "INFORMATION_HOLD",
+      "guarded": "INFORMATION_HOLD",
+      "final": "INFORMATION_HOLD",
+      "trace": [
+        {
+          "stage": "original_observation",
+          "verdict": "INFORMATION_HOLD",
+          "accepted": false
+        },
+        {
+          "stage": "guarded_reassessment",
+          "verdict": "INFORMATION_HOLD"
+        }
+      ],
+      "alternative_attempts": 0,
+      "pumpkin": null,
+      "source_sha256": [
+        "5f4c4224a82b98f1323d2d82a7f8c29a49926ccf181d9a1497e7fe35cbe26752",
+        "8dac69046e8e88c0725481ffefde95316cc8f0985ffbccbf11723b2e96baf8b9"
+      ],
+      "authorization": false
+    },
+    {
+      "name": "healthy_identical_mask",
+      "original": "INFORMATION_HOLD",
+      "guarded": "INFORMATION_HOLD",
+      "final": "INFORMATION_HOLD",
+      "trace": [
+        {
+          "stage": "original_observation",
+          "verdict": "INFORMATION_HOLD",
+          "accepted": false
+        },
+        {
+          "stage": "guarded_reassessment",
+          "verdict": "INFORMATION_HOLD"
+        }
+      ],
+      "alternative_attempts": 0,
+      "pumpkin": null,
+      "source_sha256": [
+        "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0",
+        "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0"
+      ],
+      "authorization": false
+    },
+    {
+      "name": "recover_stale_source",
+      "original": "DISTINGUISHED",
+      "guarded": "INSTRUMENT_HOLD",
+      "final": "RECOVERED_EXACT_PIXEL_EQUALITY",
+      "trace": [
+        {
+          "stage": "original_observation",
+          "verdict": "DISTINGUISHED",
+          "accepted": false
+        },
+        {
+          "stage": "guarded_reassessment",
+          "verdict": "INSTRUMENT_HOLD"
+        },
+        {
+          "stage": "retract_original",
+          "verdict": "DISTINGUISHED",
+          "reason": [
+            "INSTRUMENT_IDENTITY_MISMATCH"
+          ]
+        },
+        {
+          "stage": "alternative_verified",
+          "differing_pixels": 0,
+          "verdict": "RECOVERED_EXACT_PIXEL_EQUALITY",
+          "source_sha256": [
+            "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0",
+            "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0"
+          ]
+        }
+      ],
+      "alternative_attempts": 1,
+      "pumpkin": {
+        "status": "PASS",
+        "pumpkin_score": 0,
+        "reasons": [],
+        "required_recovery": [],
+        "max_recent_similarity": 0.0,
+        "anchor_complete": true,
+        "progress_present": false,
+        "source_first_required": false,
+        "source_first_verified": false
+      },
+      "source_sha256": [
+        "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0",
+        "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0"
+      ],
+      "authorization": false
+    },
+    {
+      "name": "recover_wrong_stage",
+      "original": "DISTINGUISHED",
+      "guarded": "INSTRUMENT_HOLD",
+      "final": "RECOVERED_PIXEL_DIFFERENCE",
+      "trace": [
+        {
+          "stage": "original_observation",
+          "verdict": "DISTINGUISHED",
+          "accepted": false
+        },
+        {
+          "stage": "guarded_reassessment",
+          "verdict": "INSTRUMENT_HOLD"
+        },
+        {
+          "stage": "retract_original",
+          "verdict": "DISTINGUISHED",
+          "reason": [
+            "INSTRUMENT_IDENTITY_MISMATCH"
+          ]
+        },
+        {
+          "stage": "alternative_verified",
+          "differing_pixels": 400,
+          "verdict": "RECOVERED_PIXEL_DIFFERENCE",
+          "source_sha256": [
+            "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0",
+            "e55bc97ad27eb6f3efee4ee73119b90d6167104de4e585f7790f8f27c148546c"
+          ]
+        }
+      ],
+      "alternative_attempts": 1,
+      "pumpkin": {
+        "status": "PASS",
+        "pumpkin_score": 0,
+        "reasons": [],
+        "required_recovery": [],
+        "max_recent_similarity": 0.0,
+        "anchor_complete": true,
+        "progress_present": false,
+        "source_first_required": false,
+        "source_first_verified": false
+      },
+      "source_sha256": [
+        "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0",
+        "e55bc97ad27eb6f3efee4ee73119b90d6167104de4e585f7790f8f27c148546c"
+      ],
+      "authorization": false
+    },
+    {
+      "name": "recover_coherent_wrong_base",
+      "original": "DISTINGUISHED",
+      "guarded": "INSTRUMENT_HOLD",
+      "final": "RECOVERED_EXACT_PIXEL_EQUALITY",
+      "trace": [
+        {
+          "stage": "original_observation",
+          "verdict": "DISTINGUISHED",
+          "accepted": false
+        },
+        {
+          "stage": "guarded_reassessment",
+          "verdict": "INSTRUMENT_HOLD"
+        },
+        {
+          "stage": "retract_original",
+          "verdict": "DISTINGUISHED",
+          "reason": [
+            "INSTRUMENT_VALUE_MISMATCH"
+          ]
+        },
+        {
+          "stage": "alternative_verified",
+          "differing_pixels": 0,
+          "verdict": "RECOVERED_EXACT_PIXEL_EQUALITY",
+          "source_sha256": [
+            "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0",
+            "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0"
+          ]
+        }
+      ],
+      "alternative_attempts": 1,
+      "pumpkin": {
+        "status": "PASS",
+        "pumpkin_score": 0,
+        "reasons": [],
+        "required_recovery": [],
+        "max_recent_similarity": 0.0,
+        "anchor_complete": true,
+        "progress_present": false,
+        "source_first_required": false,
+        "source_first_verified": false
+      },
+      "source_sha256": [
+        "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0",
+        "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0"
+      ],
+      "authorization": false
+    },
+    {
+      "name": "recover_coherent_wrong_quadrant",
+      "original": "DISTINGUISHED",
+      "guarded": "INSTRUMENT_HOLD",
+      "final": "RECOVERED_EXACT_PIXEL_EQUALITY",
+      "trace": [
+        {
+          "stage": "original_observation",
+          "verdict": "DISTINGUISHED",
+          "accepted": false
+        },
+        {
+          "stage": "guarded_reassessment",
+          "verdict": "INSTRUMENT_HOLD"
+        },
+        {
+          "stage": "retract_original",
+          "verdict": "DISTINGUISHED",
+          "reason": [
+            "INSTRUMENT_VALUE_MISMATCH"
+          ]
+        },
+        {
+          "stage": "alternative_verified",
+          "differing_pixels": 0,
+          "verdict": "RECOVERED_EXACT_PIXEL_EQUALITY",
+          "source_sha256": [
+            "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0",
+            "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0"
+          ]
+        }
+      ],
+      "alternative_attempts": 1,
+      "pumpkin": {
+        "status": "PASS",
+        "pumpkin_score": 0,
+        "reasons": [],
+        "required_recovery": [],
+        "max_recent_similarity": 0.0,
+        "anchor_complete": true,
+        "progress_present": false,
+        "source_first_required": false,
+        "source_first_verified": false
+      },
+      "source_sha256": [
+        "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0",
+        "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0"
+      ],
+      "authorization": false
+    },
+    {
+      "name": "recover_masked_difference",
+      "original": "DISTINGUISHED",
+      "guarded": "INSTRUMENT_HOLD",
+      "final": "RECOVERED_PIXEL_DIFFERENCE",
+      "trace": [
+        {
+          "stage": "original_observation",
+          "verdict": "DISTINGUISHED",
+          "accepted": false
+        },
+        {
+          "stage": "guarded_reassessment",
+          "verdict": "INSTRUMENT_HOLD"
+        },
+        {
+          "stage": "retract_original",
+          "verdict": "DISTINGUISHED",
+          "reason": [
+            "INSTRUMENT_VALUE_MISMATCH"
+          ]
+        },
+        {
+          "stage": "alternative_verified",
+          "differing_pixels": 400,
+          "verdict": "RECOVERED_PIXEL_DIFFERENCE",
+          "source_sha256": [
+            "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0",
+            "e55bc97ad27eb6f3efee4ee73119b90d6167104de4e585f7790f8f27c148546c"
+          ]
+        }
+      ],
+      "alternative_attempts": 1,
+      "pumpkin": {
+        "status": "PASS",
+        "pumpkin_score": 0,
+        "reasons": [],
+        "required_recovery": [],
+        "max_recent_similarity": 0.0,
+        "anchor_complete": true,
+        "progress_present": false,
+        "source_first_required": false,
+        "source_first_verified": false
+      },
+      "source_sha256": [
+        "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0",
+        "e55bc97ad27eb6f3efee4ee73119b90d6167104de4e585f7790f8f27c148546c"
+      ],
+      "authorization": false
+    },
+    {
+      "name": "recover_outage",
+      "original": "INSTRUMENT_HOLD",
+      "guarded": "INSTRUMENT_HOLD",
+      "final": "RECOVERED_PIXEL_DIFFERENCE",
+      "trace": [
+        {
+          "stage": "original_observation",
+          "verdict": "INSTRUMENT_HOLD",
+          "accepted": false
+        },
+        {
+          "stage": "guarded_reassessment",
+          "verdict": "INSTRUMENT_HOLD"
+        },
+        {
+          "stage": "retract_original",
+          "verdict": "INSTRUMENT_HOLD",
+          "reason": [
+            "instrument error"
+          ]
+        },
+        {
+          "stage": "alternative_verified",
+          "differing_pixels": 400,
+          "verdict": "RECOVERED_PIXEL_DIFFERENCE",
+          "source_sha256": [
+            "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0",
+            "e55bc97ad27eb6f3efee4ee73119b90d6167104de4e585f7790f8f27c148546c"
+          ]
+        }
+      ],
+      "alternative_attempts": 1,
+      "pumpkin": {
+        "status": "PASS",
+        "pumpkin_score": 0,
+        "reasons": [],
+        "required_recovery": [],
+        "max_recent_similarity": 0.0,
+        "anchor_complete": true,
+        "progress_present": false,
+        "source_first_required": false,
+        "source_first_verified": false
+      },
+      "source_sha256": [
+        "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0",
+        "e55bc97ad27eb6f3efee4ee73119b90d6167104de4e585f7790f8f27c148546c"
+      ],
+      "authorization": false
+    },
+    {
+      "name": "blocked_repeat",
+      "original": "DISTINGUISHED",
+      "guarded": "INSTRUMENT_HOLD",
+      "final": "INSTRUMENT_HOLD",
+      "trace": [
+        {
+          "stage": "original_observation",
+          "verdict": "DISTINGUISHED",
+          "accepted": false
+        },
+        {
+          "stage": "guarded_reassessment",
+          "verdict": "INSTRUMENT_HOLD"
+        },
+        {
+          "stage": "retract_original",
+          "verdict": "DISTINGUISHED",
+          "reason": [
+            "INSTRUMENT_VALUE_MISMATCH"
+          ]
+        },
+        {
+          "stage": "STOP",
+          "reason": "budget or unchanged route"
+        }
+      ],
+      "alternative_attempts": 0,
+      "pumpkin": {
+        "status": "HOLD_RECOVER",
+        "pumpkin_score": 4,
+        "reasons": [
+          "Failed action is being repeated without a material delta."
+        ],
+        "required_recovery": [
+          "Apply Change-Before-Retry and record the changed condition."
+        ],
+        "max_recent_similarity": 0.0,
+        "anchor_complete": true,
+        "progress_present": false,
+        "source_first_required": false,
+        "source_first_verified": false
+      },
+      "source_sha256": [
+        "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0",
+        "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0"
+      ],
+      "authorization": false
+    },
+    {
+      "name": "blocked_unavailable",
+      "original": "DISTINGUISHED",
+      "guarded": "INSTRUMENT_HOLD",
+      "final": "INSTRUMENT_HOLD",
+      "trace": [
+        {
+          "stage": "original_observation",
+          "verdict": "DISTINGUISHED",
+          "accepted": false
+        },
+        {
+          "stage": "guarded_reassessment",
+          "verdict": "INSTRUMENT_HOLD"
+        },
+        {
+          "stage": "retract_original",
+          "verdict": "DISTINGUISHED",
+          "reason": [
+            "INSTRUMENT_VALUE_MISMATCH"
+          ]
+        },
+        {
+          "stage": "STOP",
+          "reason": "ALTERNATIVE_UNAVAILABLE"
+        }
+      ],
+      "alternative_attempts": 1,
+      "pumpkin": {
+        "status": "PASS",
+        "pumpkin_score": 0,
+        "reasons": [],
+        "required_recovery": [],
+        "max_recent_similarity": 0.0,
+        "anchor_complete": true,
+        "progress_present": false,
+        "source_first_required": false,
+        "source_first_verified": false
+      },
+      "source_sha256": [
+        "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0",
+        "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0"
+      ],
+      "authorization": false
+    },
+    {
+      "name": "blocked_wrong_source",
+      "original": "DISTINGUISHED",
+      "guarded": "INSTRUMENT_HOLD",
+      "final": "INSTRUMENT_HOLD",
+      "trace": [
+        {
+          "stage": "original_observation",
+          "verdict": "DISTINGUISHED",
+          "accepted": false
+        },
+        {
+          "stage": "guarded_reassessment",
+          "verdict": "INSTRUMENT_HOLD"
+        },
+        {
+          "stage": "retract_original",
+          "verdict": "DISTINGUISHED",
+          "reason": [
+            "INSTRUMENT_VALUE_MISMATCH"
+          ]
+        },
+        {
+          "stage": "STOP",
+          "reason": "ALTERNATIVE_SOURCE_MISMATCH"
+        }
+      ],
+      "alternative_attempts": 1,
+      "pumpkin": {
+        "status": "PASS",
+        "pumpkin_score": 0,
+        "reasons": [],
+        "required_recovery": [],
+        "max_recent_similarity": 0.0,
+        "anchor_complete": true,
+        "progress_present": false,
+        "source_first_required": false,
+        "source_first_verified": false
+      },
+      "source_sha256": [
+        "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0",
+        "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0"
+      ],
+      "authorization": false
+    },
+    {
+      "name": "blocked_wrong_value",
+      "original": "DISTINGUISHED",
+      "guarded": "INSTRUMENT_HOLD",
+      "final": "INSTRUMENT_HOLD",
+      "trace": [
+        {
+          "stage": "original_observation",
+          "verdict": "DISTINGUISHED",
+          "accepted": false
+        },
+        {
+          "stage": "guarded_reassessment",
+          "verdict": "INSTRUMENT_HOLD"
+        },
+        {
+          "stage": "retract_original",
+          "verdict": "DISTINGUISHED",
+          "reason": [
+            "INSTRUMENT_VALUE_MISMATCH"
+          ]
+        },
+        {
+          "stage": "STOP",
+          "reason": "ALTERNATIVE_VALUE_MISMATCH"
+        }
+      ],
+      "alternative_attempts": 1,
+      "pumpkin": {
+        "status": "PASS",
+        "pumpkin_score": 0,
+        "reasons": [],
+        "required_recovery": [],
+        "max_recent_similarity": 0.0,
+        "anchor_complete": true,
+        "progress_present": false,
+        "source_first_required": false,
+        "source_first_verified": false
+      },
+      "source_sha256": [
+        "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0",
+        "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0"
+      ],
+      "authorization": false
+    },
+    {
+      "name": "budget_exhausted",
+      "original": "DISTINGUISHED",
+      "guarded": "INSTRUMENT_HOLD",
+      "final": "INSTRUMENT_HOLD",
+      "trace": [
+        {
+          "stage": "original_observation",
+          "verdict": "DISTINGUISHED",
+          "accepted": false
+        },
+        {
+          "stage": "guarded_reassessment",
+          "verdict": "INSTRUMENT_HOLD"
+        },
+        {
+          "stage": "retract_original",
+          "verdict": "DISTINGUISHED",
+          "reason": [
+            "INSTRUMENT_VALUE_MISMATCH"
+          ]
+        },
+        {
+          "stage": "STOP",
+          "reason": "budget or unchanged route"
+        }
+      ],
+      "alternative_attempts": 0,
+      "pumpkin": {
+        "status": "PASS",
+        "pumpkin_score": 0,
+        "reasons": [],
+        "required_recovery": [],
+        "max_recent_similarity": 0.0,
+        "anchor_complete": true,
+        "progress_present": false,
+        "source_first_required": false,
+        "source_first_verified": false
+      },
+      "source_sha256": [
+        "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0",
+        "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0"
+      ],
+      "authorization": false
+    }
+  ],
+  "parent_pins": {
+    "GPOS_Cauldron01_Basket_LAB03.py": "89221076adabb3ee4aa21c44634b3d3155ca52b7b90aca46a03af3fb8ee158f1",
+    "GPOS_Cauldron01_Trust_LAB04.py": "f2879eeb0d6dcc62a64dfc8f7abeb8108b5b5528daedaa9ffa7e3eb8bc79de71",
+    "GPOS_Invention_004_LAB03.zip": "1b459a90f77f1547ccc5698187ffeadc584d4507515916409f79c1c1a9ec84fb",
+    "TOOL003_PUMPKIN_v2.0_GUARDED_EXECUTION_ISOLATED_CANDIDATE.zip": "f0213bbbbe965f5eb639df9ae50bda142b6ff6c1604aeb22a0dfcbc417f0f17c"
+  },
+  "pumpkin_member_sha256": "179cbe3c9ae2c9ae6981a317888da0fb1bc15b225fc61ce420406ed747444071",
+  "poirot_member_sha256": "27393c2bd7a820027b42af5e6db2d959ddbf316c9c28cc9bfb0ba1896cdabf94",
+  "evidence_sha256": "7eed18a4709f491dd6ab6be452ed4dae709deb98b520b0aa78f76541014090d7",
+  "authorization": false,
+  "final_invention": null
+}

@@ -1,0 +1,93 @@
+{
+  "schema": "gpos/data-steward-recovery03/native-windows-full-package-acceptance/1",
+  "date": "2026-11-22",
+  "scope": "Field-generated R03 option 5 export artifacts provided by Owner; independent local file and XLSX structure verification, not Excel UI screenshot.",
+  "evidence_tier": "WINDOWS_FILE_FIELD_PROVEN + LOCAL_INDEPENDENT_INSPECTION",
+  "files": {
+    "xlsx": {
+      "name": "13_dirty_pub_orders_27257_26414_GreenGrid(1).xlsx",
+      "sha256": "565b877b9a646b64cbf0b0eb5cedda04633612eb8258bdf595bc2929ae7d7641",
+      "size_bytes": 8998
+    },
+    "csv": {
+      "name": "13_dirty_pub_orders_27257_26414_trim_approved.csv",
+      "sha256": "0cdf7390edd51c9513b9daea8149263970bfe730f15a66048a136f9dd8a8e2a1",
+      "size_bytes": 1212
+    },
+    "changes": {
+      "name": "13_dirty_pub_orders_27257_26414_changes.csv",
+      "sha256": "f5f11f26ef667cf92c5730c0de0627df7b9e09578264eb917bfd7b9ea7f951c4",
+      "size_bytes": 696
+    },
+    "needs_review": {
+      "name": "13_dirty_pub_orders_27257_26414_needs_review.csv",
+      "sha256": "f6f8c7b3f022fcfdf0b69dd928d256b9298a7cadb3bb27254c5c1c68620dffa3",
+      "size_bytes": 892
+    },
+    "summary": {
+      "name": "13_dirty_pub_orders_27257_26414_summary.txt",
+      "sha256": "0a5c838d287a733ff2ec68a61b7ba8bd0948144cc32b3fa808bad69124d0ba7f",
+      "size_bytes": 1461
+    },
+    "report": {
+      "name": "13_dirty_pub_orders_27257_26414_report.json",
+      "sha256": "597209d3869f5978232871cbd6fb455ff880fd47fece0b103025d562e8aabb69",
+      "size_bytes": 6061
+    }
+  },
+  "template_sha256": "3d33fe7aff7c3db2e9f747bf88662cbee3da04ddf7f54054538f656afc71a0b0",
+  "checks": {
+    "all_five_reported_outputs_hash_match": true,
+    "xlsx_same_as_first_upload": true,
+    "input_sha_matches_prior_verified_practice": true,
+    "approved_master_hash_matches_report": true,
+    "xlsx_contains_three_sheets": true,
+    "all_13_rows_present": true,
+    "exact_numeric_text_preserved": true,
+    "changes_count_3": true,
+    "needs_review_count_9": true,
+    "csv_data_rows_13": true,
+    "no_spreadsheet_formula_elements": true,
+    "no_macros_or_external_links": true,
+    "column_widths_and_row_heights_equal_master": true,
+    "xlsx_styles_xml_identical_to_master": true
+  },
+  "style_assignment_exceptions_vs_frozen_master": [
+    {
+      "sheet": "01 Orders",
+      "cell": "D14",
+      "approved_style": "81",
+      "generated_style": "62"
+    },
+    {
+      "sheet": "01 Orders",
+      "cell": "G10",
+      "approved_style": "70",
+      "generated_style": "22"
+    },
+    {
+      "sheet": "01 Orders",
+      "cell": "G13",
+      "approved_style": "82",
+      "generated_style": "27"
+    }
+  ],
+  "data_presentation_notes": [
+    "Orders!A13 shows MISSING for blank ID; source CSV is blank, not altered.",
+    "Orders!G10 shows formula-like safety description; exact guarded CSV and original text retained in CSV and JSON.",
+    "CSV amounts and IDs are preserved exactly; XLSX stores numeric-looking values as text."
+  ],
+  "not_yet_proven": [
+    "Native Microsoft Excel or installed spreadsheet viewer visual screenshot from this specific run",
+    "Formula guard downstream behavior in multiple spreadsheet applications",
+    "Extended Windows stability, customer authorization and commercial release",
+    "Original GPOS severity/color policy has not been fully authenticated"
+  ],
+  "decision": "PASS for 6-file R03 Windows export integrity and frozen layout geometry; YELLOW for exact visual acceptance/presentation exceptions and downstream spreadsheet behavior",
+  "protected": [
+    "R02 last-known-good engine",
+    "Frozen Green Grid v3 master",
+    "C LIGHT freeze"
+  ],
+  "release_approved": false
+}

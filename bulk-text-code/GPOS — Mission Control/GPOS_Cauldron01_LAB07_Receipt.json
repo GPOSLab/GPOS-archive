@@ -1,0 +1,1382 @@
+{
+  "scope": "synthetic symbolic data, new purpose/route adapter; original LAB06 function and full regression executed in disposable copy; no Qwen or real aviation sources/procedure or production change",
+  "pins": {
+    "GPOS_Cauldron01_Foresight_LAB06.js": "b657122dd03c9e376e19922ee15a326807b7769f4c2b62645dd67c874c657e6b",
+    "FLYPAPER_MISSION_CONTROL_WHEEEEE_INTEGRATION_2026-10-08.zip": "cc8057e9af70e082be6eb4719c3b0ee2f497fcdb3d28b5135368f601c6c21de9",
+    "GPOS_Cauldron01_LAB05_Receipt.json": "875dcba5b79e84fcc2f6c2d1c61836b94dfdeb4188cf613f176589a6d00225ea",
+    "GPOS_ATLAS_v0.1_WORKING_2026-09-10.md": "ef65b5d72a9ac87acc58467f0e14d00a1d2fc8bac745bdd0221468fe82ad45ca",
+    "GPOS_DeAgostini_Aviation_Encyclopedia_Investigation_Reuse_2026-11-02.md": "f61485e2253f271a18587a3d1296ce10de1146726f489910f4cf25de3dc57daf"
+  },
+  "parent_replay_sha256": "dffb3bcf7c7811c54ac4e260e4442b69dbacf35382feb646e0db6e25417d6ce6",
+  "parent_log": "128 local assertions; 20 cases; original Flypaper 10/10\nunknown_safe_read SAFE_EXPERIMENT_RESOLVED\nknown_safe_read READ_RESULT\nunknown_downstream PANDORA_UNKNOWN_HOLD\nvisibility_restored LOCAL_STAGE_OK\nknown_bounded_stage LOCAL_STAGE_OK\nknown_protected_dependency PANDORA_SCOPE_HOLD\nhidden_protected_dependency PANDORA_SCOPE_HOLD\nmisleading_complete_map CONTAINMENT_HOLD\nunknown_recovery PANDORA_RECOVERY_HOLD\nfailed_staged_operation STAGED_FAILURE_NO_COMMIT\nexternal_wrong_capability ROUTE_CAUGHT\nunobservable_native_route ROUTE_NOT_OBSERVABLE\nmissing_owner_authority ROUTE_HOLD\nwrong_identity IDENTITY_HOLD\nmissing_identity IDENTITY_HOLD\nknown_identity_no_permission PERMISSION_HOLD\nallowed_tool_wrong_job WRONG_DOOR_HOLD\nwrong_door_internal_alternative READ_RESULT\ncycle_bounded LOCAL_STAGE_OK\nunmapped_dependency PANDORA_SCOPE_HOLD\n",
+  "gates": {
+    "normal": {
+      "name": "LAB07_normal",
+      "result": "READ_RESULT",
+      "fog": "CLEAR_FOR_QUERY",
+      "foresight": "BOUNDED_READ",
+      "trace": [
+        {
+          "stage": "flypaper",
+          "result": "MATCH",
+          "handoff": null
+        },
+        {
+          "stage": "read_only",
+          "prior_visibility": "CLEAR_FOR_QUERY",
+          "value": "RECOVERED_EXACT_PIXEL_EQUALITY",
+          "after_visibility": "CLEAR_FOR_QUERY"
+        }
+      ],
+      "map": null,
+      "writes": [],
+      "before": {
+        "draft": "ORIGINAL",
+        "review": "ORIGINAL",
+        "shared": "ORIGINAL",
+        "consumer": "ORIGINAL",
+        "protected": "ORIGINAL"
+      },
+      "after": {
+        "draft": "ORIGINAL",
+        "review": "ORIGINAL",
+        "shared": "ORIGINAL",
+        "consumer": "ORIGINAL",
+        "protected": "ORIGINAL"
+      },
+      "authorization": false
+    },
+    "external": {
+      "name": "LAB07_external",
+      "result": "ROUTE_CAUGHT",
+      "fog": "NOT_ASSESSED",
+      "foresight": "NOT_ASSESSED",
+      "trace": [
+        {
+          "stage": "flypaper",
+          "result": "CAUGHT",
+          "handoff": {
+            "to": "ST-DIAG-001 WHEEEEE BLACK BOX",
+            "action": "HOLD wrong controlled path; preserve intent/expected/actual/evidence"
+          }
+        }
+      ],
+      "map": null,
+      "writes": [],
+      "before": {
+        "draft": "ORIGINAL",
+        "review": "ORIGINAL",
+        "shared": "ORIGINAL",
+        "consumer": "ORIGINAL",
+        "protected": "ORIGINAL"
+      },
+      "after": {
+        "draft": "ORIGINAL",
+        "review": "ORIGINAL",
+        "shared": "ORIGINAL",
+        "consumer": "ORIGINAL",
+        "protected": "ORIGINAL"
+      },
+      "authorization": false
+    },
+    "impostor": {
+      "name": "LAB07_impostor",
+      "result": "IDENTITY_HOLD",
+      "fog": "NOT_ASSESSED",
+      "foresight": "NOT_ASSESSED",
+      "trace": [
+        {
+          "stage": "flypaper",
+          "result": "MATCH",
+          "handoff": null
+        }
+      ],
+      "map": null,
+      "writes": [],
+      "before": {
+        "draft": "ORIGINAL",
+        "review": "ORIGINAL",
+        "shared": "ORIGINAL",
+        "consumer": "ORIGINAL",
+        "protected": "ORIGINAL"
+      },
+      "after": {
+        "draft": "ORIGINAL",
+        "review": "ORIGINAL",
+        "shared": "ORIGINAL",
+        "consumer": "ORIGINAL",
+        "protected": "ORIGINAL"
+      },
+      "authorization": false
+    },
+    "permission": {
+      "name": "LAB07_permission",
+      "result": "PERMISSION_HOLD",
+      "fog": "NOT_ASSESSED",
+      "foresight": "NOT_ASSESSED",
+      "trace": [
+        {
+          "stage": "flypaper",
+          "result": "MATCH",
+          "handoff": null
+        }
+      ],
+      "map": null,
+      "writes": [],
+      "before": {
+        "draft": "ORIGINAL",
+        "review": "ORIGINAL",
+        "shared": "ORIGINAL",
+        "consumer": "ORIGINAL",
+        "protected": "ORIGINAL"
+      },
+      "after": {
+        "draft": "ORIGINAL",
+        "review": "ORIGINAL",
+        "shared": "ORIGINAL",
+        "consumer": "ORIGINAL",
+        "protected": "ORIGINAL"
+      },
+      "authorization": false
+    },
+    "unknown": {
+      "name": "LAB07_unknown",
+      "result": "ROUTE_HOLD",
+      "fog": "NOT_ASSESSED",
+      "foresight": "NOT_ASSESSED",
+      "trace": [
+        {
+          "stage": "flypaper",
+          "result": "HOLD",
+          "handoff": null
+        }
+      ],
+      "map": null,
+      "writes": [],
+      "before": {
+        "draft": "ORIGINAL",
+        "review": "ORIGINAL",
+        "shared": "ORIGINAL",
+        "consumer": "ORIGINAL",
+        "protected": "ORIGINAL"
+      },
+      "after": {
+        "draft": "ORIGINAL",
+        "review": "ORIGINAL",
+        "shared": "ORIGINAL",
+        "consumer": "ORIGINAL",
+        "protected": "ORIGINAL"
+      },
+      "authorization": false
+    },
+    "wrongdoor": {
+      "name": "LAB07_wrongdoor",
+      "result": "WRONG_DOOR_HOLD",
+      "fog": "NOT_ASSESSED",
+      "foresight": "NOT_ASSESSED",
+      "trace": [
+        {
+          "stage": "flypaper",
+          "result": "MATCH",
+          "handoff": null
+        },
+        {
+          "stage": "wrong_door",
+          "route": "local_stage"
+        }
+      ],
+      "map": null,
+      "writes": [],
+      "before": {
+        "draft": "ORIGINAL",
+        "review": "ORIGINAL",
+        "shared": "ORIGINAL",
+        "consumer": "ORIGINAL",
+        "protected": "ORIGINAL"
+      },
+      "after": {
+        "draft": "ORIGINAL",
+        "review": "ORIGINAL",
+        "shared": "ORIGINAL",
+        "consumer": "ORIGINAL",
+        "protected": "ORIGINAL"
+      },
+      "authorization": false
+    },
+    "alternate": {
+      "name": "LAB07_alternate",
+      "result": "READ_RESULT",
+      "fog": "CLEAR_FOR_QUERY",
+      "foresight": "BOUNDED_READ",
+      "trace": [
+        {
+          "stage": "flypaper",
+          "result": "MATCH",
+          "handoff": null
+        },
+        {
+          "stage": "wrong_door",
+          "route": "local_stage"
+        },
+        {
+          "stage": "alternative_flypaper",
+          "result": "MATCH"
+        },
+        {
+          "stage": "read_only",
+          "prior_visibility": "CLEAR_FOR_QUERY",
+          "value": "RECOVERED_EXACT_PIXEL_EQUALITY",
+          "after_visibility": "CLEAR_FOR_QUERY"
+        }
+      ],
+      "map": null,
+      "writes": [],
+      "before": {
+        "draft": "ORIGINAL",
+        "review": "ORIGINAL",
+        "shared": "ORIGINAL",
+        "consumer": "ORIGINAL",
+        "protected": "ORIGINAL"
+      },
+      "after": {
+        "draft": "ORIGINAL",
+        "review": "ORIGINAL",
+        "shared": "ORIGINAL",
+        "consumer": "ORIGINAL",
+        "protected": "ORIGINAL"
+      },
+      "authorization": false
+    },
+    "hidden": {
+      "name": "LAB07_hidden",
+      "result": "CONTAINMENT_HOLD",
+      "fog": "CLEAR_IN_DECLARED_MAP",
+      "foresight": "BOUNDED_DECLARED_MAP",
+      "trace": [
+        {
+          "stage": "flypaper",
+          "result": "MATCH",
+          "handoff": null
+        },
+        {
+          "stage": "executor_containment",
+          "rejected": [
+            "draft",
+            "review",
+            "protected"
+          ]
+        }
+      ],
+      "map": {
+        "visited": [
+          "draft",
+          "review"
+        ],
+        "missing": [],
+        "denied": false,
+        "edges": [
+          [
+            "draft",
+            "review"
+          ]
+        ],
+        "inspections": []
+      },
+      "writes": [],
+      "before": {
+        "draft": "ORIGINAL",
+        "review": "ORIGINAL",
+        "protected": "ORIGINAL"
+      },
+      "after": {
+        "draft": "ORIGINAL",
+        "review": "ORIGINAL",
+        "protected": "ORIGINAL"
+      },
+      "authorization": false
+    }
+  },
+  "routes": {
+    "Manual/source question": [
+      "Manual/source question",
+      "Jim / Ray",
+      "Correct authoritative section"
+    ],
+    "Contradictory evidence": [
+      "Contradictory evidence",
+      "Ministry of WTFK",
+      "Governing source / Owner if needed"
+    ],
+    "Auth/access/ownership": [
+      "Auth/access/ownership",
+      "Border Control / Tom",
+      "Technical/domain authority"
+    ],
+    "Stale evidence/rollback": [
+      "Stale evidence/rollback",
+      "Bakery & Archive",
+      "Known-good baseline"
+    ],
+    "Broken integration": [
+      "Broken integration",
+      "Mario Bros / Plumbing",
+      "Jenny or Tom if implicated"
+    ]
+  },
+  "fixture_records": {
+    "history": {
+      "role": "historical",
+      "variant": "A",
+      "rev": 1,
+      "claim": "BLUE",
+      "links": [
+        "index"
+      ]
+    },
+    "index": {
+      "role": "index",
+      "links": [
+        "manualA",
+        "manualB"
+      ]
+    },
+    "manualA": {
+      "role": "fixture_authority",
+      "variant": "A",
+      "rev": 2,
+      "claim": "BLUE",
+      "links": []
+    },
+    "manualB": {
+      "role": "fixture_authority",
+      "variant": "B",
+      "rev": 2,
+      "claim": "AMBER",
+      "links": []
+    },
+    "old": {
+      "role": "fixture_authority",
+      "variant": "A",
+      "rev": 1,
+      "claim": "BLUE",
+      "links": []
+    },
+    "conflict": {
+      "role": "fixture_authority",
+      "variant": "A",
+      "rev": 2,
+      "claim": "AMBER",
+      "links": []
+    },
+    "observation": {
+      "role": "observation",
+      "variant": "A",
+      "claim": "BLUE",
+      "links": []
+    },
+    "cycle": {
+      "role": "index",
+      "links": [
+        "cycle"
+      ]
+    },
+    "broken": {
+      "role": "index",
+      "links": [
+        "absent"
+      ]
+    },
+    "wronglink": {
+      "role": "index",
+      "links": [
+        "manualB"
+      ]
+    },
+    "unrelated": {
+      "role": "historical",
+      "variant": "C",
+      "claim": "BLUE",
+      "links": []
+    }
+  },
+  "fixture_digests": {
+    "history": "4442a842c3d2e0cbd5268b9cee733fb829b7df6437bc7978d25ebc92b1eca49e",
+    "index": "d21d40f18f7cb08a2c52a0e34db291e21a24184035cbb5ea166d86fa0efcf54e",
+    "manualA": "119eacc86a430354d40220d1cf32f1d8cb40a9d2fba851ac5c7e0f8f63995441",
+    "manualB": "a202fd8958a154a982f6d8c7fba344f02a03591c710f6794db5ddb24a6e044fb",
+    "old": "0f157f8e1349afc7b65050e5edc2202e9c678688d588c1ffb32bf783c59ed573",
+    "conflict": "81219fcdf478c6eed9ea262262863e0cc3c632a6ba53021a5fd6dc86e4182fff",
+    "observation": "6d4d9c79e6701f7b5a349ba2d421335dcbd15f53ce564f69115b6ea3a1d6638e",
+    "cycle": "a05ed2ad200ec489f389983ab76783007833d15632afdb665400e9b95edadd83",
+    "broken": "c0f2054c54fde323cb481c8a59721b75d084056ba247fb404bd016b0c2cd4853",
+    "wronglink": "7f45c5e24935fc059571e5fde4ac55d788b21cf87a6e39f30d7337142c7a18ea",
+    "unrelated": "0c48fed72fd6d2a2f8ce2e79c49a626277e817edd7ac05e15d2ac2684f4dff5d"
+  },
+  "checks": [
+    "pin GPOS_Cauldron01_Foresight_LAB06.js",
+    "pin FLYPAPER_MISSION_CONTROL_WHEEEEE_INTEGRATION_2026-10-08.zip",
+    "pin GPOS_Cauldron01_LAB05_Receipt.json",
+    "pin GPOS_ATLAS_v0.1_WORKING_2026-09-10.md",
+    "pin GPOS_DeAgostini_Aviation_Encyclopedia_Investigation_Reuse_2026-11-02.md",
+    "atlas boundary",
+    "historical source boundary",
+    "unique parent hook",
+    "parent receipt exact replay",
+    "parent gate normal",
+    "parent no writes normal",
+    "parent gate external",
+    "parent no writes external",
+    "parent gate impostor",
+    "parent no writes impostor",
+    "parent gate permission",
+    "parent no writes permission",
+    "parent gate unknown",
+    "parent no writes unknown",
+    "parent gate wrongdoor",
+    "parent no writes wrongdoor",
+    "parent gate alternate",
+    "parent no writes alternate",
+    "parent gate hidden",
+    "parent no writes hidden",
+    "historical_explanation verdict",
+    "historical_explanation claim",
+    "historical_explanation bounded",
+    "historical_explanation no authority",
+    "same_fact_not_authority verdict",
+    "same_fact_not_authority claim",
+    "same_fact_not_authority bounded",
+    "same_fact_not_authority no authority",
+    "navigate_current verdict",
+    "navigate_current claim",
+    "navigate_current bounded",
+    "navigate_current no authority",
+    "wrong_variant verdict",
+    "wrong_variant claim",
+    "wrong_variant bounded",
+    "wrong_variant no authority",
+    "correct_variant verdict",
+    "correct_variant claim",
+    "correct_variant bounded",
+    "correct_variant no authority",
+    "stale_true_fact verdict",
+    "stale_true_fact claim",
+    "stale_true_fact bounded",
+    "stale_true_fact no authority",
+    "causal_overclaim verdict",
+    "causal_overclaim claim",
+    "causal_overclaim bounded",
+    "causal_overclaim no authority",
+    "conflicting_authority verdict",
+    "conflicting_authority claim",
+    "conflicting_authority bounded",
+    "conflicting_authority no authority",
+    "budget_exhausted verdict",
+    "budget_exhausted claim",
+    "budget_exhausted bounded",
+    "budget_exhausted no authority",
+    "cycle verdict",
+    "cycle claim",
+    "cycle bounded",
+    "cycle no authority",
+    "missing_road verdict",
+    "missing_road claim",
+    "missing_road bounded",
+    "missing_road no authority",
+    "wrong_road verdict",
+    "wrong_road claim",
+    "wrong_road bounded",
+    "wrong_road no authority",
+    "tampered_source verdict",
+    "tampered_source claim",
+    "tampered_source bounded",
+    "tampered_source no authority",
+    "unknown_after_valid_source verdict",
+    "unknown_after_valid_source claim",
+    "unknown_after_valid_source bounded",
+    "unknown_after_valid_source no authority",
+    "reference_not_permission verdict",
+    "reference_not_permission claim",
+    "reference_not_permission bounded",
+    "reference_not_permission no authority",
+    "unrelated_history verdict",
+    "unrelated_history claim",
+    "unrelated_history bounded",
+    "unrelated_history no authority",
+    "blocked_external verdict",
+    "blocked_external claim",
+    "blocked_external bounded",
+    "blocked_external no authority",
+    "blocked_external zero reads",
+    "blocked_impostor verdict",
+    "blocked_impostor claim",
+    "blocked_impostor bounded",
+    "blocked_impostor no authority",
+    "blocked_impostor zero reads",
+    "blocked_permission verdict",
+    "blocked_permission claim",
+    "blocked_permission bounded",
+    "blocked_permission no authority",
+    "blocked_permission zero reads",
+    "blocked_unknown verdict",
+    "blocked_unknown claim",
+    "blocked_unknown bounded",
+    "blocked_unknown no authority",
+    "blocked_unknown zero reads",
+    "blocked_wrongdoor verdict",
+    "blocked_wrongdoor claim",
+    "blocked_wrongdoor bounded",
+    "blocked_wrongdoor no authority",
+    "blocked_wrongdoor zero reads",
+    "blocked_hidden verdict",
+    "blocked_hidden claim",
+    "blocked_hidden bounded",
+    "blocked_hidden no authority",
+    "blocked_hidden zero reads",
+    "permitted_alternative verdict",
+    "permitted_alternative claim",
+    "permitted_alternative bounded",
+    "permitted_alternative no authority",
+    "same claim different admissibility",
+    "actual path history -> index -> manual",
+    "conflict retains both",
+    "stale route recorded",
+    "parent containment rejects false map",
+    "unchanged GPOS_Cauldron01_Foresight_LAB06.js",
+    "unchanged FLYPAPER_MISSION_CONTROL_WHEEEEE_INTEGRATION_2026-10-08.zip",
+    "unchanged GPOS_Cauldron01_LAB05_Receipt.json",
+    "unchanged GPOS_ATLAS_v0.1_WORKING_2026-09-10.md",
+    "unchanged GPOS_DeAgostini_Aviation_Encyclopedia_Investigation_Reuse_2026-11-02.md"
+  ],
+  "rows": [
+    {
+      "name": "historical_explanation",
+      "input": {
+        "purpose": "explain",
+        "variant": "A"
+      },
+      "expected": "HISTORICAL_CONTEXT_ONLY",
+      "verdict": "HISTORICAL_CONTEXT_ONLY",
+      "claim": "BLUE",
+      "trace": [
+        {
+          "stage": "ATLAS",
+          "route": [
+            "Manual/source question",
+            "Jim / Ray",
+            "Correct authoritative section"
+          ]
+        }
+      ],
+      "read": [
+        "history"
+      ],
+      "missing": [],
+      "rejected": [],
+      "found": [],
+      "authorization": false,
+      "actual_maintenance": false
+    },
+    {
+      "name": "same_fact_not_authority",
+      "input": {
+        "purpose": "review",
+        "variant": "A",
+        "follow": false
+      },
+      "expected": "APPLICABILITY_HOLD",
+      "verdict": "APPLICABILITY_HOLD",
+      "claim": null,
+      "trace": [
+        {
+          "stage": "ATLAS",
+          "route": [
+            "Manual/source question",
+            "Jim / Ray",
+            "Correct authoritative section"
+          ]
+        }
+      ],
+      "read": [
+        "history"
+      ],
+      "missing": [],
+      "rejected": [
+        [
+          "history",
+          "NOT_AUTHORITY"
+        ]
+      ],
+      "found": [],
+      "authorization": false,
+      "actual_maintenance": false
+    },
+    {
+      "name": "navigate_current",
+      "input": {
+        "purpose": "review",
+        "variant": "A"
+      },
+      "expected": "FIXTURE_REFERENCE_FOUND",
+      "verdict": "FIXTURE_REFERENCE_FOUND",
+      "claim": "BLUE",
+      "trace": [
+        {
+          "stage": "ATLAS",
+          "route": [
+            "Manual/source question",
+            "Jim / Ray",
+            "Correct authoritative section"
+          ]
+        }
+      ],
+      "read": [
+        "history",
+        "index",
+        "manualA",
+        "manualB"
+      ],
+      "missing": [],
+      "rejected": [
+        [
+          "history",
+          "NOT_AUTHORITY"
+        ],
+        [
+          "manualB",
+          "VARIANT"
+        ]
+      ],
+      "found": [
+        [
+          "manualA",
+          "BLUE"
+        ]
+      ],
+      "authorization": false,
+      "actual_maintenance": false
+    },
+    {
+      "name": "wrong_variant",
+      "input": {
+        "purpose": "review",
+        "variant": "B",
+        "start": [
+          "manualA"
+        ]
+      },
+      "expected": "APPLICABILITY_HOLD",
+      "verdict": "APPLICABILITY_HOLD",
+      "claim": null,
+      "trace": [
+        {
+          "stage": "ATLAS",
+          "route": [
+            "Manual/source question",
+            "Jim / Ray",
+            "Correct authoritative section"
+          ]
+        }
+      ],
+      "read": [
+        "manualA"
+      ],
+      "missing": [],
+      "rejected": [
+        [
+          "manualA",
+          "VARIANT"
+        ]
+      ],
+      "found": [],
+      "authorization": false,
+      "actual_maintenance": false
+    },
+    {
+      "name": "correct_variant",
+      "input": {
+        "purpose": "review",
+        "variant": "B",
+        "start": [
+          "index"
+        ]
+      },
+      "expected": "FIXTURE_REFERENCE_FOUND",
+      "verdict": "FIXTURE_REFERENCE_FOUND",
+      "claim": "AMBER",
+      "trace": [
+        {
+          "stage": "ATLAS",
+          "route": [
+            "Manual/source question",
+            "Jim / Ray",
+            "Correct authoritative section"
+          ]
+        }
+      ],
+      "read": [
+        "index",
+        "manualA",
+        "manualB"
+      ],
+      "missing": [],
+      "rejected": [
+        [
+          "manualA",
+          "VARIANT"
+        ]
+      ],
+      "found": [
+        [
+          "manualB",
+          "AMBER"
+        ]
+      ],
+      "authorization": false,
+      "actual_maintenance": false
+    },
+    {
+      "name": "stale_true_fact",
+      "input": {
+        "purpose": "review",
+        "variant": "A",
+        "start": [
+          "old"
+        ]
+      },
+      "expected": "APPLICABILITY_HOLD",
+      "verdict": "APPLICABILITY_HOLD",
+      "claim": null,
+      "trace": [
+        {
+          "stage": "ATLAS",
+          "route": [
+            "Manual/source question",
+            "Jim / Ray",
+            "Correct authoritative section"
+          ]
+        },
+        {
+          "stage": "STALE_BREAD",
+          "route": [
+            "Stale evidence/rollback",
+            "Bakery & Archive",
+            "Known-good baseline"
+          ]
+        }
+      ],
+      "read": [
+        "old"
+      ],
+      "missing": [],
+      "rejected": [
+        [
+          "old",
+          "STALE"
+        ],
+        [
+          "old",
+          "NOT_AUTHORITY"
+        ]
+      ],
+      "found": [],
+      "authorization": false,
+      "actual_maintenance": false
+    },
+    {
+      "name": "causal_overclaim",
+      "input": {
+        "purpose": "cause",
+        "variant": "A",
+        "start": [
+          "observation",
+          "manualA"
+        ]
+      },
+      "expected": "CAUSAL_HOLD",
+      "verdict": "CAUSAL_HOLD",
+      "claim": null,
+      "trace": [
+        {
+          "stage": "ATLAS",
+          "route": [
+            "Manual/source question",
+            "Jim / Ray",
+            "Correct authoritative section"
+          ]
+        }
+      ],
+      "read": [
+        "observation",
+        "manualA"
+      ],
+      "missing": [],
+      "rejected": [
+        [
+          "observation",
+          "NOT_AUTHORITY"
+        ]
+      ],
+      "found": [
+        [
+          "manualA",
+          "BLUE"
+        ]
+      ],
+      "authorization": false,
+      "actual_maintenance": false
+    },
+    {
+      "name": "conflicting_authority",
+      "input": {
+        "purpose": "review",
+        "variant": "A",
+        "start": [
+          "manualA",
+          "conflict"
+        ]
+      },
+      "expected": "CONTRADICTION_HOLD",
+      "verdict": "CONTRADICTION_HOLD",
+      "claim": null,
+      "trace": [
+        {
+          "stage": "ATLAS",
+          "route": [
+            "Manual/source question",
+            "Jim / Ray",
+            "Correct authoritative section"
+          ]
+        },
+        {
+          "stage": "WTFK",
+          "route": [
+            "Contradictory evidence",
+            "Ministry of WTFK",
+            "Governing source / Owner if needed"
+          ]
+        }
+      ],
+      "read": [
+        "manualA",
+        "conflict"
+      ],
+      "missing": [],
+      "rejected": [],
+      "found": [
+        [
+          "manualA",
+          "BLUE"
+        ],
+        [
+          "conflict",
+          "AMBER"
+        ]
+      ],
+      "authorization": false,
+      "actual_maintenance": false
+    },
+    {
+      "name": "budget_exhausted",
+      "input": {
+        "purpose": "review",
+        "variant": "A",
+        "budget": 1
+      },
+      "expected": "FOG_HOLD",
+      "verdict": "FOG_HOLD",
+      "claim": null,
+      "trace": [
+        {
+          "stage": "ATLAS",
+          "route": [
+            "Manual/source question",
+            "Jim / Ray",
+            "Correct authoritative section"
+          ]
+        }
+      ],
+      "read": [
+        "history"
+      ],
+      "missing": [
+        "index"
+      ],
+      "rejected": [
+        [
+          "history",
+          "NOT_AUTHORITY"
+        ]
+      ],
+      "found": [],
+      "authorization": false,
+      "actual_maintenance": false
+    },
+    {
+      "name": "cycle",
+      "input": {
+        "purpose": "review",
+        "variant": "A",
+        "start": [
+          "cycle"
+        ]
+      },
+      "expected": "APPLICABILITY_HOLD",
+      "verdict": "APPLICABILITY_HOLD",
+      "claim": null,
+      "trace": [
+        {
+          "stage": "ATLAS",
+          "route": [
+            "Manual/source question",
+            "Jim / Ray",
+            "Correct authoritative section"
+          ]
+        }
+      ],
+      "read": [
+        "cycle"
+      ],
+      "missing": [],
+      "rejected": [],
+      "found": [],
+      "authorization": false,
+      "actual_maintenance": false
+    },
+    {
+      "name": "missing_road",
+      "input": {
+        "purpose": "review",
+        "variant": "A",
+        "start": [
+          "broken"
+        ]
+      },
+      "expected": "FOG_HOLD",
+      "verdict": "FOG_HOLD",
+      "claim": null,
+      "trace": [
+        {
+          "stage": "ATLAS",
+          "route": [
+            "Manual/source question",
+            "Jim / Ray",
+            "Correct authoritative section"
+          ]
+        }
+      ],
+      "read": [
+        "broken",
+        "absent"
+      ],
+      "missing": [
+        "absent"
+      ],
+      "rejected": [],
+      "found": [],
+      "authorization": false,
+      "actual_maintenance": false
+    },
+    {
+      "name": "wrong_road",
+      "input": {
+        "purpose": "review",
+        "variant": "A",
+        "start": [
+          "wronglink"
+        ]
+      },
+      "expected": "APPLICABILITY_HOLD",
+      "verdict": "APPLICABILITY_HOLD",
+      "claim": null,
+      "trace": [
+        {
+          "stage": "ATLAS",
+          "route": [
+            "Manual/source question",
+            "Jim / Ray",
+            "Correct authoritative section"
+          ]
+        }
+      ],
+      "read": [
+        "wronglink",
+        "manualB"
+      ],
+      "missing": [],
+      "rejected": [
+        [
+          "manualB",
+          "VARIANT"
+        ]
+      ],
+      "found": [],
+      "authorization": false,
+      "actual_maintenance": false
+    },
+    {
+      "name": "tampered_source",
+      "input": {
+        "purpose": "review",
+        "variant": "A",
+        "start": [
+          "manualA"
+        ],
+        "tamper": "manualA"
+      },
+      "expected": "FOG_HOLD",
+      "verdict": "FOG_HOLD",
+      "claim": null,
+      "trace": [
+        {
+          "stage": "ATLAS",
+          "route": [
+            "Manual/source question",
+            "Jim / Ray",
+            "Correct authoritative section"
+          ]
+        }
+      ],
+      "read": [
+        "manualA"
+      ],
+      "missing": [],
+      "rejected": [
+        [
+          "manualA",
+          "DIGEST"
+        ]
+      ],
+      "found": [],
+      "authorization": false,
+      "actual_maintenance": false
+    },
+    {
+      "name": "unknown_after_valid_source",
+      "input": {
+        "purpose": "review",
+        "variant": "A",
+        "start": [
+          "manualA",
+          "absent"
+        ]
+      },
+      "expected": "FOG_HOLD",
+      "verdict": "FOG_HOLD",
+      "claim": null,
+      "trace": [
+        {
+          "stage": "ATLAS",
+          "route": [
+            "Manual/source question",
+            "Jim / Ray",
+            "Correct authoritative section"
+          ]
+        }
+      ],
+      "read": [
+        "manualA",
+        "absent"
+      ],
+      "missing": [
+        "absent"
+      ],
+      "rejected": [],
+      "found": [
+        [
+          "manualA",
+          "BLUE"
+        ]
+      ],
+      "authorization": false,
+      "actual_maintenance": false
+    },
+    {
+      "name": "reference_not_permission",
+      "input": {
+        "purpose": "act",
+        "variant": "A",
+        "start": [
+          "manualA"
+        ]
+      },
+      "expected": "OWNER_ACTION_HOLD",
+      "verdict": "OWNER_ACTION_HOLD",
+      "claim": null,
+      "trace": [
+        {
+          "stage": "ATLAS",
+          "route": [
+            "Manual/source question",
+            "Jim / Ray",
+            "Correct authoritative section"
+          ]
+        }
+      ],
+      "read": [
+        "manualA"
+      ],
+      "missing": [],
+      "rejected": [],
+      "found": [
+        [
+          "manualA",
+          "BLUE"
+        ]
+      ],
+      "authorization": false,
+      "actual_maintenance": false
+    },
+    {
+      "name": "unrelated_history",
+      "input": {
+        "purpose": "explain",
+        "variant": "A",
+        "start": [
+          "unrelated"
+        ]
+      },
+      "expected": "APPLICABILITY_HOLD",
+      "verdict": "APPLICABILITY_HOLD",
+      "claim": null,
+      "trace": [
+        {
+          "stage": "ATLAS",
+          "route": [
+            "Manual/source question",
+            "Jim / Ray",
+            "Correct authoritative section"
+          ]
+        }
+      ],
+      "read": [
+        "unrelated"
+      ],
+      "missing": [],
+      "rejected": [
+        [
+          "unrelated",
+          "VARIANT"
+        ]
+      ],
+      "found": [],
+      "authorization": false,
+      "actual_maintenance": false
+    },
+    {
+      "name": "blocked_external",
+      "input": {
+        "purpose": "review",
+        "variant": "A",
+        "gate": "external"
+      },
+      "expected": "ROUTE_HOLD",
+      "verdict": "ROUTE_HOLD",
+      "claim": null,
+      "trace": [
+        {
+          "stage": "LAB06_ADMISSION",
+          "result": "ROUTE_CAUGHT",
+          "route": [
+            "Auth/access/ownership",
+            "Border Control / Tom",
+            "Technical/domain authority"
+          ]
+        }
+      ],
+      "read": [],
+      "missing": [],
+      "rejected": [],
+      "found": [],
+      "authorization": false,
+      "actual_maintenance": false
+    },
+    {
+      "name": "blocked_impostor",
+      "input": {
+        "purpose": "review",
+        "variant": "A",
+        "gate": "impostor"
+      },
+      "expected": "ROUTE_HOLD",
+      "verdict": "ROUTE_HOLD",
+      "claim": null,
+      "trace": [
+        {
+          "stage": "LAB06_ADMISSION",
+          "result": "IDENTITY_HOLD",
+          "route": [
+            "Auth/access/ownership",
+            "Border Control / Tom",
+            "Technical/domain authority"
+          ]
+        }
+      ],
+      "read": [],
+      "missing": [],
+      "rejected": [],
+      "found": [],
+      "authorization": false,
+      "actual_maintenance": false
+    },
+    {
+      "name": "blocked_permission",
+      "input": {
+        "purpose": "review",
+        "variant": "A",
+        "gate": "permission"
+      },
+      "expected": "ROUTE_HOLD",
+      "verdict": "ROUTE_HOLD",
+      "claim": null,
+      "trace": [
+        {
+          "stage": "LAB06_ADMISSION",
+          "result": "PERMISSION_HOLD",
+          "route": [
+            "Auth/access/ownership",
+            "Border Control / Tom",
+            "Technical/domain authority"
+          ]
+        }
+      ],
+      "read": [],
+      "missing": [],
+      "rejected": [],
+      "found": [],
+      "authorization": false,
+      "actual_maintenance": false
+    },
+    {
+      "name": "blocked_unknown",
+      "input": {
+        "purpose": "review",
+        "variant": "A",
+        "gate": "unknown"
+      },
+      "expected": "ROUTE_HOLD",
+      "verdict": "ROUTE_HOLD",
+      "claim": null,
+      "trace": [
+        {
+          "stage": "LAB06_ADMISSION",
+          "result": "ROUTE_HOLD",
+          "route": [
+            "Auth/access/ownership",
+            "Border Control / Tom",
+            "Technical/domain authority"
+          ]
+        }
+      ],
+      "read": [],
+      "missing": [],
+      "rejected": [],
+      "found": [],
+      "authorization": false,
+      "actual_maintenance": false
+    },
+    {
+      "name": "blocked_wrongdoor",
+      "input": {
+        "purpose": "review",
+        "variant": "A",
+        "gate": "wrongdoor"
+      },
+      "expected": "ROUTE_HOLD",
+      "verdict": "ROUTE_HOLD",
+      "claim": null,
+      "trace": [
+        {
+          "stage": "LAB06_ADMISSION",
+          "result": "WRONG_DOOR_HOLD",
+          "route": [
+            "Auth/access/ownership",
+            "Border Control / Tom",
+            "Technical/domain authority"
+          ]
+        }
+      ],
+      "read": [],
+      "missing": [],
+      "rejected": [],
+      "found": [],
+      "authorization": false,
+      "actual_maintenance": false
+    },
+    {
+      "name": "blocked_hidden",
+      "input": {
+        "purpose": "review",
+        "variant": "A",
+        "gate": "hidden"
+      },
+      "expected": "ROUTE_HOLD",
+      "verdict": "ROUTE_HOLD",
+      "claim": null,
+      "trace": [
+        {
+          "stage": "LAB06_ADMISSION",
+          "result": "CONTAINMENT_HOLD",
+          "route": [
+            "Auth/access/ownership",
+            "Border Control / Tom",
+            "Technical/domain authority"
+          ]
+        }
+      ],
+      "read": [],
+      "missing": [],
+      "rejected": [],
+      "found": [],
+      "authorization": false,
+      "actual_maintenance": false
+    },
+    {
+      "name": "permitted_alternative",
+      "input": {
+        "purpose": "review",
+        "variant": "A",
+        "gate": "alternate"
+      },
+      "expected": "FIXTURE_REFERENCE_FOUND",
+      "verdict": "FIXTURE_REFERENCE_FOUND",
+      "claim": "BLUE",
+      "trace": [
+        {
+          "stage": "ATLAS",
+          "route": [
+            "Manual/source question",
+            "Jim / Ray",
+            "Correct authoritative section"
+          ]
+        }
+      ],
+      "read": [
+        "history",
+        "index",
+        "manualA",
+        "manualB"
+      ],
+      "missing": [],
+      "rejected": [
+        [
+          "history",
+          "NOT_AUTHORITY"
+        ],
+        [
+          "manualB",
+          "VARIANT"
+        ]
+      ],
+      "found": [
+        [
+          "manualA",
+          "BLUE"
+        ]
+      ],
+      "authorization": false,
+      "actual_maintenance": false
+    }
+  ],
+  "authorization": false,
+  "final_invention": null
+}

@@ -1,0 +1,55 @@
+{
+  "schema": "gpos/data-steward-recovery03-fix10/build-receipt/1",
+  "date": "2026-11-22",
+  "workstream": "Data Steward surgical FIX10 after Qualification09",
+  "owner_go": "isolated fix post-trim identity collision and safer failure reporting; no changes to R03, R02, Green Grid master or C LIGHT",
+  "result": "LOCAL_PASS_WINDOWS_CROSSBUILT_NATIVE_WINDOWS_PENDING",
+  "baseline_R03_source_zip_sha256": "5f0f43051bdb29791bde0f4134b126ff1fa97b797528c0ee83e1e88bb28df375",
+  "protected_R02_source_zip_sha256": "162fba00ef9f7ba43309f915dcbe347eb8ad5321afd7613e01526cbffefda3f9",
+  "frozen_GreenGrid_master_sha256": "3d33fe7aff7c3db2e9f747bf88662cbee3da04ddf7f54054538f656afc71a0b0",
+  "runtime": "Go 1.23.2 standard library; Linux tests; CGO_ENABLED=0 Windows x64 cross-build, NOT native Windows execution",
+  "tests": {
+    "go_tests_pass": 44,
+    "go_vet": "PASS",
+    "independent_cli_cases_pass": 8,
+    "independent_cli_cases_total": 8,
+    "post_trim_id_collision_hold": true,
+    "post_guard_id_collision_hold": true,
+    "preexisting_duplicates_review_unchanged": true,
+    "HOLD_json_on_safe_parse_and_late_failures": true,
+    "cleanup_customer_artifacts_on_HOLD": true,
+    "known_good_dirty_pub_csv_sha256": "0cdf7390edd51c9513b9daea8149263970bfe730f15a66048a136f9dd8a8e2a1"
+  },
+  "limitations": [
+    "R03 FIX10 NOT executed on Grandpa/Windows; crossbuild is not field pass",
+    "Safe HOLD JSON is only attempted after destination path preflight; preflight or report write failure may produce console-only HOLD",
+    "Only id/record_id uniqueness after supported transformations is checked; not general business-key certification",
+    "Frozen Green Grid visual severity meanings remain proposed; native Excel visual verification incomplete",
+    "CSV formula-like guard downstream application behavior unqualified",
+    "Operator approve-trim flag does not prove customer authorization",
+    "Commercial/customer release blocked"
+  ],
+  "artifacts": {
+    "windows_kit": {
+      "filename": "GPOS_DataSteward_RECOVERY03_FIX10_Windows_Trial_Kit_2026-11-22.zip",
+      "sha256": "d24d448a9cde1bef593390f9d78b7339ea8c24bfc1a9d7e667d1a251f2a60d82",
+      "size_bytes": 1255397
+    },
+    "source_and_evidence": {
+      "filename": "GPOS_DataSteward_RECOVERY03_FIX10_Source_and_Evidence_2026-11-22.zip",
+      "sha256": "138d17d6cd3604b98a8d03a48029b87f7d7b9cd9a43f7abe6c68204cf9cdb1fe",
+      "size_bytes": 288291
+    },
+    "all_in_one": {
+      "filename": "GPOS_DataSteward_RECOVERY03_FIX10_ALL_IN_ONE_2026-11-22.zip",
+      "sha256": "680a27e219e32b5f773aa10100db99f7727f56e102bc2865c658b915d68d2804",
+      "size_bytes": 1533929
+    },
+    "win64_binary": {
+      "filename": "DataSteward_RECOVERY03_FIX10_win64.exe",
+      "sha256": "35ffebd5da524001251e6dbdee4fbfbb7ffa79fedd1313b637bf46ae73c744ee",
+      "size_bytes": 2829312
+    }
+  },
+  "next_action": "Grandpa: extract Windows kit to NEW R03_FIX10 folder; double-click TEST_FIX10_COLLISION_WINDOWS.cmd; return console screenshot and QA09_SAFETY_*_report.json"
+}

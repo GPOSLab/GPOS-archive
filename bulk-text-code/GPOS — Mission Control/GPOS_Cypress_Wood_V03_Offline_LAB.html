@@ -1,0 +1,218 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>GPOS · CYPRESS / Pallet Wood LAB</title><style>
+/* V03: Text is rendered into Canvas and PNG. DOM remains for assistive tech. */
+#brand { color:transparent!important; opacity:0!important; text-shadow:none!important; -webkit-text-stroke:0!important; }
+.brand span {  color:#efe0bd; text-shadow:0 1px 2px #25100a,0 0 6px #150b06; }
+
+</style><style>
+:root{color-scheme:dark;font-family:Inter,'Segoe UI',system-ui,sans-serif;--teal:#62e3dc;--ink:#d5eeec}*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 26% 6%,#17454d 0,#0a2530 36%,#061723 87%);color:var(--ink)}.page{min-height:100vh;display:grid;grid-template-columns:minmax(320px,408px) minmax(320px,470px);gap:46px;justify-content:center;align-items:center;padding:32px 22px}.workshop{background:linear-gradient(150deg,#18343b,#0b202b);border:1px solid #4d74756b;border-radius:24px;padding:24px;box-shadow:0 30px 80px #020b1480}.overline{font-size:10px;letter-spacing:.24em;color:#7eabae;font-weight:800}.workshop h1{margin:9px 0 10px;color:#f2f7f4;font-size:25px;line-height:1.15}.workshop p{color:#a3b9bc;font-size:13px;line-height:1.5}.status{display:flex;gap:6px;flex-wrap:wrap;margin:14px 0 22px}.chip{border:1px solid #486765;border-radius:99px;color:#b6dbd5;font-size:10px;padding:5px 9px}fieldset{border:0;padding:0;margin:16px 0}legend{font-weight:700;color:#bcd7d4;margin-bottom:9px;font-size:12px}label{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:12px;color:#cfe4e2}label output{color:#6dede0;font-variant-numeric:tabular-nums}input[type=range]{width:100%;margin:9px 0 0;accent-color:#5de4d7}select,input[type=text]{background:#071e28;border:1px solid #41666a;color:#dcefed;border-radius:9px;padding:9px 10px;font:inherit;font-size:12px;max-width:100%}.inline{display:grid;grid-template-columns:1fr 1fr;gap:10px}.inline label{align-items:stretch;flex-direction:column}.button-row{display:flex;gap:9px;margin-top:20px;flex-wrap:wrap}button{font:inherit;cursor:pointer}button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid #aafaf1;outline-offset:3px}.outline{padding:10px 14px;background:transparent;border:1px solid #54727c;border-radius:10px;color:#d5f2ed}.receipt{font-size:11px;color:#83aab0;margin-top:14px;overflow-wrap:anywhere}
+.phone-column{display:flex;flex-direction:column;align-items:center;gap:13px}.phone-label{text-transform:uppercase;letter-spacing:.19em;font-size:10px;color:#87b2b8}.phone{width:min(100%,400px);padding:11px;border-radius:36px;border:1px solid #42636c;background:linear-gradient(130deg,#0d2c39,#081c29);box-shadow:0 36px 96px #0008,inset 0 2px 2px #bdfff314}.screen{overflow:hidden;min-height:680px;border-radius:26px;background:linear-gradient(168deg,#143e47,#0b2633 46%,#092332);border:1px solid #42626b80}.header{height:35px;display:flex;align-items:center;justify-content:space-between;padding:0 18px;font-size:10px;letter-spacing:.07em;color:#b0ded8}.signal{font-size:9px;color:#a6cfcf}.login-panel{margin:17px 15px 27px;border:1px solid #4b7a7c6b;border-radius:22px;overflow:hidden;background:linear-gradient(155deg,#123e46,#0d2938);box-shadow:0 20px 48px #0006,inset 0 1px 0 #b2f5e514}.wood-banner{height:166px;position:relative;overflow:hidden;isolation:isolate;border-bottom:4px solid #1e1d18;box-shadow:inset 0 -8px 22px #160a05aa}.wood-banner canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.wood-banner:after{content:'';pointer-events:none;position:absolute;inset:0;background:linear-gradient(116deg,#fff8e30a,#00000000 40%,#00000034 100%),linear-gradient(180deg,#00000029,transparent 27%,transparent 70%,#00000067)}.brand{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;z-index:2}.brand strong{font-size:27px}.brand span{font-size:9px;letter-spacing:.27em;color:#f5e0bb;text-shadow:0 1px 2px #000}.screw{position:absolute;z-index:3;width:14px;height:14px;background:radial-gradient(circle at 37% 32%,#b6afa0,#6f6a5a 57%,#2c2721 77%,#110e0b);border:1px solid #1b1915;border-radius:50%;box-shadow:1px 2px 4px #0009,inset 1px 1px #ddd4ad4d}.screw:after{content:'';position:absolute;width:8px;height:1.5px;background:#403e38;top:5px;left:2px;transform:rotate(-20deg);box-shadow:0 1px 0 #d4b99c57}.s1{left:16px;top:17px}.s2{right:16px;top:17px}.s3{left:16px;bottom:16px}.s4{right:16px;bottom:16px}.login{padding:25px 22px 28px}.kicker{text-transform:uppercase;font-size:10px;font-weight:800;letter-spacing:.18em;color:var(--teal)}h2{font-size:28px;letter-spacing:-.04em;margin:9px 0 3px;color:#f0fffd}.subtitle{margin:0 0 25px;color:#a8cacb;font-size:12px}.field{display:block;text-align:left;font-size:11px;letter-spacing:.02em;color:#bddbdd;font-weight:700;margin-top:17px}.field input{width:100%;height:51px;margin-top:9px;color:white;background:#061e2b;border:1px solid #376772;border-radius:11px;padding:0 14px;font-size:14px}.password-line{position:relative}.password-line input{padding-right:80px}.show{position:absolute;right:8px;bottom:8px;padding:8px 10px;background:#174252;border:0;border-radius:8px;color:#8ef1e4;font-size:11px}.sign-in{width:100%;margin:24px 0 0;padding:16px;border:0;border-radius:11px;color:#05272e;font-weight:850;background:linear-gradient(95deg,#6ceddf,#46bacb);font-size:14px;box-shadow:0 7px 20px #17c8c52a}.notice{font-size:11px;color:#a1cdd0;text-align:center;min-height:18px;margin:15px 0 3px}.footer{display:flex;align-items:center;justify-content:center;gap:6px;margin:17px auto 0;color:#80a5ab;font-size:10px;letter-spacing:.08em}.footer b{color:#6adcd1}.hint{font-size:11px;color:#a0bdc0;text-align:center;max-width:390px;line-height:1.55}.sr-only{position:absolute;clip:rect(0 0 0 0);width:1px;height:1px;overflow:hidden}
+@media(max-width:830px){.page{grid-template-columns:minmax(280px,430px);gap:21px;padding:16px 12px 25px;align-items:start}.phone-column{order:1}.workshop{order:2;padding:20px}.screen{min-height:auto}.phone{max-width:420px}.login-panel{margin-top:17px}.header{height:31px}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
+.revision{display:inline-block;vertical-align:middle;font-size:10px;font-weight:700;letter-spacing:.04em;border:1px solid #54727c;border-radius:6px;padding:4px;color:#8ae0d7}.wood-banner{border-bottom-color:#15110f}.wood-banner:after{background:linear-gradient(102deg,#fff8d60a,transparent 48%,#00000022 100%),linear-gradient(180deg,#0b06071d,transparent 31%,transparent 76%,#0000004b)}.brand strong{font-size:25px}.brand span{letter-spacing:.24em}.chip:last-child{color:#d0b88d;border-color:#887558}input[type=range]{min-height:21px}.receipt{line-height:1.6}</style></head><body><main class="page">
+<section class="workshop" aria-label="Material Factory research controls"><div class="overline">GPOS / MATERIAL FACTORY · ISOLATED LAB</div><h1>Gecko × Chameleon<br>Pallet wood study <small class="revision">v0.0.3</small></h1><p>Seeded reclaimed timber with warped board gaps, tapered splits, knot-compressed fibres and relief-aware lighting, using additive Gecko and Chameleon research modules. Neither installed engine has been changed.</p><div class="status"><span class="chip">OFFLINE</span><span class="chip">NO IMAGE AI</span><span class="chip">V03 SOURCE LAB</span></div>
+<div class="inline"><label>Timber palette<select id="palette"><option value="warm" selected>Warm reclaimed oak</option><option value="grey">Weathered pallet</option><option value="cypress">Cool Cypress timber</option></select></label><label>Finish<select id="finish"><option value="raw">Raw</option><option value="matte">Matte</option><option value="satin" selected>Satin</option><option value="oil">Oiled</option></select></label></div>
+<div class="inline"><label>Planks<select id="boards"><option>2</option><option selected>3</option><option>4</option><option>5</option></select></label><label>Text treatment<select id="textmode"><option value="wood-text-engraved" selected>Engraved</option><option value="wood-text-painted">Painted</option><option value="wood-text-burned">Wood-burned</option></select></label></div>
+<fieldset><legend>Gecko — timber structure</legend><label for="age">Wear and age <output id="ageout">52</output></label><input id="age" type="range" min="0" max="100" value="52"><label for="grain">Grain density <output id="grainout">70</output></label><input id="grain" type="range" min="0" max="100" value="70"><label for="knots">Knots per plank <output id="knotsout">2</output></label><input id="knots" type="range" min="0" max="5" value="2"><label for="edgeWear">Edge wear <output id="edgeWearout">55</output></label><input id="edgeWear" type="range" min="0" max="100" value="55"></fieldset>
+<fieldset><legend>Chameleon — material finishing</legend><label for="lightAngle">Light angle <output id="lightAngleout">126°</output></label><input id="lightAngle" type="range" min="0" max="360" value="126"><label for="roughness">Surface roughness <output id="roughnessout">64</output></label><input id="roughness" type="range" min="0" max="100" value="64"><label for="depth">Surface depth <output id="depthout">62</output></label><input id="depth" type="range" min="0" max="100" value="62"></fieldset>
+<label style="flex-direction:column;align-items:stretch">Material seed<input type="text" id="seed" maxlength="80" value="CYPRESS-PALLET-L3-001" spellcheck="false"></label>
+<div class="button-row"><button class="outline" id="export" type="button">Export wood PNG</button><button class="outline" id="recipe" type="button">Save JSON recipe</button><button class="outline" id="loadrecipe" type="button">Load JSON recipe</button><input type="file" id="recipefile" accept="application/json,.json" hidden><button class="outline" id="reset" type="button">Reset</button></div><div class="receipt" id="receipt" role="status">Ready for an isolated browser render.</div>
+</section>
+<section class="phone-column" aria-label="Live Cypress login demonstration"><span class="phone-label">Live interactive browser preview · no real authentication</span><div class="phone"><div class="screen"><div class="header"><b>CYPRESS</b><span class="signal">● ● ● &nbsp; OFFLINE LAB</span></div><article class="login-panel"><div class="wood-banner"><canvas id="wood" width="768" height="240" role="img" aria-label="Procedurally rendered reclaimed wood plank material"></canvas><i class="screw s1" aria-hidden="true"></i><i class="screw s2" aria-hidden="true"></i><i class="screw s3" aria-hidden="true"></i><i class="screw s4" aria-hidden="true"></i><div class="brand"><strong id="brand" class="wood-text-engraved">CYPRESS</strong><span>SECURE WORKSPACE</span></div></div><form class="login" id="login"><div class="kicker">CYPRESS / ACCOUNT ACCESS</div><h2>Welcome back.</h2><p class="subtitle">Sign in to your workspace.</p><label class="field" for="email">Email address<input id="email" type="email" placeholder="you@example.com" autocomplete="email" required></label><label class="field" for="password">Password<div class="password-line"><input id="password" type="password" placeholder="Enter password" autocomplete="current-password" required><button class="show" type="button" id="showpass">Show</button></div></label><button class="sign-in" type="submit">Sign in</button><div class="notice" id="loginstatus" role="status" aria-live="polite"></div></form></article><div class="footer"><b>✦</b> CYPRESS <span>·</span> GPOS VISUAL LAB</div></div></div><p class="hint">The fields and controls are real DOM elements. Login deliberately does not connect to any account or server.</p></section>
+</main><script>
+/* GPOS / Gecko pallet wood candidate V03 (additive, offline, original procedural code).
+ * NOT installed Gecko v0.2. Each wood pixel is derived from seeded fibre structure,
+ * board geometry, knot deformation, weather and a separate signed relief map.
+ * Planks intentionally NON-TILEABLE; exports are research samples, not measured PBR.
+ */
+(function(root,factory){const api=factory();if(typeof module==='object'&&module.exports)module.exports=api;if(root)root.GPOSGeckoPalletWoodL3Candidate=api;})(typeof globalThis!=='undefined'?globalThis:this,function(){
+'use strict';
+const VERSION='0.0.3-lab',SCHEMA='gpos.material-factory.gecko-pallet-wood-l3-candidate/3';
+const clamp=(v,l,h)=>Math.max(l,Math.min(h,v));
+function hash(n){n=(n^61)^(n>>>16);n=Math.imul(n,9);n^=n>>>4;n=Math.imul(n,0x27d4eb2d);return (n^(n>>>15))>>>0;}
+function seedOf(s){let h=2166136261;for(let i=0;i<s.length;i++)h=Math.imul(h^s.charCodeAt(i),16777619)>>>0;return h;}
+function rand(s,n){return hash((s+Math.imul(n,0x9e3779b1))|0)/4294967296;}
+const smooth=t=>t*t*(3-2*t);
+function noise(x,s){let i=Math.floor(x),t=smooth(x-i);return (rand(s,i)*2-1)*(1-t)+(rand(s,i+1)*2-1)*t;}
+function noise2(x,y,s){let i=Math.floor(y),t=smooth(y-i);return noise(x,s+Math.imul(i,3511))*(1-t)+noise(x,s+Math.imul(i+1,3511))*t;}
+function config(s={}){if(!s||typeof s!=='object'||Array.isArray(s))throw Error('WOOD_INVALID_RECIPE');const p={width:s.width??768,height:s.height??240,seed:String(s.seed??'CYPRESS-PALLET-L3-001'),boards:s.boards??3,age:s.age??52,grain:s.grain??70,knots:s.knots??2,base:s.base??'warm',edgeWear:s.edgeWear??55};
+ for(const[k,l,h]of[['width',64,1600],['height',64,1600],['boards',1,7],['age',0,100],['grain',0,100],['knots',0,7],['edgeWear',0,100]])if(!Number.isInteger(p[k])||p[k]<l||p[k]>h)throw Error('WOOD_INVALID_'+k.toUpperCase());
+ if(!['warm','grey','cypress'].includes(p.base)||p.seed.length>128)throw Error('WOOD_INVALID_BASE_OR_SEED');return Object.freeze(p);}
+function render(input){const p=config(input),{width:w,height:h}=p,seed=seedOf(p.seed),rgba=new Uint8ClampedArray(w*h*4),heightMap=new Float32Array(w*h),roughnessMap=new Uint8Array(w*h);
+ const base={warm:[154,111,71],grey:[139,132,117],cypress:[111,133,124]}[p.base],age=p.age/100,wear=p.edgeWear/100;
+ const weights=Array.from({length:p.boards},(_,b)=>1+(rand(seed,100+b)-.5)*.23),total=weights.reduce((a,b)=>a+b,0);let acc=0;
+ const baseline=[0];for(let b=0;b<p.boards-1;b++){acc+=weights[b];baseline.push(h*acc/total)}baseline.push(h);
+ // A real board join follows two independently eroded lips, never a ruler-straight line.
+ const joins=Array.from({length:p.boards+1},(_,j)=>{const v=new Float32Array(w);for(let x=0;x<w;x++)v[x]=(j===0?0:j===p.boards?h:baseline[j]+(x/w-.5)*(rand(seed,j+500)-.5)*2.8+noise(x/42,seed+j*390+17)*(1.6+wear*2.4)+noise(x/11,seed+j*390+22)*(.3+wear*1.3));return v;});
+ const board=Array.from({length:p.boards},(_,b)=>{let y0=baseline[b],bh=baseline[b+1]-y0,ss=seed+Math.imul(b+1,5273);let knots=[];
+  for(let k=0;k<p.knots;k++)knots.push({x:w*(.12+.77*rand(ss,30+k*19)),y:y0+bh*(.22+.57*rand(ss,34+k*19)),rx:15+24*rand(ss,38+k*19),ry:3.1+Math.min(5.2,bh*.07)*rand(ss,42+k*19),rot:(rand(ss,46+k*19)-.5)*.22});
+  let splits=[];for(let k=0;k<Math.max(1,Math.ceil(age*2));k++)splits.push({x:w*(.07+.86*rand(ss,140+k*23)),y:y0+bh*(.17+.66*rand(ss,145+k*23)),len:21+75*rand(ss,148+k*23),thick:.45+.5*rand(ss,149+k*23)});
+  let nails=[.071,.928].map((v,n)=>({x:w*(v+(rand(ss,223+n)-.5)*.018),y:y0+bh*(.43+.14*rand(ss,233+n)),r:2.2+1.5*rand(ss,243+n)}));
+  return {y0,bh,ss,knots,splits,nails,tone:(rand(ss,310)-.5)*28,red:(rand(ss,311)-.5)*13,green:(rand(ss,312)-.5)*9,blue:(rand(ss,313)-.5)*13};});
+ for(let x=0;x<w;x++)for(let y=0;y<h;y++){
+  let b=0;while(b<p.boards-1&&y>=joins[b+1][x])b++;const o=board[b],by=y-o.y0,s=o.ss,i=y*w+x,z=i*4;
+  const upper=joins[b][x],lower=joins[b+1][x],edge=Math.min(y-upper,lower-y-1);
+  // Coarse fibre meanders locally, bends around knots, and varies density along a board.
+  let flow=by+noise(x/123,s+1)*2.9+noise(x/43,s+2)*1.0+noise2(x/162,by/21,s+3)*1.3;
+  let darkKnot=0,ring=0,kHeight=0;
+  for(const k of o.knots){const dx=(x-k.x)/k.rx,dy=(y-k.y-(x-k.x)*k.rot)/k.ry,q=dx*dx+dy*dy;if(q>60)continue;
+   const bend=Math.exp(-dx*dx*.26-dy*dy*.23);flow+=dy*(4.4+2.1*age)*bend;
+   darkKnot+=(41+10*age)*Math.exp(-q*1.0)+12*Math.exp(-q*.13);
+   ring+=Math.sin(Math.sqrt(q)*10.5+dy*.17)*8*Math.exp(-q*.31);
+   kHeight+=.42*Math.exp(-q*.95)-.17*Math.exp(-q*.21);
+  }
+  const f=flow,den=.42+p.grain/180;
+  // Mix long growth bands with narrow irregular fibres, never uniform wallpaper stripes.
+  const growth=noise(f/11.3,s+10)*7.9+noise(f/3.0,s+11)*5.8;
+  const curly=noise(f*den+noise(x/79,s+13)*.7,s+12)*5.5;
+  const fine=noise(f*(1.52+den)+noise(x/54,s+15)*.21,s+14)*3.0+noise(f*(3+den),s+16)*.9;
+  const porous=noise2(x/12,f*1.2,s+17)*2.7+noise2(x/4,f*3.2,s+18)*1.4;
+  const stain=noise2(x/155,by/32,s+20)*(10+age*7)+noise2(x/51,by/68,s+21)*3.1;
+  const silver=age*(noise2(x/244,by/39,s+22)*8-3.4);
+  // Thin, tapered, grain-following splits: irregular but *not* repeated decals.
+  let splits=0,splitDepth=0;
+  if(age>.05)for(const c of o.splits){const tx=(x-c.x),ay=Math.abs(tx),reach=ay<c.len?1-ay/c.len:0;if(!reach)continue;
+    const axis=c.y+noise(tx/22,s+80)*1.4+noise(tx/6,s+84)*.38;
+    const d=Math.abs(y-axis),width=(.32+age*.46)*reach*c.thick;if(d<width){splits-=34*age*reach;splitDepth-=1.1*age*reach;}else if(d<width+1.7){splits-=4.5*age*reach;}
+  }
+  // Board lips: eroded occluding gap, torn edge and narrow light-catching fibres.
+  const jag=noise(x/7,s+93)*(.28+wear*.46)+noise(x/2.6,s+94)*wear*.19;
+  const d=edge-jag;
+  let join=0,joinHeight=0;
+  if(d<.5){join=-74;joinHeight=-1.9;}
+  else if(d<1.65){join=-49;joinHeight=-1.12;}
+  else if(d<3.4){join=-9+wear*2;joinHeight=.13;}
+  else if(d<5.8){join=-3.5*wear;joinHeight=.06;}
+  if(y===0||y===h-1){join=-14;joinHeight=-.35;}
+  const endWear=(Math.min(x,w-x-1)<22 ? (1-Math.min(x,w-x-1)/22)*wear*(noise2(x/8,by/14,s+66)*11-5) : 0);
+  let nail=0,nailHeight=0;
+  for(const n of o.nails){const q=Math.hypot((x-n.x)/n.r,(y-n.y)/n.r);if(q<4){if(q<.69){nail-=51*age;nailHeight-=2.2;}else if(q<1.3){nail-=26*age;nailHeight-=.8;}else if(q<1.9){nail+=12*age;nailHeight+=.45;}else if(q<3.1)nail-=4.7*age;}}
+  const scratches=(Math.abs(noise2(x/32,f*2.6,s+31))>.65?-2.7*age:0);
+  const grainShade=growth+curly+fine+porous+stain+silver+ring-darkKnot+splits+join+endWear+nail+scratches;
+  const dust=(rand(seed,i*19+7)-.5)*(2.5+age*2.9);
+  const shadow=grainShade+o.tone+dust;
+  const bleach=edge>1&&edge<6?(6-edge)*wear*1.15:0;
+  rgba[z]=clamp(base[0]+o.red+shadow+bleach,0,255);
+  rgba[z+1]=clamp(base[1]+o.green+shadow*.94+bleach,0,255);
+  rgba[z+2]=clamp(base[2]+o.blue+shadow*.81+bleach,0,255);
+  rgba[z+3]=255;
+  heightMap[i]=clamp(growth*.045+curly*.081+fine*.068+porous*.12+kHeight+splitDepth+joinHeight+nailHeight,-4,4);
+  roughnessMap[i]=clamp(Math.round(150+age*46+fine*1.7+porous*2+Math.max(0,-splitDepth)*28),0,255);
+ }
+ return {width:w,height:h,data:rgba,heightMap,roughnessMap,tileable:false,geckoCandidate:{version:VERSION,schema:SCHEMA,settings:p,material:'seeded-reclaimed-pallet-wood'}};
+}
+function recipe(s){return {schema:SCHEMA,version:VERSION,settings:config(s)};}
+return Object.freeze({VERSION,SCHEMA,config,render,recipe});
+});
+
+</script><script>
+/* GPOS Chameleon research extension V03: height-normal wood lighting with per-pixel roughness.
+ * NOT a replacement for original Chameleon 0.2, not physically measured BRDF.
+ */
+(function(root,factory){const api=factory();if(typeof module==='object'&&module.exports)module.exports=api;if(root)root.GPOSChameleonWoodL3Candidate=api;})(typeof globalThis!=='undefined'?globalThis:this,function(){
+'use strict';const VERSION='0.0.3-lab',SCHEMA='gpos.material-factory.chameleon-wood-light-l3-candidate/3';const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+function config(o={}){if(!o||typeof o!=='object'||Array.isArray(o))throw Error('WOOD_FINISH_INVALID_CONFIG');const p={lightAngle:o.lightAngle??126,light:o.light??65,roughness:o.roughness??64,finish:o.finish??'satin',depth:o.depth??62};for(const[k,l,h]of[['lightAngle',0,360],['light',0,100],['roughness',0,100],['depth',0,100]])if(!Number.isFinite(p[k])||p[k]<l||p[k]>h)throw Error('WOOD_FINISH_INVALID_'+k);if(!['raw','matte','satin','oil'].includes(p.finish))throw Error('WOOD_FINISH_INVALID_MODE');return Object.freeze(p);}
+function apply(raw,opts){const p=config(opts);if(!raw||!Number.isInteger(raw.width)||!Number.isInteger(raw.height)||raw.width<1||raw.height<1||!raw.data||raw.data.length!==raw.width*raw.height*4)throw Error('WOOD_FINISH_INVALID_BUFFER');const{width:w,height:h}=raw,d=raw.data,z=raw.heightMap,roughMap=raw.roughnessMap;
+ if(z&&z.length!==w*h)throw Error('WOOD_FINISH_INVALID_HEIGHT');if(roughMap&&roughMap.length!==w*h)throw Error('WOOD_FINISH_INVALID_ROUGHNESS');
+ const out=new Uint8ClampedArray(d.length);if(p.finish==='raw')return {...raw,data:new Uint8ClampedArray(d),chameleonCandidate:{version:VERSION,schema:SCHEMA,settings:p}};
+ const a=p.lightAngle*Math.PI/180,lx=Math.cos(a)*.71,ly=Math.sin(a)*.71,lz=.68,power=p.light/100,depth=p.depth/100;
+ function lum(i){return (.2126*d[i]+.7152*d[i+1]+.0722*d[i+2])*.015;}
+ function hval(x,y){const k=y*w+x;return z?z[k]:lum(k*4);}
+ for(let y=0;y<h;y++)for(let x=0;x<w;x++){
+  const k=y*w+x,j=k*4,dhx=(hval(Math.min(w-1,x+1),y)-hval(Math.max(0,x-1),y))*.5*depth,dhy=(hval(x,Math.min(h-1,y+1))-hval(x,Math.max(0,y-1)))*.5*depth;
+  const len=Math.hypot(dhx,dhy,1),nx=-dhx/len,ny=-dhy/len,nz=1/len,nl=nx*lx+ny*ly+nz*lz;
+  const ambient=.83,lambert=Math.max(.04,nl),illum=clamp(ambient+power*(lambert-.38)*.32,.74,1.18);
+  const woodRough=roughMap?roughMap[k]/255:.65,rough=clamp(p.roughness/100*.68+woodRough*.32,0,1);
+  const highlightAngle=Math.max(0,nx*lx+ny*ly+nz*.87),spec=Math.pow(highlightAngle,11+rough*72)*(1-rough)*power*(p.finish==='oil'?13:p.finish==='satin'?6:1.1);
+  const oil=p.finish==='oil';
+  out[j]=clamp(d[j]*illum*(oil?1.054:1)+spec,0,255);
+  out[j+1]=clamp(d[j+1]*illum*(oil?1.00:1)+spec*.96,0,255);
+  out[j+2]=clamp(d[j+2]*illum*(oil?.957:1)+spec*.85,0,255);
+  out[j+3]=d[j+3];
+ }
+ return {...raw,data:out,chameleonCandidate:{version:VERSION,schema:SCHEMA,settings:p,sourceHeight:!!z,sourceRoughness:!!roughMap}};
+}
+return Object.freeze({VERSION,SCHEMA,config,apply});
+});
+
+</script><script>
+/* GPOS original code / rasterized Canvas text treatment for wood V03.
+ * Geometry comes from local Canvas font coverage; never uses downloaded fonts/images.
+ * Engraved means dark cavity + opposed inside wall highlights, not a floating CSS shadow.
+ * Applied after Chameleon coating so PNG export includes the exact text treatment.
+ */
+(function(root,factory){const api=factory();if(typeof module==='object'&&module.exports)module.exports=api;if(root)root.GPOSWoodLetteringV03=api;})(typeof globalThis!=='undefined'?globalThis:this,function(){
+'use strict';const VERSION='0.0.3-lab';const MODES=['wood-text-engraved','wood-text-painted','wood-text-burned'];
+const clamp=(v,l=0,h=255)=>Math.max(l,Math.min(h,v));
+function maskFor(w,h){const c=document.createElement('canvas');c.width=w;c.height=h;const ctx=c.getContext('2d',{willReadFrequently:true});ctx.clearRect(0,0,w,h);ctx.fillStyle='#fff';ctx.font='900 47px system-ui, sans-serif';ctx.textBaseline='middle';ctx.textAlign='left';
+ const chars='CYPRESS',tracking=7,measures=chars.split('').map(ch=>ctx.measureText(ch).width),total=measures.reduce((a,b)=>a+b,0)+tracking*(chars.length-1);let x=(w-total)/2;
+ for(let j=0;j<chars.length;j++){ctx.fillText(chars[j],x,h*.466);x+=measures[j]+tracking;}
+ const data=ctx.getImageData(0,0,w,h).data,mask=new Uint8Array(w*h);for(let i=0;i<mask.length;i++)mask[i]=data[i*4+3];return mask;}
+function apply(canvas,mode,lightAngle=126){if(!canvas||typeof canvas.getContext!=='function'||!MODES.includes(mode))throw Error('WOOD_TEXT_INVALID');
+ const w=canvas.width,h=canvas.height,ctx=canvas.getContext('2d',{willReadFrequently:true}),img=ctx.getImageData(0,0,w,h),pix=img.data,m=maskFor(w,h),copy=new Uint8ClampedArray(pix),a=lightAngle*Math.PI/180,lx=Math.cos(a),ly=Math.sin(a);
+ function mAt(x,y){return x<0||x>=w||y<0||y>=h?0:m[y*w+x]/255;}
+ let touched=0;
+ for(let y=1;y<h-1;y++)for(let x=1;x<w-1;x++){const i=y*w+x,c=m[i]/255;
+  if(c<=0&&mode!=='wood-text-burned'&&mode!=='wood-text-engraved')continue;
+  const n=mAt(x,y-2),s=mAt(x,y+2),l=mAt(x-2,y),r=mAt(x+2,y);
+  const edgeX=(r-l)*.5,edgeY=(s-n)*.5,edgeMag=Math.min(1.0,Math.hypot(edgeX,edgeY)*1.7);
+  let change=0,overlay=null;
+  if(mode==='wood-text-engraved'){
+   if(c<=0){const near=Math.max(n,s,l,r);if(near<=0)continue;change=near*(n>0||l>0?-4:3.5);}
+   else {const wall=(edgeX*lx+edgeY*ly)*25;change=c*(-48+wall+edgeMag*3.7);}
+  }else if(mode==='wood-text-painted'){
+   if(!c)continue;overlay=[237,220,182];
+  }else{
+   const halo=Math.max(n,s,l,r)*.14,hot=Math.max(0,c+halo);
+   if(hot<=0)continue;change=-hot*(c?52:23);
+  }
+  const k=i*4;
+  for(let ch=0;ch<3;ch++)pix[k+ch]=overlay?clamp(copy[k+ch]*(1-c*.91)+overlay[ch]*c*.91):clamp(copy[k+ch]+change*(ch===2?.79:ch===1?.91:1));
+  touched++;
+ }
+ ctx.putImageData(img,0,0);return Object.freeze({version:VERSION,mode,touched});
+}
+return Object.freeze({VERSION,MODES,apply});
+});
+
+</script><script>
+'use strict';
+const $=s=>document.getElementById(s),gecko=window.GPOSGeckoPalletWoodL3Candidate,chameleon=window.GPOSChameleonWoodL3Candidate,lettering=window.GPOSWoodLetteringV03;
+const fields=['palette','finish','boards','textmode','age','grain','knots','edgeWear','lightAngle','roughness','depth','seed'];
+const defaults={palette:'warm',finish:'satin',boards:'3',textmode:'wood-text-engraved',age:'52',grain:'70',knots:'2',edgeWear:'55',lightAngle:'126',roughness:'64',depth:'62',seed:'CYPRESS-PALLET-L3-001'};
+let lastRaw=null,lastFinished=null,renderCount=0;
+function settings(){return {wood:{width:768,height:240,base:$('palette').value,boards:Number($('boards').value),age:Number($('age').value),grain:Number($('grain').value),knots:Number($('knots').value),edgeWear:Number($('edgeWear').value),seed:$('seed').value},finish:{finish:$('finish').value,lightAngle:Number($('lightAngle').value),roughness:Number($('roughness').value),depth:Number($('depth').value),light:68},textTreatment:$('textmode').value};}
+function draw(){try{const s=settings();lastRaw=gecko.render(s.wood);lastFinished=chameleon.apply(lastRaw,s.finish);const c=$('wood'),ctx=c.getContext('2d',{willReadFrequently:false});ctx.putImageData(new ImageData(lastFinished.data,lastFinished.width,lastFinished.height),0,0);const textReceipt=lettering.apply(c,s.textTreatment,s.finish.lightAngle);document.body.dataset.textProcess=textReceipt.mode;
+ $('brand').className=s.textTreatment;
+ for(const name of ['age','grain','knots','edgeWear','lightAngle','roughness','depth'])$(name+'out').textContent=$(name).value+(name==='lightAngle'?'°':'');
+ renderCount++;document.body.dataset.engineStatus='real-candidate-render';document.body.dataset.renders=String(renderCount);$('receipt').textContent=`Rendered ${c.width}×${c.height} RGBA · Gecko LAB ${gecko.VERSION} → Chameleon LAB ${chameleon.VERSION} · real canvas lettering · #${renderCount}`;
+ }catch(e){document.body.dataset.engineStatus='error';$('receipt').textContent='Render error: '+e.message;}}
+for(const k of fields)$(k).addEventListener(k==='seed'?'change':'input',draw);
+function saveFile(name,blob){const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),5000);}
+$('export').addEventListener('click',()=>{$('wood').toBlob(b=>{if(b)saveFile('GPOS_Cypress_Reclaimed_Wood_V03_LAB.png',b);},'image/png');});
+$('recipe').addEventListener('click',()=>saveFile('GPOS_Cypress_Reclaimed_Wood_V03_Recipe.json',new Blob([JSON.stringify({schema:'gpos.material-factory.wood-l3-lab-recipe/2',geckoVersion:gecko.VERSION,chameleonVersion:chameleon.VERSION,letteringVersion:lettering.VERSION,...settings()},null,2)+'\n'],{type:'application/json'})));
+$('reset').addEventListener('click',()=>{for(const[k,v]of Object.entries(defaults))$(k).value=v;draw()});
+// No remote uploads. Reconstitute only approved, bounded input values.
+$('loadrecipe').addEventListener('click',()=>$('recipefile').click());
+$('recipefile').addEventListener('change',async()=>{
+ const file=$('recipefile').files?.[0];if(!file)return;
+ try{
+  if(file.size>16000)throw Error('Recipe exceeds 16 KB limit');
+  const r=JSON.parse(await file.text());
+  if(r.schema!=='gpos.material-factory.wood-l3-lab-recipe/2'||r.geckoVersion!==gecko.VERSION||r.chameleonVersion!==chameleon.VERSION||r.letteringVersion!==lettering.VERSION||!r.wood||!r.finish||typeof r.textTreatment!=='string')throw Error('Unsupported recipe');
+  const w=gecko.config(r.wood),f=chameleon.config(r.finish);
+  if(w.width!==768||w.height!==240)throw Error('Only 768×240 browser recipes supported');
+  if(!['wood-text-engraved','wood-text-painted','wood-text-burned'].includes(r.textTreatment))throw Error('Unsupported text treatment');
+  const vals={palette:w.base,finish:f.finish,boards:String(w.boards),textmode:r.textTreatment,age:String(w.age),grain:String(w.grain),knots:String(w.knots),edgeWear:String(w.edgeWear),lightAngle:String(f.lightAngle),roughness:String(f.roughness),depth:String(f.depth),seed:w.seed};
+  for(const [key,val]of Object.entries(vals)){
+   if($(key).tagName==='SELECT'&&!Array.from($(key).options).some(o=>o.value===val))throw Error('Unsupported control value '+key);
+  }
+  for(const [key,val]of Object.entries(vals))$(key).value=val;
+  draw();$('receipt').textContent='Verified JSON recipe loaded locally · '+gecko.VERSION;
+ }catch(error){$('receipt').textContent='Recipe rejected: '+error.message;}
+ finally{$('recipefile').value='';}
+});
+
+$('showpass').addEventListener('click',()=>{const p=$('password'),shown=p.type==='text';p.type=shown?'password':'text';$('showpass').textContent=shown?'Show':'Hide'});
+$('login').addEventListener('submit',e=>{e.preventDefault();$('loginstatus').textContent='Visual lab only — no authentication service connected.'});
+draw();
+
+</script></body></html>

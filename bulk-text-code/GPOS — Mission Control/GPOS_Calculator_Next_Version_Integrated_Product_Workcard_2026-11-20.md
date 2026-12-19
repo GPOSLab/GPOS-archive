@@ -1,0 +1,45 @@
+# MARUSYA — GPOS CDU Calculator: NEXT VERSION INTEGRATED PRODUCT WORK CARD
+
+**Date:** 2026-11-20, America/Toronto  
+**Authoritative existing home:** `/GPOS/Production Department/APK Builder/v1-intake/Calculator_CDU/`  
+**Authority:** Owner latest conversation: "What about the icon? And what about the proper R client integration? Let's use everything in the next version." Read in context of existing Art Line routing, technical+everyday converter scope and demonstrated S9 native app. **This records next-version intent and engineering scope; it is not native integration, signed upgrade or installation proof.**
+
+## My English: one next product, one existing factory
+Build the next GPOS light CDU Calculator as **Calc + Convert**, a native Android app for Grandma S9/Android10, reusing the already accepted visual identity and already proven arithmetic logic, adding a truly integrated icon, practical metric/imperial conversions and genuine Art Line to Android asset and UI handoff. No redundant source or bake routes, new GPOS folder hierarchy, fake artwork specialists, Image Creator, separate scientific application or ornamental cockpit controls.
+
+## SOURCE BASELINE / PROOF
+- **Protected native source:** `GPOS_Calculator_v1_3_CDU_Light_Minimal_Native_SOURCE.zip`, SHA256 `2524f69a4e14d7b951a4c908fa798e3df99c5f37fe7bc49256eb1c78fb4f2a6b`, copied/read from existing Library this job. Android manifest `com.gpos.calculator` vCode4/vName1.3, target 29, no `<application android:icon=...>` and **NO `res/drawable` or `res/mipmap` icon assets**, therefore no custom launcher icon integrated in v1.3 native source.
+- **Physical S9 evidence:** native unsigned compilation 8/8 field pass; later one-time TEST signed APK on existing `Internal storage/GPOS/APKs/`; app-drawer confirms installation; real native screenshot `Screenshot_20261120-123449_S9_NATIVE_ART_MARKUP.jpg` shows Owner-approved brushed satin-silver / sage colours plus real empty top/bottom space and left clipping of long numbers. This screenshot does not prove converter, launcher icon, or actual `2×2=4` runtime PASS.
+- **Art Line evidence:** `GPOS_Calculator_v1_3_S9_ART_LINE_FIELD_REVIEW_2026-11-20.md` and `GPOS_R014F_CALCULATOR_ART_LINE_FIRST_PASS_GATE_2026-11-20.md`: no verified actual pre-bake UI Forge/Blue Dragon producer invocation; only methods applied in chat. R-014F remains OPEN until an actual relevant unprompted native graphical application route has attributable tool receipts. A qualified Skill instruction is NOT an executed producer.
+- **Critical signer continuity:** `GPOS_Calculator_v1_3_OWNER_ONE_TIME_SIGN_NO_UPGRADES_2026-11-20.md` and actual S9 TEST signing receipt show a disposable calculator key was **removed after signing**. A future APK with the same package ID cannot automatically install as an update unless signed by the same certificate; without the original key the safe next-version strategy requires **separate package for side-by-side installation** OR **Owner-approved uninstall/reinstall** (potential app data loss). Do not claim normal upgrade, invent permanent key or silently select new app identity. Existing v1.3 remains protected.
+
+## NEXT PRODUCT SCOPE — Owner direction vs technical recommendation
+**Owner-required:**
+1. Calc + comprehensive practical Convert; scientific remains a *later* tab rather than part of this next build.
+2. Pressure **CORE** (aircraft MRO / pneumatic work), plus useful household and industrial dimensions; support both METRIC and IMPERIAL in all practical categories. No nonsense catalogue or unnecessary UI clutter. Speed retained.
+3. cmH2O, cmHg, inH2O, inHg, mmH2O, mmHg, Pa/kPa/MPa, bar/mbar, psi; kgf/cm2 as technically valid extra option. Distinguish fluid-column standards, gauge/absolute/differential meanings, no wrong conversion of pressure types.
+4. A **real native launcher icon** and **proper Art Line integration** in the next version, not a generic/no-icon manifest or UI-only mockup.
+5. Preserve approved LIGHT CDU palette / material design, fix S9 layout and overflow before native release. Keep existing canonical GPOS phone folders and direct-paste Termux/Lil Baker native bake method.
+
+**Technical design proposals, requiring real source integration/QA rather than assumed completion:**
+- Converter categories: Pressure/vacuum, Torque, Force, Length/precision, Volumetric Flow, Temperature, Mass, Volume, Area, Speed, plus selected genuinely useful Power, Energy, electrical scale prefixes, time, density, fuel economy. Keep presentation curated via category selection rather than exposing every unit on-screen. Distinguish mass vs force, torque vs energy, actual CFM vs SCFM.
+- `Calc` and `Convert` simple instrument-style navigation. From/To selector, reverse swap, editable number, visible result and unit labels; pressure near top. Input precision, minus sign, extreme/small values, rounding and round-trip tests.
+- Screen layout must use actual Android dp/insets/keyboard; eliminate excess vertical spacer, scale panel intelligently and handle long numeric values by deterministic fit/scroll, not clipping; make tap targets genuinely usable on S9.
+- Icon candidate direction: a small-size-legible original calculator/LED display silhouette in existing light silver/sage visual family. **NOT FINAL ART**: exact geometry/source/render/owner icon acceptance are pending. Blue Dragon/Icon Maker produces vector/raster with source+export hashes only if actual qualified tool is available; never substitute ChatGPT Image Creator.
+- Explicit real Art Line handoff: Marge accepted palette/geometry invariants -> Jenny asset/resource contract -> qualified UI Forge layout and icon/vector producer if actually available -> copy exact resource bytes into Android manifest/resource tree -> native screenshot and touch checks -> existing Lil Baker one-paste native build. Mark each producer `METHOD_APPLIED_IN_CHAT`, `TOOL_EXECUTED_WITH_RECEIPT`, `NOT_NEEDED` or `HOLD` honestly.
+- Module boundaries proportionately separate `CalculatorMath`, `UnitConverter` factors/references, `CategoryCatalog`, native UI/layout and icon resources; no new framework or platform coupling.
+- GPOS generic upgrade control standard exists, but Owner specifically said no permanent calculator signer/updater for current one-time TEST. Do not advertise a working update mechanism unless its authentic signer/distribution path and on-phone tests are proven, or owner explicitly revises scope.
+
+## CURRENT DECISION / STOP CONDITIONS
+- 🟢 OWNER SCOPE: icon + proper Art Line plus complete converter and previously marked native UI fixes all belong together in the **NEXT** app candidate. The installed v1.3 remains last-known actual installed artifact and its accepted visual material palette is FROZEN.
+- 🟠 TECHNICAL SEAMS: no icon artwork has been found or qualified for this calculator; full real Art Line engine/asset integration not proven; v1.3 screen clipping; signer not reusable; implementation/tests needed for many unit factors.
+- 🟡 TERM INTERPRETATION: the Owner used wording "R client". Context and current records strongly fit **Art Line**, but no separately qualified system named "R client" has been established. Do not silently invent an external client integration. If distinct later specified, update workcard accordingly.
+- 🟣 RELEASE/PHONE: no current authorization to overwrite/replace/remove installed v1.3, change signer, install a new package or publish. A feature-scope instruction does NOT prove any code/build/installation.
+
+## Next engineering sequence, existing Production Department only
+1. Reuse qualified v1.3 real source and native S9 screenshot. Fix UI geometry/overflow in isolated new candidate, preserve accepted colours and old code; define full converter conversion constants/references and quantitative tests.
+2. Recover/qualify actual available Art Line producer(s) and their original source; create a real launch icon candidate and native resource mapping with hashes; present authentic visual for Owner approval. `ART_LINE_REVIEW` required before compilation; do not falsely label qualified engines FIRED.
+3. Run appropriate native build through existing one-paste Termux oven, automatically stage SHA-verified APK to **existing visible `Internal storage/GPOS/APKs/` location**, not to a random scratch folder or Android personal Downloads; no new folders.
+4. At actual installation gate explicitly account for one-time-key deletion; preserve v1.3 by default and obtain Owner approval for package strategy. Observe actual S9 Calc, Convert, formatting, pressure correctness, UI and launcher icon before calling field PASS.
+
+**Jerry / FLYPAPER:** catch icon missing from manifest and an ART_LINE bypass; keep client terminology exact and user-visible result simple. **Marusya:** durable scope and actual state, not transcript noise. **Dobby/Gertruda/Bone Smuggler:** candidate reusable finding: launcher icon + UI native art integration and signer identity must be first-pass gates for graphical APKs; dedupe/appraisal only, no Bones or XP awarded.

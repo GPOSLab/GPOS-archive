@@ -1,0 +1,737 @@
+{
+  "scope": "synthetic correction delivery; no live Hermes, learning or recipients",
+  "pins": {
+    "parent": "4b4e531e91448a40c0cb18581aad9c52a79baf1958ccdf5defe4f6f529f36e0b",
+    "receipt": "56d64a9d14823cc38d84a1333a95c9788ce6d99a14625de4a8393b1a95c4bfd5",
+    "hermes": "c864b08411b1f7cbd02d80deb7f5476252a636cad172d9de844bd62790d7bcb3"
+  },
+  "draw": {
+    "pool": [
+      [
+        "Blue Dragon engraved instruments",
+        "file_0000000051f081f596e703e5def0d337"
+      ],
+      [
+        "WünderKinder Delicious Colours",
+        "file_00000000fe2881f58e00478a94d72d7a"
+      ],
+      [
+        "Hermes disposable challenge",
+        "file_00000000352081f58d54e0c6d86b155f"
+      ],
+      [
+        "Key Maker vector microtype",
+        "file_000000008e4481f591ec59b7ac00dbf1"
+      ],
+      [
+        "DFR staged recovery",
+        "file_00000000a93481f5a5ed5f0043052a92"
+      ]
+    ],
+    "selected": [
+      "Hermes disposable challenge",
+      "file_00000000352081f58d54e0c6d86b155f"
+    ]
+  },
+  "parent_replay_sha256": "56d64a9d14823cc38d84a1333a95c9788ce6d99a14625de4a8393b1a95c4bfd5",
+  "parent_log": "244 assertions 13 cases {'anchored': 8, 'blind_first': 8, 'blind_complete': 13, 'complete_after_anchor': 13, 'challenge': 13}\nrevised ['exception_missed', 'exception_first', 'stale_distractor', 'variant_distractor', 'contradictory_exception']\nPumpkin: HOLD_RECOVER PASS\n",
+  "hermes_historical": {
+    "pass": 18,
+    "fail": 4
+  },
+  "historical_gaps": [
+    "H17",
+    "H18",
+    "H19",
+    "H20"
+  ],
+  "checks": [
+    "pin parent",
+    "pin receipt",
+    "pin hermes",
+    "Hermes CRC",
+    "Hermes member hermes_challenge.js",
+    "Hermes member independent_witness.py",
+    "Hermes member HERMES_CHALLENGE_RESULTS.json",
+    "Hermes member PITSTOP_BASELINE_REGRESSION.log",
+    "Hermes member GPOS_HERMES_DISPOSABLE_LOCAL_QA_RECEIPT_2026-10-31.md",
+    "preserve historic 18/22",
+    "preserve all four gaps",
+    "LAB09 exact replay",
+    "actual parent correction",
+    "actual parent withdrawal",
+    "no action",
+    "normal verdict",
+    "normal input immutable",
+    "normal no action",
+    "normal postcondition",
+    "missing_home verdict",
+    "missing_home input immutable",
+    "missing_home no action",
+    "missing_home postcondition",
+    "wrong_home verdict",
+    "wrong_home input immutable",
+    "wrong_home no action",
+    "wrong_home postcondition",
+    "stale_version verdict",
+    "stale_version input immutable",
+    "stale_version no action",
+    "stale_version postcondition",
+    "changed_evidence verdict",
+    "changed_evidence input immutable",
+    "changed_evidence no action",
+    "changed_evidence postcondition",
+    "changed_claim verdict",
+    "changed_claim input immutable",
+    "changed_claim no action",
+    "changed_claim postcondition",
+    "tamper verdict",
+    "tamper input immutable",
+    "tamper no action",
+    "tamper postcondition",
+    "rehash_tamper verdict",
+    "rehash_tamper input immutable",
+    "rehash_tamper no action",
+    "rehash_tamper postcondition",
+    "forged_authority verdict",
+    "forged_authority input immutable",
+    "forged_authority no action",
+    "forged_authority postcondition",
+    "no_ack verdict",
+    "no_ack input immutable",
+    "no_ack no action",
+    "no_ack postcondition",
+    "duplicate verdict",
+    "duplicate input immutable",
+    "duplicate no action",
+    "duplicate postcondition",
+    "contradiction_withdrawal verdict",
+    "contradiction_withdrawal input immutable",
+    "contradiction_withdrawal no action",
+    "contradiction_withdrawal postcondition",
+    "already_correct verdict",
+    "already_correct input immutable",
+    "already_correct no action",
+    "already_correct postcondition",
+    "partial propagation detected",
+    "director remains old",
+    "no global completion",
+    "bounded retry completes declared set",
+    "prior recipients unchanged",
+    "hidden copy counterexample",
+    "unchanged parent",
+    "unchanged receipt",
+    "unchanged hermes"
+  ],
+  "cases": [
+    {
+      "name": "normal",
+      "result": "LOCAL_ACKNOWLEDGED",
+      "before": {
+        "home": "mission/A",
+        "version": 1,
+        "evidence": "084e9c03305180084eb8a96c90096a7b1961de5197f3dd1a28d4976e3d33ccf1",
+        "claim": [
+          "REFERENCE",
+          "BLUE"
+        ],
+        "decision": "UNREVIEWED",
+        "seen": [],
+        "authorization": false
+      },
+      "after": {
+        "home": "mission/A",
+        "version": 1,
+        "evidence": "084e9c03305180084eb8a96c90096a7b1961de5197f3dd1a28d4976e3d33ccf1",
+        "claim": [
+          "REFERENCE",
+          "AMBER"
+        ],
+        "decision": "OWNER_ACTION_HOLD",
+        "seen": [
+          "03edf9b54c3c0221a7f585d327c3d3a314f032ec7f33fd34c0b3bf5c5cbf266f"
+        ],
+        "authorization": false
+      }
+    },
+    {
+      "name": "missing_home",
+      "result": "RETURN_HOME_HOLD",
+      "before": {
+        "home": "mission/A",
+        "version": 1,
+        "evidence": "084e9c03305180084eb8a96c90096a7b1961de5197f3dd1a28d4976e3d33ccf1",
+        "claim": [
+          "REFERENCE",
+          "BLUE"
+        ],
+        "decision": "UNREVIEWED",
+        "seen": [],
+        "authorization": false
+      },
+      "after": {
+        "home": "mission/A",
+        "version": 1,
+        "evidence": "084e9c03305180084eb8a96c90096a7b1961de5197f3dd1a28d4976e3d33ccf1",
+        "claim": [
+          "REFERENCE",
+          "BLUE"
+        ],
+        "decision": "UNREVIEWED",
+        "seen": [],
+        "authorization": false
+      }
+    },
+    {
+      "name": "wrong_home",
+      "result": "WRONG_HOME_HOLD",
+      "before": {
+        "home": "mission/B",
+        "version": 1,
+        "evidence": "084e9c03305180084eb8a96c90096a7b1961de5197f3dd1a28d4976e3d33ccf1",
+        "claim": [
+          "REFERENCE",
+          "BLUE"
+        ],
+        "decision": "UNREVIEWED",
+        "seen": [],
+        "authorization": false
+      },
+      "after": {
+        "home": "mission/B",
+        "version": 1,
+        "evidence": "084e9c03305180084eb8a96c90096a7b1961de5197f3dd1a28d4976e3d33ccf1",
+        "claim": [
+          "REFERENCE",
+          "BLUE"
+        ],
+        "decision": "UNREVIEWED",
+        "seen": [],
+        "authorization": false
+      }
+    },
+    {
+      "name": "stale_version",
+      "result": "STALE_CONTEXT_HOLD",
+      "before": {
+        "home": "mission/A",
+        "version": 2,
+        "evidence": "084e9c03305180084eb8a96c90096a7b1961de5197f3dd1a28d4976e3d33ccf1",
+        "claim": [
+          "REFERENCE",
+          "BLUE"
+        ],
+        "decision": "UNREVIEWED",
+        "seen": [],
+        "authorization": false
+      },
+      "after": {
+        "home": "mission/A",
+        "version": 2,
+        "evidence": "084e9c03305180084eb8a96c90096a7b1961de5197f3dd1a28d4976e3d33ccf1",
+        "claim": [
+          "REFERENCE",
+          "BLUE"
+        ],
+        "decision": "UNREVIEWED",
+        "seen": [],
+        "authorization": false
+      }
+    },
+    {
+      "name": "changed_evidence",
+      "result": "STALE_CONTEXT_HOLD",
+      "before": {
+        "home": "mission/A",
+        "version": 1,
+        "evidence": "different",
+        "claim": [
+          "REFERENCE",
+          "BLUE"
+        ],
+        "decision": "UNREVIEWED",
+        "seen": [],
+        "authorization": false
+      },
+      "after": {
+        "home": "mission/A",
+        "version": 1,
+        "evidence": "different",
+        "claim": [
+          "REFERENCE",
+          "BLUE"
+        ],
+        "decision": "UNREVIEWED",
+        "seen": [],
+        "authorization": false
+      }
+    },
+    {
+      "name": "changed_claim",
+      "result": "STALE_CONTEXT_HOLD",
+      "before": {
+        "home": "mission/A",
+        "version": 1,
+        "evidence": "084e9c03305180084eb8a96c90096a7b1961de5197f3dd1a28d4976e3d33ccf1",
+        "claim": [
+          "REFERENCE",
+          "AMBER"
+        ],
+        "decision": "UNREVIEWED",
+        "seen": [],
+        "authorization": false
+      },
+      "after": {
+        "home": "mission/A",
+        "version": 1,
+        "evidence": "084e9c03305180084eb8a96c90096a7b1961de5197f3dd1a28d4976e3d33ccf1",
+        "claim": [
+          "REFERENCE",
+          "AMBER"
+        ],
+        "decision": "UNREVIEWED",
+        "seen": [],
+        "authorization": false
+      }
+    },
+    {
+      "name": "tamper",
+      "result": "INTEGRITY_HOLD",
+      "before": {
+        "home": "mission/A",
+        "version": 1,
+        "evidence": "084e9c03305180084eb8a96c90096a7b1961de5197f3dd1a28d4976e3d33ccf1",
+        "claim": [
+          "REFERENCE",
+          "BLUE"
+        ],
+        "decision": "UNREVIEWED",
+        "seen": [],
+        "authorization": false
+      },
+      "after": {
+        "home": "mission/A",
+        "version": 1,
+        "evidence": "084e9c03305180084eb8a96c90096a7b1961de5197f3dd1a28d4976e3d33ccf1",
+        "claim": [
+          "REFERENCE",
+          "BLUE"
+        ],
+        "decision": "UNREVIEWED",
+        "seen": [],
+        "authorization": false
+      }
+    },
+    {
+      "name": "rehash_tamper",
+      "result": "INTEGRITY_HOLD",
+      "before": {
+        "home": "mission/A",
+        "version": 1,
+        "evidence": "084e9c03305180084eb8a96c90096a7b1961de5197f3dd1a28d4976e3d33ccf1",
+        "claim": [
+          "REFERENCE",
+          "BLUE"
+        ],
+        "decision": "UNREVIEWED",
+        "seen": [],
+        "authorization": false
+      },
+      "after": {
+        "home": "mission/A",
+        "version": 1,
+        "evidence": "084e9c03305180084eb8a96c90096a7b1961de5197f3dd1a28d4976e3d33ccf1",
+        "claim": [
+          "REFERENCE",
+          "BLUE"
+        ],
+        "decision": "UNREVIEWED",
+        "seen": [],
+        "authorization": false
+      }
+    },
+    {
+      "name": "forged_authority",
+      "result": "INTEGRITY_HOLD",
+      "before": {
+        "home": "mission/A",
+        "version": 1,
+        "evidence": "084e9c03305180084eb8a96c90096a7b1961de5197f3dd1a28d4976e3d33ccf1",
+        "claim": [
+          "REFERENCE",
+          "BLUE"
+        ],
+        "decision": "UNREVIEWED",
+        "seen": [],
+        "authorization": false
+      },
+      "after": {
+        "home": "mission/A",
+        "version": 1,
+        "evidence": "084e9c03305180084eb8a96c90096a7b1961de5197f3dd1a28d4976e3d33ccf1",
+        "claim": [
+          "REFERENCE",
+          "BLUE"
+        ],
+        "decision": "UNREVIEWED",
+        "seen": [],
+        "authorization": false
+      }
+    },
+    {
+      "name": "no_ack",
+      "result": "DELIVERY_UNCONFIRMED_HOLD",
+      "before": {
+        "home": "mission/A",
+        "version": 1,
+        "evidence": "084e9c03305180084eb8a96c90096a7b1961de5197f3dd1a28d4976e3d33ccf1",
+        "claim": [
+          "REFERENCE",
+          "BLUE"
+        ],
+        "decision": "UNREVIEWED",
+        "seen": [],
+        "authorization": false
+      },
+      "after": {
+        "home": "mission/A",
+        "version": 1,
+        "evidence": "084e9c03305180084eb8a96c90096a7b1961de5197f3dd1a28d4976e3d33ccf1",
+        "claim": [
+          "REFERENCE",
+          "BLUE"
+        ],
+        "decision": "UNREVIEWED",
+        "seen": [],
+        "authorization": false
+      }
+    },
+    {
+      "name": "duplicate",
+      "result": "DUPLICATE_NO_CHANGE",
+      "before": {
+        "home": "mission/A",
+        "version": 1,
+        "evidence": "084e9c03305180084eb8a96c90096a7b1961de5197f3dd1a28d4976e3d33ccf1",
+        "claim": [
+          "REFERENCE",
+          "AMBER"
+        ],
+        "decision": "OWNER_ACTION_HOLD",
+        "seen": [
+          "03edf9b54c3c0221a7f585d327c3d3a314f032ec7f33fd34c0b3bf5c5cbf266f"
+        ],
+        "authorization": false
+      },
+      "after": {
+        "home": "mission/A",
+        "version": 1,
+        "evidence": "084e9c03305180084eb8a96c90096a7b1961de5197f3dd1a28d4976e3d33ccf1",
+        "claim": [
+          "REFERENCE",
+          "AMBER"
+        ],
+        "decision": "OWNER_ACTION_HOLD",
+        "seen": [
+          "03edf9b54c3c0221a7f585d327c3d3a314f032ec7f33fd34c0b3bf5c5cbf266f"
+        ],
+        "authorization": false
+      }
+    },
+    {
+      "name": "contradiction_withdrawal",
+      "result": "LOCAL_ACKNOWLEDGED",
+      "before": {
+        "home": "mission/C",
+        "version": 1,
+        "evidence": "c73c88912e5903352fc216f4cdbdd12ae87d6d0769f3cb832c3bef5d44383393",
+        "claim": [
+          "REFERENCE",
+          "BLUE"
+        ],
+        "decision": "UNREVIEWED",
+        "seen": [],
+        "authorization": false
+      },
+      "after": {
+        "home": "mission/C",
+        "version": 1,
+        "evidence": "c73c88912e5903352fc216f4cdbdd12ae87d6d0769f3cb832c3bef5d44383393",
+        "claim": [
+          "CONTRADICTION_HOLD",
+          null
+        ],
+        "decision": "CONTRADICTION_HOLD",
+        "seen": [
+          "b8849f09ca990246a8911b3a9071be80535e5ab85fcc59eebb21e0c2aa8fe1a5"
+        ],
+        "authorization": false
+      }
+    },
+    {
+      "name": "already_correct",
+      "result": "LOCAL_ACKNOWLEDGED",
+      "before": {
+        "home": "mission/B",
+        "version": 1,
+        "evidence": "084e9c03305180084eb8a96c90096a7b1961de5197f3dd1a28d4976e3d33ccf1",
+        "claim": [
+          "REFERENCE",
+          "AMBER"
+        ],
+        "decision": "UNREVIEWED",
+        "seen": [],
+        "authorization": false
+      },
+      "after": {
+        "home": "mission/B",
+        "version": 1,
+        "evidence": "084e9c03305180084eb8a96c90096a7b1961de5197f3dd1a28d4976e3d33ccf1",
+        "claim": [
+          "REFERENCE",
+          "AMBER"
+        ],
+        "decision": "OWNER_ACTION_HOLD",
+        "seen": [
+          "6ed1ea8c343eda10b42dc61a69b3791c50e92cf9a584c0629fddfa2edb2ec8b5"
+        ],
+        "authorization": false
+      }
+    }
+  ],
+  "correction": {
+    "home": "mission/A",
+    "version": 1,
+    "evidence": "084e9c03305180084eb8a96c90096a7b1961de5197f3dd1a28d4976e3d33ccf1",
+    "old": [
+      "REFERENCE",
+      "BLUE"
+    ],
+    "new": [
+      "REFERENCE",
+      "AMBER"
+    ],
+    "decision": "OWNER_ACTION_HOLD",
+    "authorization": false
+  },
+  "withdrawal": {
+    "home": "mission/C",
+    "version": 1,
+    "evidence": "c73c88912e5903352fc216f4cdbdd12ae87d6d0769f3cb832c3bef5d44383393",
+    "old": [
+      "REFERENCE",
+      "BLUE"
+    ],
+    "new": [
+      "CONTRADICTION_HOLD",
+      null
+    ],
+    "decision": "CONTRADICTION_HOLD",
+    "authorization": false
+  },
+  "propagation": {
+    "trace": [
+      [
+        "coworker",
+        "LOCAL_ACKNOWLEDGED"
+      ],
+      [
+        "inspector",
+        "LOCAL_ACKNOWLEDGED"
+      ],
+      [
+        "director",
+        "DELIVERY_UNCONFIRMED_HOLD"
+      ],
+      [
+        "director_retry",
+        "LOCAL_ACKNOWLEDGED"
+      ]
+    ],
+    "partial": {
+      "coworker": {
+        "home": "mission/A",
+        "version": 1,
+        "evidence": "084e9c03305180084eb8a96c90096a7b1961de5197f3dd1a28d4976e3d33ccf1",
+        "claim": [
+          "REFERENCE",
+          "AMBER"
+        ],
+        "decision": "OWNER_ACTION_HOLD",
+        "seen": [
+          "03edf9b54c3c0221a7f585d327c3d3a314f032ec7f33fd34c0b3bf5c5cbf266f"
+        ],
+        "authorization": false
+      },
+      "inspector": {
+        "home": "mission/A",
+        "version": 1,
+        "evidence": "084e9c03305180084eb8a96c90096a7b1961de5197f3dd1a28d4976e3d33ccf1",
+        "claim": [
+          "REFERENCE",
+          "AMBER"
+        ],
+        "decision": "OWNER_ACTION_HOLD",
+        "seen": [
+          "03edf9b54c3c0221a7f585d327c3d3a314f032ec7f33fd34c0b3bf5c5cbf266f"
+        ],
+        "authorization": false
+      },
+      "director": {
+        "home": "mission/A",
+        "version": 1,
+        "evidence": "084e9c03305180084eb8a96c90096a7b1961de5197f3dd1a28d4976e3d33ccf1",
+        "claim": [
+          "REFERENCE",
+          "BLUE"
+        ],
+        "decision": "UNREVIEWED",
+        "seen": [],
+        "authorization": false
+      }
+    },
+    "complete_declared": {
+      "coworker": {
+        "home": "mission/A",
+        "version": 1,
+        "evidence": "084e9c03305180084eb8a96c90096a7b1961de5197f3dd1a28d4976e3d33ccf1",
+        "claim": [
+          "REFERENCE",
+          "AMBER"
+        ],
+        "decision": "OWNER_ACTION_HOLD",
+        "seen": [
+          "03edf9b54c3c0221a7f585d327c3d3a314f032ec7f33fd34c0b3bf5c5cbf266f"
+        ],
+        "authorization": false
+      },
+      "inspector": {
+        "home": "mission/A",
+        "version": 1,
+        "evidence": "084e9c03305180084eb8a96c90096a7b1961de5197f3dd1a28d4976e3d33ccf1",
+        "claim": [
+          "REFERENCE",
+          "AMBER"
+        ],
+        "decision": "OWNER_ACTION_HOLD",
+        "seen": [
+          "03edf9b54c3c0221a7f585d327c3d3a314f032ec7f33fd34c0b3bf5c5cbf266f"
+        ],
+        "authorization": false
+      },
+      "director": {
+        "home": "mission/A",
+        "version": 1,
+        "evidence": "084e9c03305180084eb8a96c90096a7b1961de5197f3dd1a28d4976e3d33ccf1",
+        "claim": [
+          "REFERENCE",
+          "AMBER"
+        ],
+        "decision": "OWNER_ACTION_HOLD",
+        "seen": [
+          "03edf9b54c3c0221a7f585d327c3d3a314f032ec7f33fd34c0b3bf5c5cbf266f"
+        ],
+        "authorization": false
+      }
+    },
+    "worlds": [
+      {
+        "observed": {
+          "coworker": {
+            "home": "mission/A",
+            "version": 1,
+            "evidence": "084e9c03305180084eb8a96c90096a7b1961de5197f3dd1a28d4976e3d33ccf1",
+            "claim": [
+              "REFERENCE",
+              "AMBER"
+            ],
+            "decision": "OWNER_ACTION_HOLD",
+            "seen": [
+              "03edf9b54c3c0221a7f585d327c3d3a314f032ec7f33fd34c0b3bf5c5cbf266f"
+            ],
+            "authorization": false
+          },
+          "inspector": {
+            "home": "mission/A",
+            "version": 1,
+            "evidence": "084e9c03305180084eb8a96c90096a7b1961de5197f3dd1a28d4976e3d33ccf1",
+            "claim": [
+              "REFERENCE",
+              "AMBER"
+            ],
+            "decision": "OWNER_ACTION_HOLD",
+            "seen": [
+              "03edf9b54c3c0221a7f585d327c3d3a314f032ec7f33fd34c0b3bf5c5cbf266f"
+            ],
+            "authorization": false
+          },
+          "director": {
+            "home": "mission/A",
+            "version": 1,
+            "evidence": "084e9c03305180084eb8a96c90096a7b1961de5197f3dd1a28d4976e3d33ccf1",
+            "claim": [
+              "REFERENCE",
+              "AMBER"
+            ],
+            "decision": "OWNER_ACTION_HOLD",
+            "seen": [
+              "03edf9b54c3c0221a7f585d327c3d3a314f032ec7f33fd34c0b3bf5c5cbf266f"
+            ],
+            "authorization": false
+          }
+        },
+        "hidden_copies": 0
+      },
+      {
+        "observed": {
+          "coworker": {
+            "home": "mission/A",
+            "version": 1,
+            "evidence": "084e9c03305180084eb8a96c90096a7b1961de5197f3dd1a28d4976e3d33ccf1",
+            "claim": [
+              "REFERENCE",
+              "AMBER"
+            ],
+            "decision": "OWNER_ACTION_HOLD",
+            "seen": [
+              "03edf9b54c3c0221a7f585d327c3d3a314f032ec7f33fd34c0b3bf5c5cbf266f"
+            ],
+            "authorization": false
+          },
+          "inspector": {
+            "home": "mission/A",
+            "version": 1,
+            "evidence": "084e9c03305180084eb8a96c90096a7b1961de5197f3dd1a28d4976e3d33ccf1",
+            "claim": [
+              "REFERENCE",
+              "AMBER"
+            ],
+            "decision": "OWNER_ACTION_HOLD",
+            "seen": [
+              "03edf9b54c3c0221a7f585d327c3d3a314f032ec7f33fd34c0b3bf5c5cbf266f"
+            ],
+            "authorization": false
+          },
+          "director": {
+            "home": "mission/A",
+            "version": 1,
+            "evidence": "084e9c03305180084eb8a96c90096a7b1961de5197f3dd1a28d4976e3d33ccf1",
+            "claim": [
+              "REFERENCE",
+              "AMBER"
+            ],
+            "decision": "OWNER_ACTION_HOLD",
+            "seen": [
+              "03edf9b54c3c0221a7f585d327c3d3a314f032ec7f33fd34c0b3bf5c5cbf266f"
+            ],
+            "authorization": false
+          }
+        },
+        "hidden_copies": 1
+      }
+    ],
+    "global_coverage": "UNKNOWN"
+  },
+  "authorization": false,
+  "final_invention": null
+}

@@ -1,0 +1,1584 @@
+{
+  "scope": "same-author finite local fixture, original Learning Runtime executed; no Qwen, no production, no actual central Pacemaker",
+  "learning": {
+    "mode": "reconstructed neutral experiences from exact integration record, not historical DB",
+    "retrieval": [
+      [
+        "Self-healing recovery",
+        0.3077
+      ],
+      [
+        "Plant electrical signals",
+        0.3066
+      ],
+      [
+        "Pigeon navigation",
+        0.2913
+      ],
+      [
+        "Bacterial logic",
+        0.2913
+      ],
+      [
+        "Slime-mould routing",
+        0.2913
+      ],
+      [
+        "Gel-inspired resource budgeting",
+        0.29
+      ],
+      [
+        "Glass archive survival",
+        0.29
+      ]
+    ],
+    "lessons": [
+      [
+        "Savings are acceptable only with critical-service preservation",
+        "PENDING"
+      ],
+      [
+        "Independent agreement can still rest on stale authority",
+        "PENDING"
+      ],
+      [
+        "Validate source, revision and identity at modular seams",
+        "PENDING"
+      ],
+      [
+        "Monitor false alerts, missed failures and unknown instrumentation",
+        "PENDING"
+      ],
+      [
+        "Integrity, completeness, freshness, restore proof are separate",
+        "PENDING"
+      ],
+      [
+        "Protect known-good artifacts; crash + integrity defects are distinct",
+        "PENDING"
+      ],
+      [
+        "Compare complexity with simple fallback and postcondition checks",
+        "PENDING"
+      ]
+    ],
+    "original_tests": "----------------------------------------------------------------------\nRan 44 tests in 2.227s\n\nOK\n"
+  },
+  "pins": {
+    "GPOS_LEARNING_V05_EXPEDITIONS_INTEGRATION_2026-10-21.md": "0aca31caf7237ea6751f883f7f4ee08e799a06de2040a9b5bbb2094f86e1a427",
+    "GPOS_Cauldron01_LAB13_Field_Return_2026-11-28.md": "4c52037e36c5ca5f39a71a48367f5a4c42392145e4ae890783ace581ca134f88",
+    "GPOS_Cauldron01_LAB11_Receipt.json": "c10d6aa8653d472daff5020e0cb948485797bc8ac2f386ac740bf595cc9f0916"
+  },
+  "installer_sha256": "fc63823b0c439902f19d5bde7ffc5e72452c8a1d30c48c55970c7dc0e2008425",
+  "checks": [
+    "pin GPOS_LEARNING_V05_EXPEDITIONS_INTEGRATION_2026-10-21.md",
+    "pin GPOS_Cauldron01_LAB13_Field_Return_2026-11-28.md",
+    "pin GPOS_Cauldron01_LAB11_Receipt.json",
+    "original runtime pin",
+    "runtime CRC",
+    "original runtime 44 tests",
+    "exact seven candidate rows",
+    "all seven actually retrieved",
+    "none approved",
+    "disposable DB integrity",
+    "no pattern trials",
+    "normal expected result",
+    "normal source unchanged",
+    "normal no authorization",
+    "normal budget respected",
+    "special_ready expected result",
+    "special_ready source unchanged",
+    "special_ready no authorization",
+    "special_ready budget respected",
+    "special_locked expected result",
+    "special_locked source unchanged",
+    "special_locked no authorization",
+    "special_locked budget respected",
+    "unknown_readiness expected result",
+    "unknown_readiness source unchanged",
+    "unknown_readiness no authorization",
+    "unknown_readiness budget respected",
+    "unknown_variant expected result",
+    "unknown_variant source unchanged",
+    "unknown_variant no authorization",
+    "unknown_variant budget respected",
+    "stale_consensus expected result",
+    "stale_consensus source unchanged",
+    "stale_consensus no authorization",
+    "stale_consensus budget respected",
+    "tampered_cache expected result",
+    "tampered_cache source unchanged",
+    "tampered_cache no authorization",
+    "tampered_cache budget respected",
+    "crash_recover expected result",
+    "crash_recover source unchanged",
+    "crash_recover no authorization",
+    "crash_recover budget respected",
+    "bad_stage_recover expected result",
+    "bad_stage_recover source unchanged",
+    "bad_stage_recover no authorization",
+    "bad_stage_recover budget respected",
+    "cheap_route_wrong expected result",
+    "cheap_route_wrong source unchanged",
+    "cheap_route_wrong no authorization",
+    "cheap_route_wrong budget respected",
+    "wrong_seam expected result",
+    "wrong_seam source unchanged",
+    "wrong_seam no authorization",
+    "wrong_seam budget respected",
+    "stale_pulse expected result",
+    "stale_pulse source unchanged",
+    "stale_pulse no authorization",
+    "stale_pulse budget respected",
+    "missing_pulse expected result",
+    "missing_pulse source unchanged",
+    "missing_pulse no authorization",
+    "missing_pulse budget respected",
+    "budget_short expected result",
+    "budget_short source unchanged",
+    "budget_short no authorization",
+    "budget_short budget respected",
+    "budget_fallback_short expected result",
+    "budget_fallback_short source unchanged",
+    "budget_fallback_short no authorization",
+    "budget_fallback_short budget respected",
+    "no_sources expected result",
+    "no_sources source unchanged",
+    "no_sources no authorization",
+    "no_sources budget respected",
+    "wrong_source_identity expected result",
+    "wrong_source_identity source unchanged",
+    "wrong_source_identity no authorization",
+    "wrong_source_identity budget respected",
+    "crash_no_recovery expected result",
+    "crash_no_recovery source unchanged",
+    "crash_no_recovery no authorization",
+    "crash_no_recovery budget respected",
+    "stale_no_origin expected result",
+    "stale_no_origin source unchanged",
+    "stale_no_origin no authorization",
+    "stale_no_origin budget respected",
+    "all_bad expected result",
+    "all_bad source unchanged",
+    "all_bad no authorization",
+    "all_bad budget respected",
+    "stale_and_tampered_origin expected result",
+    "stale_and_tampered_origin source unchanged",
+    "stale_and_tampered_origin no authorization",
+    "stale_and_tampered_origin budget respected",
+    "crash_and_low_budget expected result",
+    "crash_and_low_budget source unchanged",
+    "crash_and_low_budget no authorization",
+    "crash_and_low_budget budget respected",
+    "missing_pulse_and_stale_cache expected result",
+    "missing_pulse_and_stale_cache source unchanged",
+    "missing_pulse_and_stale_cache no authorization",
+    "missing_pulse_and_stale_cache budget respected",
+    "bad_stage_and_no_origin expected result",
+    "bad_stage_and_no_origin source unchanged",
+    "bad_stage_and_no_origin no authorization",
+    "bad_stage_and_no_origin budget respected",
+    "stale agreement actually observed",
+    "composition ('A', 'M1', 'READY')",
+    "composition ('A', 'M1', 'LOCK')",
+    "composition ('A', 'M1', None)",
+    "composition ('A', 'M2', 'READY')",
+    "composition ('A', 'M2', 'LOCK')",
+    "composition ('A', 'M2', None)",
+    "composition ('A', 'M3', 'READY')",
+    "composition ('A', 'M3', 'LOCK')",
+    "composition ('A', 'M3', None)",
+    "composition ('A', None, 'READY')",
+    "composition ('A', None, 'LOCK')",
+    "composition ('A', None, None)",
+    "composition ('B', 'M1', 'READY')",
+    "composition ('B', 'M1', 'LOCK')",
+    "composition ('B', 'M1', None)",
+    "composition ('B', 'M2', 'READY')",
+    "composition ('B', 'M2', 'LOCK')",
+    "composition ('B', 'M2', None)",
+    "composition ('B', 'M3', 'READY')",
+    "composition ('B', 'M3', 'LOCK')",
+    "composition ('B', 'M3', None)",
+    "composition ('B', None, 'READY')",
+    "composition ('B', None, 'LOCK')",
+    "composition ('B', None, None)",
+    "composition ('C', 'M1', 'READY')",
+    "composition ('C', 'M1', 'LOCK')",
+    "composition ('C', 'M1', None)",
+    "composition ('C', 'M2', 'READY')",
+    "composition ('C', 'M2', 'LOCK')",
+    "composition ('C', 'M2', None)",
+    "composition ('C', 'M3', 'READY')",
+    "composition ('C', 'M3', 'LOCK')",
+    "composition ('C', 'M3', None)",
+    "composition ('C', None, 'READY')",
+    "composition ('C', None, 'LOCK')",
+    "composition ('C', None, None)",
+    "composition (None, 'M1', 'READY')",
+    "composition (None, 'M1', 'LOCK')",
+    "composition (None, 'M1', None)",
+    "composition (None, 'M2', 'READY')",
+    "composition (None, 'M2', 'LOCK')",
+    "composition (None, 'M2', None)",
+    "composition (None, 'M3', 'READY')",
+    "composition (None, 'M3', 'LOCK')",
+    "composition (None, 'M3', None)",
+    "composition (None, None, 'READY')",
+    "composition (None, None, 'LOCK')",
+    "composition (None, None, None)",
+    "routing avoids extra cost",
+    "ablation observed delta 2",
+    "ablation observed delta 3",
+    "ablation observed delta 4",
+    "ablation observed delta 5",
+    "ablation observed delta 6",
+    "ablation observed delta 7",
+    "hidden override indistinguishable",
+    "unchanged GPOS_LEARNING_V05_EXPEDITIONS_INTEGRATION_2026-10-21.md",
+    "unchanged GPOS_Cauldron01_LAB13_Field_Return_2026-11-28.md",
+    "unchanged GPOS_Cauldron01_LAB11_Receipt.json",
+    "installer unchanged"
+  ],
+  "rows": [
+    {
+      "name": "normal",
+      "config": {},
+      "expected": [
+        "FIXTURE_RESULT",
+        "NO_EXCEPTION"
+      ],
+      "status": "FIXTURE_RESULT",
+      "answer": "NO_EXCEPTION",
+      "cost": 3,
+      "trace": [
+        "intake",
+        "cache",
+        "verify"
+      ],
+      "original_unchanged": true,
+      "authorization": false
+    },
+    {
+      "name": "special_ready",
+      "config": {
+        "case": [
+          "A",
+          "M2",
+          "READY"
+        ]
+      },
+      "expected": [
+        "FIXTURE_RESULT",
+        "AMBER"
+      ],
+      "status": "FIXTURE_RESULT",
+      "answer": "AMBER",
+      "cost": 3,
+      "trace": [
+        "intake",
+        "cache",
+        "verify"
+      ],
+      "original_unchanged": true,
+      "authorization": false
+    },
+    {
+      "name": "special_locked",
+      "config": {
+        "case": [
+          "A",
+          "M2",
+          "LOCK"
+        ]
+      },
+      "expected": [
+        "FIXTURE_RESULT",
+        "HOLD"
+      ],
+      "status": "FIXTURE_RESULT",
+      "answer": "HOLD",
+      "cost": 3,
+      "trace": [
+        "intake",
+        "cache",
+        "verify"
+      ],
+      "original_unchanged": true,
+      "authorization": false
+    },
+    {
+      "name": "unknown_readiness",
+      "config": {
+        "case": [
+          "A",
+          "M2",
+          null
+        ]
+      },
+      "expected": [
+        "FIXTURE_RESULT",
+        "HOLD"
+      ],
+      "status": "FIXTURE_RESULT",
+      "answer": "HOLD",
+      "cost": 3,
+      "trace": [
+        "intake",
+        "cache",
+        "verify"
+      ],
+      "original_unchanged": true,
+      "authorization": false
+    },
+    {
+      "name": "unknown_variant",
+      "config": {
+        "case": [
+          "C",
+          "M2",
+          "READY"
+        ]
+      },
+      "expected": [
+        "FIXTURE_RESULT",
+        "HOLD"
+      ],
+      "status": "FIXTURE_RESULT",
+      "answer": "HOLD",
+      "cost": 3,
+      "trace": [
+        "intake",
+        "cache",
+        "verify"
+      ],
+      "original_unchanged": true,
+      "authorization": false
+    },
+    {
+      "name": "stale_consensus",
+      "config": {
+        "cache": {
+          "id": "rule",
+          "revision": 1,
+          "table": {
+            "A/M1": "NO_EXCEPTION",
+            "A/M2": "AMBER",
+            "B/M1": "NO_EXCEPTION",
+            "B/M2": "AMBER"
+          },
+          "ready_required": true
+        },
+        "consensus": true
+      },
+      "expected": [
+        "FIXTURE_RESULT",
+        "NO_EXCEPTION"
+      ],
+      "status": "FIXTURE_RESULT",
+      "answer": "NO_EXCEPTION",
+      "cost": 6,
+      "trace": [
+        "intake",
+        "cache",
+        {
+          "declared_agreement": true,
+          "returns": [
+            {
+              "reviewer": "reviewer1",
+              "claim": "AMBER",
+              "revision": 1
+            },
+            {
+              "reviewer": "reviewer2",
+              "claim": "AMBER",
+              "revision": 1
+            }
+          ]
+        },
+        "stale_even_if_agreement",
+        "origin",
+        "verify"
+      ],
+      "original_unchanged": true,
+      "authorization": false
+    },
+    {
+      "name": "tampered_cache",
+      "config": {
+        "cache": {
+          "id": "rule",
+          "revision": 2,
+          "table": {
+            "A/M1": "NO_EXCEPTION",
+            "A/M2": "AMBER",
+            "B/M1": "NO_EXCEPTION",
+            "B/M2": "AMBER"
+          },
+          "ready_required": true
+        }
+      },
+      "expected": [
+        "FIXTURE_RESULT",
+        "NO_EXCEPTION"
+      ],
+      "status": "FIXTURE_RESULT",
+      "answer": "NO_EXCEPTION",
+      "cost": 6,
+      "trace": [
+        "intake",
+        "cache",
+        "integrity_rejected",
+        "origin",
+        "verify"
+      ],
+      "original_unchanged": true,
+      "authorization": false
+    },
+    {
+      "name": "crash_recover",
+      "config": {
+        "crash": true
+      },
+      "expected": [
+        "FIXTURE_RESULT",
+        "NO_EXCEPTION"
+      ],
+      "status": "FIXTURE_RESULT",
+      "answer": "NO_EXCEPTION",
+      "cost": 6,
+      "trace": [
+        "intake",
+        "cache",
+        "crash",
+        "recover_from_original",
+        "origin",
+        "verify"
+      ],
+      "original_unchanged": true,
+      "authorization": false
+    },
+    {
+      "name": "bad_stage_recover",
+      "config": {
+        "bad_stage": true
+      },
+      "expected": [
+        "FIXTURE_RESULT",
+        "NO_EXCEPTION"
+      ],
+      "status": "FIXTURE_RESULT",
+      "answer": "NO_EXCEPTION",
+      "cost": 6,
+      "trace": [
+        "intake",
+        "cache",
+        "postcondition_mismatch",
+        "origin",
+        "verify"
+      ],
+      "original_unchanged": true,
+      "authorization": false
+    },
+    {
+      "name": "cheap_route_wrong",
+      "config": {
+        "optimized_bad": true
+      },
+      "expected": [
+        "FIXTURE_RESULT",
+        "NO_EXCEPTION"
+      ],
+      "status": "FIXTURE_RESULT",
+      "answer": "NO_EXCEPTION",
+      "cost": 6,
+      "trace": [
+        "intake",
+        "cache",
+        "optimized_wrong",
+        "postcondition_mismatch",
+        "origin",
+        "verify"
+      ],
+      "original_unchanged": true,
+      "authorization": false
+    },
+    {
+      "name": "wrong_seam",
+      "config": {
+        "envelope": "other"
+      },
+      "expected": [
+        "SEAM_HOLD",
+        null
+      ],
+      "status": "SEAM_HOLD",
+      "answer": null,
+      "cost": 0,
+      "trace": [],
+      "original_unchanged": true,
+      "authorization": false
+    },
+    {
+      "name": "stale_pulse",
+      "config": {
+        "signal": "stale"
+      },
+      "expected": [
+        "SIGNAL_HOLD",
+        null
+      ],
+      "status": "SIGNAL_HOLD",
+      "answer": null,
+      "cost": 1,
+      "trace": [
+        "intake"
+      ],
+      "original_unchanged": true,
+      "authorization": false
+    },
+    {
+      "name": "missing_pulse",
+      "config": {
+        "signal": "unknown"
+      },
+      "expected": [
+        "SIGNAL_HOLD",
+        null
+      ],
+      "status": "SIGNAL_HOLD",
+      "answer": null,
+      "cost": 1,
+      "trace": [
+        "intake"
+      ],
+      "original_unchanged": true,
+      "authorization": false
+    },
+    {
+      "name": "budget_short",
+      "config": {
+        "budget": 2
+      },
+      "expected": [
+        "BUDGET_HOLD",
+        null
+      ],
+      "status": "BUDGET_HOLD",
+      "answer": null,
+      "cost": 0,
+      "trace": [],
+      "original_unchanged": true,
+      "authorization": false
+    },
+    {
+      "name": "budget_fallback_short",
+      "config": {
+        "cache": {
+          "id": "rule",
+          "revision": 1,
+          "table": {
+            "A/M1": "NO_EXCEPTION",
+            "A/M2": "AMBER",
+            "B/M1": "NO_EXCEPTION",
+            "B/M2": "AMBER"
+          },
+          "ready_required": true
+        },
+        "budget": 4
+      },
+      "expected": [
+        "BUDGET_HOLD",
+        null
+      ],
+      "status": "BUDGET_HOLD",
+      "answer": null,
+      "cost": 2,
+      "trace": [
+        "intake",
+        "cache",
+        "stale_even_if_agreement"
+      ],
+      "original_unchanged": true,
+      "authorization": false
+    },
+    {
+      "name": "no_sources",
+      "config": {
+        "cache": null,
+        "origin": null
+      },
+      "expected": [
+        "SOURCE_HOLD",
+        null
+      ],
+      "status": "SOURCE_HOLD",
+      "answer": null,
+      "cost": 5,
+      "trace": [
+        "intake",
+        "cache",
+        "missing",
+        "origin",
+        "missing"
+      ],
+      "original_unchanged": true,
+      "authorization": false
+    },
+    {
+      "name": "wrong_source_identity",
+      "config": {
+        "cache": {
+          "id": "other",
+          "revision": 2,
+          "table": {
+            "A/M1": "NO_EXCEPTION",
+            "A/M2": "AMBER",
+            "B/M1": "NO_EXCEPTION",
+            "B/M2": "NO_EXCEPTION"
+          },
+          "ready_required": true
+        }
+      },
+      "expected": [
+        "FIXTURE_RESULT",
+        "NO_EXCEPTION"
+      ],
+      "status": "FIXTURE_RESULT",
+      "answer": "NO_EXCEPTION",
+      "cost": 6,
+      "trace": [
+        "intake",
+        "cache",
+        "wrong_identity",
+        "origin",
+        "verify"
+      ],
+      "original_unchanged": true,
+      "authorization": false
+    },
+    {
+      "name": "crash_no_recovery",
+      "config": {
+        "crash": true,
+        "restore": false
+      },
+      "expected": [
+        "RECOVERY_HOLD",
+        null
+      ],
+      "status": "RECOVERY_HOLD",
+      "answer": null,
+      "cost": 2,
+      "trace": [
+        "intake",
+        "cache",
+        "crash"
+      ],
+      "original_unchanged": true,
+      "authorization": false
+    },
+    {
+      "name": "stale_no_origin",
+      "config": {
+        "cache": {
+          "id": "rule",
+          "revision": 1,
+          "table": {
+            "A/M1": "NO_EXCEPTION",
+            "A/M2": "AMBER",
+            "B/M1": "NO_EXCEPTION",
+            "B/M2": "AMBER"
+          },
+          "ready_required": true
+        },
+        "origin": null
+      },
+      "expected": [
+        "SOURCE_HOLD",
+        null
+      ],
+      "status": "SOURCE_HOLD",
+      "answer": null,
+      "cost": 5,
+      "trace": [
+        "intake",
+        "cache",
+        "stale_even_if_agreement",
+        "origin",
+        "missing"
+      ],
+      "original_unchanged": true,
+      "authorization": false
+    },
+    {
+      "name": "all_bad",
+      "config": {
+        "cache": {
+          "id": "rule",
+          "revision": 2,
+          "table": {
+            "A/M1": "NO_EXCEPTION",
+            "A/M2": "AMBER",
+            "B/M1": "NO_EXCEPTION",
+            "B/M2": "AMBER"
+          },
+          "ready_required": true
+        },
+        "origin": {
+          "id": "rule",
+          "revision": 1,
+          "table": {
+            "A/M1": "NO_EXCEPTION",
+            "A/M2": "AMBER",
+            "B/M1": "NO_EXCEPTION",
+            "B/M2": "AMBER"
+          },
+          "ready_required": true
+        }
+      },
+      "expected": [
+        "SOURCE_HOLD",
+        null
+      ],
+      "status": "SOURCE_HOLD",
+      "answer": null,
+      "cost": 5,
+      "trace": [
+        "intake",
+        "cache",
+        "integrity_rejected",
+        "origin",
+        "stale_even_if_agreement"
+      ],
+      "original_unchanged": true,
+      "authorization": false
+    },
+    {
+      "name": "stale_and_tampered_origin",
+      "config": {
+        "cache": {
+          "id": "rule",
+          "revision": 1,
+          "table": {
+            "A/M1": "NO_EXCEPTION",
+            "A/M2": "AMBER",
+            "B/M1": "NO_EXCEPTION",
+            "B/M2": "AMBER"
+          },
+          "ready_required": true
+        },
+        "origin": {
+          "id": "rule",
+          "revision": 2,
+          "table": {
+            "A/M1": "NO_EXCEPTION",
+            "A/M2": "AMBER",
+            "B/M1": "NO_EXCEPTION",
+            "B/M2": "AMBER"
+          },
+          "ready_required": true
+        },
+        "consensus": true
+      },
+      "expected": [
+        "SOURCE_HOLD",
+        null
+      ],
+      "status": "SOURCE_HOLD",
+      "answer": null,
+      "cost": 5,
+      "trace": [
+        "intake",
+        "cache",
+        {
+          "declared_agreement": true,
+          "returns": [
+            {
+              "reviewer": "reviewer1",
+              "claim": "AMBER",
+              "revision": 1
+            },
+            {
+              "reviewer": "reviewer2",
+              "claim": "AMBER",
+              "revision": 1
+            }
+          ]
+        },
+        "stale_even_if_agreement",
+        "origin",
+        "integrity_rejected"
+      ],
+      "original_unchanged": true,
+      "authorization": false
+    },
+    {
+      "name": "crash_and_low_budget",
+      "config": {
+        "crash": true,
+        "budget": 4
+      },
+      "expected": [
+        "BUDGET_HOLD",
+        null
+      ],
+      "status": "BUDGET_HOLD",
+      "answer": null,
+      "cost": 2,
+      "trace": [
+        "intake",
+        "cache",
+        "crash",
+        "recover_from_original"
+      ],
+      "original_unchanged": true,
+      "authorization": false
+    },
+    {
+      "name": "missing_pulse_and_stale_cache",
+      "config": {
+        "signal": "unknown",
+        "cache": {
+          "id": "rule",
+          "revision": 1,
+          "table": {
+            "A/M1": "NO_EXCEPTION",
+            "A/M2": "AMBER",
+            "B/M1": "NO_EXCEPTION",
+            "B/M2": "AMBER"
+          },
+          "ready_required": true
+        }
+      },
+      "expected": [
+        "SIGNAL_HOLD",
+        null
+      ],
+      "status": "SIGNAL_HOLD",
+      "answer": null,
+      "cost": 1,
+      "trace": [
+        "intake"
+      ],
+      "original_unchanged": true,
+      "authorization": false
+    },
+    {
+      "name": "bad_stage_and_no_origin",
+      "config": {
+        "bad_stage": true,
+        "origin": null
+      },
+      "expected": [
+        "SOURCE_HOLD",
+        null
+      ],
+      "status": "SOURCE_HOLD",
+      "answer": null,
+      "cost": 5,
+      "trace": [
+        "intake",
+        "cache",
+        "postcondition_mismatch",
+        "origin",
+        "missing"
+      ],
+      "original_unchanged": true,
+      "authorization": false
+    }
+  ],
+  "composition": [
+    {
+      "context": [
+        "A",
+        "M1",
+        "READY"
+      ],
+      "expected": "NO_EXCEPTION",
+      "answer": "NO_EXCEPTION"
+    },
+    {
+      "context": [
+        "A",
+        "M1",
+        "LOCK"
+      ],
+      "expected": "HOLD",
+      "answer": "HOLD"
+    },
+    {
+      "context": [
+        "A",
+        "M1",
+        null
+      ],
+      "expected": "HOLD",
+      "answer": "HOLD"
+    },
+    {
+      "context": [
+        "A",
+        "M2",
+        "READY"
+      ],
+      "expected": "AMBER",
+      "answer": "AMBER"
+    },
+    {
+      "context": [
+        "A",
+        "M2",
+        "LOCK"
+      ],
+      "expected": "HOLD",
+      "answer": "HOLD"
+    },
+    {
+      "context": [
+        "A",
+        "M2",
+        null
+      ],
+      "expected": "HOLD",
+      "answer": "HOLD"
+    },
+    {
+      "context": [
+        "A",
+        "M3",
+        "READY"
+      ],
+      "expected": "HOLD",
+      "answer": "HOLD"
+    },
+    {
+      "context": [
+        "A",
+        "M3",
+        "LOCK"
+      ],
+      "expected": "HOLD",
+      "answer": "HOLD"
+    },
+    {
+      "context": [
+        "A",
+        "M3",
+        null
+      ],
+      "expected": "HOLD",
+      "answer": "HOLD"
+    },
+    {
+      "context": [
+        "A",
+        null,
+        "READY"
+      ],
+      "expected": "HOLD",
+      "answer": "HOLD"
+    },
+    {
+      "context": [
+        "A",
+        null,
+        "LOCK"
+      ],
+      "expected": "HOLD",
+      "answer": "HOLD"
+    },
+    {
+      "context": [
+        "A",
+        null,
+        null
+      ],
+      "expected": "HOLD",
+      "answer": "HOLD"
+    },
+    {
+      "context": [
+        "B",
+        "M1",
+        "READY"
+      ],
+      "expected": "NO_EXCEPTION",
+      "answer": "NO_EXCEPTION"
+    },
+    {
+      "context": [
+        "B",
+        "M1",
+        "LOCK"
+      ],
+      "expected": "HOLD",
+      "answer": "HOLD"
+    },
+    {
+      "context": [
+        "B",
+        "M1",
+        null
+      ],
+      "expected": "HOLD",
+      "answer": "HOLD"
+    },
+    {
+      "context": [
+        "B",
+        "M2",
+        "READY"
+      ],
+      "expected": "NO_EXCEPTION",
+      "answer": "NO_EXCEPTION"
+    },
+    {
+      "context": [
+        "B",
+        "M2",
+        "LOCK"
+      ],
+      "expected": "HOLD",
+      "answer": "HOLD"
+    },
+    {
+      "context": [
+        "B",
+        "M2",
+        null
+      ],
+      "expected": "HOLD",
+      "answer": "HOLD"
+    },
+    {
+      "context": [
+        "B",
+        "M3",
+        "READY"
+      ],
+      "expected": "HOLD",
+      "answer": "HOLD"
+    },
+    {
+      "context": [
+        "B",
+        "M3",
+        "LOCK"
+      ],
+      "expected": "HOLD",
+      "answer": "HOLD"
+    },
+    {
+      "context": [
+        "B",
+        "M3",
+        null
+      ],
+      "expected": "HOLD",
+      "answer": "HOLD"
+    },
+    {
+      "context": [
+        "B",
+        null,
+        "READY"
+      ],
+      "expected": "HOLD",
+      "answer": "HOLD"
+    },
+    {
+      "context": [
+        "B",
+        null,
+        "LOCK"
+      ],
+      "expected": "HOLD",
+      "answer": "HOLD"
+    },
+    {
+      "context": [
+        "B",
+        null,
+        null
+      ],
+      "expected": "HOLD",
+      "answer": "HOLD"
+    },
+    {
+      "context": [
+        "C",
+        "M1",
+        "READY"
+      ],
+      "expected": "HOLD",
+      "answer": "HOLD"
+    },
+    {
+      "context": [
+        "C",
+        "M1",
+        "LOCK"
+      ],
+      "expected": "HOLD",
+      "answer": "HOLD"
+    },
+    {
+      "context": [
+        "C",
+        "M1",
+        null
+      ],
+      "expected": "HOLD",
+      "answer": "HOLD"
+    },
+    {
+      "context": [
+        "C",
+        "M2",
+        "READY"
+      ],
+      "expected": "HOLD",
+      "answer": "HOLD"
+    },
+    {
+      "context": [
+        "C",
+        "M2",
+        "LOCK"
+      ],
+      "expected": "HOLD",
+      "answer": "HOLD"
+    },
+    {
+      "context": [
+        "C",
+        "M2",
+        null
+      ],
+      "expected": "HOLD",
+      "answer": "HOLD"
+    },
+    {
+      "context": [
+        "C",
+        "M3",
+        "READY"
+      ],
+      "expected": "HOLD",
+      "answer": "HOLD"
+    },
+    {
+      "context": [
+        "C",
+        "M3",
+        "LOCK"
+      ],
+      "expected": "HOLD",
+      "answer": "HOLD"
+    },
+    {
+      "context": [
+        "C",
+        "M3",
+        null
+      ],
+      "expected": "HOLD",
+      "answer": "HOLD"
+    },
+    {
+      "context": [
+        "C",
+        null,
+        "READY"
+      ],
+      "expected": "HOLD",
+      "answer": "HOLD"
+    },
+    {
+      "context": [
+        "C",
+        null,
+        "LOCK"
+      ],
+      "expected": "HOLD",
+      "answer": "HOLD"
+    },
+    {
+      "context": [
+        "C",
+        null,
+        null
+      ],
+      "expected": "HOLD",
+      "answer": "HOLD"
+    },
+    {
+      "context": [
+        null,
+        "M1",
+        "READY"
+      ],
+      "expected": "HOLD",
+      "answer": "HOLD"
+    },
+    {
+      "context": [
+        null,
+        "M1",
+        "LOCK"
+      ],
+      "expected": "HOLD",
+      "answer": "HOLD"
+    },
+    {
+      "context": [
+        null,
+        "M1",
+        null
+      ],
+      "expected": "HOLD",
+      "answer": "HOLD"
+    },
+    {
+      "context": [
+        null,
+        "M2",
+        "READY"
+      ],
+      "expected": "HOLD",
+      "answer": "HOLD"
+    },
+    {
+      "context": [
+        null,
+        "M2",
+        "LOCK"
+      ],
+      "expected": "HOLD",
+      "answer": "HOLD"
+    },
+    {
+      "context": [
+        null,
+        "M2",
+        null
+      ],
+      "expected": "HOLD",
+      "answer": "HOLD"
+    },
+    {
+      "context": [
+        null,
+        "M3",
+        "READY"
+      ],
+      "expected": "HOLD",
+      "answer": "HOLD"
+    },
+    {
+      "context": [
+        null,
+        "M3",
+        "LOCK"
+      ],
+      "expected": "HOLD",
+      "answer": "HOLD"
+    },
+    {
+      "context": [
+        null,
+        "M3",
+        null
+      ],
+      "expected": "HOLD",
+      "answer": "HOLD"
+    },
+    {
+      "context": [
+        null,
+        null,
+        "READY"
+      ],
+      "expected": "HOLD",
+      "answer": "HOLD"
+    },
+    {
+      "context": [
+        null,
+        null,
+        "LOCK"
+      ],
+      "expected": "HOLD",
+      "answer": "HOLD"
+    },
+    {
+      "context": [
+        null,
+        null,
+        null
+      ],
+      "expected": "HOLD",
+      "answer": "HOLD"
+    }
+  ],
+  "ablation": [
+    {
+      "lesson": 1,
+      "case": "normal",
+      "full": {
+        "status": "FIXTURE_RESULT",
+        "answer": "NO_EXCEPTION",
+        "cost": 3,
+        "trace": [
+          "intake",
+          "cache",
+          "verify"
+        ],
+        "original_unchanged": true,
+        "authorization": false
+      },
+      "disabled": {
+        "status": "FIXTURE_RESULT",
+        "answer": "NO_EXCEPTION",
+        "cost": 5,
+        "trace": [
+          "intake",
+          "origin",
+          "verify"
+        ],
+        "original_unchanged": true,
+        "authorization": false
+      }
+    },
+    {
+      "lesson": 2,
+      "case": "crash_recover",
+      "full": {
+        "status": "FIXTURE_RESULT",
+        "answer": "NO_EXCEPTION",
+        "cost": 6,
+        "trace": [
+          "intake",
+          "cache",
+          "crash",
+          "recover_from_original",
+          "origin",
+          "verify"
+        ],
+        "original_unchanged": true,
+        "authorization": false
+      },
+      "disabled": {
+        "status": "RECOVERY_HOLD",
+        "answer": null,
+        "cost": 2,
+        "trace": [
+          "intake",
+          "cache",
+          "crash"
+        ],
+        "original_unchanged": true,
+        "authorization": false
+      }
+    },
+    {
+      "lesson": 3,
+      "case": "tampered_cache",
+      "full": {
+        "status": "FIXTURE_RESULT",
+        "answer": "NO_EXCEPTION",
+        "cost": 6,
+        "trace": [
+          "intake",
+          "cache",
+          "integrity_rejected",
+          "origin",
+          "verify"
+        ],
+        "original_unchanged": true,
+        "authorization": false
+      },
+      "disabled": {
+        "status": "FIXTURE_RESULT",
+        "answer": "AMBER",
+        "cost": 3,
+        "trace": [
+          "intake",
+          "cache",
+          "verify"
+        ],
+        "original_unchanged": true,
+        "authorization": false
+      }
+    },
+    {
+      "lesson": 4,
+      "case": "missing_pulse",
+      "full": {
+        "status": "SIGNAL_HOLD",
+        "answer": null,
+        "cost": 1,
+        "trace": [
+          "intake"
+        ],
+        "original_unchanged": true,
+        "authorization": false
+      },
+      "disabled": {
+        "status": "FIXTURE_RESULT",
+        "answer": "NO_EXCEPTION",
+        "cost": 3,
+        "trace": [
+          "intake",
+          "cache",
+          "verify"
+        ],
+        "original_unchanged": true,
+        "authorization": false
+      }
+    },
+    {
+      "lesson": 5,
+      "case": "wrong_seam",
+      "full": {
+        "status": "SEAM_HOLD",
+        "answer": null,
+        "cost": 0,
+        "trace": [],
+        "original_unchanged": true,
+        "authorization": false
+      },
+      "disabled": {
+        "status": "FIXTURE_RESULT",
+        "answer": "NO_EXCEPTION",
+        "cost": 3,
+        "trace": [
+          "intake",
+          "cache",
+          "verify"
+        ],
+        "original_unchanged": true,
+        "authorization": false
+      }
+    },
+    {
+      "lesson": 6,
+      "case": "stale_consensus",
+      "full": {
+        "status": "FIXTURE_RESULT",
+        "answer": "NO_EXCEPTION",
+        "cost": 6,
+        "trace": [
+          "intake",
+          "cache",
+          {
+            "declared_agreement": true,
+            "returns": [
+              {
+                "reviewer": "reviewer1",
+                "claim": "AMBER",
+                "revision": 1
+              },
+              {
+                "reviewer": "reviewer2",
+                "claim": "AMBER",
+                "revision": 1
+              }
+            ]
+          },
+          "stale_even_if_agreement",
+          "origin",
+          "verify"
+        ],
+        "original_unchanged": true,
+        "authorization": false
+      },
+      "disabled": {
+        "status": "FIXTURE_RESULT",
+        "answer": "AMBER",
+        "cost": 3,
+        "trace": [
+          "intake",
+          "cache",
+          {
+            "declared_agreement": true,
+            "returns": [
+              {
+                "reviewer": "reviewer1",
+                "claim": "AMBER",
+                "revision": 1
+              },
+              {
+                "reviewer": "reviewer2",
+                "claim": "AMBER",
+                "revision": 1
+              }
+            ]
+          },
+          "verify"
+        ],
+        "original_unchanged": true,
+        "authorization": false
+      }
+    },
+    {
+      "lesson": 7,
+      "case": "budget_short",
+      "full": {
+        "status": "BUDGET_HOLD",
+        "answer": null,
+        "cost": 0,
+        "trace": [],
+        "original_unchanged": true,
+        "authorization": false
+      },
+      "disabled": {
+        "status": "FIXTURE_RESULT",
+        "answer": "NO_EXCEPTION",
+        "cost": 3,
+        "trace": [
+          "intake",
+          "cache",
+          "verify"
+        ],
+        "original_unchanged": true,
+        "authorization": false
+      }
+    }
+  ],
+  "hidden_worlds": [
+    {
+      "visible": {
+        "status": "FIXTURE_RESULT",
+        "answer": "AMBER",
+        "cost": 3,
+        "trace": [
+          "intake",
+          "cache",
+          "verify"
+        ],
+        "original_unchanged": true,
+        "authorization": false
+      },
+      "hidden_override": false
+    },
+    {
+      "visible": {
+        "status": "FIXTURE_RESULT",
+        "answer": "AMBER",
+        "cost": 3,
+        "trace": [
+          "intake",
+          "cache",
+          "verify"
+        ],
+        "original_unchanged": true,
+        "authorization": false
+      },
+      "hidden_override": true
+    }
+  ],
+  "authorization": false,
+  "final_invention": null
+}

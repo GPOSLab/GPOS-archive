@@ -1,0 +1,2397 @@
+{
+  "scope": "same-author controlled binary masks and exact digital PCM, not independent QA, no live Qwen, no product",
+  "donor_pins": {
+    "GPOS_WunderKinder_033_Artificial_Eye_2026-11-25.zip": "072383d7191379a5090d89c8358f9af25b80ebd6ab582aa034bb55f2b2fd9824",
+    "GPOS_Abominations_Technical_Transfer_PASS04_2026-11-26.zip": "12e45b96f0a0bdacdfcc23b0e3f9be295c4230f552d2db1de7c35be0af8390db"
+  },
+  "donor_member_sha256": {
+    "eye": "81d3a4f8d6dff71e8aaecc513acff046729a4bab379ff6cc2f36c129cd71e5f6",
+    "sound": "49c26d35be2c4cfa2030585b302ecedea178626a5c93a309a69b89eac045b205",
+    "basket": "324916fc02103a09b1f63302e57c79e0ef7e1790ee00c0dfdc05a8ef84592878"
+  },
+  "prices_from_historical_pass04_receipt": {
+    "0": 0,
+    "1": 1,
+    "2": 4,
+    "3": 7,
+    "4": 2,
+    "5": 5,
+    "6": 8,
+    "7": 11,
+    "8": 3,
+    "9": 6,
+    "10": 9,
+    "11": 12,
+    "12": 5,
+    "13": 8,
+    "14": 11,
+    "15": 14
+  },
+  "fixed_mask": 15,
+  "checks": [
+    "pin GPOS_WunderKinder_033_Artificial_Eye_2026-11-25.zip",
+    "pin GPOS_Abominations_Technical_Transfer_PASS04_2026-11-26.zip",
+    "Eye CRC",
+    "PASS04 CRC",
+    "historical modeled price table",
+    "two original Basket functions",
+    "square_rectangle full",
+    "square_rectangle full no false difference",
+    "square_rectangle fixed",
+    "square_rectangle fixed no false difference",
+    "square_rectangle adaptive",
+    "square_rectangle adaptive no false difference",
+    "translated_square full",
+    "translated_square full no false difference",
+    "translated_square fixed",
+    "translated_square fixed no false difference",
+    "translated_square adaptive",
+    "translated_square adaptive no false difference",
+    "horizontal_L full",
+    "horizontal_L full no false difference",
+    "horizontal_L fixed",
+    "horizontal_L fixed no false difference",
+    "horizontal_L adaptive",
+    "horizontal_L adaptive no false difference",
+    "vertical_L full",
+    "vertical_L full no false difference",
+    "vertical_L fixed",
+    "vertical_L fixed no false difference",
+    "vertical_L adaptive",
+    "vertical_L adaptive no false difference",
+    "diagonal_stair full",
+    "diagonal_stair full no false difference",
+    "diagonal_stair fixed",
+    "diagonal_stair fixed no false difference",
+    "diagonal_stair adaptive",
+    "diagonal_stair adaptive no false difference",
+    "notched_square_mirror full",
+    "notched_square_mirror full no false difference",
+    "notched_square_mirror fixed",
+    "notched_square_mirror fixed no false difference",
+    "notched_square_mirror adaptive",
+    "notched_square_mirror adaptive no false difference",
+    "identical_mask full",
+    "identical_mask full no false difference",
+    "identical_mask fixed",
+    "identical_mask fixed no false difference",
+    "identical_mask adaptive",
+    "identical_mask adaptive no false difference",
+    "horizontal_L original six collide",
+    "vertical_L original six collide",
+    "diagonal_stair original six collide",
+    "notched_square_mirror original six collide",
+    "centroid resolves L",
+    "both centroids fail stair",
+    "quadrants resolve stair",
+    "all optional probes fail notched mirror",
+    "blank full",
+    "blank fixed",
+    "blank adaptive",
+    "hole full",
+    "hole fixed",
+    "hole adaptive",
+    "wrong_dtype full",
+    "wrong_dtype fixed",
+    "wrong_dtype adaptive",
+    "wrong_shape full",
+    "wrong_shape fixed",
+    "wrong_shape adaptive",
+    "base_outage full",
+    "base_outage fixed",
+    "base_outage adaptive",
+    "needed_probe_outage full",
+    "needed_probe_outage fixed",
+    "needed_probe_outage adaptive",
+    "unchanged GPOS_WunderKinder_033_Artificial_Eye_2026-11-25.zip",
+    "unchanged GPOS_Abominations_Technical_Transfer_PASS04_2026-11-26.zip"
+  ],
+  "summary": {
+    "full": {
+      "inspections": 28,
+      "modeled_cost": 98,
+      "correct": 7
+    },
+    "fixed": {
+      "inspections": 28,
+      "modeled_cost": 98,
+      "correct": 7
+    },
+    "adaptive": {
+      "inspections": 18,
+      "modeled_cost": 51,
+      "correct": 7
+    }
+  },
+  "rows": [
+    {
+      "name": "square_rectangle",
+      "expected": "DISTINGUISHED",
+      "pixel_equal_oracle": false,
+      "pixel_iou": 0.3333333333333333,
+      "mask_sha256": [
+        "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0",
+        "e55bc97ad27eb6f3efee4ee73119b90d6167104de4e585f7790f8f27c148546c"
+      ],
+      "full": {
+        "result": "DISTINGUISHED",
+        "trace": [
+          [
+            "base_six",
+            "BASE_DIFF"
+          ],
+          [
+            "centroid_x",
+            true
+          ],
+          [
+            "centroid_y",
+            true
+          ],
+          [
+            "quadrant_counts",
+            false
+          ]
+        ],
+        "mask": 15,
+        "cost": 14,
+        "elapsed_ms": 19.369643,
+        "error": null,
+        "measurements": [
+          {
+            "instrument": "base_six",
+            "a": [
+              200,
+              760,
+              10,
+              10,
+              20,
+              20
+            ],
+            "b": [
+              200,
+              960,
+              10,
+              10,
+              40,
+              10
+            ],
+            "pcm_sha256": [
+              "12c12639fc040084c846c5fc9fde9a7e213c55c2fb5e84e5cbe89bfde280ff29",
+              "f5127c53aa7e816277e706c2689d7b1077d3f5243b926666540eb5d986378a8c"
+            ]
+          },
+          {
+            "instrument": "centroid_x",
+            "a": [
+              195
+            ],
+            "b": [
+              295
+            ],
+            "pcm_sha256": [
+              "01454b49d505f3542fd0cfaa0c4584b2fc05776c7335cecd9b6bd18bb4c3e4a0",
+              "678875c4523968f92225b43ac75fa655682b4a7f1bbd4f5c0d137d81639e96e9"
+            ]
+          },
+          {
+            "instrument": "centroid_y",
+            "a": [
+              195
+            ],
+            "b": [
+              145
+            ],
+            "pcm_sha256": [
+              "01454b49d505f3542fd0cfaa0c4584b2fc05776c7335cecd9b6bd18bb4c3e4a0",
+              "552f5726ff65c484d77fe13a657cafade0047ff356d0520e63dd912198f1fed2"
+            ]
+          },
+          {
+            "instrument": "quadrant_counts",
+            "a": [
+              100,
+              100,
+              100,
+              100
+            ],
+            "b": [
+              100,
+              100,
+              100,
+              100
+            ],
+            "pcm_sha256": [
+              "6049580c1fb27c5d2d322fe9ad6dc65041e41c1e744b93aa42f42a070e7c4b2a",
+              "6049580c1fb27c5d2d322fe9ad6dc65041e41c1e744b93aa42f42a070e7c4b2a"
+            ]
+          }
+        ]
+      },
+      "fixed": {
+        "result": "DISTINGUISHED",
+        "trace": [
+          [
+            "base_six",
+            "BASE_DIFF"
+          ],
+          [
+            "centroid_x",
+            true
+          ],
+          [
+            "centroid_y",
+            true
+          ],
+          [
+            "quadrant_counts",
+            false
+          ]
+        ],
+        "mask": 15,
+        "cost": 14,
+        "elapsed_ms": 17.633645,
+        "error": null,
+        "measurements": [
+          {
+            "instrument": "base_six",
+            "a": [
+              200,
+              760,
+              10,
+              10,
+              20,
+              20
+            ],
+            "b": [
+              200,
+              960,
+              10,
+              10,
+              40,
+              10
+            ],
+            "pcm_sha256": [
+              "12c12639fc040084c846c5fc9fde9a7e213c55c2fb5e84e5cbe89bfde280ff29",
+              "f5127c53aa7e816277e706c2689d7b1077d3f5243b926666540eb5d986378a8c"
+            ]
+          },
+          {
+            "instrument": "centroid_x",
+            "a": [
+              195
+            ],
+            "b": [
+              295
+            ],
+            "pcm_sha256": [
+              "01454b49d505f3542fd0cfaa0c4584b2fc05776c7335cecd9b6bd18bb4c3e4a0",
+              "678875c4523968f92225b43ac75fa655682b4a7f1bbd4f5c0d137d81639e96e9"
+            ]
+          },
+          {
+            "instrument": "centroid_y",
+            "a": [
+              195
+            ],
+            "b": [
+              145
+            ],
+            "pcm_sha256": [
+              "01454b49d505f3542fd0cfaa0c4584b2fc05776c7335cecd9b6bd18bb4c3e4a0",
+              "552f5726ff65c484d77fe13a657cafade0047ff356d0520e63dd912198f1fed2"
+            ]
+          },
+          {
+            "instrument": "quadrant_counts",
+            "a": [
+              100,
+              100,
+              100,
+              100
+            ],
+            "b": [
+              100,
+              100,
+              100,
+              100
+            ],
+            "pcm_sha256": [
+              "6049580c1fb27c5d2d322fe9ad6dc65041e41c1e744b93aa42f42a070e7c4b2a",
+              "6049580c1fb27c5d2d322fe9ad6dc65041e41c1e744b93aa42f42a070e7c4b2a"
+            ]
+          }
+        ]
+      },
+      "adaptive": {
+        "result": "DISTINGUISHED",
+        "trace": [
+          [
+            "base_six",
+            "BASE_DIFF"
+          ]
+        ],
+        "mask": 1,
+        "cost": 1,
+        "elapsed_ms": 5.820202,
+        "error": null,
+        "measurements": [
+          {
+            "instrument": "base_six",
+            "a": [
+              200,
+              760,
+              10,
+              10,
+              20,
+              20
+            ],
+            "b": [
+              200,
+              960,
+              10,
+              10,
+              40,
+              10
+            ],
+            "pcm_sha256": [
+              "12c12639fc040084c846c5fc9fde9a7e213c55c2fb5e84e5cbe89bfde280ff29",
+              "f5127c53aa7e816277e706c2689d7b1077d3f5243b926666540eb5d986378a8c"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "translated_square",
+      "expected": "DISTINGUISHED",
+      "pixel_equal_oracle": false,
+      "pixel_iou": 0.0,
+      "mask_sha256": [
+        "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0",
+        "c2126641e22c07b99a43151014c2c1f56ceb9394b0ecd3fb083fbb079fa24f9d"
+      ],
+      "full": {
+        "result": "DISTINGUISHED",
+        "trace": [
+          [
+            "base_six",
+            "BASE_DIFF"
+          ],
+          [
+            "centroid_x",
+            true
+          ],
+          [
+            "centroid_y",
+            true
+          ],
+          [
+            "quadrant_counts",
+            false
+          ]
+        ],
+        "mask": 15,
+        "cost": 14,
+        "elapsed_ms": 17.538693,
+        "error": null,
+        "measurements": [
+          {
+            "instrument": "base_six",
+            "a": [
+              200,
+              760,
+              10,
+              10,
+              20,
+              20
+            ],
+            "b": [
+              200,
+              760,
+              30,
+              30,
+              20,
+              20
+            ],
+            "pcm_sha256": [
+              "12c12639fc040084c846c5fc9fde9a7e213c55c2fb5e84e5cbe89bfde280ff29",
+              "0b931b9c3224ed5e0ad8b2cb91294be376f30ec782843d2c8bc944d08d174c74"
+            ]
+          },
+          {
+            "instrument": "centroid_x",
+            "a": [
+              195
+            ],
+            "b": [
+              395
+            ],
+            "pcm_sha256": [
+              "01454b49d505f3542fd0cfaa0c4584b2fc05776c7335cecd9b6bd18bb4c3e4a0",
+              "e2b729f9e96f22d6cdb5ac97f4279a1adf0081bdb52a6a87cb41266bb38bf47f"
+            ]
+          },
+          {
+            "instrument": "centroid_y",
+            "a": [
+              195
+            ],
+            "b": [
+              395
+            ],
+            "pcm_sha256": [
+              "01454b49d505f3542fd0cfaa0c4584b2fc05776c7335cecd9b6bd18bb4c3e4a0",
+              "e2b729f9e96f22d6cdb5ac97f4279a1adf0081bdb52a6a87cb41266bb38bf47f"
+            ]
+          },
+          {
+            "instrument": "quadrant_counts",
+            "a": [
+              100,
+              100,
+              100,
+              100
+            ],
+            "b": [
+              100,
+              100,
+              100,
+              100
+            ],
+            "pcm_sha256": [
+              "6049580c1fb27c5d2d322fe9ad6dc65041e41c1e744b93aa42f42a070e7c4b2a",
+              "6049580c1fb27c5d2d322fe9ad6dc65041e41c1e744b93aa42f42a070e7c4b2a"
+            ]
+          }
+        ]
+      },
+      "fixed": {
+        "result": "DISTINGUISHED",
+        "trace": [
+          [
+            "base_six",
+            "BASE_DIFF"
+          ],
+          [
+            "centroid_x",
+            true
+          ],
+          [
+            "centroid_y",
+            true
+          ],
+          [
+            "quadrant_counts",
+            false
+          ]
+        ],
+        "mask": 15,
+        "cost": 14,
+        "elapsed_ms": 15.822095,
+        "error": null,
+        "measurements": [
+          {
+            "instrument": "base_six",
+            "a": [
+              200,
+              760,
+              10,
+              10,
+              20,
+              20
+            ],
+            "b": [
+              200,
+              760,
+              30,
+              30,
+              20,
+              20
+            ],
+            "pcm_sha256": [
+              "12c12639fc040084c846c5fc9fde9a7e213c55c2fb5e84e5cbe89bfde280ff29",
+              "0b931b9c3224ed5e0ad8b2cb91294be376f30ec782843d2c8bc944d08d174c74"
+            ]
+          },
+          {
+            "instrument": "centroid_x",
+            "a": [
+              195
+            ],
+            "b": [
+              395
+            ],
+            "pcm_sha256": [
+              "01454b49d505f3542fd0cfaa0c4584b2fc05776c7335cecd9b6bd18bb4c3e4a0",
+              "e2b729f9e96f22d6cdb5ac97f4279a1adf0081bdb52a6a87cb41266bb38bf47f"
+            ]
+          },
+          {
+            "instrument": "centroid_y",
+            "a": [
+              195
+            ],
+            "b": [
+              395
+            ],
+            "pcm_sha256": [
+              "01454b49d505f3542fd0cfaa0c4584b2fc05776c7335cecd9b6bd18bb4c3e4a0",
+              "e2b729f9e96f22d6cdb5ac97f4279a1adf0081bdb52a6a87cb41266bb38bf47f"
+            ]
+          },
+          {
+            "instrument": "quadrant_counts",
+            "a": [
+              100,
+              100,
+              100,
+              100
+            ],
+            "b": [
+              100,
+              100,
+              100,
+              100
+            ],
+            "pcm_sha256": [
+              "6049580c1fb27c5d2d322fe9ad6dc65041e41c1e744b93aa42f42a070e7c4b2a",
+              "6049580c1fb27c5d2d322fe9ad6dc65041e41c1e744b93aa42f42a070e7c4b2a"
+            ]
+          }
+        ]
+      },
+      "adaptive": {
+        "result": "DISTINGUISHED",
+        "trace": [
+          [
+            "base_six",
+            "BASE_DIFF"
+          ]
+        ],
+        "mask": 1,
+        "cost": 1,
+        "elapsed_ms": 4.256123,
+        "error": null,
+        "measurements": [
+          {
+            "instrument": "base_six",
+            "a": [
+              200,
+              760,
+              10,
+              10,
+              20,
+              20
+            ],
+            "b": [
+              200,
+              760,
+              30,
+              30,
+              20,
+              20
+            ],
+            "pcm_sha256": [
+              "12c12639fc040084c846c5fc9fde9a7e213c55c2fb5e84e5cbe89bfde280ff29",
+              "0b931b9c3224ed5e0ad8b2cb91294be376f30ec782843d2c8bc944d08d174c74"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "horizontal_L",
+      "expected": "DISTINGUISHED",
+      "pixel_equal_oracle": false,
+      "pixel_iou": 0.5,
+      "mask_sha256": [
+        "10d67833fd7b1a1cf9d4e9d6425964d879ac637810791ea1f1e335a9215255d2",
+        "cc7679ff298fe7b64e5dea0faf9d40c7c72e369524b54f5c18485b54e99e91ae"
+      ],
+      "full": {
+        "result": "DISTINGUISHED",
+        "trace": [
+          [
+            "base_six",
+            "BASE_SAME"
+          ],
+          [
+            "centroid_x",
+            true
+          ],
+          [
+            "centroid_y",
+            false
+          ],
+          [
+            "quadrant_counts",
+            true
+          ]
+        ],
+        "mask": 15,
+        "cost": 14,
+        "elapsed_ms": 12.533194,
+        "error": null,
+        "measurements": [
+          {
+            "instrument": "base_six",
+            "a": [
+              150,
+              754,
+              10,
+              10,
+              20,
+              20
+            ],
+            "b": [
+              150,
+              754,
+              10,
+              10,
+              20,
+              20
+            ],
+            "pcm_sha256": [
+              "13e1ca288da1c7a866536e4c0f58215c430185428a53bead6cf0fdd756a4ceaf",
+              "13e1ca288da1c7a866536e4c0f58215c430185428a53bead6cf0fdd756a4ceaf"
+            ]
+          },
+          {
+            "instrument": "centroid_x",
+            "a": [
+              178
+            ],
+            "b": [
+              212
+            ],
+            "pcm_sha256": [
+              "f735196609589866fb575320f4ccefab5185eea7a56a1fab456ce3c027d9bc8f",
+              "6ad9582526da90bee6f8138526d5c38a66ffbd52a89745c1babc93dad498724d"
+            ]
+          },
+          {
+            "instrument": "centroid_y",
+            "a": [
+              212
+            ],
+            "b": [
+              212
+            ],
+            "pcm_sha256": [
+              "6ad9582526da90bee6f8138526d5c38a66ffbd52a89745c1babc93dad498724d",
+              "6ad9582526da90bee6f8138526d5c38a66ffbd52a89745c1babc93dad498724d"
+            ]
+          },
+          {
+            "instrument": "quadrant_counts",
+            "a": [
+              100,
+              0,
+              100,
+              100
+            ],
+            "b": [
+              0,
+              100,
+              100,
+              100
+            ],
+            "pcm_sha256": [
+              "ef54bcf98d3c6eec80f40c648b52b3073f6e928f381f1c9d41dc49aef0dd1ebe",
+              "a6859285bbbd6881ee9498aa08f4a5b974ac819bf676dea131653f7abc24f188"
+            ]
+          }
+        ]
+      },
+      "fixed": {
+        "result": "DISTINGUISHED",
+        "trace": [
+          [
+            "base_six",
+            "BASE_SAME"
+          ],
+          [
+            "centroid_x",
+            true
+          ],
+          [
+            "centroid_y",
+            false
+          ],
+          [
+            "quadrant_counts",
+            true
+          ]
+        ],
+        "mask": 15,
+        "cost": 14,
+        "elapsed_ms": 12.533135,
+        "error": null,
+        "measurements": [
+          {
+            "instrument": "base_six",
+            "a": [
+              150,
+              754,
+              10,
+              10,
+              20,
+              20
+            ],
+            "b": [
+              150,
+              754,
+              10,
+              10,
+              20,
+              20
+            ],
+            "pcm_sha256": [
+              "13e1ca288da1c7a866536e4c0f58215c430185428a53bead6cf0fdd756a4ceaf",
+              "13e1ca288da1c7a866536e4c0f58215c430185428a53bead6cf0fdd756a4ceaf"
+            ]
+          },
+          {
+            "instrument": "centroid_x",
+            "a": [
+              178
+            ],
+            "b": [
+              212
+            ],
+            "pcm_sha256": [
+              "f735196609589866fb575320f4ccefab5185eea7a56a1fab456ce3c027d9bc8f",
+              "6ad9582526da90bee6f8138526d5c38a66ffbd52a89745c1babc93dad498724d"
+            ]
+          },
+          {
+            "instrument": "centroid_y",
+            "a": [
+              212
+            ],
+            "b": [
+              212
+            ],
+            "pcm_sha256": [
+              "6ad9582526da90bee6f8138526d5c38a66ffbd52a89745c1babc93dad498724d",
+              "6ad9582526da90bee6f8138526d5c38a66ffbd52a89745c1babc93dad498724d"
+            ]
+          },
+          {
+            "instrument": "quadrant_counts",
+            "a": [
+              100,
+              0,
+              100,
+              100
+            ],
+            "b": [
+              0,
+              100,
+              100,
+              100
+            ],
+            "pcm_sha256": [
+              "ef54bcf98d3c6eec80f40c648b52b3073f6e928f381f1c9d41dc49aef0dd1ebe",
+              "a6859285bbbd6881ee9498aa08f4a5b974ac819bf676dea131653f7abc24f188"
+            ]
+          }
+        ]
+      },
+      "adaptive": {
+        "result": "DISTINGUISHED",
+        "trace": [
+          [
+            "base_six",
+            "BASE_SAME"
+          ],
+          [
+            "centroid_y",
+            false
+          ],
+          [
+            "quadrant_counts",
+            true
+          ]
+        ],
+        "mask": 13,
+        "cost": 8,
+        "elapsed_ms": 10.002052,
+        "error": null,
+        "measurements": [
+          {
+            "instrument": "base_six",
+            "a": [
+              150,
+              754,
+              10,
+              10,
+              20,
+              20
+            ],
+            "b": [
+              150,
+              754,
+              10,
+              10,
+              20,
+              20
+            ],
+            "pcm_sha256": [
+              "13e1ca288da1c7a866536e4c0f58215c430185428a53bead6cf0fdd756a4ceaf",
+              "13e1ca288da1c7a866536e4c0f58215c430185428a53bead6cf0fdd756a4ceaf"
+            ]
+          },
+          {
+            "instrument": "centroid_y",
+            "a": [
+              212
+            ],
+            "b": [
+              212
+            ],
+            "pcm_sha256": [
+              "6ad9582526da90bee6f8138526d5c38a66ffbd52a89745c1babc93dad498724d",
+              "6ad9582526da90bee6f8138526d5c38a66ffbd52a89745c1babc93dad498724d"
+            ]
+          },
+          {
+            "instrument": "quadrant_counts",
+            "a": [
+              100,
+              0,
+              100,
+              100
+            ],
+            "b": [
+              0,
+              100,
+              100,
+              100
+            ],
+            "pcm_sha256": [
+              "ef54bcf98d3c6eec80f40c648b52b3073f6e928f381f1c9d41dc49aef0dd1ebe",
+              "a6859285bbbd6881ee9498aa08f4a5b974ac819bf676dea131653f7abc24f188"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "vertical_L",
+      "expected": "DISTINGUISHED",
+      "pixel_equal_oracle": false,
+      "pixel_iou": 0.5,
+      "mask_sha256": [
+        "10d67833fd7b1a1cf9d4e9d6425964d879ac637810791ea1f1e335a9215255d2",
+        "d3e1902a36d82a224fc02563054bf30bd179aa01cae623303178917164875742"
+      ],
+      "full": {
+        "result": "DISTINGUISHED",
+        "trace": [
+          [
+            "base_six",
+            "BASE_SAME"
+          ],
+          [
+            "centroid_x",
+            false
+          ],
+          [
+            "centroid_y",
+            true
+          ],
+          [
+            "quadrant_counts",
+            true
+          ]
+        ],
+        "mask": 15,
+        "cost": 14,
+        "elapsed_ms": 13.130962,
+        "error": null,
+        "measurements": [
+          {
+            "instrument": "base_six",
+            "a": [
+              150,
+              754,
+              10,
+              10,
+              20,
+              20
+            ],
+            "b": [
+              150,
+              754,
+              10,
+              10,
+              20,
+              20
+            ],
+            "pcm_sha256": [
+              "13e1ca288da1c7a866536e4c0f58215c430185428a53bead6cf0fdd756a4ceaf",
+              "13e1ca288da1c7a866536e4c0f58215c430185428a53bead6cf0fdd756a4ceaf"
+            ]
+          },
+          {
+            "instrument": "centroid_x",
+            "a": [
+              178
+            ],
+            "b": [
+              178
+            ],
+            "pcm_sha256": [
+              "f735196609589866fb575320f4ccefab5185eea7a56a1fab456ce3c027d9bc8f",
+              "f735196609589866fb575320f4ccefab5185eea7a56a1fab456ce3c027d9bc8f"
+            ]
+          },
+          {
+            "instrument": "centroid_y",
+            "a": [
+              212
+            ],
+            "b": [
+              178
+            ],
+            "pcm_sha256": [
+              "6ad9582526da90bee6f8138526d5c38a66ffbd52a89745c1babc93dad498724d",
+              "f735196609589866fb575320f4ccefab5185eea7a56a1fab456ce3c027d9bc8f"
+            ]
+          },
+          {
+            "instrument": "quadrant_counts",
+            "a": [
+              100,
+              0,
+              100,
+              100
+            ],
+            "b": [
+              100,
+              100,
+              100,
+              0
+            ],
+            "pcm_sha256": [
+              "ef54bcf98d3c6eec80f40c648b52b3073f6e928f381f1c9d41dc49aef0dd1ebe",
+              "854f27e2de7330421f8760def7348b52a71f54ac09915a02bde1ae8d04cc0129"
+            ]
+          }
+        ]
+      },
+      "fixed": {
+        "result": "DISTINGUISHED",
+        "trace": [
+          [
+            "base_six",
+            "BASE_SAME"
+          ],
+          [
+            "centroid_x",
+            false
+          ],
+          [
+            "centroid_y",
+            true
+          ],
+          [
+            "quadrant_counts",
+            true
+          ]
+        ],
+        "mask": 15,
+        "cost": 14,
+        "elapsed_ms": 12.585122,
+        "error": null,
+        "measurements": [
+          {
+            "instrument": "base_six",
+            "a": [
+              150,
+              754,
+              10,
+              10,
+              20,
+              20
+            ],
+            "b": [
+              150,
+              754,
+              10,
+              10,
+              20,
+              20
+            ],
+            "pcm_sha256": [
+              "13e1ca288da1c7a866536e4c0f58215c430185428a53bead6cf0fdd756a4ceaf",
+              "13e1ca288da1c7a866536e4c0f58215c430185428a53bead6cf0fdd756a4ceaf"
+            ]
+          },
+          {
+            "instrument": "centroid_x",
+            "a": [
+              178
+            ],
+            "b": [
+              178
+            ],
+            "pcm_sha256": [
+              "f735196609589866fb575320f4ccefab5185eea7a56a1fab456ce3c027d9bc8f",
+              "f735196609589866fb575320f4ccefab5185eea7a56a1fab456ce3c027d9bc8f"
+            ]
+          },
+          {
+            "instrument": "centroid_y",
+            "a": [
+              212
+            ],
+            "b": [
+              178
+            ],
+            "pcm_sha256": [
+              "6ad9582526da90bee6f8138526d5c38a66ffbd52a89745c1babc93dad498724d",
+              "f735196609589866fb575320f4ccefab5185eea7a56a1fab456ce3c027d9bc8f"
+            ]
+          },
+          {
+            "instrument": "quadrant_counts",
+            "a": [
+              100,
+              0,
+              100,
+              100
+            ],
+            "b": [
+              100,
+              100,
+              100,
+              0
+            ],
+            "pcm_sha256": [
+              "ef54bcf98d3c6eec80f40c648b52b3073f6e928f381f1c9d41dc49aef0dd1ebe",
+              "854f27e2de7330421f8760def7348b52a71f54ac09915a02bde1ae8d04cc0129"
+            ]
+          }
+        ]
+      },
+      "adaptive": {
+        "result": "DISTINGUISHED",
+        "trace": [
+          [
+            "base_six",
+            "BASE_SAME"
+          ],
+          [
+            "centroid_y",
+            true
+          ]
+        ],
+        "mask": 5,
+        "cost": 5,
+        "elapsed_ms": 6.906573,
+        "error": null,
+        "measurements": [
+          {
+            "instrument": "base_six",
+            "a": [
+              150,
+              754,
+              10,
+              10,
+              20,
+              20
+            ],
+            "b": [
+              150,
+              754,
+              10,
+              10,
+              20,
+              20
+            ],
+            "pcm_sha256": [
+              "13e1ca288da1c7a866536e4c0f58215c430185428a53bead6cf0fdd756a4ceaf",
+              "13e1ca288da1c7a866536e4c0f58215c430185428a53bead6cf0fdd756a4ceaf"
+            ]
+          },
+          {
+            "instrument": "centroid_y",
+            "a": [
+              212
+            ],
+            "b": [
+              178
+            ],
+            "pcm_sha256": [
+              "6ad9582526da90bee6f8138526d5c38a66ffbd52a89745c1babc93dad498724d",
+              "f735196609589866fb575320f4ccefab5185eea7a56a1fab456ce3c027d9bc8f"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "diagonal_stair",
+      "expected": "DISTINGUISHED",
+      "pixel_equal_oracle": false,
+      "pixel_iou": 0.3333333333333333,
+      "mask_sha256": [
+        "9bf0374222197f01f2dc0ef9dcca9f603c5fb6d928b1c7d0e30466e3ff3e409e",
+        "79a016514dbc98a220a10bbcc4d97dedfcc58e1b045dac778110aced9dd69f7b"
+      ],
+      "full": {
+        "result": "DISTINGUISHED",
+        "trace": [
+          [
+            "base_six",
+            "BASE_SAME"
+          ],
+          [
+            "centroid_x",
+            false
+          ],
+          [
+            "centroid_y",
+            false
+          ],
+          [
+            "quadrant_counts",
+            true
+          ]
+        ],
+        "mask": 15,
+        "cost": 14,
+        "elapsed_ms": 12.56343,
+        "error": null,
+        "measurements": [
+          {
+            "instrument": "base_six",
+            "a": [
+              64,
+              577,
+              10,
+              10,
+              16,
+              16
+            ],
+            "b": [
+              64,
+              577,
+              10,
+              10,
+              16,
+              16
+            ],
+            "pcm_sha256": [
+              "90aecb66f992c2c4b17aaadb41eece77919bb0d6db12b94a387268308d043769",
+              "90aecb66f992c2c4b17aaadb41eece77919bb0d6db12b94a387268308d043769"
+            ]
+          },
+          {
+            "instrument": "centroid_x",
+            "a": [
+              175
+            ],
+            "b": [
+              175
+            ],
+            "pcm_sha256": [
+              "ee4f394c7076a5b142ea15451436676736d5f4571ab1997d190d19827c25dbd3",
+              "ee4f394c7076a5b142ea15451436676736d5f4571ab1997d190d19827c25dbd3"
+            ]
+          },
+          {
+            "instrument": "centroid_y",
+            "a": [
+              175
+            ],
+            "b": [
+              175
+            ],
+            "pcm_sha256": [
+              "ee4f394c7076a5b142ea15451436676736d5f4571ab1997d190d19827c25dbd3",
+              "ee4f394c7076a5b142ea15451436676736d5f4571ab1997d190d19827c25dbd3"
+            ]
+          },
+          {
+            "instrument": "quadrant_counts",
+            "a": [
+              48,
+              16,
+              16,
+              48
+            ],
+            "b": [
+              16,
+              48,
+              48,
+              16
+            ],
+            "pcm_sha256": [
+              "6a817babdd304a19c43d32186d991f66d9afd1810855313ff254e42fb451b4ff",
+              "15629ae9ca093a5b34a60eda8d7a63a23232aaa658c7bc99bcf30f67b4cca4a1"
+            ]
+          }
+        ]
+      },
+      "fixed": {
+        "result": "DISTINGUISHED",
+        "trace": [
+          [
+            "base_six",
+            "BASE_SAME"
+          ],
+          [
+            "centroid_x",
+            false
+          ],
+          [
+            "centroid_y",
+            false
+          ],
+          [
+            "quadrant_counts",
+            true
+          ]
+        ],
+        "mask": 15,
+        "cost": 14,
+        "elapsed_ms": 13.02986,
+        "error": null,
+        "measurements": [
+          {
+            "instrument": "base_six",
+            "a": [
+              64,
+              577,
+              10,
+              10,
+              16,
+              16
+            ],
+            "b": [
+              64,
+              577,
+              10,
+              10,
+              16,
+              16
+            ],
+            "pcm_sha256": [
+              "90aecb66f992c2c4b17aaadb41eece77919bb0d6db12b94a387268308d043769",
+              "90aecb66f992c2c4b17aaadb41eece77919bb0d6db12b94a387268308d043769"
+            ]
+          },
+          {
+            "instrument": "centroid_x",
+            "a": [
+              175
+            ],
+            "b": [
+              175
+            ],
+            "pcm_sha256": [
+              "ee4f394c7076a5b142ea15451436676736d5f4571ab1997d190d19827c25dbd3",
+              "ee4f394c7076a5b142ea15451436676736d5f4571ab1997d190d19827c25dbd3"
+            ]
+          },
+          {
+            "instrument": "centroid_y",
+            "a": [
+              175
+            ],
+            "b": [
+              175
+            ],
+            "pcm_sha256": [
+              "ee4f394c7076a5b142ea15451436676736d5f4571ab1997d190d19827c25dbd3",
+              "ee4f394c7076a5b142ea15451436676736d5f4571ab1997d190d19827c25dbd3"
+            ]
+          },
+          {
+            "instrument": "quadrant_counts",
+            "a": [
+              48,
+              16,
+              16,
+              48
+            ],
+            "b": [
+              16,
+              48,
+              48,
+              16
+            ],
+            "pcm_sha256": [
+              "6a817babdd304a19c43d32186d991f66d9afd1810855313ff254e42fb451b4ff",
+              "15629ae9ca093a5b34a60eda8d7a63a23232aaa658c7bc99bcf30f67b4cca4a1"
+            ]
+          }
+        ]
+      },
+      "adaptive": {
+        "result": "DISTINGUISHED",
+        "trace": [
+          [
+            "base_six",
+            "BASE_SAME"
+          ],
+          [
+            "centroid_y",
+            false
+          ],
+          [
+            "quadrant_counts",
+            true
+          ]
+        ],
+        "mask": 13,
+        "cost": 8,
+        "elapsed_ms": 10.027812,
+        "error": null,
+        "measurements": [
+          {
+            "instrument": "base_six",
+            "a": [
+              64,
+              577,
+              10,
+              10,
+              16,
+              16
+            ],
+            "b": [
+              64,
+              577,
+              10,
+              10,
+              16,
+              16
+            ],
+            "pcm_sha256": [
+              "90aecb66f992c2c4b17aaadb41eece77919bb0d6db12b94a387268308d043769",
+              "90aecb66f992c2c4b17aaadb41eece77919bb0d6db12b94a387268308d043769"
+            ]
+          },
+          {
+            "instrument": "centroid_y",
+            "a": [
+              175
+            ],
+            "b": [
+              175
+            ],
+            "pcm_sha256": [
+              "ee4f394c7076a5b142ea15451436676736d5f4571ab1997d190d19827c25dbd3",
+              "ee4f394c7076a5b142ea15451436676736d5f4571ab1997d190d19827c25dbd3"
+            ]
+          },
+          {
+            "instrument": "quadrant_counts",
+            "a": [
+              48,
+              16,
+              16,
+              48
+            ],
+            "b": [
+              16,
+              48,
+              48,
+              16
+            ],
+            "pcm_sha256": [
+              "6a817babdd304a19c43d32186d991f66d9afd1810855313ff254e42fb451b4ff",
+              "15629ae9ca093a5b34a60eda8d7a63a23232aaa658c7bc99bcf30f67b4cca4a1"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "notched_square_mirror",
+      "expected": "HOLD",
+      "pixel_equal_oracle": false,
+      "pixel_iou": 0.7777777777777778,
+      "mask_sha256": [
+        "5f4c4224a82b98f1323d2d82a7f8c29a49926ccf181d9a1497e7fe35cbe26752",
+        "8dac69046e8e88c0725481ffefde95316cc8f0985ffbccbf11723b2e96baf8b9"
+      ],
+      "full": {
+        "result": "HOLD",
+        "trace": [
+          [
+            "base_six",
+            "BASE_SAME"
+          ],
+          [
+            "centroid_x",
+            false
+          ],
+          [
+            "centroid_y",
+            false
+          ],
+          [
+            "quadrant_counts",
+            false
+          ]
+        ],
+        "mask": 15,
+        "cost": 14,
+        "elapsed_ms": 12.209739,
+        "error": null,
+        "measurements": [
+          {
+            "instrument": "base_six",
+            "a": [
+              256,
+              1193,
+              10,
+              10,
+              24,
+              24
+            ],
+            "b": [
+              256,
+              1193,
+              10,
+              10,
+              24,
+              24
+            ],
+            "pcm_sha256": [
+              "929c040f6b56615c656693b74363f627a1bdab029816d6d038353c6a15843cb6",
+              "929c040f6b56615c656693b74363f627a1bdab029816d6d038353c6a15843cb6"
+            ]
+          },
+          {
+            "instrument": "centroid_x",
+            "a": [
+              215
+            ],
+            "b": [
+              215
+            ],
+            "pcm_sha256": [
+              "b9c77ffb068b057214b7d552eaba79b64921ff15541053c41119f4f681053b58",
+              "b9c77ffb068b057214b7d552eaba79b64921ff15541053c41119f4f681053b58"
+            ]
+          },
+          {
+            "instrument": "centroid_y",
+            "a": [
+              215
+            ],
+            "b": [
+              215
+            ],
+            "pcm_sha256": [
+              "b9c77ffb068b057214b7d552eaba79b64921ff15541053c41119f4f681053b58",
+              "b9c77ffb068b057214b7d552eaba79b64921ff15541053c41119f4f681053b58"
+            ]
+          },
+          {
+            "instrument": "quadrant_counts",
+            "a": [
+              128,
+              128,
+              128,
+              128
+            ],
+            "b": [
+              128,
+              128,
+              128,
+              128
+            ],
+            "pcm_sha256": [
+              "6edf44c3db7638a48a89e09820b33d9294ada93522e2fa6653b3adcaf00b2c34",
+              "6edf44c3db7638a48a89e09820b33d9294ada93522e2fa6653b3adcaf00b2c34"
+            ]
+          }
+        ]
+      },
+      "fixed": {
+        "result": "HOLD",
+        "trace": [
+          [
+            "base_six",
+            "BASE_SAME"
+          ],
+          [
+            "centroid_x",
+            false
+          ],
+          [
+            "centroid_y",
+            false
+          ],
+          [
+            "quadrant_counts",
+            false
+          ]
+        ],
+        "mask": 15,
+        "cost": 14,
+        "elapsed_ms": 12.193875,
+        "error": null,
+        "measurements": [
+          {
+            "instrument": "base_six",
+            "a": [
+              256,
+              1193,
+              10,
+              10,
+              24,
+              24
+            ],
+            "b": [
+              256,
+              1193,
+              10,
+              10,
+              24,
+              24
+            ],
+            "pcm_sha256": [
+              "929c040f6b56615c656693b74363f627a1bdab029816d6d038353c6a15843cb6",
+              "929c040f6b56615c656693b74363f627a1bdab029816d6d038353c6a15843cb6"
+            ]
+          },
+          {
+            "instrument": "centroid_x",
+            "a": [
+              215
+            ],
+            "b": [
+              215
+            ],
+            "pcm_sha256": [
+              "b9c77ffb068b057214b7d552eaba79b64921ff15541053c41119f4f681053b58",
+              "b9c77ffb068b057214b7d552eaba79b64921ff15541053c41119f4f681053b58"
+            ]
+          },
+          {
+            "instrument": "centroid_y",
+            "a": [
+              215
+            ],
+            "b": [
+              215
+            ],
+            "pcm_sha256": [
+              "b9c77ffb068b057214b7d552eaba79b64921ff15541053c41119f4f681053b58",
+              "b9c77ffb068b057214b7d552eaba79b64921ff15541053c41119f4f681053b58"
+            ]
+          },
+          {
+            "instrument": "quadrant_counts",
+            "a": [
+              128,
+              128,
+              128,
+              128
+            ],
+            "b": [
+              128,
+              128,
+              128,
+              128
+            ],
+            "pcm_sha256": [
+              "6edf44c3db7638a48a89e09820b33d9294ada93522e2fa6653b3adcaf00b2c34",
+              "6edf44c3db7638a48a89e09820b33d9294ada93522e2fa6653b3adcaf00b2c34"
+            ]
+          }
+        ]
+      },
+      "adaptive": {
+        "result": "HOLD",
+        "trace": [
+          [
+            "base_six",
+            "BASE_SAME"
+          ],
+          [
+            "centroid_y",
+            false
+          ],
+          [
+            "quadrant_counts",
+            false
+          ],
+          [
+            "centroid_x",
+            false
+          ]
+        ],
+        "mask": 15,
+        "cost": 14,
+        "elapsed_ms": 12.163189,
+        "error": null,
+        "measurements": [
+          {
+            "instrument": "base_six",
+            "a": [
+              256,
+              1193,
+              10,
+              10,
+              24,
+              24
+            ],
+            "b": [
+              256,
+              1193,
+              10,
+              10,
+              24,
+              24
+            ],
+            "pcm_sha256": [
+              "929c040f6b56615c656693b74363f627a1bdab029816d6d038353c6a15843cb6",
+              "929c040f6b56615c656693b74363f627a1bdab029816d6d038353c6a15843cb6"
+            ]
+          },
+          {
+            "instrument": "centroid_y",
+            "a": [
+              215
+            ],
+            "b": [
+              215
+            ],
+            "pcm_sha256": [
+              "b9c77ffb068b057214b7d552eaba79b64921ff15541053c41119f4f681053b58",
+              "b9c77ffb068b057214b7d552eaba79b64921ff15541053c41119f4f681053b58"
+            ]
+          },
+          {
+            "instrument": "quadrant_counts",
+            "a": [
+              128,
+              128,
+              128,
+              128
+            ],
+            "b": [
+              128,
+              128,
+              128,
+              128
+            ],
+            "pcm_sha256": [
+              "6edf44c3db7638a48a89e09820b33d9294ada93522e2fa6653b3adcaf00b2c34",
+              "6edf44c3db7638a48a89e09820b33d9294ada93522e2fa6653b3adcaf00b2c34"
+            ]
+          },
+          {
+            "instrument": "centroid_x",
+            "a": [
+              215
+            ],
+            "b": [
+              215
+            ],
+            "pcm_sha256": [
+              "b9c77ffb068b057214b7d552eaba79b64921ff15541053c41119f4f681053b58",
+              "b9c77ffb068b057214b7d552eaba79b64921ff15541053c41119f4f681053b58"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "identical_mask",
+      "expected": "HOLD",
+      "pixel_equal_oracle": true,
+      "pixel_iou": 1.0,
+      "mask_sha256": [
+        "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0",
+        "089a2eb916a23221d5aed66f42fab644ca04ac404830b2a5ba1223f79a6b57c0"
+      ],
+      "full": {
+        "result": "HOLD",
+        "trace": [
+          [
+            "base_six",
+            "BASE_SAME"
+          ],
+          [
+            "centroid_x",
+            false
+          ],
+          [
+            "centroid_y",
+            false
+          ],
+          [
+            "quadrant_counts",
+            false
+          ]
+        ],
+        "mask": 15,
+        "cost": 14,
+        "elapsed_ms": 12.113814,
+        "error": null,
+        "measurements": [
+          {
+            "instrument": "base_six",
+            "a": [
+              200,
+              760,
+              10,
+              10,
+              20,
+              20
+            ],
+            "b": [
+              200,
+              760,
+              10,
+              10,
+              20,
+              20
+            ],
+            "pcm_sha256": [
+              "12c12639fc040084c846c5fc9fde9a7e213c55c2fb5e84e5cbe89bfde280ff29",
+              "12c12639fc040084c846c5fc9fde9a7e213c55c2fb5e84e5cbe89bfde280ff29"
+            ]
+          },
+          {
+            "instrument": "centroid_x",
+            "a": [
+              195
+            ],
+            "b": [
+              195
+            ],
+            "pcm_sha256": [
+              "01454b49d505f3542fd0cfaa0c4584b2fc05776c7335cecd9b6bd18bb4c3e4a0",
+              "01454b49d505f3542fd0cfaa0c4584b2fc05776c7335cecd9b6bd18bb4c3e4a0"
+            ]
+          },
+          {
+            "instrument": "centroid_y",
+            "a": [
+              195
+            ],
+            "b": [
+              195
+            ],
+            "pcm_sha256": [
+              "01454b49d505f3542fd0cfaa0c4584b2fc05776c7335cecd9b6bd18bb4c3e4a0",
+              "01454b49d505f3542fd0cfaa0c4584b2fc05776c7335cecd9b6bd18bb4c3e4a0"
+            ]
+          },
+          {
+            "instrument": "quadrant_counts",
+            "a": [
+              100,
+              100,
+              100,
+              100
+            ],
+            "b": [
+              100,
+              100,
+              100,
+              100
+            ],
+            "pcm_sha256": [
+              "6049580c1fb27c5d2d322fe9ad6dc65041e41c1e744b93aa42f42a070e7c4b2a",
+              "6049580c1fb27c5d2d322fe9ad6dc65041e41c1e744b93aa42f42a070e7c4b2a"
+            ]
+          }
+        ]
+      },
+      "fixed": {
+        "result": "HOLD",
+        "trace": [
+          [
+            "base_six",
+            "BASE_SAME"
+          ],
+          [
+            "centroid_x",
+            false
+          ],
+          [
+            "centroid_y",
+            false
+          ],
+          [
+            "quadrant_counts",
+            false
+          ]
+        ],
+        "mask": 15,
+        "cost": 14,
+        "elapsed_ms": 12.139113,
+        "error": null,
+        "measurements": [
+          {
+            "instrument": "base_six",
+            "a": [
+              200,
+              760,
+              10,
+              10,
+              20,
+              20
+            ],
+            "b": [
+              200,
+              760,
+              10,
+              10,
+              20,
+              20
+            ],
+            "pcm_sha256": [
+              "12c12639fc040084c846c5fc9fde9a7e213c55c2fb5e84e5cbe89bfde280ff29",
+              "12c12639fc040084c846c5fc9fde9a7e213c55c2fb5e84e5cbe89bfde280ff29"
+            ]
+          },
+          {
+            "instrument": "centroid_x",
+            "a": [
+              195
+            ],
+            "b": [
+              195
+            ],
+            "pcm_sha256": [
+              "01454b49d505f3542fd0cfaa0c4584b2fc05776c7335cecd9b6bd18bb4c3e4a0",
+              "01454b49d505f3542fd0cfaa0c4584b2fc05776c7335cecd9b6bd18bb4c3e4a0"
+            ]
+          },
+          {
+            "instrument": "centroid_y",
+            "a": [
+              195
+            ],
+            "b": [
+              195
+            ],
+            "pcm_sha256": [
+              "01454b49d505f3542fd0cfaa0c4584b2fc05776c7335cecd9b6bd18bb4c3e4a0",
+              "01454b49d505f3542fd0cfaa0c4584b2fc05776c7335cecd9b6bd18bb4c3e4a0"
+            ]
+          },
+          {
+            "instrument": "quadrant_counts",
+            "a": [
+              100,
+              100,
+              100,
+              100
+            ],
+            "b": [
+              100,
+              100,
+              100,
+              100
+            ],
+            "pcm_sha256": [
+              "6049580c1fb27c5d2d322fe9ad6dc65041e41c1e744b93aa42f42a070e7c4b2a",
+              "6049580c1fb27c5d2d322fe9ad6dc65041e41c1e744b93aa42f42a070e7c4b2a"
+            ]
+          }
+        ]
+      },
+      "adaptive": {
+        "result": "HOLD",
+        "trace": [
+          [
+            "base_six",
+            "BASE_SAME"
+          ],
+          [
+            "centroid_y",
+            false
+          ],
+          [
+            "quadrant_counts",
+            false
+          ],
+          [
+            "centroid_x",
+            false
+          ]
+        ],
+        "mask": 15,
+        "cost": 14,
+        "elapsed_ms": 12.62383,
+        "error": null,
+        "measurements": [
+          {
+            "instrument": "base_six",
+            "a": [
+              200,
+              760,
+              10,
+              10,
+              20,
+              20
+            ],
+            "b": [
+              200,
+              760,
+              10,
+              10,
+              20,
+              20
+            ],
+            "pcm_sha256": [
+              "12c12639fc040084c846c5fc9fde9a7e213c55c2fb5e84e5cbe89bfde280ff29",
+              "12c12639fc040084c846c5fc9fde9a7e213c55c2fb5e84e5cbe89bfde280ff29"
+            ]
+          },
+          {
+            "instrument": "centroid_y",
+            "a": [
+              195
+            ],
+            "b": [
+              195
+            ],
+            "pcm_sha256": [
+              "01454b49d505f3542fd0cfaa0c4584b2fc05776c7335cecd9b6bd18bb4c3e4a0",
+              "01454b49d505f3542fd0cfaa0c4584b2fc05776c7335cecd9b6bd18bb4c3e4a0"
+            ]
+          },
+          {
+            "instrument": "quadrant_counts",
+            "a": [
+              100,
+              100,
+              100,
+              100
+            ],
+            "b": [
+              100,
+              100,
+              100,
+              100
+            ],
+            "pcm_sha256": [
+              "6049580c1fb27c5d2d322fe9ad6dc65041e41c1e744b93aa42f42a070e7c4b2a",
+              "6049580c1fb27c5d2d322fe9ad6dc65041e41c1e744b93aa42f42a070e7c4b2a"
+            ]
+          },
+          {
+            "instrument": "centroid_x",
+            "a": [
+              195
+            ],
+            "b": [
+              195
+            ],
+            "pcm_sha256": [
+              "01454b49d505f3542fd0cfaa0c4584b2fc05776c7335cecd9b6bd18bb4c3e4a0",
+              "01454b49d505f3542fd0cfaa0c4584b2fc05776c7335cecd9b6bd18bb4c3e4a0"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "negative": [
+    {
+      "name": "blank",
+      "full": {
+        "result": "HOLD",
+        "trace": [
+          [
+            "base_six",
+            "INVALID"
+          ]
+        ],
+        "mask": 1,
+        "cost": 1,
+        "elapsed_ms": 0.289444,
+        "error": null,
+        "measurements": []
+      },
+      "fixed": {
+        "result": "HOLD",
+        "trace": [
+          [
+            "base_six",
+            "INVALID"
+          ]
+        ],
+        "mask": 1,
+        "cost": 1,
+        "elapsed_ms": 0.161322,
+        "error": null,
+        "measurements": []
+      },
+      "adaptive": {
+        "result": "HOLD",
+        "trace": [
+          [
+            "base_six",
+            "INVALID"
+          ]
+        ],
+        "mask": 1,
+        "cost": 1,
+        "elapsed_ms": 0.147672,
+        "error": null,
+        "measurements": []
+      }
+    },
+    {
+      "name": "hole",
+      "full": {
+        "result": "HOLD",
+        "trace": [
+          [
+            "base_six",
+            "INVALID"
+          ]
+        ],
+        "mask": 1,
+        "cost": 1,
+        "elapsed_ms": 0.174231,
+        "error": null,
+        "measurements": []
+      },
+      "fixed": {
+        "result": "HOLD",
+        "trace": [
+          [
+            "base_six",
+            "INVALID"
+          ]
+        ],
+        "mask": 1,
+        "cost": 1,
+        "elapsed_ms": 0.169164,
+        "error": null,
+        "measurements": []
+      },
+      "adaptive": {
+        "result": "HOLD",
+        "trace": [
+          [
+            "base_six",
+            "INVALID"
+          ]
+        ],
+        "mask": 1,
+        "cost": 1,
+        "elapsed_ms": 0.248413,
+        "error": null,
+        "measurements": []
+      }
+    },
+    {
+      "name": "wrong_dtype",
+      "full": {
+        "result": "HOLD",
+        "trace": [
+          [
+            "base_six",
+            "INVALID"
+          ]
+        ],
+        "mask": 1,
+        "cost": 1,
+        "elapsed_ms": 0.102825,
+        "error": null,
+        "measurements": []
+      },
+      "fixed": {
+        "result": "HOLD",
+        "trace": [
+          [
+            "base_six",
+            "INVALID"
+          ]
+        ],
+        "mask": 1,
+        "cost": 1,
+        "elapsed_ms": 0.118398,
+        "error": null,
+        "measurements": []
+      },
+      "adaptive": {
+        "result": "HOLD",
+        "trace": [
+          [
+            "base_six",
+            "INVALID"
+          ]
+        ],
+        "mask": 1,
+        "cost": 1,
+        "elapsed_ms": 0.101352,
+        "error": null,
+        "measurements": []
+      }
+    },
+    {
+      "name": "wrong_shape",
+      "full": {
+        "result": "HOLD",
+        "trace": [
+          [
+            "base_six",
+            "INVALID"
+          ]
+        ],
+        "mask": 1,
+        "cost": 1,
+        "elapsed_ms": 0.100842,
+        "error": null,
+        "measurements": []
+      },
+      "fixed": {
+        "result": "HOLD",
+        "trace": [
+          [
+            "base_six",
+            "INVALID"
+          ]
+        ],
+        "mask": 1,
+        "cost": 1,
+        "elapsed_ms": 0.109374,
+        "error": null,
+        "measurements": []
+      },
+      "adaptive": {
+        "result": "HOLD",
+        "trace": [
+          [
+            "base_six",
+            "INVALID"
+          ]
+        ],
+        "mask": 1,
+        "cost": 1,
+        "elapsed_ms": 0.101773,
+        "error": null,
+        "measurements": []
+      }
+    },
+    {
+      "name": "base_outage",
+      "full": {
+        "result": "HOLD",
+        "trace": [
+          [
+            "base_six",
+            "ERROR"
+          ]
+        ],
+        "mask": 1,
+        "cost": 1,
+        "elapsed_ms": 0.009814,
+        "error": "RuntimeError: injected instrument outage",
+        "measurements": []
+      },
+      "fixed": {
+        "result": "HOLD",
+        "trace": [
+          [
+            "base_six",
+            "ERROR"
+          ]
+        ],
+        "mask": 1,
+        "cost": 1,
+        "elapsed_ms": 0.005408,
+        "error": "RuntimeError: injected instrument outage",
+        "measurements": []
+      },
+      "adaptive": {
+        "result": "HOLD",
+        "trace": [
+          [
+            "base_six",
+            "ERROR"
+          ]
+        ],
+        "mask": 1,
+        "cost": 1,
+        "elapsed_ms": 0.004336,
+        "error": "RuntimeError: injected instrument outage",
+        "measurements": []
+      }
+    },
+    {
+      "name": "needed_probe_outage",
+      "full": {
+        "result": "HOLD",
+        "trace": [
+          [
+            "base_six",
+            "BASE_SAME"
+          ],
+          [
+            "centroid_x",
+            false
+          ],
+          [
+            "centroid_y",
+            "ERROR"
+          ]
+        ],
+        "mask": 7,
+        "cost": 11,
+        "elapsed_ms": 6.914665,
+        "error": "RuntimeError: injected instrument outage",
+        "measurements": [
+          {
+            "instrument": "base_six",
+            "a": [
+              256,
+              1193,
+              10,
+              10,
+              24,
+              24
+            ],
+            "b": [
+              256,
+              1193,
+              10,
+              10,
+              24,
+              24
+            ],
+            "pcm_sha256": [
+              "929c040f6b56615c656693b74363f627a1bdab029816d6d038353c6a15843cb6",
+              "929c040f6b56615c656693b74363f627a1bdab029816d6d038353c6a15843cb6"
+            ]
+          },
+          {
+            "instrument": "centroid_x",
+            "a": [
+              215
+            ],
+            "b": [
+              215
+            ],
+            "pcm_sha256": [
+              "b9c77ffb068b057214b7d552eaba79b64921ff15541053c41119f4f681053b58",
+              "b9c77ffb068b057214b7d552eaba79b64921ff15541053c41119f4f681053b58"
+            ]
+          }
+        ]
+      },
+      "fixed": {
+        "result": "HOLD",
+        "trace": [
+          [
+            "base_six",
+            "BASE_SAME"
+          ],
+          [
+            "centroid_x",
+            false
+          ],
+          [
+            "centroid_y",
+            "ERROR"
+          ]
+        ],
+        "mask": 7,
+        "cost": 11,
+        "elapsed_ms": 6.863209,
+        "error": "RuntimeError: injected instrument outage",
+        "measurements": [
+          {
+            "instrument": "base_six",
+            "a": [
+              256,
+              1193,
+              10,
+              10,
+              24,
+              24
+            ],
+            "b": [
+              256,
+              1193,
+              10,
+              10,
+              24,
+              24
+            ],
+            "pcm_sha256": [
+              "929c040f6b56615c656693b74363f627a1bdab029816d6d038353c6a15843cb6",
+              "929c040f6b56615c656693b74363f627a1bdab029816d6d038353c6a15843cb6"
+            ]
+          },
+          {
+            "instrument": "centroid_x",
+            "a": [
+              215
+            ],
+            "b": [
+              215
+            ],
+            "pcm_sha256": [
+              "b9c77ffb068b057214b7d552eaba79b64921ff15541053c41119f4f681053b58",
+              "b9c77ffb068b057214b7d552eaba79b64921ff15541053c41119f4f681053b58"
+            ]
+          }
+        ]
+      },
+      "adaptive": {
+        "result": "HOLD",
+        "trace": [
+          [
+            "base_six",
+            "BASE_SAME"
+          ],
+          [
+            "centroid_y",
+            "ERROR"
+          ]
+        ],
+        "mask": 5,
+        "cost": 5,
+        "elapsed_ms": 4.137675,
+        "error": "RuntimeError: injected instrument outage",
+        "measurements": [
+          {
+            "instrument": "base_six",
+            "a": [
+              256,
+              1193,
+              10,
+              10,
+              24,
+              24
+            ],
+            "b": [
+              256,
+              1193,
+              10,
+              10,
+              24,
+              24
+            ],
+            "pcm_sha256": [
+              "929c040f6b56615c656693b74363f627a1bdab029816d6d038353c6a15843cb6",
+              "929c040f6b56615c656693b74363f627a1bdab029816d6d038353c6a15843cb6"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "authorization": false,
+  "final_invention": null
+}

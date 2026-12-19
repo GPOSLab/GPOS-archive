@@ -1,0 +1,56 @@
+{
+  "schema": "gpos/data-steward-recovery03/qualification09/1",
+  "date": "2026-11-22",
+  "authorization": "Owner GO after Windows Test08, safety qualification only; no source patch, install, release or protected design change",
+  "environment": "OFFLINE_LINUX_LOCAL_GO_TEST_NOT_WINDOWS",
+  "source_zip_sha256": "5f0f43051bdb29791bde0f4134b126ff1fa97b797528c0ee83e1e88bb28df375",
+  "frozen_greengrid_sha256": "3d33fe7aff7c3db2e9f747bf88662cbee3da04ddf7f54054538f656afc71a0b0",
+  "prior_native_windows_evidence": "R03 Field07 six-file export and Test08 duplicate-header HOLD/JSON verified previously, not repeated here",
+  "go_test": "PASS unchanged existing Go tests and go vet, runs locally",
+  "synthetic_matrix": {
+    "total": 25,
+    "expected_behaviors_passed": 25,
+    "expected_behaviors_failed": 0,
+    "xlsxs_generated_and_parsed": "subset of eligible synthetic orders cases",
+    "case_count_is_not_commercial_acceptance": true
+  },
+  "new_material_finding": {
+    "id": "QA09_POST_TRIM_ID_COLLISION",
+    "severity": "ORANGE_BLOCK_CUSTOMER_TRIM_EXPORT",
+    "input_fixture": "26_trim_creates_duplicate_id.csv",
+    "input_sha256": "dbc47ddfaf4f2ec1494454f6f8fbcefe1388d674ddc825fae026f3a4b061c946",
+    "report_sha256": "0d78996600f128ba03738a8aa8b3f6eb606a8593fed26282f4b5c90a9cb6ea75",
+    "xlsx_sha256": "aa692173a0e1247bc3e886f1d5f5dafc8129518fb3cec4fff43214693565ea27",
+    "observed_outcome": "EXPORTED",
+    "observed_review_required": 0,
+    "observed_corrections": 1,
+    "observed_changed_cells": 1,
+    "observed_issues": [
+      "WHITESPACE"
+    ],
+    "exported_ids": [
+      "0001",
+      "0001"
+    ],
+    "spreadsheet_attention": [
+      "OK",
+      "CORRECTED"
+    ],
+    "unacceptable": "post-trim duplicates generated without a review or HOLD signal",
+    "evidence_tier": "LOCAL_REPRO_CONFIRMED, not Windows trial"
+  },
+  "other_limitations": [
+    "Some early/late refusal paths emit no JSON report, although exit code 3 and rollback were observed",
+    "Native Microsoft Excel visual acceptance is still pending: local preview is not a native application screenshot",
+    "Styling exceptions in three Grandpa-generated cells remain recorded, frozen master unchanged",
+    "Commercial safety/privacy/approver traceability/long-uptime validation remain open",
+    "No customer data tested; all newly created records synthetic"
+  ],
+  "protected": {
+    "R03_source_unchanged": true,
+    "GreenGrid_master_unchanged": true,
+    "RECOVERY02_not_touched": true,
+    "C_LIGHT_not_touched": true
+  },
+  "next_owner_gate": "Decide GO for isolated surgical repair of the post-trim collision and failure-report completeness; do not modify frozen Green Grid or R02."
+}

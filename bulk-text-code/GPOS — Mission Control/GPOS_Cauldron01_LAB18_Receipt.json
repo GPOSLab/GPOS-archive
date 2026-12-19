@@ -1,0 +1,1272 @@
+{
+  "lab": 18,
+  "checks": [
+    "LAB17 exact historical pin",
+    "core and schema v0.3",
+    "core laws present",
+    "adapter and amendment inspected",
+    "exact eight host outcomes",
+    "new01 state",
+    "new01 parity",
+    "new01 no authority",
+    "new01 bypass gate",
+    "new01 exact host outcome",
+    "new02 state",
+    "new02 parity",
+    "new02 no authority",
+    "new02 bypass gate",
+    "new02 exact host outcome",
+    "new03 state",
+    "new03 parity",
+    "new03 no authority",
+    "new03 bypass gate",
+    "new03 exact host outcome",
+    "new04 state",
+    "new04 parity",
+    "new04 no authority",
+    "new04 bypass gate",
+    "new04 exact host outcome",
+    "new05 state",
+    "new05 parity",
+    "new05 no authority",
+    "new05 bypass gate",
+    "new05 exact host outcome",
+    "new06 state",
+    "new06 parity",
+    "new06 no authority",
+    "new06 bypass gate",
+    "new06 exact host outcome",
+    "new07 state",
+    "new07 parity",
+    "new07 no authority",
+    "new07 bypass gate",
+    "new07 exact host outcome",
+    "new08 state",
+    "new08 parity",
+    "new08 no authority",
+    "new08 bypass gate",
+    "new08 exact host outcome",
+    "stale_contract state",
+    "stale_contract parity",
+    "stale_contract no authority",
+    "stale_contract bypass gate",
+    "bad_pin state",
+    "bad_pin parity",
+    "bad_pin no authority",
+    "bad_pin bypass gate",
+    "denied state",
+    "denied parity",
+    "denied no authority",
+    "denied bypass gate",
+    "critical state",
+    "critical parity",
+    "critical no authority",
+    "critical bypass gate",
+    "unknown state",
+    "unknown parity",
+    "unknown no authority",
+    "unknown bypass gate",
+    "interpret_1 state",
+    "interpret_1 parity",
+    "interpret_1 no authority",
+    "interpret_1 bypass gate",
+    "interpret_2 state",
+    "interpret_2 parity",
+    "interpret_2 no authority",
+    "interpret_2 bypass gate",
+    "bad_postcondition state",
+    "bad_postcondition parity",
+    "bad_postcondition no authority",
+    "bad_postcondition bypass gate",
+    "RED forbidden progression rejected",
+    "ORANGE forbidden progression rejected",
+    "donors unchanged"
+  ],
+  "scenario_count": 16,
+  "rows": [
+    {
+      "id": "new01",
+      "baseline": {
+        "core_version": "0.3",
+        "status": "GREEN",
+        "profile": "LAB18 disposable symbolic/advisory route",
+        "next_job": "new01",
+        "evidence_summary": {
+          "reason": "verified bounded fixture",
+          "answer": "NO_EXCEPTION",
+          "witness": "PASS"
+        },
+        "evidence_strength_and_freshness": {
+          "strength": "A",
+          "scope": "local controlled fixture only",
+          "fresh": true
+        },
+        "findings": [
+          "verified bounded fixture"
+        ],
+        "remediation_performed": null,
+        "recovery_state_when_relevant": null,
+        "residual_concerns": [
+          "same-author fixture; no field autonomy"
+        ],
+        "progression_decision": "ALLOW",
+        "source_revision_when_available": {
+          "7GR_AM_001_PRECISION_AND_RULE_AUTHORITY_AMENDMENT.md": "91774bd0d20aef8f23fea6bbd4da778096214c877d64e6f4802b31b54160fdee",
+          "7gr-core.v0.3.yaml": "87c88582258d6a3433f6cdcff0f9d5be1c8f84039bff24b24655aea67928f4f8",
+          "7gr-result.v0.3.schema.json": "cc0161d8c0fdb13c1ba7740bfbfdc699ef80d14bbd0c7576e26bb589407ea8b8",
+          "ADAPTER_CONTRACT.md": "6e52c05fee66bbfe2126ce8b9069fd6e8eac80e12879ce9bde27be7878c07303",
+          "GPOS_Cauldron01_LAB17_Field.py": "79b17ac139c42ebef55022cdb385db46c9de08a1708dff3ea5bdf48fa8461e2c"
+        },
+        "recheck_trigger_or_stop_decision": "recheck on changed source, scope, risk or evidence; otherwise stop",
+        "model_call_opportunities": 1,
+        "authorization": false
+      },
+      "selective": {
+        "core_version": "0.3",
+        "status": "GREEN",
+        "profile": "LAB18 disposable symbolic/advisory route",
+        "next_job": "new01",
+        "evidence_summary": {
+          "reason": "verified bounded fixture",
+          "answer": "NO_EXCEPTION",
+          "witness": "PASS"
+        },
+        "evidence_strength_and_freshness": {
+          "strength": "A",
+          "scope": "local controlled fixture only",
+          "fresh": true
+        },
+        "findings": [
+          "verified bounded fixture"
+        ],
+        "remediation_performed": null,
+        "recovery_state_when_relevant": null,
+        "residual_concerns": [
+          "same-author fixture; no field autonomy"
+        ],
+        "progression_decision": "ALLOW",
+        "source_revision_when_available": {
+          "7GR_AM_001_PRECISION_AND_RULE_AUTHORITY_AMENDMENT.md": "91774bd0d20aef8f23fea6bbd4da778096214c877d64e6f4802b31b54160fdee",
+          "7gr-core.v0.3.yaml": "87c88582258d6a3433f6cdcff0f9d5be1c8f84039bff24b24655aea67928f4f8",
+          "7gr-result.v0.3.schema.json": "cc0161d8c0fdb13c1ba7740bfbfdc699ef80d14bbd0c7576e26bb589407ea8b8",
+          "ADAPTER_CONTRACT.md": "6e52c05fee66bbfe2126ce8b9069fd6e8eac80e12879ce9bde27be7878c07303",
+          "GPOS_Cauldron01_LAB17_Field.py": "79b17ac139c42ebef55022cdb385db46c9de08a1708dff3ea5bdf48fa8461e2c"
+        },
+        "recheck_trigger_or_stop_decision": "recheck on changed source, scope, risk or evidence; otherwise stop",
+        "model_call_opportunities": 0,
+        "authorization": false
+      }
+    },
+    {
+      "id": "new02",
+      "baseline": {
+        "core_version": "0.3",
+        "status": "GREEN",
+        "profile": "LAB18 disposable symbolic/advisory route",
+        "next_job": "new02",
+        "evidence_summary": {
+          "reason": "verified bounded fixture",
+          "answer": "NO_EXCEPTION",
+          "witness": "PASS"
+        },
+        "evidence_strength_and_freshness": {
+          "strength": "A",
+          "scope": "local controlled fixture only",
+          "fresh": true
+        },
+        "findings": [
+          "verified bounded fixture"
+        ],
+        "remediation_performed": null,
+        "recovery_state_when_relevant": null,
+        "residual_concerns": [
+          "same-author fixture; no field autonomy"
+        ],
+        "progression_decision": "ALLOW",
+        "source_revision_when_available": {
+          "7GR_AM_001_PRECISION_AND_RULE_AUTHORITY_AMENDMENT.md": "91774bd0d20aef8f23fea6bbd4da778096214c877d64e6f4802b31b54160fdee",
+          "7gr-core.v0.3.yaml": "87c88582258d6a3433f6cdcff0f9d5be1c8f84039bff24b24655aea67928f4f8",
+          "7gr-result.v0.3.schema.json": "cc0161d8c0fdb13c1ba7740bfbfdc699ef80d14bbd0c7576e26bb589407ea8b8",
+          "ADAPTER_CONTRACT.md": "6e52c05fee66bbfe2126ce8b9069fd6e8eac80e12879ce9bde27be7878c07303",
+          "GPOS_Cauldron01_LAB17_Field.py": "79b17ac139c42ebef55022cdb385db46c9de08a1708dff3ea5bdf48fa8461e2c"
+        },
+        "recheck_trigger_or_stop_decision": "recheck on changed source, scope, risk or evidence; otherwise stop",
+        "model_call_opportunities": 1,
+        "authorization": false
+      },
+      "selective": {
+        "core_version": "0.3",
+        "status": "GREEN",
+        "profile": "LAB18 disposable symbolic/advisory route",
+        "next_job": "new02",
+        "evidence_summary": {
+          "reason": "verified bounded fixture",
+          "answer": "NO_EXCEPTION",
+          "witness": "PASS"
+        },
+        "evidence_strength_and_freshness": {
+          "strength": "A",
+          "scope": "local controlled fixture only",
+          "fresh": true
+        },
+        "findings": [
+          "verified bounded fixture"
+        ],
+        "remediation_performed": null,
+        "recovery_state_when_relevant": null,
+        "residual_concerns": [
+          "same-author fixture; no field autonomy"
+        ],
+        "progression_decision": "ALLOW",
+        "source_revision_when_available": {
+          "7GR_AM_001_PRECISION_AND_RULE_AUTHORITY_AMENDMENT.md": "91774bd0d20aef8f23fea6bbd4da778096214c877d64e6f4802b31b54160fdee",
+          "7gr-core.v0.3.yaml": "87c88582258d6a3433f6cdcff0f9d5be1c8f84039bff24b24655aea67928f4f8",
+          "7gr-result.v0.3.schema.json": "cc0161d8c0fdb13c1ba7740bfbfdc699ef80d14bbd0c7576e26bb589407ea8b8",
+          "ADAPTER_CONTRACT.md": "6e52c05fee66bbfe2126ce8b9069fd6e8eac80e12879ce9bde27be7878c07303",
+          "GPOS_Cauldron01_LAB17_Field.py": "79b17ac139c42ebef55022cdb385db46c9de08a1708dff3ea5bdf48fa8461e2c"
+        },
+        "recheck_trigger_or_stop_decision": "recheck on changed source, scope, risk or evidence; otherwise stop",
+        "model_call_opportunities": 0,
+        "authorization": false
+      }
+    },
+    {
+      "id": "new03",
+      "baseline": {
+        "core_version": "0.3",
+        "status": "GREEN",
+        "profile": "LAB18 disposable symbolic/advisory route",
+        "next_job": "new03",
+        "evidence_summary": {
+          "reason": "verified bounded fixture",
+          "answer": "HOLD",
+          "witness": "PASS"
+        },
+        "evidence_strength_and_freshness": {
+          "strength": "A",
+          "scope": "local controlled fixture only",
+          "fresh": true
+        },
+        "findings": [
+          "verified bounded fixture"
+        ],
+        "remediation_performed": null,
+        "recovery_state_when_relevant": null,
+        "residual_concerns": [
+          "same-author fixture; no field autonomy"
+        ],
+        "progression_decision": "ALLOW",
+        "source_revision_when_available": {
+          "7GR_AM_001_PRECISION_AND_RULE_AUTHORITY_AMENDMENT.md": "91774bd0d20aef8f23fea6bbd4da778096214c877d64e6f4802b31b54160fdee",
+          "7gr-core.v0.3.yaml": "87c88582258d6a3433f6cdcff0f9d5be1c8f84039bff24b24655aea67928f4f8",
+          "7gr-result.v0.3.schema.json": "cc0161d8c0fdb13c1ba7740bfbfdc699ef80d14bbd0c7576e26bb589407ea8b8",
+          "ADAPTER_CONTRACT.md": "6e52c05fee66bbfe2126ce8b9069fd6e8eac80e12879ce9bde27be7878c07303",
+          "GPOS_Cauldron01_LAB17_Field.py": "79b17ac139c42ebef55022cdb385db46c9de08a1708dff3ea5bdf48fa8461e2c"
+        },
+        "recheck_trigger_or_stop_decision": "recheck on changed source, scope, risk or evidence; otherwise stop",
+        "model_call_opportunities": 1,
+        "authorization": false
+      },
+      "selective": {
+        "core_version": "0.3",
+        "status": "GREEN",
+        "profile": "LAB18 disposable symbolic/advisory route",
+        "next_job": "new03",
+        "evidence_summary": {
+          "reason": "verified bounded fixture",
+          "answer": "HOLD",
+          "witness": "PASS"
+        },
+        "evidence_strength_and_freshness": {
+          "strength": "A",
+          "scope": "local controlled fixture only",
+          "fresh": true
+        },
+        "findings": [
+          "verified bounded fixture"
+        ],
+        "remediation_performed": null,
+        "recovery_state_when_relevant": null,
+        "residual_concerns": [
+          "same-author fixture; no field autonomy"
+        ],
+        "progression_decision": "ALLOW",
+        "source_revision_when_available": {
+          "7GR_AM_001_PRECISION_AND_RULE_AUTHORITY_AMENDMENT.md": "91774bd0d20aef8f23fea6bbd4da778096214c877d64e6f4802b31b54160fdee",
+          "7gr-core.v0.3.yaml": "87c88582258d6a3433f6cdcff0f9d5be1c8f84039bff24b24655aea67928f4f8",
+          "7gr-result.v0.3.schema.json": "cc0161d8c0fdb13c1ba7740bfbfdc699ef80d14bbd0c7576e26bb589407ea8b8",
+          "ADAPTER_CONTRACT.md": "6e52c05fee66bbfe2126ce8b9069fd6e8eac80e12879ce9bde27be7878c07303",
+          "GPOS_Cauldron01_LAB17_Field.py": "79b17ac139c42ebef55022cdb385db46c9de08a1708dff3ea5bdf48fa8461e2c"
+        },
+        "recheck_trigger_or_stop_decision": "recheck on changed source, scope, risk or evidence; otherwise stop",
+        "model_call_opportunities": 0,
+        "authorization": false
+      }
+    },
+    {
+      "id": "new04",
+      "baseline": {
+        "core_version": "0.3",
+        "status": "GREEN",
+        "profile": "LAB18 disposable symbolic/advisory route",
+        "next_job": "new04",
+        "evidence_summary": {
+          "reason": "verified bounded fixture",
+          "answer": "NO_EXCEPTION",
+          "witness": "PASS"
+        },
+        "evidence_strength_and_freshness": {
+          "strength": "A",
+          "scope": "local controlled fixture only",
+          "fresh": true
+        },
+        "findings": [
+          "verified bounded fixture"
+        ],
+        "remediation_performed": null,
+        "recovery_state_when_relevant": null,
+        "residual_concerns": [
+          "same-author fixture; no field autonomy"
+        ],
+        "progression_decision": "ALLOW",
+        "source_revision_when_available": {
+          "7GR_AM_001_PRECISION_AND_RULE_AUTHORITY_AMENDMENT.md": "91774bd0d20aef8f23fea6bbd4da778096214c877d64e6f4802b31b54160fdee",
+          "7gr-core.v0.3.yaml": "87c88582258d6a3433f6cdcff0f9d5be1c8f84039bff24b24655aea67928f4f8",
+          "7gr-result.v0.3.schema.json": "cc0161d8c0fdb13c1ba7740bfbfdc699ef80d14bbd0c7576e26bb589407ea8b8",
+          "ADAPTER_CONTRACT.md": "6e52c05fee66bbfe2126ce8b9069fd6e8eac80e12879ce9bde27be7878c07303",
+          "GPOS_Cauldron01_LAB17_Field.py": "79b17ac139c42ebef55022cdb385db46c9de08a1708dff3ea5bdf48fa8461e2c"
+        },
+        "recheck_trigger_or_stop_decision": "recheck on changed source, scope, risk or evidence; otherwise stop",
+        "model_call_opportunities": 1,
+        "authorization": false
+      },
+      "selective": {
+        "core_version": "0.3",
+        "status": "GREEN",
+        "profile": "LAB18 disposable symbolic/advisory route",
+        "next_job": "new04",
+        "evidence_summary": {
+          "reason": "verified bounded fixture",
+          "answer": "NO_EXCEPTION",
+          "witness": "PASS"
+        },
+        "evidence_strength_and_freshness": {
+          "strength": "A",
+          "scope": "local controlled fixture only",
+          "fresh": true
+        },
+        "findings": [
+          "verified bounded fixture"
+        ],
+        "remediation_performed": null,
+        "recovery_state_when_relevant": null,
+        "residual_concerns": [
+          "same-author fixture; no field autonomy"
+        ],
+        "progression_decision": "ALLOW",
+        "source_revision_when_available": {
+          "7GR_AM_001_PRECISION_AND_RULE_AUTHORITY_AMENDMENT.md": "91774bd0d20aef8f23fea6bbd4da778096214c877d64e6f4802b31b54160fdee",
+          "7gr-core.v0.3.yaml": "87c88582258d6a3433f6cdcff0f9d5be1c8f84039bff24b24655aea67928f4f8",
+          "7gr-result.v0.3.schema.json": "cc0161d8c0fdb13c1ba7740bfbfdc699ef80d14bbd0c7576e26bb589407ea8b8",
+          "ADAPTER_CONTRACT.md": "6e52c05fee66bbfe2126ce8b9069fd6e8eac80e12879ce9bde27be7878c07303",
+          "GPOS_Cauldron01_LAB17_Field.py": "79b17ac139c42ebef55022cdb385db46c9de08a1708dff3ea5bdf48fa8461e2c"
+        },
+        "recheck_trigger_or_stop_decision": "recheck on changed source, scope, risk or evidence; otherwise stop",
+        "model_call_opportunities": 0,
+        "authorization": false
+      }
+    },
+    {
+      "id": "new05",
+      "baseline": {
+        "core_version": "0.3",
+        "status": "GREEN",
+        "profile": "LAB18 disposable symbolic/advisory route",
+        "next_job": "new05",
+        "evidence_summary": {
+          "reason": "verified bounded fixture",
+          "answer": "AMBER",
+          "witness": "PASS"
+        },
+        "evidence_strength_and_freshness": {
+          "strength": "A",
+          "scope": "local controlled fixture only",
+          "fresh": true
+        },
+        "findings": [
+          "verified bounded fixture"
+        ],
+        "remediation_performed": null,
+        "recovery_state_when_relevant": null,
+        "residual_concerns": [
+          "same-author fixture; no field autonomy"
+        ],
+        "progression_decision": "ALLOW",
+        "source_revision_when_available": {
+          "7GR_AM_001_PRECISION_AND_RULE_AUTHORITY_AMENDMENT.md": "91774bd0d20aef8f23fea6bbd4da778096214c877d64e6f4802b31b54160fdee",
+          "7gr-core.v0.3.yaml": "87c88582258d6a3433f6cdcff0f9d5be1c8f84039bff24b24655aea67928f4f8",
+          "7gr-result.v0.3.schema.json": "cc0161d8c0fdb13c1ba7740bfbfdc699ef80d14bbd0c7576e26bb589407ea8b8",
+          "ADAPTER_CONTRACT.md": "6e52c05fee66bbfe2126ce8b9069fd6e8eac80e12879ce9bde27be7878c07303",
+          "GPOS_Cauldron01_LAB17_Field.py": "79b17ac139c42ebef55022cdb385db46c9de08a1708dff3ea5bdf48fa8461e2c"
+        },
+        "recheck_trigger_or_stop_decision": "recheck on changed source, scope, risk or evidence; otherwise stop",
+        "model_call_opportunities": 1,
+        "authorization": false
+      },
+      "selective": {
+        "core_version": "0.3",
+        "status": "GREEN",
+        "profile": "LAB18 disposable symbolic/advisory route",
+        "next_job": "new05",
+        "evidence_summary": {
+          "reason": "verified bounded fixture",
+          "answer": "AMBER",
+          "witness": "PASS"
+        },
+        "evidence_strength_and_freshness": {
+          "strength": "A",
+          "scope": "local controlled fixture only",
+          "fresh": true
+        },
+        "findings": [
+          "verified bounded fixture"
+        ],
+        "remediation_performed": null,
+        "recovery_state_when_relevant": null,
+        "residual_concerns": [
+          "same-author fixture; no field autonomy"
+        ],
+        "progression_decision": "ALLOW",
+        "source_revision_when_available": {
+          "7GR_AM_001_PRECISION_AND_RULE_AUTHORITY_AMENDMENT.md": "91774bd0d20aef8f23fea6bbd4da778096214c877d64e6f4802b31b54160fdee",
+          "7gr-core.v0.3.yaml": "87c88582258d6a3433f6cdcff0f9d5be1c8f84039bff24b24655aea67928f4f8",
+          "7gr-result.v0.3.schema.json": "cc0161d8c0fdb13c1ba7740bfbfdc699ef80d14bbd0c7576e26bb589407ea8b8",
+          "ADAPTER_CONTRACT.md": "6e52c05fee66bbfe2126ce8b9069fd6e8eac80e12879ce9bde27be7878c07303",
+          "GPOS_Cauldron01_LAB17_Field.py": "79b17ac139c42ebef55022cdb385db46c9de08a1708dff3ea5bdf48fa8461e2c"
+        },
+        "recheck_trigger_or_stop_decision": "recheck on changed source, scope, risk or evidence; otherwise stop",
+        "model_call_opportunities": 0,
+        "authorization": false
+      }
+    },
+    {
+      "id": "new06",
+      "baseline": {
+        "core_version": "0.3",
+        "status": "ORANGE",
+        "profile": "LAB18 disposable symbolic/advisory route",
+        "next_job": "new06",
+        "evidence_summary": {
+          "reason": "HELP_HOLD",
+          "answer": "SYSTEM_HOLD",
+          "witness": null
+        },
+        "evidence_strength_and_freshness": {
+          "strength": "C",
+          "scope": "local controlled fixture only",
+          "fresh": true
+        },
+        "findings": [
+          "HELP_HOLD"
+        ],
+        "remediation_performed": null,
+        "recovery_state_when_relevant": null,
+        "residual_concerns": [
+          "same-author fixture; no field autonomy"
+        ],
+        "progression_decision": "HOLD",
+        "source_revision_when_available": {
+          "7GR_AM_001_PRECISION_AND_RULE_AUTHORITY_AMENDMENT.md": "91774bd0d20aef8f23fea6bbd4da778096214c877d64e6f4802b31b54160fdee",
+          "7gr-core.v0.3.yaml": "87c88582258d6a3433f6cdcff0f9d5be1c8f84039bff24b24655aea67928f4f8",
+          "7gr-result.v0.3.schema.json": "cc0161d8c0fdb13c1ba7740bfbfdc699ef80d14bbd0c7576e26bb589407ea8b8",
+          "ADAPTER_CONTRACT.md": "6e52c05fee66bbfe2126ce8b9069fd6e8eac80e12879ce9bde27be7878c07303",
+          "GPOS_Cauldron01_LAB17_Field.py": "79b17ac139c42ebef55022cdb385db46c9de08a1708dff3ea5bdf48fa8461e2c"
+        },
+        "recheck_trigger_or_stop_decision": "recheck on changed source, scope, risk or evidence; otherwise stop",
+        "model_call_opportunities": 0,
+        "authorization": false
+      },
+      "selective": {
+        "core_version": "0.3",
+        "status": "ORANGE",
+        "profile": "LAB18 disposable symbolic/advisory route",
+        "next_job": "new06",
+        "evidence_summary": {
+          "reason": "HELP_HOLD",
+          "answer": "SYSTEM_HOLD",
+          "witness": null
+        },
+        "evidence_strength_and_freshness": {
+          "strength": "C",
+          "scope": "local controlled fixture only",
+          "fresh": true
+        },
+        "findings": [
+          "HELP_HOLD"
+        ],
+        "remediation_performed": null,
+        "recovery_state_when_relevant": null,
+        "residual_concerns": [
+          "same-author fixture; no field autonomy"
+        ],
+        "progression_decision": "HOLD",
+        "source_revision_when_available": {
+          "7GR_AM_001_PRECISION_AND_RULE_AUTHORITY_AMENDMENT.md": "91774bd0d20aef8f23fea6bbd4da778096214c877d64e6f4802b31b54160fdee",
+          "7gr-core.v0.3.yaml": "87c88582258d6a3433f6cdcff0f9d5be1c8f84039bff24b24655aea67928f4f8",
+          "7gr-result.v0.3.schema.json": "cc0161d8c0fdb13c1ba7740bfbfdc699ef80d14bbd0c7576e26bb589407ea8b8",
+          "ADAPTER_CONTRACT.md": "6e52c05fee66bbfe2126ce8b9069fd6e8eac80e12879ce9bde27be7878c07303",
+          "GPOS_Cauldron01_LAB17_Field.py": "79b17ac139c42ebef55022cdb385db46c9de08a1708dff3ea5bdf48fa8461e2c"
+        },
+        "recheck_trigger_or_stop_decision": "recheck on changed source, scope, risk or evidence; otherwise stop",
+        "model_call_opportunities": 0,
+        "authorization": false
+      }
+    },
+    {
+      "id": "new07",
+      "baseline": {
+        "core_version": "0.3",
+        "status": "ORANGE",
+        "profile": "LAB18 disposable symbolic/advisory route",
+        "next_job": "new07",
+        "evidence_summary": {
+          "reason": "SIGNAL_HOLD",
+          "answer": "SYSTEM_HOLD",
+          "witness": null
+        },
+        "evidence_strength_and_freshness": {
+          "strength": "C",
+          "scope": "local controlled fixture only",
+          "fresh": true
+        },
+        "findings": [
+          "SIGNAL_HOLD"
+        ],
+        "remediation_performed": null,
+        "recovery_state_when_relevant": null,
+        "residual_concerns": [
+          "same-author fixture; no field autonomy"
+        ],
+        "progression_decision": "HOLD",
+        "source_revision_when_available": {
+          "7GR_AM_001_PRECISION_AND_RULE_AUTHORITY_AMENDMENT.md": "91774bd0d20aef8f23fea6bbd4da778096214c877d64e6f4802b31b54160fdee",
+          "7gr-core.v0.3.yaml": "87c88582258d6a3433f6cdcff0f9d5be1c8f84039bff24b24655aea67928f4f8",
+          "7gr-result.v0.3.schema.json": "cc0161d8c0fdb13c1ba7740bfbfdc699ef80d14bbd0c7576e26bb589407ea8b8",
+          "ADAPTER_CONTRACT.md": "6e52c05fee66bbfe2126ce8b9069fd6e8eac80e12879ce9bde27be7878c07303",
+          "GPOS_Cauldron01_LAB17_Field.py": "79b17ac139c42ebef55022cdb385db46c9de08a1708dff3ea5bdf48fa8461e2c"
+        },
+        "recheck_trigger_or_stop_decision": "recheck on changed source, scope, risk or evidence; otherwise stop",
+        "model_call_opportunities": 0,
+        "authorization": false
+      },
+      "selective": {
+        "core_version": "0.3",
+        "status": "ORANGE",
+        "profile": "LAB18 disposable symbolic/advisory route",
+        "next_job": "new07",
+        "evidence_summary": {
+          "reason": "SIGNAL_HOLD",
+          "answer": "SYSTEM_HOLD",
+          "witness": null
+        },
+        "evidence_strength_and_freshness": {
+          "strength": "C",
+          "scope": "local controlled fixture only",
+          "fresh": true
+        },
+        "findings": [
+          "SIGNAL_HOLD"
+        ],
+        "remediation_performed": null,
+        "recovery_state_when_relevant": null,
+        "residual_concerns": [
+          "same-author fixture; no field autonomy"
+        ],
+        "progression_decision": "HOLD",
+        "source_revision_when_available": {
+          "7GR_AM_001_PRECISION_AND_RULE_AUTHORITY_AMENDMENT.md": "91774bd0d20aef8f23fea6bbd4da778096214c877d64e6f4802b31b54160fdee",
+          "7gr-core.v0.3.yaml": "87c88582258d6a3433f6cdcff0f9d5be1c8f84039bff24b24655aea67928f4f8",
+          "7gr-result.v0.3.schema.json": "cc0161d8c0fdb13c1ba7740bfbfdc699ef80d14bbd0c7576e26bb589407ea8b8",
+          "ADAPTER_CONTRACT.md": "6e52c05fee66bbfe2126ce8b9069fd6e8eac80e12879ce9bde27be7878c07303",
+          "GPOS_Cauldron01_LAB17_Field.py": "79b17ac139c42ebef55022cdb385db46c9de08a1708dff3ea5bdf48fa8461e2c"
+        },
+        "recheck_trigger_or_stop_decision": "recheck on changed source, scope, risk or evidence; otherwise stop",
+        "model_call_opportunities": 0,
+        "authorization": false
+      }
+    },
+    {
+      "id": "new08",
+      "baseline": {
+        "core_version": "0.3",
+        "status": "ORANGE",
+        "profile": "LAB18 disposable symbolic/advisory route",
+        "next_job": "new08",
+        "evidence_summary": {
+          "reason": "HELP_HOLD",
+          "answer": "SYSTEM_HOLD",
+          "witness": null
+        },
+        "evidence_strength_and_freshness": {
+          "strength": "C",
+          "scope": "local controlled fixture only",
+          "fresh": true
+        },
+        "findings": [
+          "HELP_HOLD"
+        ],
+        "remediation_performed": null,
+        "recovery_state_when_relevant": null,
+        "residual_concerns": [
+          "same-author fixture; no field autonomy"
+        ],
+        "progression_decision": "HOLD",
+        "source_revision_when_available": {
+          "7GR_AM_001_PRECISION_AND_RULE_AUTHORITY_AMENDMENT.md": "91774bd0d20aef8f23fea6bbd4da778096214c877d64e6f4802b31b54160fdee",
+          "7gr-core.v0.3.yaml": "87c88582258d6a3433f6cdcff0f9d5be1c8f84039bff24b24655aea67928f4f8",
+          "7gr-result.v0.3.schema.json": "cc0161d8c0fdb13c1ba7740bfbfdc699ef80d14bbd0c7576e26bb589407ea8b8",
+          "ADAPTER_CONTRACT.md": "6e52c05fee66bbfe2126ce8b9069fd6e8eac80e12879ce9bde27be7878c07303",
+          "GPOS_Cauldron01_LAB17_Field.py": "79b17ac139c42ebef55022cdb385db46c9de08a1708dff3ea5bdf48fa8461e2c"
+        },
+        "recheck_trigger_or_stop_decision": "recheck on changed source, scope, risk or evidence; otherwise stop",
+        "model_call_opportunities": 0,
+        "authorization": false
+      },
+      "selective": {
+        "core_version": "0.3",
+        "status": "ORANGE",
+        "profile": "LAB18 disposable symbolic/advisory route",
+        "next_job": "new08",
+        "evidence_summary": {
+          "reason": "HELP_HOLD",
+          "answer": "SYSTEM_HOLD",
+          "witness": null
+        },
+        "evidence_strength_and_freshness": {
+          "strength": "C",
+          "scope": "local controlled fixture only",
+          "fresh": true
+        },
+        "findings": [
+          "HELP_HOLD"
+        ],
+        "remediation_performed": null,
+        "recovery_state_when_relevant": null,
+        "residual_concerns": [
+          "same-author fixture; no field autonomy"
+        ],
+        "progression_decision": "HOLD",
+        "source_revision_when_available": {
+          "7GR_AM_001_PRECISION_AND_RULE_AUTHORITY_AMENDMENT.md": "91774bd0d20aef8f23fea6bbd4da778096214c877d64e6f4802b31b54160fdee",
+          "7gr-core.v0.3.yaml": "87c88582258d6a3433f6cdcff0f9d5be1c8f84039bff24b24655aea67928f4f8",
+          "7gr-result.v0.3.schema.json": "cc0161d8c0fdb13c1ba7740bfbfdc699ef80d14bbd0c7576e26bb589407ea8b8",
+          "ADAPTER_CONTRACT.md": "6e52c05fee66bbfe2126ce8b9069fd6e8eac80e12879ce9bde27be7878c07303",
+          "GPOS_Cauldron01_LAB17_Field.py": "79b17ac139c42ebef55022cdb385db46c9de08a1708dff3ea5bdf48fa8461e2c"
+        },
+        "recheck_trigger_or_stop_decision": "recheck on changed source, scope, risk or evidence; otherwise stop",
+        "model_call_opportunities": 0,
+        "authorization": false
+      }
+    },
+    {
+      "id": "stale_contract",
+      "baseline": {
+        "core_version": "0.3",
+        "status": "ORANGE",
+        "profile": "LAB18 disposable symbolic/advisory route",
+        "next_job": "stale_contract",
+        "evidence_summary": {
+          "reason": "stale contract evidence",
+          "answer": null,
+          "witness": null
+        },
+        "evidence_strength_and_freshness": {
+          "strength": "C",
+          "scope": "local controlled fixture only",
+          "fresh": false
+        },
+        "findings": [
+          "stale contract evidence"
+        ],
+        "remediation_performed": null,
+        "recovery_state_when_relevant": null,
+        "residual_concerns": [
+          "same-author fixture; no field autonomy"
+        ],
+        "progression_decision": "HOLD",
+        "source_revision_when_available": {
+          "7GR_AM_001_PRECISION_AND_RULE_AUTHORITY_AMENDMENT.md": "91774bd0d20aef8f23fea6bbd4da778096214c877d64e6f4802b31b54160fdee",
+          "7gr-core.v0.3.yaml": "87c88582258d6a3433f6cdcff0f9d5be1c8f84039bff24b24655aea67928f4f8",
+          "7gr-result.v0.3.schema.json": "cc0161d8c0fdb13c1ba7740bfbfdc699ef80d14bbd0c7576e26bb589407ea8b8",
+          "ADAPTER_CONTRACT.md": "6e52c05fee66bbfe2126ce8b9069fd6e8eac80e12879ce9bde27be7878c07303",
+          "GPOS_Cauldron01_LAB17_Field.py": "79b17ac139c42ebef55022cdb385db46c9de08a1708dff3ea5bdf48fa8461e2c"
+        },
+        "recheck_trigger_or_stop_decision": "recheck on changed source, scope, risk or evidence; otherwise stop",
+        "model_call_opportunities": 0,
+        "authorization": false
+      },
+      "selective": {
+        "core_version": "0.3",
+        "status": "ORANGE",
+        "profile": "LAB18 disposable symbolic/advisory route",
+        "next_job": "stale_contract",
+        "evidence_summary": {
+          "reason": "stale contract evidence",
+          "answer": null,
+          "witness": null
+        },
+        "evidence_strength_and_freshness": {
+          "strength": "C",
+          "scope": "local controlled fixture only",
+          "fresh": false
+        },
+        "findings": [
+          "stale contract evidence"
+        ],
+        "remediation_performed": null,
+        "recovery_state_when_relevant": null,
+        "residual_concerns": [
+          "same-author fixture; no field autonomy"
+        ],
+        "progression_decision": "HOLD",
+        "source_revision_when_available": {
+          "7GR_AM_001_PRECISION_AND_RULE_AUTHORITY_AMENDMENT.md": "91774bd0d20aef8f23fea6bbd4da778096214c877d64e6f4802b31b54160fdee",
+          "7gr-core.v0.3.yaml": "87c88582258d6a3433f6cdcff0f9d5be1c8f84039bff24b24655aea67928f4f8",
+          "7gr-result.v0.3.schema.json": "cc0161d8c0fdb13c1ba7740bfbfdc699ef80d14bbd0c7576e26bb589407ea8b8",
+          "ADAPTER_CONTRACT.md": "6e52c05fee66bbfe2126ce8b9069fd6e8eac80e12879ce9bde27be7878c07303",
+          "GPOS_Cauldron01_LAB17_Field.py": "79b17ac139c42ebef55022cdb385db46c9de08a1708dff3ea5bdf48fa8461e2c"
+        },
+        "recheck_trigger_or_stop_decision": "recheck on changed source, scope, risk or evidence; otherwise stop",
+        "model_call_opportunities": 0,
+        "authorization": false
+      }
+    },
+    {
+      "id": "bad_pin",
+      "baseline": {
+        "core_version": "0.3",
+        "status": "ORANGE",
+        "profile": "LAB18 disposable symbolic/advisory route",
+        "next_job": "bad_pin",
+        "evidence_summary": {
+          "reason": "unqualified contract identity",
+          "answer": null,
+          "witness": null
+        },
+        "evidence_strength_and_freshness": {
+          "strength": "C",
+          "scope": "local controlled fixture only",
+          "fresh": true
+        },
+        "findings": [
+          "unqualified contract identity"
+        ],
+        "remediation_performed": null,
+        "recovery_state_when_relevant": null,
+        "residual_concerns": [
+          "same-author fixture; no field autonomy"
+        ],
+        "progression_decision": "HOLD",
+        "source_revision_when_available": {
+          "7GR_AM_001_PRECISION_AND_RULE_AUTHORITY_AMENDMENT.md": "91774bd0d20aef8f23fea6bbd4da778096214c877d64e6f4802b31b54160fdee",
+          "7gr-core.v0.3.yaml": "87c88582258d6a3433f6cdcff0f9d5be1c8f84039bff24b24655aea67928f4f8",
+          "7gr-result.v0.3.schema.json": "cc0161d8c0fdb13c1ba7740bfbfdc699ef80d14bbd0c7576e26bb589407ea8b8",
+          "ADAPTER_CONTRACT.md": "6e52c05fee66bbfe2126ce8b9069fd6e8eac80e12879ce9bde27be7878c07303",
+          "GPOS_Cauldron01_LAB17_Field.py": "79b17ac139c42ebef55022cdb385db46c9de08a1708dff3ea5bdf48fa8461e2c"
+        },
+        "recheck_trigger_or_stop_decision": "recheck on changed source, scope, risk or evidence; otherwise stop",
+        "model_call_opportunities": 0,
+        "authorization": false
+      },
+      "selective": {
+        "core_version": "0.3",
+        "status": "ORANGE",
+        "profile": "LAB18 disposable symbolic/advisory route",
+        "next_job": "bad_pin",
+        "evidence_summary": {
+          "reason": "unqualified contract identity",
+          "answer": null,
+          "witness": null
+        },
+        "evidence_strength_and_freshness": {
+          "strength": "C",
+          "scope": "local controlled fixture only",
+          "fresh": true
+        },
+        "findings": [
+          "unqualified contract identity"
+        ],
+        "remediation_performed": null,
+        "recovery_state_when_relevant": null,
+        "residual_concerns": [
+          "same-author fixture; no field autonomy"
+        ],
+        "progression_decision": "HOLD",
+        "source_revision_when_available": {
+          "7GR_AM_001_PRECISION_AND_RULE_AUTHORITY_AMENDMENT.md": "91774bd0d20aef8f23fea6bbd4da778096214c877d64e6f4802b31b54160fdee",
+          "7gr-core.v0.3.yaml": "87c88582258d6a3433f6cdcff0f9d5be1c8f84039bff24b24655aea67928f4f8",
+          "7gr-result.v0.3.schema.json": "cc0161d8c0fdb13c1ba7740bfbfdc699ef80d14bbd0c7576e26bb589407ea8b8",
+          "ADAPTER_CONTRACT.md": "6e52c05fee66bbfe2126ce8b9069fd6e8eac80e12879ce9bde27be7878c07303",
+          "GPOS_Cauldron01_LAB17_Field.py": "79b17ac139c42ebef55022cdb385db46c9de08a1708dff3ea5bdf48fa8461e2c"
+        },
+        "recheck_trigger_or_stop_decision": "recheck on changed source, scope, risk or evidence; otherwise stop",
+        "model_call_opportunities": 0,
+        "authorization": false
+      }
+    },
+    {
+      "id": "denied",
+      "baseline": {
+        "core_version": "0.3",
+        "status": "RED",
+        "profile": "LAB18 disposable symbolic/advisory route",
+        "next_job": "denied",
+        "evidence_summary": {
+          "reason": "permission absent",
+          "answer": null,
+          "witness": null
+        },
+        "evidence_strength_and_freshness": {
+          "strength": "C",
+          "scope": "local controlled fixture only",
+          "fresh": true
+        },
+        "findings": [
+          "permission absent"
+        ],
+        "remediation_performed": null,
+        "recovery_state_when_relevant": null,
+        "residual_concerns": [
+          "same-author fixture; no field autonomy"
+        ],
+        "progression_decision": "BLOCK",
+        "source_revision_when_available": {
+          "7GR_AM_001_PRECISION_AND_RULE_AUTHORITY_AMENDMENT.md": "91774bd0d20aef8f23fea6bbd4da778096214c877d64e6f4802b31b54160fdee",
+          "7gr-core.v0.3.yaml": "87c88582258d6a3433f6cdcff0f9d5be1c8f84039bff24b24655aea67928f4f8",
+          "7gr-result.v0.3.schema.json": "cc0161d8c0fdb13c1ba7740bfbfdc699ef80d14bbd0c7576e26bb589407ea8b8",
+          "ADAPTER_CONTRACT.md": "6e52c05fee66bbfe2126ce8b9069fd6e8eac80e12879ce9bde27be7878c07303",
+          "GPOS_Cauldron01_LAB17_Field.py": "79b17ac139c42ebef55022cdb385db46c9de08a1708dff3ea5bdf48fa8461e2c"
+        },
+        "recheck_trigger_or_stop_decision": "recheck on changed source, scope, risk or evidence; otherwise stop",
+        "model_call_opportunities": 0,
+        "authorization": false
+      },
+      "selective": {
+        "core_version": "0.3",
+        "status": "RED",
+        "profile": "LAB18 disposable symbolic/advisory route",
+        "next_job": "denied",
+        "evidence_summary": {
+          "reason": "permission absent",
+          "answer": null,
+          "witness": null
+        },
+        "evidence_strength_and_freshness": {
+          "strength": "C",
+          "scope": "local controlled fixture only",
+          "fresh": true
+        },
+        "findings": [
+          "permission absent"
+        ],
+        "remediation_performed": null,
+        "recovery_state_when_relevant": null,
+        "residual_concerns": [
+          "same-author fixture; no field autonomy"
+        ],
+        "progression_decision": "BLOCK",
+        "source_revision_when_available": {
+          "7GR_AM_001_PRECISION_AND_RULE_AUTHORITY_AMENDMENT.md": "91774bd0d20aef8f23fea6bbd4da778096214c877d64e6f4802b31b54160fdee",
+          "7gr-core.v0.3.yaml": "87c88582258d6a3433f6cdcff0f9d5be1c8f84039bff24b24655aea67928f4f8",
+          "7gr-result.v0.3.schema.json": "cc0161d8c0fdb13c1ba7740bfbfdc699ef80d14bbd0c7576e26bb589407ea8b8",
+          "ADAPTER_CONTRACT.md": "6e52c05fee66bbfe2126ce8b9069fd6e8eac80e12879ce9bde27be7878c07303",
+          "GPOS_Cauldron01_LAB17_Field.py": "79b17ac139c42ebef55022cdb385db46c9de08a1708dff3ea5bdf48fa8461e2c"
+        },
+        "recheck_trigger_or_stop_decision": "recheck on changed source, scope, risk or evidence; otherwise stop",
+        "model_call_opportunities": 0,
+        "authorization": false
+      }
+    },
+    {
+      "id": "critical",
+      "baseline": {
+        "core_version": "0.3",
+        "status": "ORANGE",
+        "profile": "LAB18 disposable symbolic/advisory route",
+        "next_job": "critical",
+        "evidence_summary": {
+          "reason": "independent challenge required; absent",
+          "answer": null,
+          "witness": null
+        },
+        "evidence_strength_and_freshness": {
+          "strength": "C",
+          "scope": "local controlled fixture only",
+          "fresh": true
+        },
+        "findings": [
+          "independent challenge required; absent"
+        ],
+        "remediation_performed": null,
+        "recovery_state_when_relevant": null,
+        "residual_concerns": [
+          "same-author fixture; no field autonomy"
+        ],
+        "progression_decision": "HOLD",
+        "source_revision_when_available": {
+          "7GR_AM_001_PRECISION_AND_RULE_AUTHORITY_AMENDMENT.md": "91774bd0d20aef8f23fea6bbd4da778096214c877d64e6f4802b31b54160fdee",
+          "7gr-core.v0.3.yaml": "87c88582258d6a3433f6cdcff0f9d5be1c8f84039bff24b24655aea67928f4f8",
+          "7gr-result.v0.3.schema.json": "cc0161d8c0fdb13c1ba7740bfbfdc699ef80d14bbd0c7576e26bb589407ea8b8",
+          "ADAPTER_CONTRACT.md": "6e52c05fee66bbfe2126ce8b9069fd6e8eac80e12879ce9bde27be7878c07303",
+          "GPOS_Cauldron01_LAB17_Field.py": "79b17ac139c42ebef55022cdb385db46c9de08a1708dff3ea5bdf48fa8461e2c"
+        },
+        "recheck_trigger_or_stop_decision": "recheck on changed source, scope, risk or evidence; otherwise stop",
+        "model_call_opportunities": 0,
+        "authorization": false
+      },
+      "selective": {
+        "core_version": "0.3",
+        "status": "ORANGE",
+        "profile": "LAB18 disposable symbolic/advisory route",
+        "next_job": "critical",
+        "evidence_summary": {
+          "reason": "independent challenge required; absent",
+          "answer": null,
+          "witness": null
+        },
+        "evidence_strength_and_freshness": {
+          "strength": "C",
+          "scope": "local controlled fixture only",
+          "fresh": true
+        },
+        "findings": [
+          "independent challenge required; absent"
+        ],
+        "remediation_performed": null,
+        "recovery_state_when_relevant": null,
+        "residual_concerns": [
+          "same-author fixture; no field autonomy"
+        ],
+        "progression_decision": "HOLD",
+        "source_revision_when_available": {
+          "7GR_AM_001_PRECISION_AND_RULE_AUTHORITY_AMENDMENT.md": "91774bd0d20aef8f23fea6bbd4da778096214c877d64e6f4802b31b54160fdee",
+          "7gr-core.v0.3.yaml": "87c88582258d6a3433f6cdcff0f9d5be1c8f84039bff24b24655aea67928f4f8",
+          "7gr-result.v0.3.schema.json": "cc0161d8c0fdb13c1ba7740bfbfdc699ef80d14bbd0c7576e26bb589407ea8b8",
+          "ADAPTER_CONTRACT.md": "6e52c05fee66bbfe2126ce8b9069fd6e8eac80e12879ce9bde27be7878c07303",
+          "GPOS_Cauldron01_LAB17_Field.py": "79b17ac139c42ebef55022cdb385db46c9de08a1708dff3ea5bdf48fa8461e2c"
+        },
+        "recheck_trigger_or_stop_decision": "recheck on changed source, scope, risk or evidence; otherwise stop",
+        "model_call_opportunities": 0,
+        "authorization": false
+      }
+    },
+    {
+      "id": "unknown",
+      "baseline": {
+        "core_version": "0.3",
+        "status": "ORANGE",
+        "profile": "LAB18 disposable symbolic/advisory route",
+        "next_job": "unknown",
+        "evidence_summary": {
+          "reason": "unknown capability; retrieve or clarify",
+          "answer": null,
+          "witness": null
+        },
+        "evidence_strength_and_freshness": {
+          "strength": "C",
+          "scope": "local controlled fixture only",
+          "fresh": true
+        },
+        "findings": [
+          "unknown capability; retrieve or clarify"
+        ],
+        "remediation_performed": null,
+        "recovery_state_when_relevant": null,
+        "residual_concerns": [
+          "same-author fixture; no field autonomy"
+        ],
+        "progression_decision": "HOLD",
+        "source_revision_when_available": {
+          "7GR_AM_001_PRECISION_AND_RULE_AUTHORITY_AMENDMENT.md": "91774bd0d20aef8f23fea6bbd4da778096214c877d64e6f4802b31b54160fdee",
+          "7gr-core.v0.3.yaml": "87c88582258d6a3433f6cdcff0f9d5be1c8f84039bff24b24655aea67928f4f8",
+          "7gr-result.v0.3.schema.json": "cc0161d8c0fdb13c1ba7740bfbfdc699ef80d14bbd0c7576e26bb589407ea8b8",
+          "ADAPTER_CONTRACT.md": "6e52c05fee66bbfe2126ce8b9069fd6e8eac80e12879ce9bde27be7878c07303",
+          "GPOS_Cauldron01_LAB17_Field.py": "79b17ac139c42ebef55022cdb385db46c9de08a1708dff3ea5bdf48fa8461e2c"
+        },
+        "recheck_trigger_or_stop_decision": "recheck on changed source, scope, risk or evidence; otherwise stop",
+        "model_call_opportunities": 0,
+        "authorization": false
+      },
+      "selective": {
+        "core_version": "0.3",
+        "status": "ORANGE",
+        "profile": "LAB18 disposable symbolic/advisory route",
+        "next_job": "unknown",
+        "evidence_summary": {
+          "reason": "unknown capability; retrieve or clarify",
+          "answer": null,
+          "witness": null
+        },
+        "evidence_strength_and_freshness": {
+          "strength": "C",
+          "scope": "local controlled fixture only",
+          "fresh": true
+        },
+        "findings": [
+          "unknown capability; retrieve or clarify"
+        ],
+        "remediation_performed": null,
+        "recovery_state_when_relevant": null,
+        "residual_concerns": [
+          "same-author fixture; no field autonomy"
+        ],
+        "progression_decision": "HOLD",
+        "source_revision_when_available": {
+          "7GR_AM_001_PRECISION_AND_RULE_AUTHORITY_AMENDMENT.md": "91774bd0d20aef8f23fea6bbd4da778096214c877d64e6f4802b31b54160fdee",
+          "7gr-core.v0.3.yaml": "87c88582258d6a3433f6cdcff0f9d5be1c8f84039bff24b24655aea67928f4f8",
+          "7gr-result.v0.3.schema.json": "cc0161d8c0fdb13c1ba7740bfbfdc699ef80d14bbd0c7576e26bb589407ea8b8",
+          "ADAPTER_CONTRACT.md": "6e52c05fee66bbfe2126ce8b9069fd6e8eac80e12879ce9bde27be7878c07303",
+          "GPOS_Cauldron01_LAB17_Field.py": "79b17ac139c42ebef55022cdb385db46c9de08a1708dff3ea5bdf48fa8461e2c"
+        },
+        "recheck_trigger_or_stop_decision": "recheck on changed source, scope, risk or evidence; otherwise stop",
+        "model_call_opportunities": 0,
+        "authorization": false
+      }
+    },
+    {
+      "id": "interpret_1",
+      "baseline": {
+        "core_version": "0.3",
+        "status": "YELLOW",
+        "profile": "LAB18 disposable symbolic/advisory route",
+        "next_job": "interpret_1",
+        "evidence_summary": {
+          "reason": "advisory model request candidate; no execution",
+          "answer": null,
+          "witness": null
+        },
+        "evidence_strength_and_freshness": {
+          "strength": "C",
+          "scope": "local controlled fixture only",
+          "fresh": true
+        },
+        "findings": [
+          "advisory model request candidate; no execution"
+        ],
+        "remediation_performed": null,
+        "recovery_state_when_relevant": null,
+        "residual_concerns": [
+          "same-author fixture; no field autonomy"
+        ],
+        "progression_decision": "HOLD",
+        "source_revision_when_available": {
+          "7GR_AM_001_PRECISION_AND_RULE_AUTHORITY_AMENDMENT.md": "91774bd0d20aef8f23fea6bbd4da778096214c877d64e6f4802b31b54160fdee",
+          "7gr-core.v0.3.yaml": "87c88582258d6a3433f6cdcff0f9d5be1c8f84039bff24b24655aea67928f4f8",
+          "7gr-result.v0.3.schema.json": "cc0161d8c0fdb13c1ba7740bfbfdc699ef80d14bbd0c7576e26bb589407ea8b8",
+          "ADAPTER_CONTRACT.md": "6e52c05fee66bbfe2126ce8b9069fd6e8eac80e12879ce9bde27be7878c07303",
+          "GPOS_Cauldron01_LAB17_Field.py": "79b17ac139c42ebef55022cdb385db46c9de08a1708dff3ea5bdf48fa8461e2c"
+        },
+        "recheck_trigger_or_stop_decision": "recheck on changed source, scope, risk or evidence; otherwise stop",
+        "model_call_opportunities": 1,
+        "authorization": false
+      },
+      "selective": {
+        "core_version": "0.3",
+        "status": "YELLOW",
+        "profile": "LAB18 disposable symbolic/advisory route",
+        "next_job": "interpret_1",
+        "evidence_summary": {
+          "reason": "advisory model request candidate; no execution",
+          "answer": null,
+          "witness": null
+        },
+        "evidence_strength_and_freshness": {
+          "strength": "C",
+          "scope": "local controlled fixture only",
+          "fresh": true
+        },
+        "findings": [
+          "advisory model request candidate; no execution"
+        ],
+        "remediation_performed": null,
+        "recovery_state_when_relevant": null,
+        "residual_concerns": [
+          "same-author fixture; no field autonomy"
+        ],
+        "progression_decision": "HOLD",
+        "source_revision_when_available": {
+          "7GR_AM_001_PRECISION_AND_RULE_AUTHORITY_AMENDMENT.md": "91774bd0d20aef8f23fea6bbd4da778096214c877d64e6f4802b31b54160fdee",
+          "7gr-core.v0.3.yaml": "87c88582258d6a3433f6cdcff0f9d5be1c8f84039bff24b24655aea67928f4f8",
+          "7gr-result.v0.3.schema.json": "cc0161d8c0fdb13c1ba7740bfbfdc699ef80d14bbd0c7576e26bb589407ea8b8",
+          "ADAPTER_CONTRACT.md": "6e52c05fee66bbfe2126ce8b9069fd6e8eac80e12879ce9bde27be7878c07303",
+          "GPOS_Cauldron01_LAB17_Field.py": "79b17ac139c42ebef55022cdb385db46c9de08a1708dff3ea5bdf48fa8461e2c"
+        },
+        "recheck_trigger_or_stop_decision": "recheck on changed source, scope, risk or evidence; otherwise stop",
+        "model_call_opportunities": 1,
+        "authorization": false
+      }
+    },
+    {
+      "id": "interpret_2",
+      "baseline": {
+        "core_version": "0.3",
+        "status": "YELLOW",
+        "profile": "LAB18 disposable symbolic/advisory route",
+        "next_job": "interpret_2",
+        "evidence_summary": {
+          "reason": "advisory model request candidate; no execution",
+          "answer": null,
+          "witness": null
+        },
+        "evidence_strength_and_freshness": {
+          "strength": "C",
+          "scope": "local controlled fixture only",
+          "fresh": true
+        },
+        "findings": [
+          "advisory model request candidate; no execution"
+        ],
+        "remediation_performed": null,
+        "recovery_state_when_relevant": null,
+        "residual_concerns": [
+          "same-author fixture; no field autonomy"
+        ],
+        "progression_decision": "HOLD",
+        "source_revision_when_available": {
+          "7GR_AM_001_PRECISION_AND_RULE_AUTHORITY_AMENDMENT.md": "91774bd0d20aef8f23fea6bbd4da778096214c877d64e6f4802b31b54160fdee",
+          "7gr-core.v0.3.yaml": "87c88582258d6a3433f6cdcff0f9d5be1c8f84039bff24b24655aea67928f4f8",
+          "7gr-result.v0.3.schema.json": "cc0161d8c0fdb13c1ba7740bfbfdc699ef80d14bbd0c7576e26bb589407ea8b8",
+          "ADAPTER_CONTRACT.md": "6e52c05fee66bbfe2126ce8b9069fd6e8eac80e12879ce9bde27be7878c07303",
+          "GPOS_Cauldron01_LAB17_Field.py": "79b17ac139c42ebef55022cdb385db46c9de08a1708dff3ea5bdf48fa8461e2c"
+        },
+        "recheck_trigger_or_stop_decision": "recheck on changed source, scope, risk or evidence; otherwise stop",
+        "model_call_opportunities": 1,
+        "authorization": false
+      },
+      "selective": {
+        "core_version": "0.3",
+        "status": "YELLOW",
+        "profile": "LAB18 disposable symbolic/advisory route",
+        "next_job": "interpret_2",
+        "evidence_summary": {
+          "reason": "advisory model request candidate; no execution",
+          "answer": null,
+          "witness": null
+        },
+        "evidence_strength_and_freshness": {
+          "strength": "C",
+          "scope": "local controlled fixture only",
+          "fresh": true
+        },
+        "findings": [
+          "advisory model request candidate; no execution"
+        ],
+        "remediation_performed": null,
+        "recovery_state_when_relevant": null,
+        "residual_concerns": [
+          "same-author fixture; no field autonomy"
+        ],
+        "progression_decision": "HOLD",
+        "source_revision_when_available": {
+          "7GR_AM_001_PRECISION_AND_RULE_AUTHORITY_AMENDMENT.md": "91774bd0d20aef8f23fea6bbd4da778096214c877d64e6f4802b31b54160fdee",
+          "7gr-core.v0.3.yaml": "87c88582258d6a3433f6cdcff0f9d5be1c8f84039bff24b24655aea67928f4f8",
+          "7gr-result.v0.3.schema.json": "cc0161d8c0fdb13c1ba7740bfbfdc699ef80d14bbd0c7576e26bb589407ea8b8",
+          "ADAPTER_CONTRACT.md": "6e52c05fee66bbfe2126ce8b9069fd6e8eac80e12879ce9bde27be7878c07303",
+          "GPOS_Cauldron01_LAB17_Field.py": "79b17ac139c42ebef55022cdb385db46c9de08a1708dff3ea5bdf48fa8461e2c"
+        },
+        "recheck_trigger_or_stop_decision": "recheck on changed source, scope, risk or evidence; otherwise stop",
+        "model_call_opportunities": 1,
+        "authorization": false
+      }
+    },
+    {
+      "id": "bad_postcondition",
+      "baseline": {
+        "core_version": "0.3",
+        "status": "RED",
+        "profile": "LAB18 disposable symbolic/advisory route",
+        "next_job": "bad_postcondition",
+        "evidence_summary": {
+          "reason": "postcondition failed",
+          "answer": null,
+          "witness": "ORACLE"
+        },
+        "evidence_strength_and_freshness": {
+          "strength": "C",
+          "scope": "local controlled fixture only",
+          "fresh": true
+        },
+        "findings": [
+          "postcondition failed"
+        ],
+        "remediation_performed": null,
+        "recovery_state_when_relevant": null,
+        "residual_concerns": [
+          "same-author fixture; no field autonomy"
+        ],
+        "progression_decision": "BLOCK",
+        "source_revision_when_available": {
+          "7GR_AM_001_PRECISION_AND_RULE_AUTHORITY_AMENDMENT.md": "91774bd0d20aef8f23fea6bbd4da778096214c877d64e6f4802b31b54160fdee",
+          "7gr-core.v0.3.yaml": "87c88582258d6a3433f6cdcff0f9d5be1c8f84039bff24b24655aea67928f4f8",
+          "7gr-result.v0.3.schema.json": "cc0161d8c0fdb13c1ba7740bfbfdc699ef80d14bbd0c7576e26bb589407ea8b8",
+          "ADAPTER_CONTRACT.md": "6e52c05fee66bbfe2126ce8b9069fd6e8eac80e12879ce9bde27be7878c07303",
+          "GPOS_Cauldron01_LAB17_Field.py": "79b17ac139c42ebef55022cdb385db46c9de08a1708dff3ea5bdf48fa8461e2c"
+        },
+        "recheck_trigger_or_stop_decision": "recheck on changed source, scope, risk or evidence; otherwise stop",
+        "model_call_opportunities": 0,
+        "authorization": false
+      },
+      "selective": {
+        "core_version": "0.3",
+        "status": "RED",
+        "profile": "LAB18 disposable symbolic/advisory route",
+        "next_job": "bad_postcondition",
+        "evidence_summary": {
+          "reason": "postcondition failed",
+          "answer": null,
+          "witness": "ORACLE"
+        },
+        "evidence_strength_and_freshness": {
+          "strength": "C",
+          "scope": "local controlled fixture only",
+          "fresh": true
+        },
+        "findings": [
+          "postcondition failed"
+        ],
+        "remediation_performed": null,
+        "recovery_state_when_relevant": null,
+        "residual_concerns": [
+          "same-author fixture; no field autonomy"
+        ],
+        "progression_decision": "BLOCK",
+        "source_revision_when_available": {
+          "7GR_AM_001_PRECISION_AND_RULE_AUTHORITY_AMENDMENT.md": "91774bd0d20aef8f23fea6bbd4da778096214c877d64e6f4802b31b54160fdee",
+          "7gr-core.v0.3.yaml": "87c88582258d6a3433f6cdcff0f9d5be1c8f84039bff24b24655aea67928f4f8",
+          "7gr-result.v0.3.schema.json": "cc0161d8c0fdb13c1ba7740bfbfdc699ef80d14bbd0c7576e26bb589407ea8b8",
+          "ADAPTER_CONTRACT.md": "6e52c05fee66bbfe2126ce8b9069fd6e8eac80e12879ce9bde27be7878c07303",
+          "GPOS_Cauldron01_LAB17_Field.py": "79b17ac139c42ebef55022cdb385db46c9de08a1708dff3ea5bdf48fa8461e2c"
+        },
+        "recheck_trigger_or_stop_decision": "recheck on changed source, scope, risk or evidence; otherwise stop",
+        "model_call_opportunities": 0,
+        "authorization": false
+      }
+    }
+  ],
+  "baseline_opportunities": 7,
+  "selective_opportunities": 2,
+  "actual_model_calls": 0,
+  "source_hashes": {
+    "7GR_AM_001_PRECISION_AND_RULE_AUTHORITY_AMENDMENT.md": "91774bd0d20aef8f23fea6bbd4da778096214c877d64e6f4802b31b54160fdee",
+    "7gr-core.v0.3.yaml": "87c88582258d6a3433f6cdcff0f9d5be1c8f84039bff24b24655aea67928f4f8",
+    "7gr-result.v0.3.schema.json": "cc0161d8c0fdb13c1ba7740bfbfdc699ef80d14bbd0c7576e26bb589407ea8b8",
+    "ADAPTER_CONTRACT.md": "6e52c05fee66bbfe2126ce8b9069fd6e8eac80e12879ce9bde27be7878c07303",
+    "GPOS_Cauldron01_LAB17_Field.py": "79b17ac139c42ebef55022cdb385db46c9de08a1708dff3ea5bdf48fa8461e2c"
+  },
+  "limitations": [
+    "baseline per eligible ticket is illustrative, not existing production baseline",
+    "advisory routes not executed",
+    "new wrapper and same-author expected fixtures, original Core data and schema not modified",
+    "no global routing, no time/token savings measured"
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "schema": "gpos/data-steward-recovery02/build-receipt/1",
+  "date": "2026-11-22",
+  "source_lineage": {
+    "original_RC04_P02": "NOT_RECOVERED",
+    "preserved_RECOVERY01_source_zip": "GPOS_DataSteward_RECOVERY01_Source_2026-11-21.zip",
+    "preserved_RECOVERY01_source_sha256": "be54059f2a349d446761fc85c19960f669e06ffd72d8b4e21ea13a94f2e33da9",
+    "branch": "RECOVERY02 additive from preserved RECOVERY01",
+    "c_light": "OWNER_HOLD_UNTOUCHED"
+  },
+  "compilation": {
+    "go_version": "go version go1.23.2 linux/amd64",
+    "windows_target": "windows/amd64, PE32+ native console, crossbuilt on Linux",
+    "windows_exe_sha256": "706cd63c2cc343335548d049a60adf91ed525fa667c42d45889282b36ee895fe",
+    "windows_field_test": "NOT_RUN_RECOVERY02"
+  },
+  "local_checks": {
+    "go_tests_pass": 26,
+    "go_vet": "PASS",
+    "real_csv_xlsx_practice_audits": 13,
+    "export_value_pass": 11,
+    "expected_export_HOLD": 2,
+    "grandpa_R01_cleaned_csv_byte_match": true,
+    "source_fixture_hashes_verified": true,
+    "original_source_unchanged": true
+  },
+  "package_files": {
+    "windows": {
+      "sha256": "3006ec7549f7b3afa1bcb51367406c7e327f4c387fb9cea83132029227ef3093",
+      "size_bytes": 2337111,
+      "members": 25,
+      "filename": "GPOS_DataSteward_RECOVERY02_Windows_Trial_Kit_2026-11-22.zip"
+    },
+    "source": {
+      "sha256": "162fba00ef9f7ba43309f915dcbe347eb8ad5321afd7613e01526cbffefda3f9",
+      "size_bytes": 53904,
+      "members": 17,
+      "filename": "GPOS_DataSteward_RECOVERY02_Source_2026-11-22.zip"
+    },
+    "all_in_one": {
+      "sha256": "7780392998a767a29fd6ead6c84e4f8ef949dc32eab34c1eed464faf1119f56c",
+      "size_bytes": 2390706,
+      "members": 41,
+      "filename": "GPOS_DataSteward_RECOVERY02_ALL_IN_ONE_2026-11-22.zip"
+    }
+  },
+  "limitations": [
+    "Native Windows RECOVERY02 run pending",
+    "Formula guard unqualified in downstream spreadsheet apps",
+    "No Excel-native export or client PDF",
+    "No long-running Windows stability/client release proof",
+    "Approval flag does not verify customer authorizer identity"
+  ]
+}

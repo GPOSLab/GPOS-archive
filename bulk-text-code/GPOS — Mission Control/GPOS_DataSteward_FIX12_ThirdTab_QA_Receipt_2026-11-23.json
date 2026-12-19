@@ -1,0 +1,69 @@
+{
+  "project": "GPOS Data Steward / TOOL006 / isolated FIX12 third-sheet polish",
+  "date": "2026-11-23",
+  "provenance": "Recovered exact FIX11 source and field XLSX from existing GPOS Library; FIX10 and frozen v3 preserved",
+  "owner_scope": "FIX12 separated candidate; third-tab presentation and helper qualification only; no original replacement or customer release",
+  "proof_environment": "Linux local Go 1.23.2; artifact_tool local render; static XLSX XML/ZIP inspection; Windows x64 cross build, NOT native Grandpa execution",
+  "test_results": {
+    "go_named_tests_pass": 51,
+    "go_named_tests_fail": 0,
+    "go_vet": "PASS",
+    "negative_qa09": {
+      "exit_code": 3,
+      "outcome": "HOLD",
+      "reason": "export blocked: POST_TRIM_DUPLICATE_ID at source row 3; inspect HOLD issues",
+      "new_output_files": 0
+    },
+    "existing_LAB01_local_tests_pass": 12,
+    "existing_LAB01_go_vet": "PASS",
+    "existing_LAB01_new_local_run_on_FIX12_output": "PASS, five hashes and counts verified",
+    "fix12_native_grandpa": "NOT RUN",
+    "LAB01_native_grandpa": "NOT RUN",
+    "owner_visual_acceptance_fix12": "PENDING"
+  },
+  "fixed_delta": "Only 03 Changes value visibility, clear explanations, review check, exact boundaries, 3rd sheet columns/row heights; existing green border2 wrap styles used",
+  "checks": {
+    "01 Orders_xml_identical_to_actual_FIX11": true,
+    "02 Needs review_xml_identical_to_actual_FIX11": true,
+    "styles_xml_identical": true,
+    "theme_xml_identical": true,
+    "original_export_csv_matches_local_FIX11": true,
+    "csv_known_good_sha": true,
+    "raw_changes_exact": true,
+    "review_issue_details_exact": true,
+    "review_count_9": true,
+    "recorded_changes_3": true,
+    "trims_2_guards_1": true,
+    "zero_formula_elements_in_workbook": true,
+    "all_third_sheet_table_cells_thin_green_border": true,
+    "alternating_green_fill": true,
+    "wrap_in_third_row_cells": true,
+    "3_changes_human_explained": true,
+    "all_before_after_literal_exact_substring": true,
+    "original_frozen_template_hash": true,
+    "FIX11_derived_template_hash": true,
+    "LAB01_same_qualified_PE_hash": true,
+    "duplicate_ID_HOLD_post_trim": true,
+    "negative_no_export_files": true,
+    "LAB01_helper_local_companion_hashes_match": true
+  },
+  "recovered_FIX11_actual_export_sha256": "645c8ecaf3b1f0c56276f06485da5af185cd2d0143d77ae71502dec40616cd06",
+  "FIX12_local_output": {
+    "workbook_sha256": "b0647e465977ab61906fbb2e1bb8754dc3fc10aa7309fcc6f861f1bf1dc13586",
+    "cleaned_csv_sha256": "0cdf7390edd51c9513b9daea8149263970bfe730f15a66048a136f9dd8a8e2a1",
+    "report_sha256": "173c8d2ff38e65687712c9cb784f3cb0f547600455d4dfab0d1ef633eda82983"
+  },
+  "known_protected_sha256": {
+    "original_frozen_v3": "3d33fe7aff7c3db2e9f747bf88662cbee3da04ddf7f54054538f656afc71a0b0",
+    "FIX11_derived_template": "b6f25983dc1678f6779f81842f024cbbadb37db372ef54aa62408a5bdf0e28d4",
+    "existing_LAB01_windows_PE": "fd38b71187c3d5e597e3173ca11eb7be124320ce9c415a37ce3828c10680365f"
+  },
+  "open_gates": [
+    "Actual native Grandpa FIX12 execution and Owner tab 3 appearance acceptance",
+    "Native original LAB01 helper qualification against copies of actual FIX11 report and exact companions",
+    "Other spreadsheet viewer/downstream formula safety",
+    "Customer approval/consent and nine unresolved review issues",
+    "Commercial release QA and Spike/Owner approval"
+  ],
+  "no_Bone_IDs_or_XP_minted": true
+}
