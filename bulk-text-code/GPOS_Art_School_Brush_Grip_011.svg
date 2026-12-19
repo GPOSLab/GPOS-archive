@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="740" viewBox="0 0 900 740">
+<title>Art School 011 — slender left-hand painter's grip practice (hand-authored SVG)</title>
+<desc>One isolated storybook-styled hand holding a narrow brush. Gesture and object layering study, not generated imagery. The Art Fairy v004 is not edited.</desc>
+<defs>
+  <linearGradient id="skin" x1="0" y1="0" x2="1" y2=".8"><stop stop-color="#ffe0be"/><stop offset=".55" stop-color="#f4b796"/><stop offset="1" stop-color="#d99283"/></linearGradient>
+  <linearGradient id="light" x1="0" y1="0" x2="0.9" y2="1"><stop stop-color="#ffe9cc"/><stop offset="1" stop-color="#e9a68e"/></linearGradient>
+  <linearGradient id="coat" x1="0" y1="0" x2="1" y2=".9"><stop stop-color="#769b94"/><stop offset="1" stop-color="#385a6a"/></linearGradient>
+  <linearGradient id="handle" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f8ca96"/><stop offset=".6" stop-color="#c4865d"/><stop offset="1" stop-color="#9c604d"/></linearGradient>
+</defs>
+<rect width="900" height="740" rx="32" fill="#faf4e9"/>
+<path d="M78 597Q130 637 175 625M723 160q48 9 64 53M172 162q23-26 60-32" fill="none" stroke="#e2cbcb" stroke-width="2.6" stroke-linecap="round"/>
+<g font-family="DejaVu Sans,Arial,sans-serif" fill="#55465b">
+  <text x="56" y="73" font-size="31" font-weight="bold">ART SCHOOL · GRIP PRACTICE 011</text>
+  <text x="58" y="108" font-size="19">Painter's hand · brush held lightly, not clenched</text>
+</g>
+<!-- warm translucent wash behind the action -->
+<path d="M303 286c75-73 202-87 293-43 120 59 163 185 83 310-56 87-213 110-326 43-91-54-124-211-50-310Z" fill="#f0e3d7" opacity=".35"/>
+<!-- back of hand, one continuous anatomical silhouette including fingers and wrist -->
+<g stroke="#765160" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M666 650c-18-41-51-88-88-127-32-33-56-67-73-95-12-19-17-43-21-62-2-13-2-33 8-42 11-10 23-2 30 9 9 13 15 32 18 43-4-24-9-48 5-56 15-9 27 10 33 25 9 23 12 38 11 57 8 26 12 49 21 68 14 31 48 56 67 72 25 22 49 50 65 79Z" fill="url(#skin)" stroke-width="5.5"/>
+  <path d="M572 486q-20-12-33-40M599 519q-14-17-20-34" fill="none" stroke="#cb8a87" stroke-width="2.8" opacity=".6"/>
+  <path d="M551 437c7-5 11-14 10-23" fill="none" stroke="#fbddbd" stroke-width="3.2"/>
+</g>
+<!-- long slender brush: sits on the palm and later disappears beneath near-side fingers -->
+<g stroke-linecap="round" stroke-linejoin="round">
+  <path d="M398 558L655 184" fill="none" stroke="#604355" stroke-width="13"/>
+  <path d="M398 558L655 184" fill="none" stroke="url(#handle)" stroke-width="8"/>
+  <path d="M429 520L639 214" fill="none" stroke="#fbe1aa" stroke-width="2.8" opacity=".8"/>
+  <path d="M646 200L671 163" stroke="#515568" stroke-width="16" fill="none"/>
+  <path d="M646 200L671 163" stroke="#e5d4b8" stroke-width="10" fill="none"/>
+  <path d="M670 170C665 148 674 122 699 96c2 29-6 56-19 74-4 5-8 6-10 0Z" fill="#71b6af" stroke="#4b6771" stroke-width="4"/>
+  <path d="M677 153l14-37" fill="none" stroke="#d3edc9" stroke-width="2.7"/>
+</g>
+<!-- index finger from side of palm curves down over handle. Shoulder of each finger remains connected -->
+<g fill="url(#light)" stroke="#775061" stroke-width="4.4" stroke-linejoin="round" stroke-linecap="round">
+  <!-- upper index extends out of the palm, turns in toward handle -->
+  <path d="M490 341c-9-12-21-20-32-19-12 1-19 10-16 19 3 9 15 12 25 15 13 4 24 12 33 20 7 6 16 5 21-2 5-7 0-14-9-20-8-6-15-11-22-13Z"/>
+  <!-- middle finger wraps below index, overlaps handle once -->
+  <path d="M474 381c-16-8-29-6-34 5-5 11 5 18 18 22 14 4 24 11 32 18 7 6 17 6 22-2 4-7 0-13-9-19-10-7-18-17-29-24Z"/>
+  <!-- ring finger mostly implied, emerges from the connected hand web -->
+  <path d="M480 416c-9-3-18 2-19 11-1 9 7 14 16 16 10 3 18 9 23 13 7 5 14 3 18-3 3-7-3-13-11-18-9-7-15-16-27-19Z"/>
+</g>
+<!-- Thumb opposes index and crosses the handle at the pinch point -->
+<g stroke="#745062" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M541 407c-8-12-20-15-34-19-10-3-19-8-28-13-12-7-23-4-27 5-5 10 2 17 13 22 15 6 28 12 39 18 15 8 28 4 35-4 4-4 6-7 2-9Z" fill="url(#skin)"/>
+  <path d="M466 383q12-1 19 5" fill="none" stroke="#fff0d5" stroke-width="2.8"/>
+  <path d="M510 413q9 2 16-2" fill="none" stroke="#cc8580" stroke-width="2.3"/>
+</g>
+<!-- thin, subtle finger creases, do not convert fingers into rectangles -->
+<g fill="none" stroke="#c7817a" stroke-linecap="round" opacity=".7">
+  <path d="M469 350q7-2 11 2M464 395q7-1 10 3M480 438q5-2 9 2" stroke-width="2.2"/>
+</g>
+<!-- Painter sleeve, continuous wrist, slight trailing textile folds -->
+<g stroke="#625063" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M581 531q43 12 75-15c30 36 64 83 99 123l-75 77-89-96Z" fill="url(#coat)"/>
+  <path d="M584 547q45 12 84-16" fill="none" stroke="#d3dfd0" stroke-width="3"/>
+  <path d="M626 616q22-16 33-39" fill="none" stroke="#9fbab6" stroke-width="2.8"/>
+  <path d="M678 655q10-21 25-33" fill="none" stroke="#d3c2ae" stroke-width="2.6"/>
+</g>
+<!-- restrained instructional markers -->
+<g font-family="DejaVu Sans,Arial,sans-serif" fill="#7e6b79" font-size="20">
+  <text x="72" y="638">ONE PALM. THREE FINGERS. ONE THUMB.</text>
+</g>
+<g fill="none" stroke="#c69d95" stroke-width="3" stroke-linecap="round"><path d="M343 442q-41 1-53 44"/><path d="M291 486l-9-13M291 486l13-8"/></g>
+<g stroke="#c8a7bf" stroke-width="3" fill="#edd7c1" stroke-linecap="round"><path d="M740 301l4-15 5 15 15 4-15 4-5 15-4-15-15-4Z"/></g>
+</svg>

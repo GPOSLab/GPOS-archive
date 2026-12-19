@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 640" width="1120" height="640">
+<title>GPOS Art School — Grip Lab 010 — hand-authored SVG practice</title>
+<desc>Two hand-authored studies, never image-generated. Right hand supporting wooden palette with thumb through an actual cutout, and left hand holding a paintbrush in a connected pen grip. The protected Art Fairy v004 is not edited.</desc>
+<defs>
+ <linearGradient id="skin" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffddbb"/><stop offset=".55" stop-color="#f5b896"/><stop offset="1" stop-color="#d28c7a"/></linearGradient>
+ <linearGradient id="wood" x1="0" y1="0" x2=".9" y2="1"><stop stop-color="#eab882"/><stop offset="1" stop-color="#b87559"/></linearGradient>
+ <linearGradient id="brush" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ad7956"/><stop offset=".5" stop-color="#e6ad6b"/><stop offset="1" stop-color="#896047"/></linearGradient>
+</defs>
+<rect width="1120" height="640" rx="28" fill="#f9f4e9"/>
+<path d="M560 68V574" stroke="#e3d6cd" stroke-width="3" stroke-dasharray="5 14"/>
+<g font-family="DejaVu Sans,Arial,sans-serif" fill="#514658">
+ <text x="65" y="69" font-size="30" font-weight="bold">01 · PALETTE SUPPORT</text>
+ <text x="65" y="102" font-size="18">Right hand · thumb through the opening</text>
+ <text x="616" y="69" font-size="30" font-weight="bold">02 · PAINTER'S GRIP</text>
+ <text x="616" y="102" font-size="18">Left hand · thin brush, relaxed hold</text>
+</g>
+<!-- PALETTE STUDY: Build anatomical hand behind object. -->
+<g stroke="#6d4e59" stroke-linecap="round" stroke-linejoin="round">
+ <!-- sleeve, wrist, palm continuous into thumb base -->
+ <path d="M375 570C368 544 358 518 362 488c-10-14-4-32 4-45 1-19 6-36 13-54 9-18 20-32 34-37 22-7 43 3 52 23 12 26 5 57-8 83-10 21-18 40-23 62l4 50Z" fill="url(#skin)" stroke-width="5"/>
+ <!-- supporting fingers emerging from one hand, behind palette -->
+ <path d="M384 400c-26 6-32 22-25 34 9 13 25 10 37-1M408 405c-21 6-24 23-16 31 9 10 24 6 35-7M433 399c-11 10-11 24-4 30 8 6 18 1 23-5" fill="none" stroke-width="4"/>
+ <path d="M378 421q8-5 15-1M402 427q8-5 13-3" stroke="#ffead5" fill="none" stroke-width="3"/>
+ <!-- sleeve wraps wrist -->
+ <path d="M354 501q31 15 79 4l13 65-82 4Z" fill="#648186" stroke-width="5"/>
+ <path d="M364 526q35 10 66 0" fill="none" stroke="#bcd0c9" stroke-width="3"/>
+</g>
+<!-- Palette with an ACTUAL TRANSPARENT thumb cutout, not a painted oval -->
+<g stroke="#754f56" stroke-linejoin="round" stroke-width="5">
+ <path fill="url(#wood)" fill-rule="evenodd" d="M173 178C113 180 80 230 88 285c6 65 76 112 159 114 86 5 165-16 213-44 38-22 52-52 40-87-20-64-100-100-178-106-68-5-109 7-149 16Z M419 314c12-2 24 7 26 19 2 15-7 27-20 30-14 2-26-8-27-21-1-14 8-26 21-28Z"/>
+</g>
+<!-- colors on the surface, with real individual shapes -->
+<g stroke="none"><path d="M179 215q10-17 24-5 12 16-7 27-20 8-22-7Z" fill="#d97e7b"/><path d="M241 200q18-15 29 5 7 16-13 24-18 3-23-10Z" fill="#e8ce79"/><path d="M320 213q12-17 25-1 8 15-7 25-19 3-22-11Z" fill="#718fc3"/><path d="M375 254q13-14 25 2 9 18-10 24-17 1-19-11Z" fill="#75aaa0"/><path d="M202 289q5-16 22-7 10 13-4 25-16 6-21-6Z" fill="#b49bc1"/></g>
+<path d="M132 278c-1-44 24-71 51-80M257 369q64 5 105-8" fill="none" stroke="#ffe9bc" stroke-width="5" stroke-linecap="round" opacity=".8"/>
+<!-- thumb through hole: root disappears behind board; visible end emerges and curls over rim -->
+<g stroke="#815766" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M409 350c-7-11-7-23 2-32 5-6 11-9 18-7 9 2 14 9 13 17-1 8-8 12-15 15-7 3-7 14-18 7Z" fill="url(#skin)" stroke-width="4"/>
+ <path d="M417 316q10-6 17 3" stroke="#fff0d8" stroke-width="3" fill="none"/>
+ <path d="M421 326q6 2 11-1" fill="none" stroke="#c67b72" stroke-width="2.4"/>
+</g>
+<!-- Light construction arrows and teacher notes -->
+<g font-family="DejaVu Sans,Arial,sans-serif" font-size="18" fill="#796b76">
+ <path d="M491 395q13 15 6 48" stroke="#ab8e91" fill="none" stroke-width="2.4"/>
+ <text x="317" y="604">Support from beneath</text>
+</g>
+<!-- BRUSH STUDY: thin handle passes between connected palm and fingers. -->
+<g stroke="#654b5e" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+ <!-- forearm/hand silhouette with no floating fingers -->
+ <path d="M875 572c-12-37-29-71-55-97-17-18-30-40-34-61-7-35 11-69 39-81 21-9 42 1 59-2 15-3 30 3 38 17 10 15 10 35 4 57-7 30-18 48-16 66 4 34 20 61 35 89Z" fill="url(#skin)"/>
+ <path d="M861 509q42 0 69-23l27 73-79 27Z" fill="#648186"/>
+ <path d="M866 523q44 4 66-17" fill="none" stroke="#bcd0c9" stroke-width="3"/>
+</g>
+<!-- Handle is actually between fingers and palm: render behind near-side fingers -->
+<path d="M837 441L954 174" stroke="#553e57" stroke-width="13" stroke-linecap="round"/>
+<path d="M837 441L954 174" stroke="url(#brush)" stroke-width="8" stroke-linecap="round"/>
+<path d="M950 188L965 154" stroke="#58556a" stroke-width="13" stroke-linecap="round"/>
+<path d="M950 188L965 154" stroke="#e0d7c0" stroke-width="8" stroke-linecap="round"/>
+<path d="M962 163q-10-22 7-55 13 26 2 56Z" fill="#67b9b8" stroke="#516678" stroke-width="4"/>
+<path d="M966 152l4-29" stroke="#dff7d5" stroke-width="2.3" fill="none"/>
+<!-- Unified near-side finger and thumb gestures, not isolated round pads -->
+<g stroke="#815766" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round">
+ <!-- index finger curves over shaft, with tip stopping at handle -->
+ <path d="M838 335c13-15 29-20 41-14 10 5 16 15 13 25-3 10-11 18-20 22-11 4-18-3-17-12 1-7 7-11 14-17-12-2-20 2-31 12" fill="url(#skin)"/>
+ <!-- thumb rises from one continuous palm mass, closing against index on handle -->
+ <path d="M811 381c5-12 18-18 29-18 12 0 21 9 32 8 7 0 11 6 8 12-4 10-14 13-24 11-14-2-26-1-45 14" fill="url(#skin)"/>
+ <!-- middle/ring grouped: near-palm segments created by crease only -->
+ <path d="M819 409c12-15 28-20 41-16 8 3 14 12 10 19-4 8-15 9-23 8-10-1-17 2-22 8" fill="url(#skin)"/>
+</g>
+<path d="M831 386q15-8 25-3M831 412q13-7 24-5M853 349q7-11 15-12" stroke="#fff0d8" stroke-width="2.8" stroke-linecap="round" fill="none"/>
+<g font-family="DejaVu Sans,Arial,sans-serif" fill="#796b76" font-size="18">
+ <text x="620" y="604">Connected palm · opposition grip</text>
+</g>
+</svg>

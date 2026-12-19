@@ -1,0 +1,52 @@
+{
+  "schema": "gpos/micrathene/s05/independent-donkey-lab/0.1",
+  "baseline_s04_hashes": 25,
+  "policy_original": {
+    "name": "ORIGINAL",
+    "build_rc": 0,
+    "test_rc": 0,
+    "stdout": "AD_SHIELD_POLICY_PASS=38\n",
+    "stderr": ""
+  },
+  "policy_mutation_negatives": [
+    {
+      "name": "remove-doubleclick-rule",
+      "build_rc": 0,
+      "test_rc": 1,
+      "stdout": "",
+      "stderr": "Exception in thread \"main\" java.lang.AssertionError: google doubleclick subdomain\n\tat com.gpos.micrathene.local.AdShieldPolicyTest.ok(AdShieldPolicyTest.java:9)\n\tat com.gpos.micrathene.local.AdShieldPolicyTest.main(AdShieldPolicyTest.java:1"
+    },
+    {
+      "name": "remove-mainframe-guard",
+      "build_rc": 0,
+      "test_rc": 1,
+      "stdout": "",
+      "stderr": "Exception in thread \"main\" java.lang.AssertionError: never main frame\n\tat com.gpos.micrathene.local.AdShieldPolicyTest.ok(AdShieldPolicyTest.java:9)\n\tat com.gpos.micrathene.local.AdShieldPolicyTest.main(AdShieldPolicyTest.java:36)\n"
+    },
+    {
+      "name": "remove-boundary-dot",
+      "build_rc": 0,
+      "test_rc": 1,
+      "stdout": "",
+      "stderr": "Exception in thread \"main\" java.lang.AssertionError: suffix collision\n\tat com.gpos.micrathene.local.AdShieldPolicyTest.ok(AdShieldPolicyTest.java:9)\n\tat com.gpos.micrathene.local.AdShieldPolicyTest.main(AdShieldPolicyTest.java:22)\n"
+    },
+    {
+      "name": "disable-all-filtering",
+      "build_rc": 0,
+      "test_rc": 1,
+      "stdout": "",
+      "stderr": "Exception in thread \"main\" java.lang.AssertionError: google doubleclick subdomain\n\tat com.gpos.micrathene.local.AdShieldPolicyTest.ok(AdShieldPolicyTest.java:9)\n\tat com.gpos.micrathene.local.AdShieldPolicyTest.main(AdShieldPolicyTest.java:1"
+    }
+  ],
+  "mutation_rejections": 4,
+  "source_integration_pattern_checks": "PASS_SOURCE_STATIC_ONLY",
+  "s04_files_changed": [
+    "app/src/main/java/com/gpos/micrathene/local/MainActivity.java"
+  ],
+  "s05_new_java_policy_sha256": "b502d3e3ef621f8d60d808f0ac67cd08ade6c230927aa8eb1847a0e2727b15f9",
+  "s05_host_assertions": "URL14 + LAYOUT26 + SEARCH15 + SHIELD38 = 93; policy mutation controls distinct",
+  "android_compilation": "NOT_RUN",
+  "android_s8_runtime": "NOT_RUN",
+  "independent_character_signoffs": {},
+  "decision": "SOURCE_POLICY_QUALIFIED__ANDROID_RUNTIME_ART_AND_RELEASE_HOLD"
+}

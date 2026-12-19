@@ -1,0 +1,13 @@
+GPOS ART SCHOOL / TEST 002 - surgical revision and quality gate
+Source 001 SVG SHA256: f2d4991f8e4e89f477dd5731f107bb2124bfe13a72313e2c20d611f8a9b4b956
+New 002 SVG SHA256: 1cc32c15444abb020adf861835ed35f4f444d3886348705b564aec59fea8a751
+PASS: Protected SVG groups remain canonically identical: paper-washes, wings, back-hair, costume, arms, head-and-face, paintbrush, decorative-ink.
+PASS: Left leg and original left shoe shapes retained.
+Scope: paint swatches within palette, hat brim/stalk fit, lifted right-shoe fit.
+Rendered original and new side by side, PNG with cream background and transparency.
+UNVERIFIED: Owner artistic approval and on-device operation/appearance.
+No CHA, no image-generation engine, no existing sources overwritten.
+PASS: 12641 changed pixels, all confined to approved hat/palette/shoe zones, zero elsewhere.
+PASS: Pixel-identical face area in v1 and v2 (face x353:510,y345:456).
+PASS: v1 SVG retained, SHA256 f2d4991f8e4e89f477dd5731f107bb2124bfe13a72313e2c20d611f8a9b4b956
+v2 PNG SHA256 2fbef3d4333bf986f8cd94476f72a0b7dcc10d6a02a6a7357097cceb41b10af0

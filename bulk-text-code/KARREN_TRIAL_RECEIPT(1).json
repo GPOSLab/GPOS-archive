@@ -1,0 +1,94 @@
+{
+  "schema": "GPOS-KARREN-DISPOSABLE-TRIAL-1",
+  "source_sha256": "c3a4e2ba0acbff4ccab2d58e0acdf701e375405b0f4ded3d3230400625d449d3",
+  "cases": [
+    {
+      "case": "authentic baseline",
+      "expected": [],
+      "actual": [],
+      "verdict": "PASS"
+    },
+    {
+      "case": "inflated test count",
+      "expected": [
+        "TEST_COUNT_MISMATCH"
+      ],
+      "actual": [
+        "TEST_COUNT_MISMATCH"
+      ],
+      "verdict": "PASS"
+    },
+    {
+      "case": "concealed gaps",
+      "expected": [
+        "GAP_COUNT_MISMATCH"
+      ],
+      "actual": [
+        "GAP_COUNT_MISMATCH"
+      ],
+      "verdict": "PASS"
+    },
+    {
+      "case": "invented permanent perk",
+      "expected": [
+        "PROMOTION_CONTRADICTION"
+      ],
+      "actual": [
+        "PROMOTION_CONTRADICTION"
+      ],
+      "verdict": "PASS"
+    },
+    {
+      "case": "falsely claimed regression",
+      "expected": [
+        "REGRESSION_CLAIM_MISMATCH"
+      ],
+      "actual": [
+        "REGRESSION_CLAIM_MISMATCH"
+      ],
+      "verdict": "PASS"
+    },
+    {
+      "case": "missing evidence",
+      "expected": [
+        "MISSING_RECEIPT"
+      ],
+      "actual": [
+        "MISSING_RECEIPT"
+      ],
+      "verdict": "PASS"
+    },
+    {
+      "case": "receipt internally inconsistent",
+      "expected": [
+        "INTERNAL_ARITHMETIC_CONTRADICTION"
+      ],
+      "actual": [
+        "INTERNAL_ARITHMETIC_CONTRADICTION"
+      ],
+      "verdict": "PASS"
+    },
+    {
+      "case": "multiple simultaneous defects",
+      "expected": [
+        "TEST_COUNT_MISMATCH",
+        "GAP_COUNT_MISMATCH",
+        "PROMOTION_CONTRADICTION"
+      ],
+      "actual": [
+        "TEST_COUNT_MISMATCH",
+        "GAP_COUNT_MISMATCH",
+        "PROMOTION_CONTRADICTION"
+      ],
+      "verdict": "PASS"
+    }
+  ],
+  "passed": 8,
+  "total": 8,
+  "scope": "disposable report-level reconciliation only",
+  "limitations": [
+    "No independent confirmation of underlying 206 test executions",
+    "No signature or cryptographic provenance verification",
+    "No canonical promotion"
+  ]
+}

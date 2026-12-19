@@ -1,0 +1,59 @@
+{
+  "schema": "gpos.micrathene.local_readonly_stage13_audit/0.1",
+  "note": "Read-only inspection report, NOT a credential or fabricated character signature; Stage 13 remains HOLD",
+  "product": "Micrathene Browser",
+  "source_candidate": "S04",
+  "scope": "Existing S04 source only; installed S02 unmodified",
+  "time_local": "2026-10-24T21:32:49-04:00",
+  "source_receipt_sha256": "1631e5a31ca6c473700a4b3f06b58967f6db627b38306b0bd44a05aba2e0ee4c",
+  "checks": {
+    "existing_host_java_suites_reran": "UrlRule 14/14 PASS; ControlLayoutPolicy 26/26 PASS; SearchProvider 15/15 PASS",
+    "sha256_evidence": {
+      "recorded": 25,
+      "matched": 25,
+      "mismatches": []
+    },
+    "approved_handoff_signature_files": [],
+    "production_approval_status": "NONE_VERIFIED",
+    "build_script_unqualified_output_name": "Micrathene-Local-S02 when using S04 build-local.sh",
+    "invalid_mb_icon": "Owner visual rejection; mathematical M/B overlapping x 353..408 in vector paths; no ArtForge/UIForge certification"
+  },
+  "required_role_signoffs": {
+    "Ray / Gertruda (cellar applicability and source provenance)": "NOT_VERIFIED",
+    "Marge (Final Cut / visual approval)": "NOT_VERIFIED",
+    "Art Forge / Blue Dragon (tool-proven icon export)": "NOT_VERIFIED",
+    "UI Forge / Kolobok (geometry and UI checks)": "NOT_VERIFIED",
+    "Jenny / Mario (feature integration)": "NOT_VERIFIED",
+    "Source Fairy / UFO (real producer input provenance)": "NOT_VERIFIED",
+    "Donkey / Jerry / Kirill (functional and usability QA)": "NOT_VERIFIED",
+    "Evidence Fairy / Farnsworth (independent QA attestation)": "NOT_VERIFIED",
+    "Karren / Tom (integrity and safety)": "NOT_VERIFIED",
+    "Spike (Stage 13 release decision)": "NOT_VERIFIED",
+    "Deployment / Delivery Fairy (verified release-pack handling)": "NOT_VERIFIED",
+    "Marusya (CURRENT and handoff)": "NOT_VERIFIED"
+  },
+  "fairies": {
+    "Source Fairy": "No S04 execution receipt",
+    "Evidence Fairy": "No independent attestation",
+    "Delivery Fairy": "No qualified release or delivery; HOLD",
+    "Art Fairy": "No execution receipt",
+    "Archive Fairy": "Not called to modify protected LKG"
+  },
+  "release_blockers": [
+    "Android compilation",
+    "device bookmarks readback",
+    "device download bytes/readback",
+    "visual UI Forge signoff",
+    "ad blocking",
+    "website media background playback",
+    "tab support",
+    "updater validation",
+    "signing continuity",
+    "Rejected MB icon and geometry",
+    "No character/Fairy authenticated sign-offs",
+    "Stage 13 Spike and Stage 14 Deployment approvals absent"
+  ],
+  "verdict": "HOLD",
+  "actual_changes": "NONE to installed app or existing S04 source; report created in IndependentQA",
+  "next_step": "Recover qualified Art/UI executables and original handoff contracts; route actual runs and independent proof into established Stage 10-14 system, then reconsider build/release. No new signature powers granted."
+}

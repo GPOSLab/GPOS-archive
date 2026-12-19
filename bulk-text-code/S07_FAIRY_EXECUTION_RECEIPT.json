@@ -1,0 +1,132 @@
+{
+  "schema": "gpos/micrathene/s07/lab05/real-workers/0.1",
+  "worker_sha256": "218f57ebffb912f33c48e0337df34a5a213287581b09e919f48d91387783b4bc",
+  "real_worker_jobs": [
+    {
+      "job": {
+        "job_id": "MICRATHENE_S07_01",
+        "worker": "evidence",
+        "supervisor": "Art School",
+        "tool": "sha256",
+        "approved": true,
+        "inputs": [
+          "data/MainActivity.java"
+        ],
+        "output": "receipts/wrong_supervisor.json",
+        "expected_sha": "487c6ebe804c39f2a99ec9da2a834f2d55d2628660e2fa0ad32d5a1f130a51ab"
+      },
+      "status": 403,
+      "response_code": "HOLD_ASSIGNMENT"
+    },
+    {
+      "job": {
+        "job_id": "MICRATHENE_S07_02",
+        "worker": "source",
+        "supervisor": "Production",
+        "tool": "source-ferry",
+        "approved": true,
+        "inputs": [
+          "data/MainActivity.java",
+          "data/MediaKeepAliveService.java",
+          "data/BackgroundAudioPolicy.java",
+          "data/AndroidManifest.xml",
+          "data/MediaScriptContract.java",
+          "data/UI_FORGE_S07_RECEIPT.json",
+          "data/S07_DONKEY_RECEIPT.json",
+          "data/S07_SOURCE_SHA256.json"
+        ],
+        "output": "out/s07-source-escrow"
+      },
+      "status": 200,
+      "response_code": "LAB_JOB_COMPLETED"
+    },
+    {
+      "job": {
+        "job_id": "MICRATHENE_S07_03",
+        "worker": "evidence",
+        "supervisor": "QA",
+        "tool": "sha256",
+        "approved": true,
+        "inputs": [
+          "data/MainActivity.java"
+        ],
+        "output": "receipts/witness_0.json",
+        "expected_sha": "487c6ebe804c39f2a99ec9da2a834f2d55d2628660e2fa0ad32d5a1f130a51ab"
+      },
+      "status": 200,
+      "response_code": "LAB_JOB_COMPLETED"
+    },
+    {
+      "job": {
+        "job_id": "MICRATHENE_S07_04",
+        "worker": "evidence",
+        "supervisor": "QA",
+        "tool": "sha256",
+        "approved": true,
+        "inputs": [
+          "data/MediaKeepAliveService.java"
+        ],
+        "output": "receipts/witness_1.json",
+        "expected_sha": "94442ff7485d71874707b2776910d619ff5c761309541248a0540f5e6cea2fcb"
+      },
+      "status": 200,
+      "response_code": "LAB_JOB_COMPLETED"
+    },
+    {
+      "job": {
+        "job_id": "MICRATHENE_S07_05",
+        "worker": "evidence",
+        "supervisor": "QA",
+        "tool": "sha256",
+        "approved": true,
+        "inputs": [
+          "data/UI_FORGE_S07_RECEIPT.json"
+        ],
+        "output": "receipts/witness_2.json",
+        "expected_sha": "bc34d35d76dcdbe1dba0e697ba8341ff767c89e1692cd301df55629cb845a294"
+      },
+      "status": 200,
+      "response_code": "LAB_JOB_COMPLETED"
+    },
+    {
+      "job": {
+        "job_id": "MICRATHENE_S07_06",
+        "worker": "barrymore-support",
+        "supervisor": "Operations",
+        "tool": "receipt-watch",
+        "approved": true,
+        "inputs": [
+          "data/required_signoffs.json"
+        ],
+        "output": "receipts/missing_signoffs.json",
+        "max_age_seconds": 86400
+      },
+      "status": 200,
+      "response_code": "LAB_JOB_COMPLETED"
+    }
+  ],
+  "intake_hashes": {
+    "MainActivity.java": "487c6ebe804c39f2a99ec9da2a834f2d55d2628660e2fa0ad32d5a1f130a51ab",
+    "MediaKeepAliveService.java": "94442ff7485d71874707b2776910d619ff5c761309541248a0540f5e6cea2fcb",
+    "BackgroundAudioPolicy.java": "42fb973e318a76f7134f5493a9229e3d0b8282b94496bca10252cc10c41162aa",
+    "AndroidManifest.xml": "23e33cc942d78dba214c42c392334f42983b024bf313d59b4e29485372f7b1e5",
+    "MediaScriptContract.java": "7bc05ef4b524529700afd6146f88a7451f4ac22944abb613bd2fba947b9c9dd0",
+    "UI_FORGE_S07_RECEIPT.json": "bc34d35d76dcdbe1dba0e697ba8341ff767c89e1692cd301df55629cb845a294",
+    "S07_DONKEY_RECEIPT.json": "211cc9fb6a917f01cea7c318be339b23573cd1227ba90e94386a3ef8333e4c5d",
+    "S07_SOURCE_SHA256.json": "4f108c514e87b3a4f7e38824471b6751035df14d549117b450435c72f82ea8b3"
+  },
+  "source_fairy_archive_verified": true,
+  "evidence_witnesses": 3,
+  "wrong_supervisor_rejected": true,
+  "missing_authenticated_approvals": [
+    "receipts/blue_dragon_mb_approved.json",
+    "receipts/marge_final_cut.json",
+    "receipts/jenny_android9_device_acceptance.json",
+    "receipts/farnsworth_30min_audio_and_adshield_proof.json",
+    "receipts/spike_release_pass.json",
+    "receipts/owner_deployment_approval.json",
+    "receipts/live_stage13_verified.json"
+  ],
+  "independent_department_signatures": {},
+  "result": "EVIDENCE_ONLY_RELEASE_HOLD"
+}

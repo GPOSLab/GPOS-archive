@@ -1,0 +1,61 @@
+{
+  "schema": "gpos.apkbuilder.rc5-preflight/1",
+  "as_of": "2026-10-21",
+  "status": "RC4_VERIFIED_RC5_HOST_AND_OWNER_HOLD",
+  "build_authorized": false,
+  "build_executed": false,
+  "apk_generated": false,
+  "ci_executed": false,
+  "github_rc4_head": "c375f48eb61ee5468c89f53a310cc3bcfe4e2445",
+  "repo": "GPOSLab/GPOS-Reminder-Dispatch",
+  "branch": "gpos-universal-apk-builder-v1-intake-lab",
+  "source_zip_sha256": "a7ed442213ad211cf144f4de9b5cc12bc6e1977f1ee88701054121f7eed1b588",
+  "evidence_zip_sha256": "126fb5ea8917fd9aa029b576837b0eb7642b52675c67bf5c66ff7989c341645f",
+  "source_member_checks_passed": 19,
+  "evidence_member_checks_passed": 10,
+  "tracked_git_blobs_verified": 17,
+  "tracked_git_blob_mismatches": 0,
+  "evidence_only_git_omissions": [
+    "qa/RC4_CHANGED_EVIDENCE_HOLD.log",
+    "qa/RC4_FARNSWORTH_MUTATION_NEGATIVE.log",
+    "qa/RC4_REAL_GITHUB_TREE_PARITY.json"
+  ],
+  "source_ferry_sha256": "9acf5ebcceb55c34ff5fc944fdaeca7d886e392b2a07d6b46f8a66baf989ecf8",
+  "ppf_sha256": "e9a97912598cd8727cc0f9e6153856f4c564502aebdef04d0b5fb0dff333791b",
+  "replay": {
+    "tests": 111,
+    "passes": 111,
+    "exit_code": 0,
+    "receipt_sha256": "07dccd3e96930ae918eb65d737583ce214f7575437b1a312ebf1a581adab99ad"
+  },
+  "candidate_ppf_build_refusal": "ACTION_NOT_CONFIGURED",
+  "candidate_ppf_build_refusal_exit": 2,
+  "rr_project": "rr-file-rescuers",
+  "rr_source_sha256": "d4a02616daec1365ed86bfe347e21f7a3d13a7158ecda3053c0a1dff630899ec",
+  "agp_version": "8.7.3",
+  "java_requirement": "17",
+  "compile_sdk": 34,
+  "intended_build_command_NOT_EXECUTED": [
+    "gradle",
+    ":app:assembleDebug",
+    "--no-daemon"
+  ],
+  "toolchain_seen_in_current_temp_host": {
+    "java": true,
+    "javac": true,
+    "gradle": false,
+    "aapt2": false,
+    "d8": false,
+    "apksigner": false,
+    "adb": false,
+    "sdkmanager": false
+  },
+  "blocked_reasons": [
+    "OWNER_BUILD_APPROVAL_REQUIRED",
+    "GRADLE_NOT_PRESENT_IN_CURRENT_HOST",
+    "ANDROID_SDK_NOT_PRESENT_IN_CURRENT_HOST",
+    "R_R_SIX_FILE_SNAPSHOT_HAS_NO_GRADLE_WRAPPER",
+    "APPROVED_HOST_AND_COST_CEILINGS_NOT_RECORDED"
+  ],
+  "next": "Owner-approved read-only actual build-host qualification and fresh staged ticket, then separately authorized one-shot debug compile; APK/TOOL002 proof remains separate."
+}

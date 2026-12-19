@@ -1,0 +1,44 @@
+{
+  "name": "Material Factory",
+  "versions": {
+    "material_factory": "0.3.0 RC1",
+    "gecko": "0.2.0",
+    "chameleon": "0.1.0"
+  },
+  "disposition": "WINDOWS FIELD TEST ONLY; NO APK; NO INSTALLATION",
+  "checks": {
+    "engine": "65/65",
+    "embedded_browser": "26/26",
+    "source_fairy_export": "16 files independently verified",
+    "evidence_fairy_restore": "4/4 stages",
+    "go_tests": "PASS",
+    "go_vet": "PASS"
+  },
+  "artifacts": [
+    {
+      "filename": "MaterialFactory_Gecko02_Chameleon01_WINDOWS_FIELD_TEST.exe",
+      "size_bytes": 10276864,
+      "sha256": "556714ea2bfabf46cb213000d52fc95d1f0a6411ac4c7383ae2b4febea521f87"
+    },
+    {
+      "filename": "MaterialFactory_Gecko02_Chameleon01_WINDOWS_FIELD_TEST.zip",
+      "size_bytes": 5840130,
+      "sha256": "63cd1504dc7898e2cefbf57c6009381c043e7661cad3393c4761fa3cdb51064d"
+    },
+    {
+      "filename": "MaterialFactory_Gecko02_Chameleon01_SOURCE_AND_QA.zip",
+      "size_bytes": 6981557,
+      "sha256": "b4dbcf66b27c11d4d709981f1e8d2affedb7179c3feea5ab6a2a7fe6328e5376"
+    },
+    {
+      "filename": "Chameleon_v01_Finish_Comparison.png",
+      "size_bytes": 378579,
+      "sha256": "5e30fcd6c618ceab0604e9490d9a81a8f6527d645a70726d66d22fadacd67007"
+    },
+    {
+      "filename": "MaterialFactory_Chameleon_v01_Mobile_Preview.png",
+      "size_bytes": 403189,
+      "sha256": "87330f1991663c109494ac62882c0e5ab730b79bf447daf555073710b4c46f49"
+    }
+  ]
+}

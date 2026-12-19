@@ -1,0 +1,53 @@
+GPOS KEYGEN — SOURCE FAIRY / TEST FAIRY / DONKEY
+DEPENDENCY-FREE REAL FILE TEST — 20 OCT 2026
+
+RESULT: PASS — 10 / 10 actual local real-filesystem tests.
+JDK: Java 21 compiler with Java 17 target (--release 17), Java 21 runtime.
+THIS IS NOT ANDROID 9 ACCEPTANCE.
+
+WHAT CHANGED IN EXISTING FACTORY
+- Added a lab-only Java test harness and a shell launcher under key-maker-android/qa/offline-preassembly/.
+- Existing manual GitHub Android9 QA workflow now invokes this cheap source test AFTER Java17 setup and BEFORE Gradle 8.12 setup.
+- No production Java source, permanent signing key, Android phone, release gate or Gradle cache policy was changed.
+- No GitHub Actions workflow was launched.
+
+ACTUAL LOCAL RUN:
+SOURCE_FAIRY_ALLOWLIST_3_FILES_PASS
+PASS 1 real filesystem close/reopen ciphertext exact and AUTHENTICATED restore from disk
+PASS 2 two encrypted backups from same source have independent random salt/nonce
+PASS 3 wrong password rejects actual saved ciphertext
+PASS 4 tampered stored ciphertext fails authenticated decryption
+PASS 5 changed readback rejects false saved status
+PASS 6 truncated and extended readback both fail
+PASS 7 provider close failure fails even if bytes were written
+PASS 8 provider denies reopen fails
+PASS 9 modified envelope header refuses write
+PASS 10 short passphrase rejected before encryption
+DONKEY_REAL_JAVA_DISK_TEST_RESULT PASS 10/10
+TEST_FAIRY_KEYGEN_OFFLINE_PREASSEMBLY_PASS
+
+NEGATIVE TEST 1 — SOURCE MISSING ON PURPOSE IN DISPOSABLE COPY:
+SOURCE_FAIRY_FAIL_MISSING_ALLOWLISTED_FILE: /mnt/data/gpos_keygen_preassembly_20261020/app/src/main/java/com/gpos/keymakerlab/DonkeyEncryptedBackup.java
+Expected: exit 2 and safe STOP. Observed: PASS.
+
+NEGATIVE TEST 2 — SILENT DATA CORRUPTION BUG INSERTED INTO DISPOSABLE COPY:
+SOURCE_FAIRY_ALLOWLIST_3_FILES_PASS
+PASS 1 real filesystem close/reopen ciphertext exact and AUTHENTICATED restore from disk
+PASS 2 two encrypted backups from same source have independent random salt/nonce
+PASS 3 wrong password rejects actual saved ciphertext
+PASS 4 tampered stored ciphertext fails authenticated decryption
+Exception in thread "main" java.lang.AssertionError: Failure wrongly accepted: changed
+	at com.gpos.keymakerlab.KeygenDiskRoundTripSmoke.expectFailure(KeygenDiskRoundTripSmoke.java:22)
+	at com.gpos.keymakerlab.KeygenDiskRoundTripSmoke.lambda$main$7(KeygenDiskRoundTripSmoke.java:90)
+	at com.gpos.keymakerlab.KeygenDiskRoundTripSmoke.check(KeygenDiskRoundTripSmoke.java:19)
+	at com.gpos.keymakerlab.KeygenDiskRoundTripSmoke.main(KeygenDiskRoundTripSmoke.java:88)
+Expected: test catches missing byte comparison and FAILS. Observed: PASS (exit 1 with AssertionError).
+
+GITHUB SOURCE / RECEIPT
+https://github.com/GPOSLab/GPOS-Reminder-Dispatch/blob/gpos-keymaker-mf-signer-inspection-donkey-v01/key-maker-android/qa/DONKEY_TEST_FAIRY_PREASSEMBLY_GATE_RECEIPT_2026-10-20.md
+
+LIMITS
+- Local execution tested functionally equivalent Java harness. The exact newly committed formatted version was read back/static-checked but has not yet been executed by CI.
+- Independent user-device Android ContentResolver save/reopen/authenticated restore still NOT VERIFIED.
+- The Gradle dependency download problem remains unresolved.
+- Manual-only CI and Owner release/security HOLD preserved.

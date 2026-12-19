@@ -1,0 +1,62 @@
+{
+  "schema": "gpos/micrathene/s06/independent-donkey-0.1",
+  "s05_source_hashes_intact": 20,
+  "s06_host_test_returncode": 0,
+  "host_assertions_count": 124,
+  "mutation_negative_controls": [
+    {
+      "name": "tab-cap-not-enforced",
+      "refused_by_test": true,
+      "excerpt": "Exception in thread \"main\" java.lang.AssertionError: TAB TEST 3\n\tat com.gpos.micrathene.local.TabSessionPolicyTest.chk(TabSessionPolicyTest.java:4)\n\tat com.gpos.micrathene.local.TabSessionPolicyTest.main(TabSessionPolicyTest.java:7)\n"
+    },
+    {
+      "name": "tab-close-active-shift",
+      "refused_by_test": true,
+      "excerpt": "Exception in thread \"main\" java.lang.AssertionError: TAB TEST 9\n\tat com.gpos.micrathene.local.TabSessionPolicyTest.chk(TabSessionPolicyTest.java:4)\n\tat com.gpos.micrathene.local.TabSessionPolicyTest.main(TabSessionPolicyTest.java:10)\n"
+    },
+    {
+      "name": "media-any-output-allowed",
+      "refused_by_test": true,
+      "excerpt": "Exception in thread \"main\" java.lang.AssertionError: Media test 12\n\tat com.gpos.micrathene.local.MediaScriptContractTest.ok(MediaScriptContractTest.java:4)\n\tat com.gpos.micrathene.local.MediaScriptContractTest.main(MediaScriptContractTest.java:17)\n"
+    },
+    {
+      "name": "media-audio-suppressed",
+      "refused_by_test": true,
+      "excerpt": "Exception in thread \"main\" java.lang.AssertionError: Media test 1\n\tat com.gpos.micrathene.local.MediaScriptContractTest.ok(MediaScriptContractTest.java:4)\n\tat com.gpos.micrathene.local.MediaScriptContractTest.main(MediaScriptContractTest.java:6)\n"
+    },
+    {
+      "name": "layout-forget-tabs",
+      "refused_by_test": true,
+      "excerpt": "Exception in thread \"main\" java.lang.IllegalArgumentException: Unknown control\n\tat com.gpos.micrathene.local.ControlLayoutPolicy.key(ControlLayoutPolicy.java:59)\n\tat ControlLayoutPolicyTest.main(ControlLayoutPolicyTest.java:31)\n"
+    }
+  ],
+  "all_negative_rejected": true,
+  "source_contract_checks": {
+    "browser_first_webview": true,
+    "s8_lazy_tab_restore": true,
+    "url_based_persistence": true,
+    "tab_limited": true,
+    "per_tab_ad_exception": true,
+    "media_no_js_bridge": true,
+    "media_manual_no_background_poll": true,
+    "fullscreen_support": true,
+    "android_saf_file_picker": true,
+    "android_saf_export": true,
+    "signer_preserved": true,
+    "no_rewrite_installed_s02": true,
+    "manifest_no_cleartext": true
+  },
+  "delta_from_s05": [
+    "app/src/main/java/com/gpos/micrathene/local/ControlLayoutPolicy.java",
+    "app/src/main/java/com/gpos/micrathene/local/MainActivity.java",
+    "build-local.sh",
+    "tests/ControlLayoutPolicyTest.java"
+  ],
+  "android_java_compilation": "NOT_RUN_MISSING_ANDROID_SDK",
+  "android_apk_built": false,
+  "android9_device_acceptance": "NOT_RUN",
+  "screen_off_audio_30min": "UNIMPLEMENTED_UNVERIFIED",
+  "art_blue_dragon_marge_signoffs": "MISSING",
+  "decision": "SOURCE_LOGIC_PASS_RELEASE_HOLD",
+  "signature": null
+}

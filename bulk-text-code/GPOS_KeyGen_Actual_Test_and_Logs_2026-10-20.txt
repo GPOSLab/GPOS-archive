@@ -1,0 +1,81 @@
+GPOS — TEST FAIRY / DONKEY LABORATORY
+KEYGEN ACTUAL EXECUTION & REAL ANDROID EVIDENCE AUDIT
+Date: 2026-10-20
+Location: disposable local test workspace, not user's phone
+
+FINAL VERDICT
+- Local Java 17 disk-backed encrypted backup and recovery: PASS 10/10.
+- Existing GPOS Test Fairy worker's exact original tests: PASS 6/6.
+- Original Test Fairy worker given KeyGen data: INCOMPLETE_EVIDENCE, expected safe refusal (worker specialized for Micrathene).
+- New scoped KeyGen evidence adapter's self-tests: PASS 8/8.
+- Actual old Android9 evidence ZIP audit: PASS 8/8 *as an evidence assessment*.
+- Observed first Android9 CI run: HARNESS_FAIL_DOCUMENT_PICKER_NOT_COMPLETED (not KeyGen crypto failure).
+- Observed second Android9 CI run: INFRASTRUCTURE_FAIL_GRADLE_CLASSPATH (from previously retrieved real job logs).
+- New Android 9 SAF runtime acceptance: NOT RUN. Not qualified or signed for release.
+
+REAL EXECUTION 1 — KEYGEN SYNTHETIC DISK SAVE/RESTORE
+Environment: local JDK 21 javac using --release 17 bytecode, no Gradle, no Android SDK.
+Original KeyGen Java files copied byte-for-byte from private GitHub and verified by exact git blob hashes:
+DonkeyEncryptedBackup.java            6b0dee6364c490c66f57ac401b597f6de83ca5bf
+DonkeyEncryptedDocumentTransport.java 9def4d33976372a89a001f937369176e09cd67e9
+Java test driver is newly written, independent bounded *local disk* harness, NOT an existing official JUnit source test.
+The test physically created a temporary encrypted file in local filesystem, closed the write stream, reopened for exact ciphertext readback, independently loaded the saved bytes from disk, authenticated/decrypted those persisted bytes with correct disposable passphrase, verified original synthetic text, and cleaned test files.
+Additional negative cases: randomized fresh salt/nonce; wrong password; ciphertext tamper; changed/truncated/extended readback; failed stream close; provider denying reopen; malformed envelope; short passphrase. No real signing key, PKCS12, Owner data, cloud or phone involved.
+
+PASS 1 real filesystem close/reopen ciphertext exact and AUTHENTICATED restore from disk
+PASS 2 two encrypted backups from same source have independent random salt/nonce
+PASS 3 wrong password rejects actual saved ciphertext
+PASS 4 tampered stored ciphertext fails authenticated decryption
+PASS 5 changed readback rejects false saved status
+PASS 6 truncated and extended readback both fail
+PASS 7 provider close failure fails even if bytes were written
+PASS 8 provider denies reopen fails
+PASS 9 modified envelope header refuses write
+PASS 10 short passphrase rejected before encryption
+DONKEY_REAL_JAVA_DISK_TEST_RESULT PASS 10/10
+
+
+REAL EXECUTION 2 — ORIGINAL TEST FAIRY (EXACT SOURCE)
+Original exact GitHub source and exact original tests verified with these git blob SHA hashes:
+Test Fairy worker      cc8cd501f92bf60f73c3a3d9292b25ed4853cc36
+Test Fairy worker tests 1ada3f08d6c962ccf388018bac14e0b7204cfd1c
+Run using local Node v22 built-in test runner (no GitHub CI).
+# tests 6
+# suites 0
+# pass 6
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 101.856579
+
+The original worker is specialized for Micrathene browser's native-Settings ANR evidence (required result.txt, control-launch.txt, control-window.xml, control-screen.png, control-logcat.txt). It does NOT support KeyGen's different archive format by itself.
+When actually invoked against the KeyGen evidence it returned exit code 2 and TEST_FAIRY_SUPERVISED_VERDICT=INCOMPLETE_EVIDENCE. This is EXPECTED FAIL-CLOSED behavior, not a new app defect.
+
+REAL EXECUTION 3 — KEYGEN BOUNDED EVIDENCE ADAPTER
+A separate scoped, supervised adapter for KeyGen (NOT yet integrated or independently qualified in Fairies Dwelling) reads the REAL original GitHub artifact ZIP. Test harness 8/8 synthetic/negative checks PASSED.
+TEST_FAIRY_KEYGEN_ADAPTER_TESTS_PASS 8/8
+1 real original artifact classified as HARNESS_FAIL not product FAIL
+2 real original evidence passes eight structural checks
+3 original artifact is correctly marked no authenticated Android restore
+4 missing final screenshot refuses green receipt
+5 wrong archive checksum refuses green receipt
+6 disabled Downloads SAVE fails closed
+7 new unrelated file in evidence archive rejected
+8 missing all app logs cannot pass
+
+
+Actual first-run artifact audit: 8/8 structural and status checks; test program does not declare Android9 runtime PASS.
+First-run artifact ZIP SHA256: fcc039f2148be6b8c2a508a906a503e65b7b2d1484c89eea4646b10f12a88baf
+Source: https://github.com/GPOSLab/GPOS-Reminder-Dispatch/actions/runs/39493705409
+First-run observations: DocumentsUI initial Recent SAVE clickable=true enabled=false; final Downloads SAVE clickable=true enabled=true; no DONKEY_SAF_API28_PASS nor DONKEY_SAF_API28_FAIL application log marker. File picker not completed; no persisted Android ciphertext restore acceptance.
+
+Second-run source: https://github.com/GPOSLab/GPOS-Reminder-Dispatch/actions/runs/39497236786
+Second-run observed CI log: Gradle failed resolving Android Gradle Plugin 8.7.3 classpath artifacts and never executed Java tests/Android emulator. No real screenshot/evidence artifact was produced in that run. Cannot infer product failure.
+
+FINAL GATES
+- Local test PASS is not Android 9 SAF provider PASS. No unverified product promotion.
+- Full Android 9 emulator acceptance still HOLD, no third CI run launched.
+- KeyGen permanent signing / installed phone / production updater / release stays OWNER_HOLD.
+- Exact source worker re-use demonstrated; generic cross-project Test Fairy app integration still NOT QUALIFIED.
+- No changes to production source or user files. No external paid test service activated.

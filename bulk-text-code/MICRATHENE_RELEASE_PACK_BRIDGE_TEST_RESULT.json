@@ -1,0 +1,66 @@
+{
+  "schema": "gpos/R014F-release-pack-bridge-test/0.1",
+  "results": [
+    {
+      "case": "no_owner_approval",
+      "result": "PASS",
+      "rejected": "NO_EXPLICIT_OWNER_PROMOTION_AUTHORIZATION"
+    },
+    {
+      "case": "disposable_debug_signer_rejected",
+      "result": "PASS",
+      "rejected": "DEBUG_OR_UNKNOWN_SIGNER_FORBIDDEN"
+    },
+    {
+      "case": "unconfigured_owner_trust_rejected",
+      "result": "PASS",
+      "rejected": "OWNER_TRUST_ANCHOR_NOT_CONFIGURED"
+    },
+    {
+      "case": "owner_pin_mismatch_rejected",
+      "result": "PASS",
+      "rejected": "SPIKE_STAGE13_HOLD"
+    },
+    {
+      "case": "changed_APK_bytes_rejected",
+      "result": "PASS",
+      "rejected": "BUILD_APK_HASH_DISAGREES"
+    },
+    {
+      "case": "changed_receipt_rejected",
+      "result": "PASS",
+      "rejected": "BUILD_APK_HASH_DISAGREES"
+    },
+    {
+      "case": "path_traversal_rejected",
+      "result": "PASS",
+      "rejected": "UNSAFE_APK_PATH"
+    },
+    {
+      "case": "no_approved_signer_policy",
+      "result": "PASS",
+      "rejected": "OWNER_APPROVED_SIGNER_POLICY_MISSING"
+    },
+    {
+      "case": "test_only_signer_policy_refused",
+      "result": "PASS",
+      "rejected": "INVALID_OR_TEST_ONLY_SIGNER_POLICY"
+    },
+    {
+      "case": "malformed_signer_pin_rejected",
+      "result": "PASS",
+      "rejected": "INVALID_APPROVED_SIGNER_FINGERPRINT"
+    },
+    {
+      "case": "nonmatching_cert_rejected",
+      "result": "PASS",
+      "rejected": "APK_SIGNER_NOT_OWNER_APPROVED"
+    }
+  ],
+  "pass_count": 11,
+  "test_count": 11,
+  "real_signoffs_created": false,
+  "actual_release_shelf_changed": false,
+  "existing_lil_baker_endpoint_changed": false,
+  "state": "LAB_ENFORCEMENT_PASS; LIVE_INTEGRATION_HOLD"
+}

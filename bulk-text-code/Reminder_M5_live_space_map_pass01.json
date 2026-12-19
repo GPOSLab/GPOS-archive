@@ -1,0 +1,1202 @@
+{
+  "tool": "UI_FORGE",
+  "module": "M5_1_REFERENCE_TO_LIVE_REGION_TRANSFORM",
+  "version": "0.1-pass01",
+  "status": "PASS_MAPPED",
+  "mapping": {
+    "reference_viewport": {
+      "x": 69,
+      "y": 35,
+      "width": 799,
+      "height": 1560
+    },
+    "live_canvas": {
+      "width": 1080,
+      "height": 2400
+    },
+    "scale_x": 1.3516896120150188,
+    "scale_y": 1.5384615384615385,
+    "anisotropy_pct": 12.924716855429716
+  },
+  "note": "Diagnostic coordinate transform only. This does not apply the previous M4 global +101/+8 correction to any component.",
+  "regions": [
+    {
+      "name": "SYSTEM_STATUS_BAR",
+      "type": "PROTECTED",
+      "reference_px": {
+        "x": 94,
+        "y": 35,
+        "width": 756,
+        "height": 62
+      },
+      "live_1080x2400_px": {
+        "x": 34,
+        "y": 0,
+        "width": 1022,
+        "height": 95
+      },
+      "mapping_status": "MAPPED",
+      "action": null,
+      "target": "ANDROID_SYSTEM_UI"
+    },
+    {
+      "name": "SYSTEM_CAMERA_HOLE",
+      "type": "PROTECTED",
+      "reference_px": {
+        "x": 438,
+        "y": 40,
+        "width": 54,
+        "height": 54
+      },
+      "live_1080x2400_px": {
+        "x": 499,
+        "y": 8,
+        "width": 73,
+        "height": 83
+      },
+      "mapping_status": "MAPPED",
+      "action": null,
+      "target": "ANDROID_SYSTEM_UI"
+    },
+    {
+      "name": "NOTEBOOK_PAPER_BASE",
+      "type": "STATIC_ART",
+      "reference_px": {
+        "x": 69,
+        "y": 98,
+        "width": 799,
+        "height": 1497
+      },
+      "live_1080x2400_px": {
+        "x": 0,
+        "y": 97,
+        "width": 1080,
+        "height": 2303
+      },
+      "mapping_status": "MAPPED",
+      "action": null,
+      "target": null
+    },
+    {
+      "name": "SPIRAL_BINDING",
+      "type": "STATIC_ART",
+      "reference_px": {
+        "x": 82,
+        "y": 91,
+        "width": 776,
+        "height": 64
+      },
+      "live_1080x2400_px": {
+        "x": 18,
+        "y": 86,
+        "width": 1048,
+        "height": 99
+      },
+      "mapping_status": "MAPPED",
+      "action": null,
+      "target": null
+    },
+    {
+      "name": "LEFT_MARGIN_AND_HOLES",
+      "type": "STATIC_ART",
+      "reference_px": {
+        "x": 69,
+        "y": 140,
+        "width": 50,
+        "height": 1435
+      },
+      "live_1080x2400_px": {
+        "x": 0,
+        "y": 162,
+        "width": 68,
+        "height": 2207
+      },
+      "mapping_status": "MAPPED",
+      "action": null,
+      "target": null
+    },
+    {
+      "name": "HEADER_SLOGAN",
+      "type": "STATIC_ART",
+      "reference_px": {
+        "x": 186,
+        "y": 166,
+        "width": 245,
+        "height": 100
+      },
+      "live_1080x2400_px": {
+        "x": 158,
+        "y": 202,
+        "width": 331,
+        "height": 153
+      },
+      "mapping_status": "MAPPED",
+      "action": null,
+      "target": null
+    },
+    {
+      "name": "HAMBURGER_MENU",
+      "type": "CLICKABLE",
+      "reference_px": {
+        "x": 104,
+        "y": 178,
+        "width": 66,
+        "height": 72
+      },
+      "live_1080x2400_px": {
+        "x": 47,
+        "y": 220,
+        "width": 90,
+        "height": 111
+      },
+      "mapping_status": "MAPPED",
+      "action": "OPEN_MENU",
+      "target": "MAIN_MENU"
+    },
+    {
+      "name": "MOUSE_REMINDER_BUBBLE",
+      "type": "OVERLAY",
+      "reference_px": {
+        "x": 586,
+        "y": 143,
+        "width": 280,
+        "height": 170
+      },
+      "live_1080x2400_px": {
+        "x": 699,
+        "y": 166,
+        "width": 378,
+        "height": 262
+      },
+      "mapping_status": "MAPPED",
+      "action": "OPEN_ACTIVE_REMINDER",
+      "target": "REMINDER_ESCALATION"
+    },
+    {
+      "name": "MONTH_PREVIOUS",
+      "type": "CLICKABLE",
+      "reference_px": {
+        "x": 123,
+        "y": 305,
+        "width": 70,
+        "height": 85
+      },
+      "live_1080x2400_px": {
+        "x": 73,
+        "y": 415,
+        "width": 95,
+        "height": 131
+      },
+      "mapping_status": "MAPPED",
+      "action": "PREVIOUS_MONTH",
+      "target": "CALENDAR_MONTH"
+    },
+    {
+      "name": "MONTH_SELECTOR",
+      "type": "CLICKABLE",
+      "reference_px": {
+        "x": 203,
+        "y": 303,
+        "width": 290,
+        "height": 89
+      },
+      "live_1080x2400_px": {
+        "x": 181,
+        "y": 412,
+        "width": 392,
+        "height": 137
+      },
+      "mapping_status": "MAPPED",
+      "action": "SELECT_MONTH",
+      "target": "CALENDAR_MONTH_PICKER"
+    },
+    {
+      "name": "YEAR_SELECTOR",
+      "type": "CLICKABLE",
+      "reference_px": {
+        "x": 551,
+        "y": 303,
+        "width": 196,
+        "height": 89
+      },
+      "live_1080x2400_px": {
+        "x": 652,
+        "y": 412,
+        "width": 264,
+        "height": 137
+      },
+      "mapping_status": "MAPPED",
+      "action": "SELECT_YEAR",
+      "target": "CALENDAR_YEAR_PICKER"
+    },
+    {
+      "name": "MONTH_NEXT",
+      "type": "CLICKABLE",
+      "reference_px": {
+        "x": 749,
+        "y": 305,
+        "width": 72,
+        "height": 85
+      },
+      "live_1080x2400_px": {
+        "x": 919,
+        "y": 415,
+        "width": 97,
+        "height": 131
+      },
+      "mapping_status": "MAPPED",
+      "action": "NEXT_MONTH",
+      "target": "CALENDAR_MONTH"
+    },
+    {
+      "name": "WEEKDAY_HEADER",
+      "type": "DYNAMIC_CONTENT",
+      "reference_px": {
+        "x": 94,
+        "y": 398,
+        "width": 774,
+        "height": 69
+      },
+      "live_1080x2400_px": {
+        "x": 34,
+        "y": 558,
+        "width": 1046,
+        "height": 107
+      },
+      "mapping_status": "MAPPED",
+      "action": null,
+      "target": "WEEKDAY_LABELS"
+    },
+    {
+      "name": "CALENDAR_GRID",
+      "type": "DYNAMIC_CONTAINER",
+      "reference_px": {
+        "x": 94,
+        "y": 467,
+        "width": 774,
+        "height": 844
+      },
+      "live_1080x2400_px": {
+        "x": 34,
+        "y": 665,
+        "width": 1046,
+        "height": 1298
+      },
+      "mapping_status": "MAPPED",
+      "action": null,
+      "target": "MONTH_GRID"
+    },
+    {
+      "name": "DAY_CELL_R1_C1",
+      "type": "CLICKABLE",
+      "reference_px": {
+        "x": 94,
+        "y": 467,
+        "width": 106,
+        "height": 150
+      },
+      "live_1080x2400_px": {
+        "x": 34,
+        "y": 665,
+        "width": 143,
+        "height": 230
+      },
+      "mapping_status": "MAPPED",
+      "action": "OPEN_DAY",
+      "target": "2026-08-30"
+    },
+    {
+      "name": "DAY_CELL_R1_C2",
+      "type": "CLICKABLE",
+      "reference_px": {
+        "x": 200,
+        "y": 467,
+        "width": 107,
+        "height": 150
+      },
+      "live_1080x2400_px": {
+        "x": 177,
+        "y": 665,
+        "width": 145,
+        "height": 230
+      },
+      "mapping_status": "MAPPED",
+      "action": "OPEN_DAY",
+      "target": "2026-08-31"
+    },
+    {
+      "name": "DAY_CELL_R1_C3",
+      "type": "CLICKABLE",
+      "reference_px": {
+        "x": 307,
+        "y": 467,
+        "width": 108,
+        "height": 150
+      },
+      "live_1080x2400_px": {
+        "x": 322,
+        "y": 665,
+        "width": 146,
+        "height": 230
+      },
+      "mapping_status": "MAPPED",
+      "action": "OPEN_DAY",
+      "target": "2026-09-01"
+    },
+    {
+      "name": "DAY_CELL_R1_C4",
+      "type": "CLICKABLE",
+      "reference_px": {
+        "x": 415,
+        "y": 467,
+        "width": 107,
+        "height": 150
+      },
+      "live_1080x2400_px": {
+        "x": 468,
+        "y": 665,
+        "width": 144,
+        "height": 230
+      },
+      "mapping_status": "MAPPED",
+      "action": "OPEN_DAY",
+      "target": "2026-09-02"
+    },
+    {
+      "name": "DAY_CELL_R1_C5",
+      "type": "CLICKABLE",
+      "reference_px": {
+        "x": 522,
+        "y": 467,
+        "width": 111,
+        "height": 150
+      },
+      "live_1080x2400_px": {
+        "x": 612,
+        "y": 665,
+        "width": 150,
+        "height": 230
+      },
+      "mapping_status": "MAPPED",
+      "action": "OPEN_DAY",
+      "target": "2026-09-03"
+    },
+    {
+      "name": "DAY_CELL_R1_C6",
+      "type": "CLICKABLE",
+      "reference_px": {
+        "x": 633,
+        "y": 467,
+        "width": 106,
+        "height": 150
+      },
+      "live_1080x2400_px": {
+        "x": 762,
+        "y": 665,
+        "width": 144,
+        "height": 230
+      },
+      "mapping_status": "MAPPED",
+      "action": "OPEN_DAY",
+      "target": "2026-09-04"
+    },
+    {
+      "name": "DAY_CELL_R1_C7",
+      "type": "CLICKABLE",
+      "reference_px": {
+        "x": 739,
+        "y": 467,
+        "width": 129,
+        "height": 150
+      },
+      "live_1080x2400_px": {
+        "x": 906,
+        "y": 665,
+        "width": 174,
+        "height": 230
+      },
+      "mapping_status": "MAPPED",
+      "action": "OPEN_DAY",
+      "target": "2026-09-05"
+    },
+    {
+      "name": "DAY_CELL_R2_C1",
+      "type": "CLICKABLE",
+      "reference_px": {
+        "x": 94,
+        "y": 617,
+        "width": 106,
+        "height": 170
+      },
+      "live_1080x2400_px": {
+        "x": 34,
+        "y": 895,
+        "width": 143,
+        "height": 262
+      },
+      "mapping_status": "MAPPED",
+      "action": "OPEN_DAY",
+      "target": "2026-09-06"
+    },
+    {
+      "name": "DAY_CELL_R2_C2",
+      "type": "CLICKABLE",
+      "reference_px": {
+        "x": 200,
+        "y": 617,
+        "width": 107,
+        "height": 170
+      },
+      "live_1080x2400_px": {
+        "x": 177,
+        "y": 895,
+        "width": 145,
+        "height": 262
+      },
+      "mapping_status": "MAPPED",
+      "action": "OPEN_DAY",
+      "target": "2026-09-07"
+    },
+    {
+      "name": "DAY_CELL_R2_C3",
+      "type": "CLICKABLE",
+      "reference_px": {
+        "x": 307,
+        "y": 617,
+        "width": 108,
+        "height": 170
+      },
+      "live_1080x2400_px": {
+        "x": 322,
+        "y": 895,
+        "width": 146,
+        "height": 262
+      },
+      "mapping_status": "MAPPED",
+      "action": "OPEN_DAY",
+      "target": "2026-09-08"
+    },
+    {
+      "name": "DAY_CELL_R2_C4",
+      "type": "CLICKABLE",
+      "reference_px": {
+        "x": 415,
+        "y": 617,
+        "width": 107,
+        "height": 170
+      },
+      "live_1080x2400_px": {
+        "x": 468,
+        "y": 895,
+        "width": 144,
+        "height": 262
+      },
+      "mapping_status": "MAPPED",
+      "action": "OPEN_DAY",
+      "target": "2026-09-09"
+    },
+    {
+      "name": "DAY_CELL_R2_C5",
+      "type": "CLICKABLE",
+      "reference_px": {
+        "x": 522,
+        "y": 617,
+        "width": 111,
+        "height": 170
+      },
+      "live_1080x2400_px": {
+        "x": 612,
+        "y": 895,
+        "width": 150,
+        "height": 262
+      },
+      "mapping_status": "MAPPED",
+      "action": "OPEN_DAY",
+      "target": "2026-09-10"
+    },
+    {
+      "name": "DAY_CELL_R2_C6",
+      "type": "CLICKABLE",
+      "reference_px": {
+        "x": 633,
+        "y": 617,
+        "width": 106,
+        "height": 170
+      },
+      "live_1080x2400_px": {
+        "x": 762,
+        "y": 895,
+        "width": 144,
+        "height": 262
+      },
+      "mapping_status": "MAPPED",
+      "action": "OPEN_DAY",
+      "target": "2026-09-11"
+    },
+    {
+      "name": "DAY_CELL_R2_C7",
+      "type": "CLICKABLE",
+      "reference_px": {
+        "x": 739,
+        "y": 617,
+        "width": 129,
+        "height": 170
+      },
+      "live_1080x2400_px": {
+        "x": 906,
+        "y": 895,
+        "width": 174,
+        "height": 262
+      },
+      "mapping_status": "MAPPED",
+      "action": "OPEN_DAY",
+      "target": "2026-09-12"
+    },
+    {
+      "name": "DAY_CELL_R3_C1",
+      "type": "CLICKABLE",
+      "reference_px": {
+        "x": 94,
+        "y": 787,
+        "width": 106,
+        "height": 182
+      },
+      "live_1080x2400_px": {
+        "x": 34,
+        "y": 1157,
+        "width": 143,
+        "height": 280
+      },
+      "mapping_status": "MAPPED",
+      "action": "OPEN_DAY",
+      "target": "2026-09-13"
+    },
+    {
+      "name": "DAY_CELL_R3_C2",
+      "type": "CLICKABLE",
+      "reference_px": {
+        "x": 200,
+        "y": 787,
+        "width": 107,
+        "height": 182
+      },
+      "live_1080x2400_px": {
+        "x": 177,
+        "y": 1157,
+        "width": 145,
+        "height": 280
+      },
+      "mapping_status": "MAPPED",
+      "action": "OPEN_DAY",
+      "target": "2026-09-14"
+    },
+    {
+      "name": "DAY_CELL_R3_C3",
+      "type": "CLICKABLE",
+      "reference_px": {
+        "x": 307,
+        "y": 787,
+        "width": 108,
+        "height": 182
+      },
+      "live_1080x2400_px": {
+        "x": 322,
+        "y": 1157,
+        "width": 146,
+        "height": 280
+      },
+      "mapping_status": "MAPPED",
+      "action": "OPEN_DAY",
+      "target": "2026-09-15"
+    },
+    {
+      "name": "DAY_CELL_R3_C4",
+      "type": "CLICKABLE",
+      "reference_px": {
+        "x": 415,
+        "y": 787,
+        "width": 107,
+        "height": 182
+      },
+      "live_1080x2400_px": {
+        "x": 468,
+        "y": 1157,
+        "width": 144,
+        "height": 280
+      },
+      "mapping_status": "MAPPED",
+      "action": "OPEN_DAY",
+      "target": "2026-09-16"
+    },
+    {
+      "name": "DAY_CELL_R3_C5",
+      "type": "CLICKABLE",
+      "reference_px": {
+        "x": 522,
+        "y": 787,
+        "width": 111,
+        "height": 182
+      },
+      "live_1080x2400_px": {
+        "x": 612,
+        "y": 1157,
+        "width": 150,
+        "height": 280
+      },
+      "mapping_status": "MAPPED",
+      "action": "OPEN_DAY",
+      "target": "2026-09-17"
+    },
+    {
+      "name": "DAY_CELL_R3_C6",
+      "type": "CLICKABLE",
+      "reference_px": {
+        "x": 633,
+        "y": 787,
+        "width": 106,
+        "height": 182
+      },
+      "live_1080x2400_px": {
+        "x": 762,
+        "y": 1157,
+        "width": 144,
+        "height": 280
+      },
+      "mapping_status": "MAPPED",
+      "action": "OPEN_DAY",
+      "target": "2026-09-18"
+    },
+    {
+      "name": "DAY_CELL_R3_C7",
+      "type": "CLICKABLE",
+      "reference_px": {
+        "x": 739,
+        "y": 787,
+        "width": 129,
+        "height": 182
+      },
+      "live_1080x2400_px": {
+        "x": 906,
+        "y": 1157,
+        "width": 174,
+        "height": 280
+      },
+      "mapping_status": "MAPPED",
+      "action": "OPEN_DAY",
+      "target": "2026-09-19"
+    },
+    {
+      "name": "DAY_CELL_R4_C1",
+      "type": "CLICKABLE",
+      "reference_px": {
+        "x": 94,
+        "y": 969,
+        "width": 106,
+        "height": 176
+      },
+      "live_1080x2400_px": {
+        "x": 34,
+        "y": 1437,
+        "width": 143,
+        "height": 271
+      },
+      "mapping_status": "MAPPED",
+      "action": "OPEN_DAY",
+      "target": "2026-09-20"
+    },
+    {
+      "name": "DAY_CELL_R4_C2",
+      "type": "CLICKABLE",
+      "reference_px": {
+        "x": 200,
+        "y": 969,
+        "width": 107,
+        "height": 176
+      },
+      "live_1080x2400_px": {
+        "x": 177,
+        "y": 1437,
+        "width": 145,
+        "height": 271
+      },
+      "mapping_status": "MAPPED",
+      "action": "OPEN_DAY",
+      "target": "2026-09-21"
+    },
+    {
+      "name": "DAY_CELL_R4_C3",
+      "type": "CLICKABLE",
+      "reference_px": {
+        "x": 307,
+        "y": 969,
+        "width": 108,
+        "height": 176
+      },
+      "live_1080x2400_px": {
+        "x": 322,
+        "y": 1437,
+        "width": 146,
+        "height": 271
+      },
+      "mapping_status": "MAPPED",
+      "action": "OPEN_DAY",
+      "target": "2026-09-22"
+    },
+    {
+      "name": "DAY_CELL_R4_C4",
+      "type": "CLICKABLE",
+      "reference_px": {
+        "x": 415,
+        "y": 969,
+        "width": 107,
+        "height": 176
+      },
+      "live_1080x2400_px": {
+        "x": 468,
+        "y": 1437,
+        "width": 144,
+        "height": 271
+      },
+      "mapping_status": "MAPPED",
+      "action": "OPEN_DAY",
+      "target": "2026-09-23"
+    },
+    {
+      "name": "DAY_CELL_R4_C5",
+      "type": "CLICKABLE",
+      "reference_px": {
+        "x": 522,
+        "y": 969,
+        "width": 111,
+        "height": 176
+      },
+      "live_1080x2400_px": {
+        "x": 612,
+        "y": 1437,
+        "width": 150,
+        "height": 271
+      },
+      "mapping_status": "MAPPED",
+      "action": "OPEN_DAY",
+      "target": "2026-09-24"
+    },
+    {
+      "name": "DAY_CELL_R4_C6",
+      "type": "CLICKABLE",
+      "reference_px": {
+        "x": 633,
+        "y": 969,
+        "width": 106,
+        "height": 176
+      },
+      "live_1080x2400_px": {
+        "x": 762,
+        "y": 1437,
+        "width": 144,
+        "height": 271
+      },
+      "mapping_status": "MAPPED",
+      "action": "OPEN_DAY",
+      "target": "2026-09-25"
+    },
+    {
+      "name": "DAY_CELL_R4_C7",
+      "type": "CLICKABLE",
+      "reference_px": {
+        "x": 739,
+        "y": 969,
+        "width": 129,
+        "height": 176
+      },
+      "live_1080x2400_px": {
+        "x": 906,
+        "y": 1437,
+        "width": 174,
+        "height": 271
+      },
+      "mapping_status": "MAPPED",
+      "action": "OPEN_DAY",
+      "target": "2026-09-26"
+    },
+    {
+      "name": "DAY_CELL_R5_C1",
+      "type": "CLICKABLE",
+      "reference_px": {
+        "x": 94,
+        "y": 1145,
+        "width": 106,
+        "height": 166
+      },
+      "live_1080x2400_px": {
+        "x": 34,
+        "y": 1708,
+        "width": 143,
+        "height": 255
+      },
+      "mapping_status": "MAPPED",
+      "action": "OPEN_DAY",
+      "target": "2026-09-27"
+    },
+    {
+      "name": "DAY_CELL_R5_C2",
+      "type": "CLICKABLE",
+      "reference_px": {
+        "x": 200,
+        "y": 1145,
+        "width": 107,
+        "height": 166
+      },
+      "live_1080x2400_px": {
+        "x": 177,
+        "y": 1708,
+        "width": 145,
+        "height": 255
+      },
+      "mapping_status": "MAPPED",
+      "action": "OPEN_DAY",
+      "target": "2026-09-28"
+    },
+    {
+      "name": "DAY_CELL_R5_C3",
+      "type": "CLICKABLE",
+      "reference_px": {
+        "x": 307,
+        "y": 1145,
+        "width": 108,
+        "height": 166
+      },
+      "live_1080x2400_px": {
+        "x": 322,
+        "y": 1708,
+        "width": 146,
+        "height": 255
+      },
+      "mapping_status": "MAPPED",
+      "action": "OPEN_DAY",
+      "target": "2026-09-29"
+    },
+    {
+      "name": "DAY_CELL_R5_C4",
+      "type": "CLICKABLE",
+      "reference_px": {
+        "x": 415,
+        "y": 1145,
+        "width": 107,
+        "height": 166
+      },
+      "live_1080x2400_px": {
+        "x": 468,
+        "y": 1708,
+        "width": 144,
+        "height": 255
+      },
+      "mapping_status": "MAPPED",
+      "action": "OPEN_DAY",
+      "target": "2026-09-30"
+    },
+    {
+      "name": "DAY_CELL_R5_C5",
+      "type": "CLICKABLE",
+      "reference_px": {
+        "x": 522,
+        "y": 1145,
+        "width": 111,
+        "height": 166
+      },
+      "live_1080x2400_px": {
+        "x": 612,
+        "y": 1708,
+        "width": 150,
+        "height": 255
+      },
+      "mapping_status": "MAPPED",
+      "action": "OPEN_DAY",
+      "target": "2026-10-01"
+    },
+    {
+      "name": "DAY_CELL_R5_C6",
+      "type": "CLICKABLE",
+      "reference_px": {
+        "x": 633,
+        "y": 1145,
+        "width": 106,
+        "height": 166
+      },
+      "live_1080x2400_px": {
+        "x": 762,
+        "y": 1708,
+        "width": 144,
+        "height": 255
+      },
+      "mapping_status": "MAPPED",
+      "action": "OPEN_DAY",
+      "target": "2026-10-02"
+    },
+    {
+      "name": "DAY_CELL_R5_C7",
+      "type": "CLICKABLE",
+      "reference_px": {
+        "x": 739,
+        "y": 1145,
+        "width": 129,
+        "height": 166
+      },
+      "live_1080x2400_px": {
+        "x": 906,
+        "y": 1708,
+        "width": 174,
+        "height": 255
+      },
+      "mapping_status": "MAPPED",
+      "action": "OPEN_DAY",
+      "target": "2026-10-03"
+    },
+    {
+      "name": "CALENDAR_EVENT_CONTENT",
+      "type": "DYNAMIC_CONTENT",
+      "reference_px": {
+        "x": 94,
+        "y": 467,
+        "width": 774,
+        "height": 844
+      },
+      "live_1080x2400_px": {
+        "x": 34,
+        "y": 665,
+        "width": 1046,
+        "height": 1298
+      },
+      "mapping_status": "MAPPED",
+      "action": null,
+      "target": "REMINDER_TEXT_AND_DAY_NUMBERS"
+    },
+    {
+      "name": "UNFINISHED_ROW",
+      "type": "CLICKABLE",
+      "reference_px": {
+        "x": 145,
+        "y": 1319,
+        "width": 390,
+        "height": 112
+      },
+      "live_1080x2400_px": {
+        "x": 103,
+        "y": 1975,
+        "width": 527,
+        "height": 173
+      },
+      "mapping_status": "MAPPED",
+      "action": "OPEN_UNFINISHED",
+      "target": "UNFINISHED_LIST"
+    },
+    {
+      "name": "UNFINISHED_BASKET_ART",
+      "type": "DYNAMIC_CONTENT",
+      "reference_px": {
+        "x": 146,
+        "y": 1321,
+        "width": 83,
+        "height": 93
+      },
+      "live_1080x2400_px": {
+        "x": 104,
+        "y": 1978,
+        "width": 112,
+        "height": 144
+      },
+      "mapping_status": "MAPPED",
+      "action": null,
+      "target": "UNFINISHED_BASKET_STATE"
+    },
+    {
+      "name": "FOOTER_SLOGAN",
+      "type": "STATIC_ART",
+      "reference_px": {
+        "x": 515,
+        "y": 1325,
+        "width": 188,
+        "height": 104
+      },
+      "live_1080x2400_px": {
+        "x": 603,
+        "y": 1985,
+        "width": 254,
+        "height": 160
+      },
+      "mapping_status": "MAPPED",
+      "action": null,
+      "target": null
+    },
+    {
+      "name": "ADD_REMINDER_BUTTON",
+      "type": "CLICKABLE",
+      "reference_px": {
+        "x": 707,
+        "y": 1300,
+        "width": 130,
+        "height": 130
+      },
+      "live_1080x2400_px": {
+        "x": 862,
+        "y": 1946,
+        "width": 176,
+        "height": 200
+      },
+      "mapping_status": "MAPPED",
+      "action": "ADD_REMINDER",
+      "target": "CREATE_REMINDER"
+    },
+    {
+      "name": "BOTTOM_NAV",
+      "type": "DYNAMIC_CONTAINER",
+      "reference_px": {
+        "x": 94,
+        "y": 1444,
+        "width": 774,
+        "height": 151
+      },
+      "live_1080x2400_px": {
+        "x": 34,
+        "y": 2168,
+        "width": 1046,
+        "height": 232
+      },
+      "mapping_status": "MAPPED",
+      "action": null,
+      "target": "PRIMARY_NAV"
+    },
+    {
+      "name": "NAV_CALENDAR",
+      "type": "CLICKABLE",
+      "reference_px": {
+        "x": 120,
+        "y": 1452,
+        "width": 100,
+        "height": 125
+      },
+      "live_1080x2400_px": {
+        "x": 69,
+        "y": 2180,
+        "width": 135,
+        "height": 192
+      },
+      "mapping_status": "MAPPED",
+      "action": "NAVIGATE",
+      "target": "CALENDAR"
+    },
+    {
+      "name": "NAV_TASKS",
+      "type": "CLICKABLE",
+      "reference_px": {
+        "x": 313,
+        "y": 1452,
+        "width": 103,
+        "height": 125
+      },
+      "live_1080x2400_px": {
+        "x": 330,
+        "y": 2180,
+        "width": 139,
+        "height": 192
+      },
+      "mapping_status": "MAPPED",
+      "action": "NAVIGATE",
+      "target": "TASKS"
+    },
+    {
+      "name": "NAV_NOTES",
+      "type": "CLICKABLE",
+      "reference_px": {
+        "x": 514,
+        "y": 1452,
+        "width": 101,
+        "height": 125
+      },
+      "live_1080x2400_px": {
+        "x": 602,
+        "y": 2180,
+        "width": 136,
+        "height": 192
+      },
+      "mapping_status": "MAPPED",
+      "action": "NAVIGATE",
+      "target": "NOTES"
+    },
+    {
+      "name": "NAV_SETTINGS",
+      "type": "CLICKABLE",
+      "reference_px": {
+        "x": 707,
+        "y": 1452,
+        "width": 108,
+        "height": 125
+      },
+      "live_1080x2400_px": {
+        "x": 862,
+        "y": 2180,
+        "width": 146,
+        "height": 192
+      },
+      "mapping_status": "MAPPED",
+      "action": "NAVIGATE",
+      "target": "SETTINGS"
+    },
+    {
+      "name": "SYSTEM_OVERLAY_LEFT",
+      "type": "PROTECTED",
+      "reference_px": {
+        "x": 111,
+        "y": 1491,
+        "width": 126,
+        "height": 126
+      },
+      "live_1080x2400_px": {
+        "x": 57,
+        "y": 2240,
+        "width": 170,
+        "height": 160
+      },
+      "mapping_status": "CLIPPED_TO_M2_VIEWPORT",
+      "action": null,
+      "target": "ANDROID_ACCESSIBILITY_OR_SYSTEM_OVERLAY"
+    },
+    {
+      "name": "SYSTEM_OVERLAY_CENTER",
+      "type": "PROTECTED",
+      "reference_px": {
+        "x": 401,
+        "y": 1492,
+        "width": 126,
+        "height": 126
+      },
+      "live_1080x2400_px": {
+        "x": 449,
+        "y": 2242,
+        "width": 170,
+        "height": 158
+      },
+      "mapping_status": "CLIPPED_TO_M2_VIEWPORT",
+      "action": null,
+      "target": "ANDROID_SYSTEM_NAV_OR_OVERLAY"
+    },
+    {
+      "name": "SYSTEM_OVERLAY_RIGHT",
+      "type": "PROTECTED",
+      "reference_px": {
+        "x": 690,
+        "y": 1492,
+        "width": 126,
+        "height": 126
+      },
+      "live_1080x2400_px": {
+        "x": 839,
+        "y": 2242,
+        "width": 171,
+        "height": 158
+      },
+      "mapping_status": "CLIPPED_TO_M2_VIEWPORT",
+      "action": null,
+      "target": "ANDROID_ACCESSIBILITY_OR_SYSTEM_OVERLAY"
+    }
+  ]
+}

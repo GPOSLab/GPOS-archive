@@ -1,0 +1,8 @@
+GPOS ART SCHOOL — TEST 009 — CANDIDATE, NOT OWNER-APPROVED
+Built from approved v004 SVG, using lightweight hand-authored vector changes.
+Changed groups: paint-palette, paintbrush; protected groups byte-identical.
+Previous v004 preserved. No image generation engine.
+Artistic review: less bulky than v006/v007; palette thumb and brush grip still stylized.
+Owner visual acceptance: HOLD until user reviews.
+frozen source SHA256 262475bb1fb3dc06fa1de276214563e1ef996631ea77bfaf1d7a66ac9719f069
+candidate SVG SHA256 1bc35767d5bad9eb4592f3b6ac706cf7b6cf12a440e6f2c31fb069c773e9227b

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="740" viewBox="0 0 980 740" role="img" aria-label="GPOS Art School study: delicate four-digit hand gripping a fine paintbrush with an identifiable thumb-index pinch">
+<title>GPOS Art School — Exercise 013 — Thumb/Index Grip Anatomy</title>
+<desc>Original lightweight hand-authored SVG gesture study. Three functional points of contact on a brush: thumb and index pinch, middle supports, third cartoon finger relaxed. Protected fairy unchanged.</desc>
+<rect width="980" height="740" rx="22" fill="#fbf6ee"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#504555">
+<text x="45" y="64" font-weight="700" font-size="26">ART SCHOOL 013 · GRIP PRACTICE</text>
+<text x="47" y="96" font-size="16">Three-point contact · one connected hand · no paint or finishing yet</text>
+</g>
+<path d="M180 280Q250 150 410 180 595 165 710 303 812 462 665 607 513 696 316 605 192 543 180 280Z" fill="#e8e0d8" opacity=".22"/>
+<g stroke-linejoin="round" stroke-linecap="round">
+<!-- supporting palm and wrist: natural taper from wide palm into slimmer forearm -->
+<path id="palm-and-wrist" d="M675 670C654 618 629 570 597 526 577 499 565 472 558 446 551 422 544 403 530 387 516 371 504 357 507 339 510 320 524 303 543 297 562 291 577 294 593 308 616 331 628 366 641 397 652 428 666 443 684 464 701 483 722 503 746 522L810 580 739 697Z" fill="#e8bd9f" stroke="none" stroke-width="5"/>
+<!-- index = one long naturally bent shape from knuckle behind brush -->
+<path id="index-finger" d="M569 328 C540 309 516 295 492 295 C476 295 464 304 467 316 470 330 492 337 512 346 526 353 537 362 546 369 L570 353Z" fill="#edc6ac" stroke="none" stroke-width="4.5"/>
+<!-- middle supporting finger under shaft; attached at base, not detached oval -->
+<path id="middle-finger" d="M555 396 C534 382 513 375 495 380 481 384 475 395 482 407 489 417 514 424 533 431 L563 434Z" fill="#ecc0a4" stroke="none" stroke-width="4.5"/>
+<!-- third finger of cartoon hand is tucked near the palm, not another grip bulge -->
+<path id="relaxed-finger" d="M565 440 C551 431 532 428 520 433 510 437 511 446 522 452 535 461 552 468 564 475" fill="none" stroke="#715263" stroke-width="4"/>
+
+<!-- continuous contour, no seam through the finger/palm joins -->
+<path id="palm-outer" d="M507 339C503 353 516 371 530 387 544 403 551 422 558 446 565 472 577 499 597 526 629 570 654 618 675 670L739 697 810 580 746 522C722 503 701 483 684 464 666 443 652 428 641 397 628 366 616 331 593 308" fill="none" stroke="#715263" stroke-width="4.4"/>
+<path id="index-outer" d="M569 328C540 309 516 295 492 295 476 295 464 304 467 316 470 330 492 337 512 346" fill="none" stroke="#715263" stroke-width="4.2"/>
+<path id="middle-outer" d="M555 396C534 382 513 375 495 380 481 384 475 395 482 407 489 417 514 424 533 431" fill="none" stroke="#715263" stroke-width="4.2"/>
+<!-- wood handle travels BEHIND thumb, IN FRONT of far fingers -->
+<path id="handle-outline" d="M327 611L706 105" fill="none" stroke="#624a58" stroke-width="15"/>
+<path id="handle" d="M327 611L706 105" fill="none" stroke="#b68462" stroke-width="10"/>
+<path d="M356 573L692 125" stroke="#f4d2aa" stroke-width="2.8" fill="none" opacity=".8"/>
+<path d="M695 120L725 83" stroke="#566276" stroke-width="17" fill="none"/>
+<path d="M695 120L725 83" stroke="#d8d3c9" stroke-width="10.5" fill="none"/>
+<path d="M721 88Q715 63 750 29C746 58 737 78 729 89Z" fill="#8bbcb7" stroke="#537583" stroke-width="4"/>
+<!-- visible thumb is a separate branch naturally joining the palm with clearly opposed pinch -->
+<path id="opposing-thumb" d="M626 405 C604 383 585 377 563 369 544 363 526 364 511 369 499 373 495 386 505 394 518 404 533 409 551 419 568 429 583 448 592 461" fill="#edc4a7" stroke="none" stroke-width="4.8"/>
+<path id="thumb-outer" d="M626 405C604 383 585 377 563 369 544 363 526 364 511 369 499 373 495 386 505 394 518 404 533 409 551 419" fill="none" stroke="#715263" stroke-width="4.2"/>
+<path d="M505 394C507 404 520 409 529 411" fill="none" stroke="#715263" stroke-width="2" opacity=".6"/>
+<!-- thumb outer contour tracks back to thenar eminence (no detached rectangle) -->
+
+<!-- thumbnail confirms near tip of thumb -->
+<path d="M509 378Q520 373 530 381 537 387 533 392 524 393 514 387Z" fill="#f9ddc8" stroke="#b98587" stroke-width="2.3"/>
+<!-- index crease is behind the handle; finger reference is from hand mass -->
+<path d="M478 310Q492 308 500 314" fill="none" stroke="#c78980" stroke-width="2.3"/>
+<path d="M491 395Q502 393 507 398" fill="none" stroke="#c78980" stroke-width="2.2"/>
+<path d="M581 466Q584 488 600 505" fill="none" stroke="#b9887d" stroke-width="2.6"/>
+</g>
+<!-- labelled contours, outside the illustration -->
+<g font-family="DejaVu Sans, sans-serif" font-size="16" fill="#766676">
+<text x="62" y="325">Index finger behind handle</text>
+<path d="M295 331Q348 327 464 313" fill="none" stroke="#b7a6a6" stroke-width="2" stroke-dasharray="3 6"/>
+<text x="50" y="433">Middle finger: support</text>
+<path d="M260 438Q358 444 477 397" fill="none" stroke="#b7a6a6" stroke-width="2" stroke-dasharray="3 6"/>
+<text x="745" y="387">Thumb opposes</text>
+<text x="745" y="410">index</text>
+<path d="M735 406Q706 411 615 394" fill="none" stroke="#b7a6a6" stroke-width="2" stroke-dasharray="3 6"/>
+<text x="49" y="699" font-size="14">PRACTICE / QA HOLD · FAIRY v004 PRESERVED · SVG ONLY</text>
+</g>
+</svg>

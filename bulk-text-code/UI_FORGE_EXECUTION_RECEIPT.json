@@ -1,0 +1,123 @@
+{
+  "schema": "gpos/micrathene/ui-forge-existing-m7.1-execution/0.1",
+  "scope": "Real recovered UI Forge CLI run against PROPOSED Micrathene semantic UI manifests; NOT extracted from Android runtime or approved by UI Forge operator",
+  "source_tool": {
+    "m7_cli.js": "027daa523c81d5239d7611825e2577702974b729190e456987e0916d81334f52",
+    "m7_gate_engine.js": "19a225f999d2fd3d42bc99ee24dcd06d7a8e4c3f6b735d9d09b350bccc9c4986",
+    "m7_profiles.json": "6d52bad7d500024fa6f530dd9c48fe47629a2b52cbf6d28df614b62537ed460c"
+  },
+  "runs": {
+    "portrait": {
+      "exit_code": 0,
+      "stdout": "UI_FORGE_M7.1_RESULT=GREEN\nREGIONS=10\nENABLED_ACTIONS=9\nROUTES=9 DAY=0 NON_DAY=9\nPROFILE=GRANDMA_360x800_TOP25 STATUS=GREEN PROBLEMS=0\nPROFILE=390x844_TOP25 STATUS=GREEN PROBLEMS=0\nPROFILE=412x915_TOP25 STATUS=GREEN PROBLEMS=0\nPROFILE=COMPACT_360x740_TOP25 STATUS=GREEN PROBLEMS=0\nREPORT=/mnt/data/GPOS_Micrathene_Correction/S04/IndependentQA/UIForge_M7_1_Real_Run/portrait_report.json\n",
+      "stderr": "",
+      "result": "GREEN",
+      "profiles": {
+        "GRANDMA_360x800_TOP25": {
+          "status": "GREEN",
+          "problems": []
+        },
+        "390x844_TOP25": {
+          "status": "GREEN",
+          "problems": []
+        },
+        "412x915_TOP25": {
+          "status": "GREEN",
+          "problems": []
+        },
+        "COMPACT_360x740_TOP25": {
+          "status": "GREEN",
+          "problems": []
+        }
+      },
+      "manifest_sha256": "8d77d598209ffaf4de14e42db40ff5dff9b07c8c339c118df491a069605437de",
+      "report_sha256": "844865cc9cf587ee7b0aab579439c162419c69ae4ab2c56759e3433b0582e8d8"
+    },
+    "landscape": {
+      "exit_code": 0,
+      "stdout": "UI_FORGE_M7.1_RESULT=GREEN\nREGIONS=10\nENABLED_ACTIONS=9\nROUTES=9 DAY=0 NON_DAY=9\nPROFILE=GRANDMA_LANDSCAPE_800x360_TOP25 STATUS=GREEN PROBLEMS=0\nPROFILE=LANDSCAPE_740x360_TOP25 STATUS=GREEN PROBLEMS=0\nREPORT=/mnt/data/GPOS_Micrathene_Correction/S04/IndependentQA/UIForge_M7_1_Real_Run/landscape_report.json\n",
+      "stderr": "",
+      "result": "GREEN",
+      "profiles": {
+        "GRANDMA_LANDSCAPE_800x360_TOP25": {
+          "status": "GREEN",
+          "problems": []
+        },
+        "LANDSCAPE_740x360_TOP25": {
+          "status": "GREEN",
+          "problems": []
+        }
+      },
+      "manifest_sha256": "bc4a0cc236d4c435ad654217b2ee784b359d18003c5912ed36b3b56d71f9a136",
+      "report_sha256": "19b79014e2df1b1d9d46e47a26ea2f7174e9aa4fc6bd66092367ee4d6d253ebe"
+    },
+    "negative": {
+      "exit_code": 70,
+      "result": "RED",
+      "global_problems": [
+        {
+          "severity": "RED",
+          "code": "MISSING_TARGET",
+          "region": "SHIELD"
+        }
+      ],
+      "profiles": {
+        "GRANDMA_360x800_TOP25": {
+          "status": "RED",
+          "problems": [
+            {
+              "severity": "RED",
+              "code": "INTERACTIVE_OVERLAP",
+              "a": "BACK",
+              "b": "RELOAD",
+              "ratio": 1
+            }
+          ]
+        },
+        "390x844_TOP25": {
+          "status": "RED",
+          "problems": [
+            {
+              "severity": "RED",
+              "code": "INTERACTIVE_OVERLAP",
+              "a": "BACK",
+              "b": "RELOAD",
+              "ratio": 1
+            }
+          ]
+        },
+        "412x915_TOP25": {
+          "status": "RED",
+          "problems": [
+            {
+              "severity": "RED",
+              "code": "INTERACTIVE_OVERLAP",
+              "a": "BACK",
+              "b": "RELOAD",
+              "ratio": 1
+            }
+          ]
+        },
+        "COMPACT_360x740_TOP25": {
+          "status": "RED",
+          "problems": [
+            {
+              "severity": "RED",
+              "code": "INTERACTIVE_OVERLAP",
+              "a": "BACK",
+              "b": "RELOAD",
+              "ratio": 1
+            }
+          ]
+        }
+      },
+      "report_sha256": "fd3aa570e9c59cf49ab0be66cdb064b1a848fb8af81b467586881e66d6fa05e7"
+    }
+  },
+  "independent_assertions": {
+    "positive_green": true,
+    "negative_red": true
+  },
+  "signatures": {},
+  "release": "HOLD: proposed geometry only; missing Blue Dragon, Art, Marge, device, functionality, Stage13 identity signoffs"
+}

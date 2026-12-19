@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="760" viewBox="0 0 900 760" role="img" aria-label="Storybook artist's connected four-digit hand delicately holding a paintbrush, Art School practice 012">
+<title>Art School 012 — Four-digit brush grip lab</title>
+<desc>Standalone hand construction study; one thumb and three fingers. No image model used. The protected Art Fairy master is not altered.</desc>
+<defs>
+<linearGradient id="skin" x1="0" y1="0" x2=".75" y2="1"><stop stop-color="#ffe2c5"/><stop offset=".55" stop-color="#f7c2a4"/><stop offset="1" stop-color="#db9a8b"/></linearGradient>
+<linearGradient id="coat" x1="0" y1="0" x2=".9" y2="1"><stop stop-color="#85a3a2"/><stop offset="1" stop-color="#385c70"/></linearGradient>
+<linearGradient id="brushwood" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f4d0a1"/><stop offset=".5" stop-color="#c8916d"/><stop offset="1" stop-color="#956251"/></linearGradient>
+</defs>
+<rect width="900" height="760" rx="30" fill="#fbf5ec"/>
+<g fill="#58495c" font-family="DejaVu Sans,Arial,sans-serif"><text x="52" y="73" font-size="31" font-weight="bold">ART SCHOOL 012 · GRIP EXAM</text><text x="54" y="105" font-size="19">Left hand · brush held lightly · one thumb + three fingers</text></g>
+<path d="M245 280Q282 214 395 196 544 171 667 295 722 414 641 572 583 663 418 652 298 629 253 509 213 402 245 280Z" fill="#f0e2d8" opacity=".42"/>
+<g id="hand-study" stroke-linecap="round" stroke-linejoin="round">
+<!-- Base palm and wrist: connected mass, without finger loops -->
+<path id="palm" d="M666 631Q637 588 612 556 582 518 568 493 560 476 560 453 557 422 538 400 529 392 518 396 508 400 506 413 498 411 492 414 484 421 486 433 470 434 467 447 466 458 474 465 492 480 505 488 524 505 535 539 546 568 561 605Z" fill="url(#skin)" stroke="#715065" stroke-width="5.5"/>
+<!-- Brush drawn across supporting palm, under thumb and finger pads -->
+<g id="brush" fill="none" stroke-linecap="round">
+ <path d="M368 591L659 205" stroke="#694b5b" stroke-width="13"/>
+ <path d="M368 591L659 205" stroke="url(#brushwood)" stroke-width="8"/>
+ <path d="M392 555L643 225" stroke="#ffe2ac" stroke-width="2.5" opacity=".7"/>
+ <path d="M653 214L680 172" stroke="#52566b" stroke-width="17"/>
+ <path d="M653 214L680 172" stroke="#ddd8c4" stroke-width="11"/>
+ <path d="M681 182C664 157 672 128 707 95 708 126 694 165 681 182Z" fill="#78bbb9" stroke="#4e727f" stroke-width="4.5"/>
+ <path d="M683 162L700 113" stroke="#d4ecdc" stroke-width="3"/>
+</g>
+<!-- Three fingers SHARE the palm: unified skin silhouette, only outlines around the visible tips.
+     Two supporting fingers are mostly tucked behind the brush; NOT three separate capsules. -->
+<g id="fingers-unified" fill="url(#skin)">
+  <path id="three-connected-digits" d="M548 391
+     C527 373 510 361 484 362 C464 362 455 372 465 384
+     C476 395 497 400 512 414
+     C489 405 469 405 460 413 C448 422 448 431 462 438
+     C477 447 490 447 508 461
+     C485 451 469 451 464 462 C459 473 471 481 484 489
+     C505 502 524 505 539 514
+     Q567 498 572 476 Q572 428 548 391Z"/>
+</g>
+<!-- Two visible supporting fingers; third curled behind the brush, subtly implied by fold -->
+<g fill="none" stroke="#715065" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round">
+  <path id="finger-1-tip" d="M511 414C495 399 471 394 465 384 456 371 468 361 485 363Q513 363 538 387"/>
+  <path id="finger-2-tip" d="M509 459C493 447 479 448 462 439 448 432 449 422 460 413 472 405 490 406 511 418"/>
+  <path id="finger-3-fold" d="M497 475Q507 475 513 481" stroke-width="2.5"/>
+</g>
+<!-- Opposing thumb: one organic branch, crosses brush at pinch, merges back into palm -->
+<path id="thumb" d="M565 461 Q544 449 521 444 502 438 485 436 468 431 461 440 455 449 466 458 477 469 503 477 527 486 542 501 L567 498Z" fill="url(#skin)" stroke="none"/>
+<path d="M541 501Q522 483 503 478 477 469 466 458 456 449 461 441 467 433 483 437" stroke="#715065" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+<path d="M469 443Q478 440 486 446" stroke="#fff2dc" stroke-width="2.8" fill="none" stroke-linecap="round"/>
+<path d="M474 449Q479 446 484 449" stroke="#c88483" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+<!-- attachment details are subtle (not extra finger outlines) -->
+<g fill="none" stroke="#c98d83" stroke-width="2.6" opacity=".85">
+ <path d="M472 378Q479 375 485 379"/>
+ <path d="M458 424Q464 421 471 425"/>
+ <path d="M472 465Q476 462 483 467"/>
+ <path d="M544 509Q544 525 555 537"/>
+</g>
+<path d="M469 451Q474 445 482 448" stroke="#fff4dd" stroke-width="3" fill="none"/>
+<path d="M560 600Q616 594 637 564L724 679 649 738Z" fill="url(#coat)" stroke="#66566a" stroke-width="5"/>
+<path d="M569 615Q624 611 651 581" fill="none" stroke="#d9e4cd" stroke-width="3"/>
+<path d="M622 673Q640 650 650 633" fill="none" stroke="#a3bdbc" stroke-width="2.7"/>
+</g>
+<g fill="#887783" font-family="DejaVu Sans,Arial,sans-serif"><text x="54" y="143" font-size="16">STANDALONE STUDY · ART FAIRY v004 UNCHANGED</text></g>
+</svg>

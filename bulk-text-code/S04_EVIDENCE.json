@@ -1,0 +1,56 @@
+{
+  "product": "Micrathene Browser",
+  "source": "isolated S03 to S04",
+  "status": "SOURCE_CANDIDATE_ONLY",
+  "device_APK_build": "HOLD_MISSING_ANDROID_SDK",
+  "new_features": [
+    "local_vector_MB_icon",
+    "bookmark_write_remove",
+    "DownloadManager_app_specific",
+    "Options_and_Upgrade_notice",
+    "search_provider_selector_DuckDuckGo_default"
+  ],
+  "source_tests": {
+    "UrlRule": "14/14 PASS",
+    "ControlLayoutPolicy": "26/26 PASS",
+    "SearchProvider": "15/15 PASS"
+  },
+  "fail_release_gates": [
+    "Android compilation",
+    "device bookmarks readback",
+    "device download bytes/readback",
+    "visual UI Forge signoff",
+    "ad blocking",
+    "website media background playback",
+    "tab support",
+    "updater validation",
+    "signing continuity"
+  ],
+  "sha256": {
+    "CHEF_BRIEFING_CARD.md": "7341b0bff8f42cd26b255a4def0a8a4d1e03938fbd22a7e0eb8d2b82d2f97a16",
+    "S03_CHANGELOG.md": "a99a36bfc243ba1d08ccd76dd113cbf4343fb7d962ce562e48204d863ced771c",
+    "build-local.sh": "5c3b9c86db8784905e1b99b4c906c6aa4a1be746f4d720d84b4f67f93f31d2b6",
+    "MB_BLUE_DRAGON_VECTOR.svg": "3d66d435861aa456334f925f4feee93b27ac94d34b1ba374ea9dc8bd52ee5028",
+    "MICRATHENE_OWL_PROVISIONAL_512.png": "d1549632b5791f98adfbee00604d2cf375c91ee829763d41849b0d4fb0244a16",
+    "MB_BLUE_DRAGON_512.png": "6154ad317b8c5ad758572e8054eeca2ed837ba7f7bf77b5e6da4078c45a7c017",
+    "README.txt": "1544b80b5fe8d859e9d8c230973bb3671292c104ab2f1deb9db1d34fea556551",
+    "S02_ACCEPTANCE_RECEIPT.json": "02961d21cd9f9909aef9061df32df3c66edb3e76ea6192491160567ccd866e2c",
+    "SHA256SUMS.txt": "7c08b7225a9bb449503a0adfcea2483d6e4bd6dc245a7623adc37e29f1300e2c",
+    "tests/SearchProviderTest.java": "47214c92f5ed3c29b714326e57ff484419638b24444c3b79e048b848e82f7341",
+    "tests/ControlLayoutPolicyTest.java": "ce83c06ce7f8f3115a323f4d3a10e7bf8a796c4135b939e3d1e8cc4e87e0c75d",
+    "tests/LayoutFuzzAudit.java": "43a6a3960369e78e66d18c2b136fb6faa79ec97b83b5242ca186707100c388df",
+    "tests/run-host-tests.sh": "50475b8bc4a9e1405427b0ff8eabdfc3b32a84408d23cf8f239b58b726cf3cfe",
+    "tests/run-search-tests.sh": "597355b6e1de34ed0cce9d1897ffb24ceb6e7beeeb7dae7e18afe949efc84040",
+    "tests/UrlRuleTest.java": "c5aa4441af906f9a81c876c95b02737602be36528b020ebc4ea52579f1d8cf39",
+    "app/src/main/AndroidManifest.xml": "c0d4002ae84e10e763437a90114c2684614ed22bc2738df247c252e8e57b8858",
+    "app/src/main/java/com/gpos/micrathene/local/UrlRule.java": "ef1c1809416845a56def3780b2d42f6684508d92a2f512a174dc5a87fcd3da2f",
+    "app/src/main/java/com/gpos/micrathene/local/SearchProvider.java": "c25c4299ee8edb646a141164e359e972c3cc8a2b989eecfbcda3a6ed602e887d",
+    "app/src/main/java/com/gpos/micrathene/local/MainActivity.java": "d87f958da0d56391434b20e866409c71cd510bde450b1f626e102ec9f90abcc7",
+    "app/src/main/java/com/gpos/micrathene/local/ControlLayoutPolicy.java": "98655bbd61067848fe55b216cf537ed039b54fc35fbda7cd0829f286cd70251d",
+    "app/src/main/res/mipmap-mdpi/ic_launcher.png": "bda50ec17e2bb2c50eb3256579262f9c30450ebc11d8e0c07e608457626547cd",
+    "app/src/main/res/mipmap-xxxhdpi/ic_launcher.png": "040c3ecb9d1167bf4f3a10292dc623a75366000a93c667551bef24ccc037b1b6",
+    "app/src/main/res/mipmap-xhdpi/ic_launcher.png": "f9a8ec251afe93a3b3107afdf54defe983e57672ff3ac79a9e98ffb3816f3000",
+    "app/src/main/res/mipmap-xxhdpi/ic_launcher.png": "ca3caf26b3cf4ecf0d24e9ab6c6a9ddac63426c1481f93f2b1ca1ca44976a9c0",
+    "app/src/main/res/mipmap-hdpi/ic_launcher.png": "a14158c395f63a1c5fdafe2edd1399b1d324b98216cf8035b715d3b89c03f3bb"
+  }
+}

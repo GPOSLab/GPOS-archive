@@ -1,0 +1,62 @@
+{
+  "project": "GPOS Diablo II LoD 1.14d autonomous companion",
+  "receipt": "REAL_OBSERVATION_TEST_001_TWO_FRAME",
+  "observation_domain": "user-provided live game screenshot pair; separate offline machine-vision analysis",
+  "milestone_completion_pct": 100,
+  "acceptance": "PASS: consistent translation of background scenery across two frames; UI static",
+  "screenshots": [
+    {
+      "filename": "image(20261009-234319).png",
+      "size_px": [
+        800,
+        600
+      ],
+      "sha256": "489b2debf18168023e0997e6f1ed4d818f07d4f98a42fba33b7857756939d6bc"
+    },
+    {
+      "filename": "image(20261009-234627).png",
+      "size_px": [
+        800,
+        600
+      ],
+      "sha256": "304fb6b4bc2d3a15af0abaaad555a23e8d97d732dd1c3e3bb2551902b8de08db"
+    }
+  ],
+  "feature_verification": {
+    "SIFT": {
+      "candidate_matches": 811,
+      "RANSAC_inliers": 702,
+      "background_frame1_to_frame2_dx_px": -239.99207948387468,
+      "dy_px": 7.996118729179495,
+      "inlier_median_residual_px": 0.03391981453377979,
+      "inlier_p95_residual_px": 0.2748631733223968
+    },
+    "ORB": {
+      "candidate_matches": 471,
+      "RANSAC_inliers": 448,
+      "background_frame1_to_frame2_dx_px": -240.14297686653114,
+      "dy_px": 7.94147361931335
+    }
+  },
+  "interpretation": "Static world geometry shifts left approximately 240 px and down approximately 8 px relative to viewport. Consistent with camera tracking a character that travelled rightwards in the world. Not game world coordinates.",
+  "limitations": [
+    "The centered armored character is not confirmed as the user player",
+    "Only two still frames; no FPS, latency or continuous tracker qualification",
+    "No pixel-to-game-world coordinate conversion",
+    "No screen reader attached to running game; screenshots provided manually",
+    "No input control, independent second character, or live-game integration",
+    "UI/health/mana interpretation not machine-qualified"
+  ],
+  "prior_owner_decisions": {
+    "semantic_action_verification": "MERGE into isolated candidate only; canonical GPOS integration not authorized",
+    "adaptive_following_recovery_universal_reuse": "PARK"
+  },
+  "non_changes": [
+    "No changes to canonical GPOS",
+    "No Diablo files or memory altered",
+    "No RDC or remote computer accessed",
+    "No program installed or paid service used"
+  ],
+  "next_test": "Confirm the identity of the centered armored character as the player, then test a second controlled movement direction with fresh screenshot and mark tracked target separately from scrolling scenery",
+  "evidence_confidence": "HIGH for background translation; UNKNOWN for target identity and live-agent readiness"
+}

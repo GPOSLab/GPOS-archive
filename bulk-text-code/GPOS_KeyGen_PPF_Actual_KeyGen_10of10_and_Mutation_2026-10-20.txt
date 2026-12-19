@@ -1,0 +1,45 @@
+GPOS UNIVERSAL KEY MAKER — OWN PPF REAL KEYGEN PREFLIGHT — 2026-10-20 (local) / 2026-10-21 UTC
+
+OBJECTIVE: Prove the original GPOS PPF named `test` action on KeyGen's byte-identical committed Java sources, not a stand-in demo.
+
+SOURCE FAIRY / RAY -- EXACT GITHUB BLOB IDENTITIES (ALL MATCHED):
+DonkeyEncryptedBackup.java                   6b0dee6364c490c66f57ac401b597f6de83ca5bf
+DonkeyEncryptedDocumentTransport.java        9def4d33976372a89a001f937369176e09cd67e9
+KeygenDiskRoundTripSmoke.java                 c305677f7c1c7f128a93f68d6f54c4bccb7250fd
+run_disk_preflight.sh                         14d504b331ef02094f1e6e35f9d6c42d933890f7
+.ppf.json                                     0e42580090b60f0b81740f5dd8626c876102679b
+GPOS PPF v0.1.0 original worker             fbbd6f832fe4ab58b6c267e7e20ec96aee05cc54
+
+LOCAL EXECUTED POSITIVE: PPF subprocess -> bash -> JDK21 javac --release 17 -> actual Java backup and document transport -> disposable disk files.
+PPF exit: 0; duration: 1920 ms; cases: 10/10 PASS.
+PPF positive JSON SHA256: 46eaacdae65e5c7ff933d9742bfc9412b4a19301996f5b408309a6a330e7c659
+
+SOURCE_FAIRY_ALLOWLIST_3_FILES_PASS
+PASS 1 real filesystem close/reopen ciphertext exact and AUTHENTICATED restore from disk
+PASS 2 two encrypted backups from same source have independent random salt/nonce
+PASS 3 wrong password rejects actual saved ciphertext
+PASS 4 tampered stored ciphertext fails authenticated decryption
+PASS 5 changed readback rejects false saved status
+PASS 6 truncated and extended readback both fail
+PASS 7 provider close failure fails even if bytes were written
+PASS 8 provider denies reopen fails
+PASS 9 modified envelope header refuses write
+PASS 10 short passphrase rejected before encryption
+DONKEY_REAL_JAVA_DISK_TEST_RESULT PASS 10/10
+TEST_FAIRY_KEYGEN_OFFLINE_PREASSEMBLY_PASS
+
+LOCAL EXECUTED CHECKER-OF-CHECKER NEGATIVE: A disposable copy replaces the one byte-for-byte readback comparison with `if (false)`; no committed source modified.
+PPF exit: 1 (intended nonzero); duration: 1670 ms.
+Observed actual failure: java.lang.AssertionError: Failure wrongly accepted: changed.
+Farnsworth-style test-of-test RESULT: PASS — fail-closed regression detection.
+PPF mutated JSON SHA256: b8038c7779aa7e2de8790dad9bb5dad2babe7ca10354ec3370ce350597d9e107
+
+SOURCE-ONLY PIPELINE IMPROVEMENT: In existing .github/workflows/gpos-keymaker-android9-saf-manual-qa.yml, pre-Gradle original GPOS PPF `inspect` action now runs existing Spike release-HOLD script; then existing PPF `test` action; both JSON receipts are allowlisted for upload. Old after-Gradle direct policy step removed (no duplicate).
+Workflow SHA1 (Git blob): b74970980dd5edca65cbbe0912b9401209e58ab0.
+Manual-only workflow_dispatch; no `push`, `schedule`, automatic run.
+`inspect` action was not executed on all actual current KeyGen sources in this local trial; its code/manifest/readback were checked and existing prior release policy action historically passed. Do not claim fresh full-source policy execution.
+
+GRADLE/ANDROID LIMIT: Two previously authorized CI runs 39493705409 (picker HARNESS_FAIL) and 39497236786 (Gradle INFRASTRUCTURE_FAIL) remain the latest. Both setup-gradle jobs lacked restored caches and had cache-read-only=true; second failed resolving published AGP transitive dependencies. No verified underlying remote cause. No third CI.
+NO Android9 SAF provider runtime SAVE/CLOSE/REOPEN/AUTHENTICATED RESTORE PASS. No production APK, key, release, USB, Dropbox or device mutation. Stage 4 runtime acceptance remains HOLD and product milestones stay 6/10.
+
+NEXT: Qualify old GPOS APK Builder v0.99 actual source against compileSdk35, Java17, Bouncy Castle/AndroidX; examine reversible branch-cache/dependency preflight with cost/quota policy. Full Android9 acceptance requires separate Owner approval and quota verification.

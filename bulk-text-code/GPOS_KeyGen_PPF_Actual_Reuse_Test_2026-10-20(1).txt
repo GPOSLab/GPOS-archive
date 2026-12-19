@@ -1,0 +1,65 @@
+GPOS KEYGEN — ORIGINAL PPF REUSE TEST (2026-10-20 Toronto; executed 2026-10-21 UTC)
+
+ORIGINAL GPOS PPF WORKER
+  Library origin: /GPOS/PPF/ppf.py
+  SHA256: e9a97912598cd8727cc0f9e6153856f4c564502aebdef04d0b5fb0dff333791b
+  Python syntax compilation: PASS
+
+ACTUAL PPF EXECUTION ON ORIGINAL GPOS SOURCE FERRY RC1
+  PPF action: test; subprocess shell=False
+  Exit: 0
+  Source Ferry regression suite: 23/23 PASS
+  Receipt action: test
+  Receipt program: GPOS Source Ferry RC1 validation specimen
+
+PPF REJECTS UNCONFIGURED BUILD
+  PPF_ERROR ACTION_NOT_CONFIGURED; exit=2; PASS (expected refusal)
+
+KEYGEN-SHAPED NEGATIVE PREASSEMBLY SPECIMEN
+  PPF action: test; existing KeyGen wrapper with intentionally absent source
+  Exit: 2; expected=2
+  Error: SOURCE_FAIRY_FAIL_MISSING_ALLOWLISTED_FILE
+  PPF JSON receipt captured failure: PASS
+
+IMPORTANT BOUNDARIES
+  Test worker and negative specimen ran locally and for free.
+  Existing KeyGen real-disk Java encryption tests 10/10 PASS in prior independent Oct 20 work.
+  The newly integrated PPF action has NOT been run on all actual GitHub KeyGen sources yet.
+  No Android9 emulator CI run, APK, permanent signer, phone modification, or release.
+  Owner HOLD remains in place; Stage4 persisted encrypted SAF save/recovery unresolved.
+  Refer to GitHub QA receipt for exact branch and blob SHA versions.
+
+SOURCE FERRY LOG TAIL
+test_absolute_path (test_source_ferry.FerryTests.test_absolute_path) ... ok
+test_added_file_in_zip (test_source_ferry.FerryTests.test_added_file_in_zip) ... ok
+test_bad_schema (test_source_ferry.FerryTests.test_bad_schema) ... ok
+test_binary_exe_denied (test_source_ferry.FerryTests.test_binary_exe_denied) ... ok
+test_case_collision (test_source_ferry.FerryTests.test_case_collision) ... ok
+test_check_config_without_files (test_source_ferry.FerryTests.test_check_config_without_files) ... ok
+test_corrupted_file_in_zip (test_source_ferry.FerryTests.test_corrupted_file_in_zip) ... ok
+test_env_prefix (test_source_ferry.FerryTests.test_env_prefix) ... ok
+test_good_export (test_source_ferry.FerryTests.test_good_export) ... ok
+test_input_count_limit (test_source_ferry.FerryTests.test_input_count_limit) ... ok
+test_manifest_no_absolute_source_paths (test_source_ferry.FerryTests.test_manifest_no_absolute_source_paths) ... ok
+test_missing_file (test_source_ferry.FerryTests.test_missing_file) ... ok
+test_name_syntax (test_source_ferry.FerryTests.test_name_syntax) ... ok
+test_nested_secret (test_source_ferry.FerryTests.test_nested_secret) ... ok
+test_no_overwrite (test_source_ferry.FerryTests.test_no_overwrite) ... ok
+test_output_within_source_denied (test_source_ferry.FerryTests.test_output_within_source_denied) ... ok
+test_oversize (test_source_ferry.FerryTests.test_oversize) ... ok
+test_path_traversal (test_source_ferry.FerryTests.test_path_traversal) ... ok
+test_secret_key (test_source_ferry.FerryTests.test_secret_key) ... ok
+test_source_inside_output_denied (test_source_ferry.FerryTests.test_source_inside_output_denied) ... ok
+test_source_symlink (test_source_ferry.FerryTests.test_source_symlink) ... ok
+test_validation_has_no_writes (test_source_ferry.FerryTests.test_validation_has_no_writes) ... ok
+test_windows_separator (test_source_ferry.FerryTests.test_windows_separator) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 0.041s
+
+OK
+
+
+KEYGEN NEGATIVE RECEIPT STDERR
+SOURCE_FAIRY_FAIL_MISSING_ALLOWLISTED_FILE: /mnt/data/keygen_ppf_20261020/keygen-missing-source-specimen/app/src/main/java/com/gpos/keymakerlab/DonkeyEncryptedBackup.java
+

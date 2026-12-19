@@ -1,0 +1,89 @@
+{
+  "android_ui_v12": {
+    "filename": "gpos_photo_organizer_android_gpos_pro_v12.zip",
+    "size_bytes": 126128,
+    "sha256": "00257dd759250962fa3ada2e9be61d360e695dc98fb53b8e3811bda759b7a6e6",
+    "members": 3,
+    "crc_bad_member": null,
+    "android_project_markers": [],
+    "java_or_kotlin_sources": [],
+    "python_source_count": 0,
+    "html_count": 1,
+    "validation_claim": "PASS_STATIC_AND_RENDER",
+    "stored_html_hash_matches": true,
+    "has_hardcoded_131_seen": true,
+    "has_partial_scan_status": false,
+    "has_skipped_reason_view": false,
+    "has_static_old_4_of_4": true,
+    "contains_genuine_file_api": false
+  },
+  "ui_forge_v1": {
+    "filename": "gpos_photo_organizer_ui_forge_v1.zip",
+    "size_bytes": 771470,
+    "sha256": "5fc3e736f90eaf2881bb3716ad409d3d8a8855a59afa567ee59641fb097016c2",
+    "members": 13,
+    "crc_bad_member": null,
+    "android_project_markers": [],
+    "java_or_kotlin_sources": [],
+    "python_source_count": 0,
+    "html_count": 1,
+    "route_contract": {
+      "tool": "UI_FORGE",
+      "prototype": "Photo Organizer - Wife-First Universal UI v1",
+      "read_only": true,
+      "routes": {
+        "home": [
+          "find",
+          "review",
+          "compare"
+        ],
+        "find": [
+          "compare"
+        ],
+        "review": [
+          "compare"
+        ],
+        "compare": [
+          "review"
+        ],
+        "organize": []
+      },
+      "global_navigation": [
+        "home",
+        "find",
+        "review",
+        "organize"
+      ],
+      "destructive_actions": [],
+      "advanced_details": "hidden-by-default",
+      "primary_end_user": "non-builder / wife-first",
+      "owner_mode": "advanced details only"
+    },
+    "readme": "# Photo Organizer \u2014 UI Forge Wife-First Prototype v1\n\nThis is a deterministic, read-only interaction prototype created from the approved 13-jury design brief.\n\n## Scope\n- Universal responsive shell for compact iPhone/Android and expanded Windows layouts.\n- Wife-first normal-user language and photo-first hierarchy.\n- Owner/technical details hidden under Advanced Details.\n- No file move, rename, overwrite, or delete action exists.\n- Does not replace or modify the existing Photo Organizer v0.1 engine.\n\n## Routes\nPhotos / Find / Review / Organize, plus Compare as a task route.\n\n## Current proof boundary\nStatic prototype and deterministic route/responsive contracts only. Real end-user usability, live Grandpa integration, real-photo behavior, and engine wiring remain unproven.\n"
+  },
+  "python_legacy_specimen": {
+    "filename": "GPOS_Photo_Organizer_Sacrificial_Lamb_v0_1_2.zip",
+    "size_bytes": 21330,
+    "sha256": "8217ebb1a248e2292f1dc30c723cf0e47ce99bc6d9b213ade4e3029e42df0f4d",
+    "members": 19,
+    "crc_bad_member": null,
+    "android_project_markers": [],
+    "java_or_kotlin_sources": [],
+    "python_source_count": 12,
+    "html_count": 0
+  },
+  "python_labfix_warning": {
+    "filename": "GPOS_Photo_Organizer_v0_1_LABFIX_GUIWARN_SOURCE_ONLY.zip",
+    "size_bytes": 24542,
+    "sha256": "b3e73580a7e7e6c724469f6610b3ac5020a2d0298c41ab1e7ea799ba4a493e50",
+    "members": 18,
+    "crc_bad_member": null,
+    "android_project_markers": [],
+    "java_or_kotlin_sources": [],
+    "python_source_count": 12,
+    "html_count": 0,
+    "gui_has_partial_scan": true,
+    "gui_has_warning_details": true,
+    "gui_has_scrollbar": true
+  }
+}

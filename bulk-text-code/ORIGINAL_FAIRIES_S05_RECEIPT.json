@@ -1,0 +1,167 @@
+{
+  "schema": "gpos/micrathene/s05/actual-lab05-original-fairy-execution/0.1",
+  "worker_binary_sha256": "218f57ebffb912f33c48e0337df34a5a213287581b09e919f48d91387783b4bc",
+  "source_file_sha256": {
+    "AdShieldPolicy.java": "b502d3e3ef621f8d60d808f0ac67cd08ade6c230927aa8eb1847a0e2727b15f9",
+    "MainActivity.java": "4c60869a121ca011d1b8f0ac6916e80327991fe5a33bf54be597ae2a5aa485ae",
+    "AdShieldPolicyTest.java": "a63297924864c39c17e42bb0ae5e4314e2edf42a00971c8b15a6d30bde89b343",
+    "S05_DONKEY_INDEPENDENT_RECEIPT.json": "659b359498ee759f6e15529219f11aa2ed66158e2969d26dcdc51459ccd2eb6c",
+    "UI_FORGE_S05_RECEIPT.json": "aeabd679af7143d1143ba7d55d0e1a88f70a92db396238e28c77468113009f2e",
+    "portrait_report.json": "24c49a92801f109562e805b9fe679eee40b6dae206edfd4e45b287f979f64429",
+    "landscape_report.json": "5ff78184eb141c6c63490b703c2e5a3e04466188a6a0afedc095f355fb227bb9"
+  },
+  "job_cards": [
+    {
+      "job": {
+        "job_id": "MICRATHENE_S05_01",
+        "worker": "evidence",
+        "supervisor": "Art School",
+        "tool": "sha256",
+        "approved": true,
+        "inputs": [
+          "data/AdShieldPolicy.java"
+        ],
+        "output": "receipts/forged_evidence.json",
+        "expected_sha": "b502d3e3ef621f8d60d808f0ac67cd08ade6c230927aa8eb1847a0e2727b15f9"
+      },
+      "http_status": 403,
+      "worker_code": "HOLD_ASSIGNMENT",
+      "result": null
+    },
+    {
+      "job": {
+        "job_id": "MICRATHENE_S05_02",
+        "worker": "source",
+        "supervisor": "Production",
+        "tool": "source-ferry",
+        "approved": true,
+        "inputs": [
+          "data/AdShieldPolicy.java",
+          "data/MainActivity.java",
+          "data/AdShieldPolicyTest.java",
+          "data/S05_DONKEY_INDEPENDENT_RECEIPT.json",
+          "data/UI_FORGE_S05_RECEIPT.json",
+          "data/portrait_report.json",
+          "data/landscape_report.json"
+        ],
+        "output": "out/s05-source-escrow"
+      },
+      "http_status": 200,
+      "worker_code": "LAB_JOB_COMPLETED",
+      "result": {
+        "state": "ZIP_CREATED_SOURCE_UNQUALIFIED",
+        "zip_path": "/mnt/data/GPOS_Micrathene_Correction/S05/IndependentQA/OriginalFairiesLAB05/out/s05-source-escrow/GPOS_Source_Fairy_MICRATHENE_S05_02_20261025T021849Z.zip",
+        "zip_sha256": "8178d31b87fe595b565268b9974d16c9648f070e662ab50a87bb5f73f36d5b4b",
+        "files": 7,
+        "bytes_source": 71601
+      }
+    },
+    {
+      "job": {
+        "job_id": "MICRATHENE_S05_03",
+        "worker": "evidence",
+        "supervisor": "QA",
+        "tool": "sha256",
+        "approved": true,
+        "inputs": [
+          "data/AdShieldPolicy.java"
+        ],
+        "output": "receipts/evidence_0.json",
+        "expected_sha": "b502d3e3ef621f8d60d808f0ac67cd08ade6c230927aa8eb1847a0e2727b15f9"
+      },
+      "http_status": 200,
+      "worker_code": "LAB_JOB_COMPLETED",
+      "result": {
+        "bytes": 3788,
+        "evidence": "observed_bytes_not_product_pass",
+        "path": "data/AdShieldPolicy.java",
+        "sha256": "b502d3e3ef621f8d60d808f0ac67cd08ade6c230927aa8eb1847a0e2727b15f9"
+      }
+    },
+    {
+      "job": {
+        "job_id": "MICRATHENE_S05_04",
+        "worker": "evidence",
+        "supervisor": "QA",
+        "tool": "sha256",
+        "approved": true,
+        "inputs": [
+          "data/S05_DONKEY_INDEPENDENT_RECEIPT.json"
+        ],
+        "output": "receipts/evidence_1.json",
+        "expected_sha": "659b359498ee759f6e15529219f11aa2ed66158e2969d26dcdc51459ccd2eb6c"
+      },
+      "http_status": 200,
+      "worker_code": "LAB_JOB_COMPLETED",
+      "result": {
+        "bytes": 2367,
+        "evidence": "observed_bytes_not_product_pass",
+        "path": "data/S05_DONKEY_INDEPENDENT_RECEIPT.json",
+        "sha256": "659b359498ee759f6e15529219f11aa2ed66158e2969d26dcdc51459ccd2eb6c"
+      }
+    },
+    {
+      "job": {
+        "job_id": "MICRATHENE_S05_05",
+        "worker": "evidence",
+        "supervisor": "QA",
+        "tool": "sha256",
+        "approved": true,
+        "inputs": [
+          "data/UI_FORGE_S05_RECEIPT.json"
+        ],
+        "output": "receipts/evidence_2.json",
+        "expected_sha": "aeabd679af7143d1143ba7d55d0e1a88f70a92db396238e28c77468113009f2e"
+      },
+      "http_status": 200,
+      "worker_code": "LAB_JOB_COMPLETED",
+      "result": {
+        "bytes": 1406,
+        "evidence": "observed_bytes_not_product_pass",
+        "path": "data/UI_FORGE_S05_RECEIPT.json",
+        "sha256": "aeabd679af7143d1143ba7d55d0e1a88f70a92db396238e28c77468113009f2e"
+      }
+    },
+    {
+      "job": {
+        "job_id": "MICRATHENE_S05_06",
+        "worker": "barrymore-support",
+        "supervisor": "Operations",
+        "tool": "receipt-watch",
+        "approved": true,
+        "inputs": [
+          "data/required_signoffs.json"
+        ],
+        "output": "receipts/missing_approvals.json",
+        "max_age_seconds": 86400
+      },
+      "http_status": 200,
+      "worker_code": "LAB_JOB_COMPLETED",
+      "result": {
+        "missing": [
+          "receipts/blue_dragon_mb_operator.json",
+          "receipts/jenny_android_device_qa.json",
+          "receipts/marge_final_cut.json",
+          "receipts/owner_deployment_authority.json",
+          "receipts/spike_release_gate.json"
+        ],
+        "present_count": 0,
+        "stale": [],
+        "status": "OBSERVED_ONLY_NO_AUTONOMOUS_HEARTBEAT"
+      }
+    }
+  ],
+  "negative_supervisor_refused": true,
+  "source_fairy_internal_ingredient_exact_bytes": true,
+  "evidence_fairy_verified_hashes": 3,
+  "barrymore_missing_signoffs": [
+    "receipts/blue_dragon_mb_operator.json",
+    "receipts/jenny_android_device_qa.json",
+    "receipts/marge_final_cut.json",
+    "receipts/owner_deployment_authority.json",
+    "receipts/spike_release_gate.json"
+  ],
+  "signoff_decisions": {},
+  "claim_boundary": "Proven bounded worker execution only. Assigned role name is not authenticated person/agent approval. No product, visual, release or device signoff.",
+  "release": "HOLD"
+}

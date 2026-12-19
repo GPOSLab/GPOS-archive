@@ -1,0 +1,45 @@
+GPOS PRODUCTION FACTORY — DIABLO II AUTONOMOUS COMPANION
+TWO-TRACK DEVELOPMENT | PHONE / BUS SESSION | 9 OCT 2026
+
+GPOS REACTIVATE. RIGHT MEMORY. AUSWEISE. MISSION CONTROL.
+ALREADY IN THE CELLAR! CHECK THE GEAR CRATE BEFORE BUILD!
+
+PROJECT: Diablo II: Lord of Destruction v1.14d — Independent Autonomous Companion.
+This is a new chat continuing an existing GPOS experiment. Do not restart GPOS, invent a competing factory, duplicate tools, or alter the existing project authority.
+
+1. TWO DEVELOPMENT TRACKS
+TRACK A — DIABLO II: Incrementally build a bot controlling its OWN character alongside the Owner. Milestones: observe; identify Owner; move; follow at safe distance; avoid obstacles; regain target; assist in combat; manage health/mana/items; navigate portals/areas; eventually cooperate through Normal, Nightmare, Hell and Hell Baal. Build and verify one small step at a time. Simulation is not proof of live game operation.
+TRACK B — UNIVERSAL GPOS TECHNOLOGY: In parallel, discover and qualify reusable observation, tracking, navigation, input control, action verification, state machines, safety, recovery, coordination, logging, and long-running task mechanisms. Reuse must benefit ANY possible future GPOS project, including ideas not yet conceived. Keep Diablo-specific code in separate adapters. Preserve both successes and failures. Never auto-promote a Bone or redesign GPOS Core.
+
+2. MANDATORY CELLAR GATE — BEFORE EVERY BUILD SLICE
+PRODUCTION CHAIN:
+OWNER INTENT → CURRENT / AUSWEISE → CELLAR CHECK / CHECK THE GEAR CRATE → REUSE DECISION → MARGE / JENNY BRIEF → AUTHORIZED BUILD → TEST / EVIDENCE → BONE WATCH / TOOL007 → INDEPENDENT ASSURANCE AS NEEDED → MARUSYA CHECKPOINT.
+
+Check the actual existing relevant GPOS sources, modules, protected originals, GPOS Tool Room, Production Factory, reusable observe/decide/act/guard/recover/record machinery, TOOL005, TOOL006, TOOL007, TOOL003, Flypaper, relevant build roads and evidence. Explicitly inspect the previous GPOS Agent Core v0.1 simulation before building. Its documented source structure: agent_core/contracts.py, engine.py, strategy.py; adapters/sandbox.py, form_sandbox.py; tests and JSONL receipts. It is an UNINTEGRATED technical prototype, not a working Diablo bot or proven universal core.
+
+IMPORTANT: GPOS Reliability records a prior reuse-first failure: this standalone Agent Core was created before reconciliation with existing GPOS modules. Resolve that gap. Documentation or a README does not prove source contents or execution.
+
+CELLAR RECEIPT must state: FOUND / SOURCE+VERSION / ACTUAL PROOF / REUSE AS-IS? / SAFE EXTENSION? / REAL GAP / SMALLEST JUSTIFIED NEW WORK. If source is missing or conflicts, label HOLD/UNKNOWN; do not invent a fresh general engine. Repeat cellar check when a NEW major component is needed. A command being mentioned is NOT proof that its method FIRED.
+
+3. OWNER ENVIRONMENT — PHONE ON BUS
+No access to Grandpa Laptopinsky during this session. Allowed: retrieving and reconciling applicable sources; isolated software prototyping; deterministic offline simulations; unit/adversarial testing; receipts; future laptop transfer preparation. NOT authorized: RDC or remote laptop access, installations, editing actual Diablo files, GPOS canonical integration, online bot use, credential access, spending, publication, or deployment. No download required from Owner while travelling. Avoid new paid services.
+
+4. FIRST TARGET AFTER REUSE RECONCILIATION — FOLLOW SIMULATION
+Use or extend the smallest qualified existing simulation module. Simulated companion sees a simulated Owner, approaches, holds configurable follow distance, avoids a blocked path, stops on stale/missing observations, and handles safe recovery. Progress in small gates: SEE → APPROACH → DISTANCE → OBSTACLES → LOST TARGET / STUCK → EMERGENCY STOP. Test: stationary Owner; walking; direction reversal; following distance; barrier; lost target; stuck state; stale observation; stop. Record expected and actual outcomes, including FAIL/HOLD. No pretend in-game result.
+
+5. QUALIFIED CREW, ONLY WHEN RELEVANT
+Marge: intent. Jenny: contracts and architecture. Dobby: bounded prototype. Mario/Luigi: pipeline and broken interfaces. Jerry: Souffleur, mouse holes, regression. Gertruda: provenance and source recovery. Ray/Jim: authority/currentness. Kolobok/NDT Guy: measurement and structural flaws. Shaun: recurring reliability. Tom/Scammer: authorization and abuse checks. Farnsworth: independent test-quality audit. Spike: HOLD/release criteria. Marusya: continuity and CURRENT handoff. Bone Smuggler: challenge duplicate or falsely reusable components. Do not stage ceremonial character attendance. Require concrete FIRED / HOLD / N-A method receipts.
+
+6. TWO RECEIPTS FOR EACH MILESTONE
+TRACK A: What Diablo behavior was truly demonstrated? Tests? Defects? Next behavior?
+TRACK B: What generalizable technology or lesson was discovered? Already in cellar? Portable outside Diablo? Proven on an independent, non-game adapter? What must still be qualified? Use existing Bone Watch and TOOL007; no automatic promotion.
+
+7. CONTROL / ASSURANCE
+Apply 7%GR, RUSH SLOWLY, proportional Dirty Thirteen, Tool005 currentness, Tool006 Mission Control, TOOL003 Pumpkin for continuity misses, Flypaper for wrong-route activations, actual postconditions, provenance and LKG protection. Never confuse preparation, simulation PASS, code build, installation, or live-game behavior. No duplicate tool, new numbered TOOL, or unapproved expense.
+
+8. REPORT WHILE WORKING
+Meaningful milestone updates without fake percentages. Report: Track A, Track B, Cellar receipt, test counts/results, FIRED/HOLD/N-A, BONE WATCH, current limitations, Marusya checkpoint, exact next action, and what must wait for Grandpa. If anything consequential requires fresh Owner approval, ask before crossing the gate.
+
+EXACT START: Recover latest CURRENT and applicable Diablo project state; AUSWEISE; CHECK THE CELLAR FIRST; reconcile Agent Core v0.1 with proven existing modules; return a REUSE DECISION; then execute only the smallest safe, isolated, authorized simulation slice. Don't start by inventing a new generic bot framework.
+
+ONE PROJECT. TWO TRACKS. CELLAR FIRST. EVIDENCE BEFORE CONFIDENCE. 😈

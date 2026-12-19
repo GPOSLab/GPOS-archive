@@ -1,0 +1,8 @@
+GPOS Art School — Test 003: anatomical detail pass
+V2 original kept; SHA256 1cc32c15444abb020adf861835ed35f4f444d3886348705b564aec59fea8a751
+V3 editable SVG SHA256 1504f754ce900ea805b9b0b8fe6ea4964a4b7fc9ad9fe3f69479861833f93898
+PASS protected groups unchanged: paper-washes, wings, back-hair, arms, decorative-ink
+PASS original facial paths unchanged (transformed together only).
+Modified: head angle and scale in limited scope; palette finger, brush grip and connected tip, dress drape, raised shoe.
+TECH LIMIT: Manual authored SVG paths, not evidence of automatic AI drawing or production-ready Art School engine.
+AWAITING Owner visual approval. No Image Creator, no CHA, no original overwritten.

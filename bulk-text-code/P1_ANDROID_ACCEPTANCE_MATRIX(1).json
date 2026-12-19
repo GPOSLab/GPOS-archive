@@ -1,0 +1,177 @@
+{
+  "project": "GPOS Photo Organizer",
+  "stage": "P1 design-only",
+  "product": "Android-only reconstruction candidate",
+  "p1_owner_acceptance": "PENDING",
+  "criteria_count": 24,
+  "items": [
+    {
+      "id": "P1-01",
+      "area": "Identity",
+      "criterion": "Original app is Android-only; first icon/package ID remain UNKNOWN until proven.",
+      "independent_acceptance_idea": "Original APK/source unknown; do not claim compatibility with old signer.",
+      "proof_status": "SOURCE/PROVENANCE"
+    },
+    {
+      "id": "P1-02",
+      "area": "First-use",
+      "criterion": "Default home shows one action: Choose photos or folder, with read-only safety explanation.",
+      "independent_acceptance_idea": "A first-time person can locate the action without Pro setup.",
+      "proof_status": "HUMAN USABILITY HOLD"
+    },
+    {
+      "id": "P1-03",
+      "area": "Permissions",
+      "criterion": "A cancelled Android system picker leaves no selected library and starts no scan.",
+      "independent_acceptance_idea": "Cancel returns to home with no error or fabricated scan.",
+      "proof_status": "NATIVE ANDROID PENDING"
+    },
+    {
+      "id": "P1-04",
+      "area": "Permissions",
+      "criterion": "A user-chosen SAF tree is scoped to its granted URI; unrelated storage is not assumed accessible.",
+      "independent_acceptance_idea": "No unconditional whole-phone scan or broad-permission prerequisite.",
+      "proof_status": "NATIVE ANDROID PENDING"
+    },
+    {
+      "id": "P1-05",
+      "area": "Permissions",
+      "criterion": "Denied/revoked URI access is surfaced truthfully, no silent fallback to all storage.",
+      "independent_acceptance_idea": "Permission-denied, revoked, and provider unavailable all fail closed.",
+      "proof_status": "NATIVE ANDROID PENDING"
+    },
+    {
+      "id": "P1-06",
+      "area": "Scan truth",
+      "criterion": "Progress, counts and timing reflect measured scan session only.",
+      "independent_acceptance_idea": "Demo counters are clearly SAMPLE or omitted; no hardcoded 131/18.",
+      "proof_status": "NATIVE ANDROID PENDING"
+    },
+    {
+      "id": "P1-07",
+      "area": "Scan truth",
+      "criterion": "COMPLETED appears only after all eligible items are examined.",
+      "independent_acceptance_idea": "Unknown/stalled/aborted work cannot be shown as completed.",
+      "proof_status": "NATIVE ANDROID PENDING"
+    },
+    {
+      "id": "P1-08",
+      "area": "Scan truth",
+      "criterion": "PARTIAL shows skipped count and a See why route.",
+      "independent_acceptance_idea": "At least one skipped item forces PARTIAL, except a user-cancelled session which is CANCELLED.",
+      "proof_status": "NATIVE ANDROID PENDING"
+    },
+    {
+      "id": "P1-09",
+      "area": "Scan truth",
+      "criterion": "FAILED/UNKNOWN/CANCELLED distinct from a clean empty library.",
+      "independent_acceptance_idea": "Error/unknown/cancel reasons and observed counts remain distinguishable.",
+      "proof_status": "NATIVE ANDROID PENDING"
+    },
+    {
+      "id": "P1-10",
+      "area": "Warning details",
+      "criterion": "Skip explanations use accessible language; uncertain reasons say Unknown.",
+      "independent_acceptance_idea": "No false claim of corrupt image based on read failure alone.",
+      "proof_status": "NATIVE ANDROID PENDING"
+    },
+    {
+      "id": "P1-11",
+      "area": "Privacy",
+      "criterion": "Warning details are private-by-default; exported reports redact filenames/paths.",
+      "independent_acceptance_idea": "No raw private URI/photo path in shareable receipts without Owner choice.",
+      "proof_status": "NATIVE ANDROID PENDING"
+    },
+    {
+      "id": "P1-12",
+      "area": "Duplicates",
+      "criterion": "Exact duplicate requires matching readable bytes/hash, not same thumbnail/name.",
+      "independent_acceptance_idea": "Two different byte arrays never labeled exact solely by name or visual similarity.",
+      "proof_status": "NATIVE ANDROID PENDING"
+    },
+    {
+      "id": "P1-13",
+      "area": "Duplicates",
+      "criterion": "Visually similar photos are marked suggestions, not duplicate truth.",
+      "independent_acceptance_idea": "Near group cannot automatically choose a delete target.",
+      "proof_status": "NATIVE ANDROID PENDING"
+    },
+    {
+      "id": "P1-14",
+      "area": "Review",
+      "criterion": "Mark preferred / Keep both / Review later change only in-app review decisions.",
+      "independent_acceptance_idea": "No file rename, move, delete, metadata rewrite, or overwrite occurs.",
+      "proof_status": "NATIVE ANDROID PENDING"
+    },
+    {
+      "id": "P1-15",
+      "area": "Review",
+      "criterion": "Equal duplicate metadata yields consistent review ordering.",
+      "independent_acceptance_idea": "Order of file-provider enumeration does not flip preferred candidate without explanation.",
+      "proof_status": "NATIVE ANDROID PENDING"
+    },
+    {
+      "id": "P1-16",
+      "area": "Plan",
+      "criterion": "Organize preview explicitly states Nothing is moved yet.",
+      "independent_acceptance_idea": "No misleading Save changes / Keep this language implying filesystem action.",
+      "proof_status": "DESIGN TARGET"
+    },
+    {
+      "id": "P1-17",
+      "area": "Accessibility",
+      "criterion": "On compact Android screen primary controls are legible, scrollable, touch-friendly.",
+      "independent_acceptance_idea": "Android font scaling, focus, TalkBack, contrast, system Back, cancellation checked later.",
+      "proof_status": "NATIVE ANDROID PENDING"
+    },
+    {
+      "id": "P1-18",
+      "area": "UX",
+      "criterion": "Advanced Details is secondary, normal-user actions stay unburied.",
+      "independent_acceptance_idea": "A person not involved in GPOS should complete navigation without jargon.",
+      "proof_status": "HUMAN USABILITY HOLD"
+    },
+    {
+      "id": "P1-19",
+      "area": "Pro mode",
+      "criterion": "GPOS Pro evidence reports real IDs, scope/status/quality with clear provenance.",
+      "independent_acceptance_idea": "No synthetic counters presented as runtime proof; no extra permission from mode switch.",
+      "proof_status": "NATIVE ANDROID PENDING"
+    },
+    {
+      "id": "P1-20",
+      "area": "Data safety",
+      "criterion": "Review-only milestone excludes all filesystem mutations; writes require separate future authority.",
+      "independent_acceptance_idea": "No destructive control in navigation, intents, background tasks or exports.",
+      "proof_status": "BUILD AUTHORITY HOLD"
+    },
+    {
+      "id": "P1-21",
+      "area": "Platform",
+      "criterion": "Android 9/API28 as candidate test device, not claim about original install target.",
+      "independent_acceptance_idea": "No original Android manifest or package ID reconstructed as fact.",
+      "proof_status": "SOURCE/PROVENANCE"
+    },
+    {
+      "id": "P1-22",
+      "area": "Negative cases",
+      "criterion": "Synthetic Android tests cover provider errors, unreadable items, HEIC/unsupported format, repeated URI, cancellation.",
+      "independent_acceptance_idea": "No permission warning called healthy; no duplicate counted twice from the same URI.",
+      "proof_status": "NATIVE ANDROID PENDING"
+    },
+    {
+      "id": "P1-23",
+      "area": "Release",
+      "criterion": "No test/prototype success implies signer compatibility or deployable APK.",
+      "independent_acceptance_idea": "Owner release/security gates stay HOLD pending build/device proof.",
+      "proof_status": "BUILD AUTHORITY HOLD"
+    },
+    {
+      "id": "P1-24",
+      "area": "Authenticity",
+      "criterion": "Original first icon not replaced by later Blue Dragon icon without distinct authorization.",
+      "independent_acceptance_idea": "Unknown icon lineage represented honestly; current mockup art is illustrative.",
+      "proof_status": "SOURCE/PROVENANCE"
+    }
+  ]
+}

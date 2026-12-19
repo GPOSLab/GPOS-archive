@@ -1,0 +1,4 @@
+GPOS_FILE_INGRESS_TEST
+PURPOSE=Verify Grandma PTT -> GPOS file upload road
+EXPECTED_RESULT=File arrives intact and can be identified by this marker
+MARKER=GPOS_FILE_INGRESS_GREEN_CANDIDATE

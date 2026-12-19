@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1080 1440" width="1080" height="1440" role="img" aria-label="Notebook calendar with Jerry the mouse and three baskets labeled empty, half full, full">
+<defs>
+ <filter id="paperShadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="16" stdDeviation="18" flood-color="#0b1821" flood-opacity=".28"/></filter>
+ <pattern id="paperLines" width="30" height="31" patternUnits="userSpaceOnUse"><path d="M0 30.5H30" stroke="#b4d1da" stroke-width="1" opacity=".37"/></pattern>
+ <pattern id="basketWeave" width="25" height="18" patternUnits="userSpaceOnUse"><path d="M-10 0L18 20 M2 -8L29 13 M-10 20L18 0 M2 28L29 7" stroke="#a77b56" stroke-width="2.8" opacity=".6"/></pattern>
+ <linearGradient id="paperGrad" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#fffef8"/><stop offset="1" stop-color="#f8f0dd"/></linearGradient>
+ <linearGradient id="basketGrad" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#f6dba9"/><stop offset="1" stop-color="#d19d68"/></linearGradient>
+ <clipPath id="pageClip"><rect x="65" y="61" width="950" height="1312" rx="20"/></clipPath>
+ <style>
+ .ink{fill:#24394b}.subtitle{fill:#677681;font:600 20px 'Lato','DejaVu Sans',sans-serif;letter-spacing:2.4px}
+ .hand{font-family:'Comic Sans MS','DejaVu Sans',sans-serif;fill:#233d50;font-style:italic}
+ .label{fill:#233d50;font:800 25px 'Lato','DejaVu Sans',sans-serif;letter-spacing:2px}
+ .day{fill:#3b5263;font:800 22px 'Lato','DejaVu Sans',sans-serif;letter-spacing:1.3px}
+ .date{fill:#284155;font:600 30px 'Lato','DejaVu Sans',sans-serif}
+ .calendarDay{cursor:pointer}.calendarDay:hover .dayBg{fill:#f7e7c8;opacity:1}
+ .basket{cursor:pointer}.basket:hover .basketHalo{opacity:1}
+ </style>
+</defs>
+<rect width="1080" height="1440" fill="#344956"/>
+<path d="M0 0H1080V1440H0Z" fill="#324754"/>
+<circle cx="40" cy="1300" r="250" fill="#486372" opacity=".14"/><circle cx="1045" cy="125" r="230" fill="#b2c1ae" opacity=".08"/>
+<rect x="65" y="61" width="950" height="1312" rx="20" fill="url(#paperGrad)" filter="url(#paperShadow)"/>
+<g clip-path="url(#pageClip)"><rect x="65" y="61" width="950" height="1312" fill="url(#paperLines)"/><path d="M116 75V1352" stroke="#c47873" stroke-width="2" opacity=".5"/></g>
+<rect x="65" y="61" width="950" height="1312" rx="20" fill="none" stroke="#dccdb6" stroke-width="3"/>
+<!-- spiral binding -->
+
+<ellipse cx="118" cy="76" rx="15" ry="8" fill="#c5b69c" opacity=".45"/><path d="M114 79 C100 61 101 25 119 25 C136 25 139 50 128 70" fill="none" stroke="#e0e7e8" stroke-width="8" stroke-linecap="round"/><path d="M114 79 C100 61 101 25 119 25 C136 25 139 50 128 70" fill="none" stroke="#879ba3" stroke-width="2.1" stroke-linecap="round"/>
+<ellipse cx="166" cy="76" rx="15" ry="8" fill="#c5b69c" opacity=".45"/><path d="M162 79 C148 61 149 25 167 25 C184 25 187 50 176 70" fill="none" stroke="#e0e7e8" stroke-width="8" stroke-linecap="round"/><path d="M162 79 C148 61 149 25 167 25 C184 25 187 50 176 70" fill="none" stroke="#879ba3" stroke-width="2.1" stroke-linecap="round"/>
+<ellipse cx="214" cy="76" rx="15" ry="8" fill="#c5b69c" opacity=".45"/><path d="M210 79 C196 61 197 25 215 25 C232 25 235 50 224 70" fill="none" stroke="#e0e7e8" stroke-width="8" stroke-linecap="round"/><path d="M210 79 C196 61 197 25 215 25 C232 25 235 50 224 70" fill="none" stroke="#879ba3" stroke-width="2.1" stroke-linecap="round"/>
+<ellipse cx="262" cy="76" rx="15" ry="8" fill="#c5b69c" opacity=".45"/><path d="M258 79 C244 61 245 25 263 25 C280 25 283 50 272 70" fill="none" stroke="#e0e7e8" stroke-width="8" stroke-linecap="round"/><path d="M258 79 C244 61 245 25 263 25 C280 25 283 50 272 70" fill="none" stroke="#879ba3" stroke-width="2.1" stroke-linecap="round"/>
+<ellipse cx="310" cy="76" rx="15" ry="8" fill="#c5b69c" opacity=".45"/><path d="M306 79 C292 61 293 25 311 25 C328 25 331 50 320 70" fill="none" stroke="#e0e7e8" stroke-width="8" stroke-linecap="round"/><path d="M306 79 C292 61 293 25 311 25 C328 25 331 50 320 70" fill="none" stroke="#879ba3" stroke-width="2.1" stroke-linecap="round"/>
+<ellipse cx="358" cy="76" rx="15" ry="8" fill="#c5b69c" opacity=".45"/><path d="M354 79 C340 61 341 25 359 25 C376 25 379 50 368 70" fill="none" stroke="#e0e7e8" stroke-width="8" stroke-linecap="round"/><path d="M354 79 C340 61 341 25 359 25 C376 25 379 50 368 70" fill="none" stroke="#879ba3" stroke-width="2.1" stroke-linecap="round"/>
+<ellipse cx="406" cy="76" rx="15" ry="8" fill="#c5b69c" opacity=".45"/><path d="M402 79 C388 61 389 25 407 25 C424 25 427 50 416 70" fill="none" stroke="#e0e7e8" stroke-width="8" stroke-linecap="round"/><path d="M402 79 C388 61 389 25 407 25 C424 25 427 50 416 70" fill="none" stroke="#879ba3" stroke-width="2.1" stroke-linecap="round"/>
+<ellipse cx="454" cy="76" rx="15" ry="8" fill="#c5b69c" opacity=".45"/><path d="M450 79 C436 61 437 25 455 25 C472 25 475 50 464 70" fill="none" stroke="#e0e7e8" stroke-width="8" stroke-linecap="round"/><path d="M450 79 C436 61 437 25 455 25 C472 25 475 50 464 70" fill="none" stroke="#879ba3" stroke-width="2.1" stroke-linecap="round"/>
+<ellipse cx="502" cy="76" rx="15" ry="8" fill="#c5b69c" opacity=".45"/><path d="M498 79 C484 61 485 25 503 25 C520 25 523 50 512 70" fill="none" stroke="#e0e7e8" stroke-width="8" stroke-linecap="round"/><path d="M498 79 C484 61 485 25 503 25 C520 25 523 50 512 70" fill="none" stroke="#879ba3" stroke-width="2.1" stroke-linecap="round"/>
+<ellipse cx="550" cy="76" rx="15" ry="8" fill="#c5b69c" opacity=".45"/><path d="M546 79 C532 61 533 25 551 25 C568 25 571 50 560 70" fill="none" stroke="#e0e7e8" stroke-width="8" stroke-linecap="round"/><path d="M546 79 C532 61 533 25 551 25 C568 25 571 50 560 70" fill="none" stroke="#879ba3" stroke-width="2.1" stroke-linecap="round"/>
+<ellipse cx="598" cy="76" rx="15" ry="8" fill="#c5b69c" opacity=".45"/><path d="M594 79 C580 61 581 25 599 25 C616 25 619 50 608 70" fill="none" stroke="#e0e7e8" stroke-width="8" stroke-linecap="round"/><path d="M594 79 C580 61 581 25 599 25 C616 25 619 50 608 70" fill="none" stroke="#879ba3" stroke-width="2.1" stroke-linecap="round"/>
+<ellipse cx="646" cy="76" rx="15" ry="8" fill="#c5b69c" opacity=".45"/><path d="M642 79 C628 61 629 25 647 25 C664 25 667 50 656 70" fill="none" stroke="#e0e7e8" stroke-width="8" stroke-linecap="round"/><path d="M642 79 C628 61 629 25 647 25 C664 25 667 50 656 70" fill="none" stroke="#879ba3" stroke-width="2.1" stroke-linecap="round"/>
+<ellipse cx="694" cy="76" rx="15" ry="8" fill="#c5b69c" opacity=".45"/><path d="M690 79 C676 61 677 25 695 25 C712 25 715 50 704 70" fill="none" stroke="#e0e7e8" stroke-width="8" stroke-linecap="round"/><path d="M690 79 C676 61 677 25 695 25 C712 25 715 50 704 70" fill="none" stroke="#879ba3" stroke-width="2.1" stroke-linecap="round"/>
+<ellipse cx="742" cy="76" rx="15" ry="8" fill="#c5b69c" opacity=".45"/><path d="M738 79 C724 61 725 25 743 25 C760 25 763 50 752 70" fill="none" stroke="#e0e7e8" stroke-width="8" stroke-linecap="round"/><path d="M738 79 C724 61 725 25 743 25 C760 25 763 50 752 70" fill="none" stroke="#879ba3" stroke-width="2.1" stroke-linecap="round"/>
+<ellipse cx="790" cy="76" rx="15" ry="8" fill="#c5b69c" opacity=".45"/><path d="M786 79 C772 61 773 25 791 25 C808 25 811 50 800 70" fill="none" stroke="#e0e7e8" stroke-width="8" stroke-linecap="round"/><path d="M786 79 C772 61 773 25 791 25 C808 25 811 50 800 70" fill="none" stroke="#879ba3" stroke-width="2.1" stroke-linecap="round"/>
+<ellipse cx="838" cy="76" rx="15" ry="8" fill="#c5b69c" opacity=".45"/><path d="M834 79 C820 61 821 25 839 25 C856 25 859 50 848 70" fill="none" stroke="#e0e7e8" stroke-width="8" stroke-linecap="round"/><path d="M834 79 C820 61 821 25 839 25 C856 25 859 50 848 70" fill="none" stroke="#879ba3" stroke-width="2.1" stroke-linecap="round"/>
+<ellipse cx="886" cy="76" rx="15" ry="8" fill="#c5b69c" opacity=".45"/><path d="M882 79 C868 61 869 25 887 25 C904 25 907 50 896 70" fill="none" stroke="#e0e7e8" stroke-width="8" stroke-linecap="round"/><path d="M882 79 C868 61 869 25 887 25 C904 25 907 50 896 70" fill="none" stroke="#879ba3" stroke-width="2.1" stroke-linecap="round"/>
+<ellipse cx="934" cy="76" rx="15" ry="8" fill="#c5b69c" opacity=".45"/><path d="M930 79 C916 61 917 25 935 25 C952 25 955 50 944 70" fill="none" stroke="#e0e7e8" stroke-width="8" stroke-linecap="round"/><path d="M930 79 C916 61 917 25 935 25 C952 25 955 50 944 70" fill="none" stroke="#879ba3" stroke-width="2.1" stroke-linecap="round"/>
+
+<rect x="148" y="124" width="178" height="29" rx="14" fill="#e5eee5"/>
+<text x="237" y="144" text-anchor="middle" font-size="15" font-family="Lato,DejaVu Sans,sans-serif" font-weight="800" letter-spacing="2" fill="#4c7669">GPOS DESIGN STUDY</text>
+<text x="149" y="218" class="ink" style="font:900 57px 'Lato','DejaVu Sans',sans-serif;letter-spacing:-2.0px">Jerry's Reminder</text>
+<text x="149" y="267" class="hand" font-size="32">Some slogan goes here...</text>
+<path d="M146 287 C340 293 501 280 718 288" stroke="#c76a56" stroke-width="5" stroke-linecap="round" fill="none"/>
+<!-- mouse badge and Jerry -->
+<circle cx="839" cy="204" r="102" fill="#e7f1ef" stroke="#adc7be" stroke-width="3"/>
+<!-- tail -->
+<path d="M885 245 C932 268 951 226 943 207" fill="none" stroke="#6f8790" stroke-width="12" stroke-linecap="round"/>
+<!-- ears -->
+<circle cx="781" cy="155" r="32" fill="#7f97a5" stroke="#233b50" stroke-width="5"/>
+<circle cx="895" cy="145" r="32" fill="#7f97a5" stroke="#233b50" stroke-width="5"/>
+<circle cx="781" cy="155" r="18" fill="#e5a1a2"/>
+<circle cx="895" cy="145" r="18" fill="#e5a1a2"/>
+<!-- head -->
+<ellipse cx="841" cy="200" rx="76" ry="67" fill="#8fa9b7" stroke="#243b50" stroke-width="5"/>
+<ellipse cx="811" cy="198" rx="13" ry="16" fill="white"/><ellipse cx="865" cy="193" rx="13" ry="16" fill="white"/>
+<circle cx="815" cy="201" r="7" fill="#263746"/><circle cx="870" cy="196" r="7" fill="#263746"/>
+<ellipse cx="842" cy="225" rx="19" ry="14" fill="#f1b0ae" stroke="#384454" stroke-width="3"/>
+<path d="M842 238 C828 264 856 271 872 249" fill="none" stroke="#2e4150" stroke-width="4" stroke-linecap="round"/>
+<path d="M818 230L770 219 M815 240L766 244 M867 232L916 220 M868 241L922 244" stroke="#334956" stroke-width="3" stroke-linecap="round"/>
+<!-- tuft -->
+<path d="M826 136L816 119 M842 132L843 114 M856 137L865 118" stroke="#273f4e" stroke-width="5" stroke-linecap="round"/>
+<text x="904" y="307" text-anchor="middle" class="hand" font-size="25" fill="#4b6c72" transform="rotate(-9 904 307)">Jerry!</text>
+<!-- calendar month headings -->
+<rect x="140" y="326" width="799" height="65" rx="15" fill="#f2e6cc" stroke="#d9c9ad" stroke-width="2"/>
+<text x="162" y="367" class="subtitle" font-size="20">MONTH</text>
+<path d="M263 369H532" stroke="#bd9e7b" stroke-width="2" stroke-dasharray="5 6"/>
+<text x="589" y="367" class="subtitle">YEAR</text>
+<path d="M659 369H910" stroke="#bd9e7b" stroke-width="2" stroke-dasharray="5 6"/>
+
+<text x="197.1" y="435" class="day" text-anchor="middle">SUN</text>
+<text x="311.4" y="435" class="day" text-anchor="middle">MON</text>
+<text x="425.7" y="435" class="day" text-anchor="middle">TUE</text>
+<text x="540.0" y="435" class="day" text-anchor="middle">WED</text>
+<text x="654.3" y="435" class="day" text-anchor="middle">THU</text>
+<text x="768.6" y="435" class="day" text-anchor="middle">FRI</text>
+<text x="882.9" y="435" class="day" text-anchor="middle">SAT</text>
+<rect x="140" y="452" width="800" height="645" rx="14" fill="#fffdf7" fill-opacity=".62" stroke="#7d9aa8" stroke-width="2.4"/>
+<path d="M254.3 452V1097" stroke="#9fb8c1" stroke-width="1.5"/>
+<path d="M368.6 452V1097" stroke="#9fb8c1" stroke-width="1.5"/>
+<path d="M482.9 452V1097" stroke="#9fb8c1" stroke-width="1.5"/>
+<path d="M597.1 452V1097" stroke="#9fb8c1" stroke-width="1.5"/>
+<path d="M711.4 452V1097" stroke="#9fb8c1" stroke-width="1.5"/>
+<path d="M825.7 452V1097" stroke="#9fb8c1" stroke-width="1.5"/>
+<path d="M140 581.0H940" stroke="#9fb8c1" stroke-width="1.5"/>
+<path d="M140 710.0H940" stroke="#9fb8c1" stroke-width="1.5"/>
+<path d="M140 839.0H940" stroke="#9fb8c1" stroke-width="1.5"/>
+<path d="M140 968.0H940" stroke="#9fb8c1" stroke-width="1.5"/>
+<g class="calendarDay" data-day="1" aria-label="Day 1"><rect class="dayBg" x="144.0" y="456.0" width="106.3" height="121.0" rx="9" fill="#f3daaf" opacity="0"/><text x="159.0" y="492.0" class="date">1</text><circle class="selectedDot" cx="236.3" cy="561.0" r="8" fill="#c96d55" opacity="0"/></g>
+<g class="calendarDay" data-day="2" aria-label="Day 2"><rect class="dayBg" x="258.3" y="456.0" width="106.3" height="121.0" rx="9" fill="#f3daaf" opacity="0"/><text x="273.3" y="492.0" class="date">2</text><circle class="selectedDot" cx="350.6" cy="561.0" r="8" fill="#c96d55" opacity="0"/></g>
+<g class="calendarDay" data-day="3" aria-label="Day 3"><rect class="dayBg" x="372.6" y="456.0" width="106.3" height="121.0" rx="9" fill="#f3daaf" opacity="0"/><text x="387.6" y="492.0" class="date">3</text><circle class="selectedDot" cx="464.9" cy="561.0" r="8" fill="#c96d55" opacity="0"/></g>
+<g class="calendarDay" data-day="4" aria-label="Day 4"><rect class="dayBg" x="486.9" y="456.0" width="106.3" height="121.0" rx="9" fill="#f3daaf" opacity="0"/><text x="501.9" y="492.0" class="date">4</text><circle class="selectedDot" cx="579.1" cy="561.0" r="8" fill="#c96d55" opacity="0"/></g>
+<g class="calendarDay" data-day="5" aria-label="Day 5"><rect class="dayBg" x="601.1" y="456.0" width="106.3" height="121.0" rx="9" fill="#f3daaf" opacity="0"/><text x="616.1" y="492.0" class="date">5</text><circle class="selectedDot" cx="693.4" cy="561.0" r="8" fill="#c96d55" opacity="0"/></g>
+<g class="calendarDay" data-day="6" aria-label="Day 6"><rect class="dayBg" x="715.4" y="456.0" width="106.3" height="121.0" rx="9" fill="#f3daaf" opacity="0"/><text x="730.4" y="492.0" class="date">6</text><circle class="selectedDot" cx="807.7" cy="561.0" r="8" fill="#c96d55" opacity="0"/></g>
+<g class="calendarDay" data-day="7" aria-label="Day 7"><rect class="dayBg" x="829.7" y="456.0" width="106.3" height="121.0" rx="9" fill="#f3daaf" opacity="0"/><text x="844.7" y="492.0" class="date">7</text><circle class="selectedDot" cx="922.0" cy="561.0" r="8" fill="#c96d55" opacity="0"/></g>
+<g class="calendarDay" data-day="8" aria-label="Day 8"><rect class="dayBg" x="144.0" y="585.0" width="106.3" height="121.0" rx="9" fill="#f3daaf" opacity="0"/><text x="159.0" y="621.0" class="date">8</text><circle class="selectedDot" cx="236.3" cy="690.0" r="8" fill="#c96d55" opacity="0"/></g>
+<g class="calendarDay" data-day="9" aria-label="Day 9"><rect class="dayBg" x="258.3" y="585.0" width="106.3" height="121.0" rx="9" fill="#f3daaf" opacity="0"/><text x="273.3" y="621.0" class="date">9</text><circle class="selectedDot" cx="350.6" cy="690.0" r="8" fill="#c96d55" opacity="0"/></g>
+<g class="calendarDay" data-day="10" aria-label="Day 10"><rect class="dayBg" x="372.6" y="585.0" width="106.3" height="121.0" rx="9" fill="#f3daaf" opacity="0"/><text x="387.6" y="621.0" class="date">10</text><circle class="selectedDot" cx="464.9" cy="690.0" r="8" fill="#c96d55" opacity="0"/></g>
+<g class="calendarDay" data-day="11" aria-label="Day 11"><rect class="dayBg" x="486.9" y="585.0" width="106.3" height="121.0" rx="9" fill="#f3daaf" opacity="0"/><text x="501.9" y="621.0" class="date">11</text><circle class="selectedDot" cx="579.1" cy="690.0" r="8" fill="#c96d55" opacity="0"/></g>
+<g class="calendarDay" data-day="12" aria-label="Day 12"><rect class="dayBg" x="601.1" y="585.0" width="106.3" height="121.0" rx="9" fill="#f3daaf" opacity="0"/><text x="616.1" y="621.0" class="date">12</text><circle class="selectedDot" cx="693.4" cy="690.0" r="8" fill="#c96d55" opacity="0"/></g>
+<g class="calendarDay" data-day="13" aria-label="Day 13"><rect class="dayBg" x="715.4" y="585.0" width="106.3" height="121.0" rx="9" fill="#f3daaf" opacity="0"/><text x="730.4" y="621.0" class="date">13</text><circle class="selectedDot" cx="807.7" cy="690.0" r="8" fill="#c96d55" opacity="0"/></g>
+<g class="calendarDay" data-day="14" aria-label="Day 14"><rect class="dayBg" x="829.7" y="585.0" width="106.3" height="121.0" rx="9" fill="#f3daaf" opacity="0"/><text x="844.7" y="621.0" class="date">14</text><circle class="selectedDot" cx="922.0" cy="690.0" r="8" fill="#c96d55" opacity="0"/></g>
+<g class="calendarDay" data-day="15" aria-label="Day 15"><rect class="dayBg" x="144.0" y="714.0" width="106.3" height="121.0" rx="9" fill="#f3daaf" opacity="0"/><text x="159.0" y="750.0" class="date">15</text><circle class="selectedDot" cx="236.3" cy="819.0" r="8" fill="#c96d55" opacity="0"/></g>
+<g class="calendarDay" data-day="16" aria-label="Day 16"><rect class="dayBg" x="258.3" y="714.0" width="106.3" height="121.0" rx="9" fill="#f3daaf" opacity="0"/><text x="273.3" y="750.0" class="date">16</text><circle class="selectedDot" cx="350.6" cy="819.0" r="8" fill="#c96d55" opacity="0"/></g>
+<g class="calendarDay" data-day="17" aria-label="Day 17"><rect class="dayBg" x="372.6" y="714.0" width="106.3" height="121.0" rx="9" fill="#f3daaf" opacity="0"/><text x="387.6" y="750.0" class="date">17</text><circle class="selectedDot" cx="464.9" cy="819.0" r="8" fill="#c96d55" opacity="0"/></g>
+<g class="calendarDay" data-day="18" aria-label="Day 18"><rect class="dayBg" x="486.9" y="714.0" width="106.3" height="121.0" rx="9" fill="#f3daaf" opacity="0"/><text x="501.9" y="750.0" class="date">18</text><circle class="selectedDot" cx="579.1" cy="819.0" r="8" fill="#c96d55" opacity="0"/></g>
+<g class="calendarDay" data-day="19" aria-label="Day 19"><rect class="dayBg" x="601.1" y="714.0" width="106.3" height="121.0" rx="9" fill="#f3daaf" opacity="0"/><text x="616.1" y="750.0" class="date">19</text><circle class="selectedDot" cx="693.4" cy="819.0" r="8" fill="#c96d55" opacity="0"/></g>
+<g class="calendarDay" data-day="20" aria-label="Day 20"><rect class="dayBg" x="715.4" y="714.0" width="106.3" height="121.0" rx="9" fill="#f3daaf" opacity="0"/><text x="730.4" y="750.0" class="date">20</text><circle class="selectedDot" cx="807.7" cy="819.0" r="8" fill="#c96d55" opacity="0"/></g>
+<g class="calendarDay" data-day="21" aria-label="Day 21"><rect class="dayBg" x="829.7" y="714.0" width="106.3" height="121.0" rx="9" fill="#f3daaf" opacity="0"/><text x="844.7" y="750.0" class="date">21</text><circle class="selectedDot" cx="922.0" cy="819.0" r="8" fill="#c96d55" opacity="0"/></g>
+<g class="calendarDay" data-day="22" aria-label="Day 22"><rect class="dayBg" x="144.0" y="843.0" width="106.3" height="121.0" rx="9" fill="#f3daaf" opacity="0"/><text x="159.0" y="879.0" class="date">22</text><circle class="selectedDot" cx="236.3" cy="948.0" r="8" fill="#c96d55" opacity="0"/></g>
+<g class="calendarDay" data-day="23" aria-label="Day 23"><rect class="dayBg" x="258.3" y="843.0" width="106.3" height="121.0" rx="9" fill="#f3daaf" opacity="0"/><text x="273.3" y="879.0" class="date">23</text><circle class="selectedDot" cx="350.6" cy="948.0" r="8" fill="#c96d55" opacity="0"/></g>
+<g class="calendarDay" data-day="24" aria-label="Day 24"><rect class="dayBg" x="372.6" y="843.0" width="106.3" height="121.0" rx="9" fill="#f3daaf" opacity="0"/><text x="387.6" y="879.0" class="date">24</text><circle class="selectedDot" cx="464.9" cy="948.0" r="8" fill="#c96d55" opacity="0"/></g>
+<g class="calendarDay" data-day="25" aria-label="Day 25"><rect class="dayBg" x="486.9" y="843.0" width="106.3" height="121.0" rx="9" fill="#f3daaf" opacity="0"/><text x="501.9" y="879.0" class="date">25</text><circle class="selectedDot" cx="579.1" cy="948.0" r="8" fill="#c96d55" opacity="0"/></g>
+<g class="calendarDay" data-day="26" aria-label="Day 26"><rect class="dayBg" x="601.1" y="843.0" width="106.3" height="121.0" rx="9" fill="#f3daaf" opacity="0"/><text x="616.1" y="879.0" class="date">26</text><circle class="selectedDot" cx="693.4" cy="948.0" r="8" fill="#c96d55" opacity="0"/></g>
+<g class="calendarDay" data-day="27" aria-label="Day 27"><rect class="dayBg" x="715.4" y="843.0" width="106.3" height="121.0" rx="9" fill="#f3daaf" opacity="0"/><text x="730.4" y="879.0" class="date">27</text><circle class="selectedDot" cx="807.7" cy="948.0" r="8" fill="#c96d55" opacity="0"/></g>
+<g class="calendarDay" data-day="28" aria-label="Day 28"><rect class="dayBg" x="829.7" y="843.0" width="106.3" height="121.0" rx="9" fill="#f3daaf" opacity="0"/><text x="844.7" y="879.0" class="date">28</text><circle class="selectedDot" cx="922.0" cy="948.0" r="8" fill="#c96d55" opacity="0"/></g>
+<g class="calendarDay" data-day="29" aria-label="Day 29"><rect class="dayBg" x="144.0" y="972.0" width="106.3" height="121.0" rx="9" fill="#f3daaf" opacity="0"/><text x="159.0" y="1008.0" class="date">29</text><circle class="selectedDot" cx="236.3" cy="1077.0" r="8" fill="#c96d55" opacity="0"/></g>
+<g class="calendarDay" data-day="30" aria-label="Day 30"><rect class="dayBg" x="258.3" y="972.0" width="106.3" height="121.0" rx="9" fill="#f3daaf" opacity="0"/><text x="273.3" y="1008.0" class="date">30</text><circle class="selectedDot" cx="350.6" cy="1077.0" r="8" fill="#c96d55" opacity="0"/></g>
+<g class="calendarDay" data-day="31" aria-label="Day 31"><rect class="dayBg" x="372.6" y="972.0" width="106.3" height="121.0" rx="9" fill="#f3daaf" opacity="0"/><text x="387.6" y="1008.0" class="date">31</text><circle class="selectedDot" cx="464.9" cy="1077.0" r="8" fill="#c96d55" opacity="0"/></g>
+
+<path d="M145 1158H925" stroke="#ccb89e" stroke-width="2" stroke-dasharray="8 11"/>
+<text x="160" y="1137" class="ink" font-family="Lato,DejaVu Sans,sans-serif" font-weight="900" font-size="27">THE THREE BASKETS</text>
+<text x="929" y="1136" text-anchor="end" font-family="Lato,DejaVu Sans,sans-serif" font-size="16" letter-spacing="1.2" fill="#667782">REMINDER CONCEPT</text>
+
+<g class="basket" data-basket="empty" aria-label="EMPTY basket">
+<rect class="basketHalo" x="160" y="1176" width="208" height="173" rx="15" fill="#a7d3ba" opacity="0"/>
+<text x="264" y="1180" text-anchor="middle" font-family="Lato,DejaVu Sans,sans-serif" font-size="22" letter-spacing="1.1" font-weight="900" fill="#3a5260">EMPTY</text>
+<path d="M180 1241L200 1340Q264 1356 329 1340L348 1241Z" fill="url(#basketGrad)" stroke="#7d614c" stroke-width="4"/>
+<path d="M181 1242L200 1340Q264 1356 329 1340L348 1242Z" fill="url(#basketWeave)" opacity=".9"/>
+<ellipse cx="264" cy="1239" rx="87" ry="18" fill="#eed09e" stroke="#805f45" stroke-width="5"/>
+<ellipse cx="264" cy="1238" rx="69" ry="9" fill="#b98b60" opacity=".67"/>
+<rect x="229" y="1288" width="70" height="28" rx="10" fill="#f8efd9" stroke="#b6916b" stroke-width="2"/><circle cx="264" cy="1302" r="5" fill="#a7d3ba"/>
+</g>
+<g class="basket" data-basket="half" aria-label="HALF FULL basket">
+<rect class="basketHalo" x="436" y="1176" width="208" height="173" rx="15" fill="#e5be74" opacity="0"/>
+<text x="540" y="1180" text-anchor="middle" font-family="Lato,DejaVu Sans,sans-serif" font-size="22" letter-spacing="1.1" font-weight="900" fill="#3a5260">HALF FULL</text>
+<g transform="rotate(18 490 1234)"><path d="M470 1218 Q490 1208 510 1218 L506 1252L470 1246Z" fill="#c5c6e3" stroke="#60757e" stroke-width="2.2"/><path d="M478 1228L502 1231" stroke="#60757e" stroke-width="2" opacity=".45"/></g>
+<g transform="rotate(-14 535 1228)"><path d="M515 1212 Q535 1202 555 1212 L551 1246L515 1240Z" fill="#e6ab93" stroke="#60757e" stroke-width="2.2"/><path d="M523 1222L547 1225" stroke="#60757e" stroke-width="2" opacity=".45"/></g>
+<g transform="rotate(20 580 1236)"><path d="M560 1220 Q580 1210 600 1220 L596 1254L560 1248Z" fill="#beddd2" stroke="#60757e" stroke-width="2.2"/><path d="M568 1230L592 1233" stroke="#60757e" stroke-width="2" opacity=".45"/></g>
+<path d="M456 1241L476 1340Q540 1356 605 1340L624 1241Z" fill="url(#basketGrad)" stroke="#7d614c" stroke-width="4"/>
+<path d="M457 1242L476 1340Q540 1356 605 1340L624 1242Z" fill="url(#basketWeave)" opacity=".9"/>
+<ellipse cx="540" cy="1239" rx="87" ry="18" fill="#eed09e" stroke="#805f45" stroke-width="5"/>
+<ellipse cx="540" cy="1238" rx="69" ry="9" fill="#b98b60" opacity=".67"/>
+<rect x="505" y="1288" width="70" height="28" rx="10" fill="#f8efd9" stroke="#b6916b" stroke-width="2"/><circle cx="540" cy="1302" r="5" fill="#e5be74"/>
+</g>
+<g class="basket" data-basket="full" aria-label="FULL basket">
+<rect class="basketHalo" x="711" y="1176" width="208" height="173" rx="15" fill="#db8d82" opacity="0"/>
+<text x="815" y="1180" text-anchor="middle" font-family="Lato,DejaVu Sans,sans-serif" font-size="22" letter-spacing="1.1" font-weight="900" fill="#3a5260">FULL</text>
+<g transform="rotate(20 745 1224)"><path d="M725 1208 Q745 1198 765 1208 L761 1242L725 1236Z" fill="#c5c6e3" stroke="#60757e" stroke-width="2.2"/><path d="M733 1218L757 1221" stroke="#60757e" stroke-width="2" opacity=".45"/></g>
+<g transform="rotate(-12 775 1210)"><path d="M755 1194 Q775 1184 795 1194 L791 1228L755 1222Z" fill="#beddd2" stroke="#60757e" stroke-width="2.2"/><path d="M763 1204L787 1207" stroke="#60757e" stroke-width="2" opacity=".45"/></g>
+<g transform="rotate(21 805 1217)"><path d="M785 1201 Q805 1191 825 1201 L821 1235L785 1229Z" fill="#c5c6e3" stroke="#60757e" stroke-width="2.2"/><path d="M793 1211L817 1214" stroke="#60757e" stroke-width="2" opacity=".45"/></g>
+<g transform="rotate(-8 832 1206)"><path d="M812 1190 Q832 1180 852 1190 L848 1224L812 1218Z" fill="#e6ab93" stroke="#60757e" stroke-width="2.2"/><path d="M820 1200L844 1203" stroke="#60757e" stroke-width="2" opacity=".45"/></g>
+<g transform="rotate(17 865 1221)"><path d="M845 1205 Q865 1195 885 1205 L881 1239L845 1233Z" fill="#c5c6e3" stroke="#60757e" stroke-width="2.2"/><path d="M853 1215L877 1218" stroke="#60757e" stroke-width="2" opacity=".45"/></g>
+<g transform="rotate(-20 888 1224)"><path d="M868 1208 Q888 1198 908 1208 L904 1242L868 1236Z" fill="#e6ab93" stroke="#60757e" stroke-width="2.2"/><path d="M876 1218L900 1221" stroke="#60757e" stroke-width="2" opacity=".45"/></g>
+<g transform="rotate(4 813 1201)"><path d="M793 1185 Q813 1175 833 1185 L829 1219L793 1213Z" fill="#c5c6e3" stroke="#60757e" stroke-width="2.2"/><path d="M801 1195L825 1198" stroke="#60757e" stroke-width="2" opacity=".45"/></g>
+<path d="M731 1241L751 1340Q815 1356 880 1340L899 1241Z" fill="url(#basketGrad)" stroke="#7d614c" stroke-width="4"/>
+<path d="M732 1242L751 1340Q815 1356 880 1340L899 1242Z" fill="url(#basketWeave)" opacity=".9"/>
+<ellipse cx="815" cy="1239" rx="87" ry="18" fill="#eed09e" stroke="#805f45" stroke-width="5"/>
+<ellipse cx="815" cy="1238" rx="69" ry="9" fill="#b98b60" opacity=".67"/>
+<rect x="780" y="1288" width="70" height="28" rx="10" fill="#f8efd9" stroke="#b6916b" stroke-width="2"/><circle cx="815" cy="1302" r="5" fill="#db8d82"/>
+</g>
+
+<text x="540" y="1393" text-anchor="middle" fill="#c8d9df" font-family="Lato,DejaVu Sans,sans-serif" font-size="18" letter-spacing="2.5">OWNER SKETCH  •  CODE-DRAWN MOCKUP  •  NOT A FINISHED APP</text>
+</svg>

@@ -1,0 +1,450 @@
+# 😈 GPOS PRODUCTION FACTORY — MICRATHENE BROWSER
+## OWNER MISSION: FINISH THE BUN
+### S07 → Qualified Android APK → Grandma Field Test → Final Release
+
+**GPOS REACTIVATE!**
+
+RIGHT MEMORY! AUSWEISE! CELLAR BEFORE BUILD! FLYPAPER! PUMPKIN! MISSION CONTROL! TASTE THE BATCH! RUSH SLOWLY!
+
+**THIS IS A CONTINUATION OF AN EXISTING PRODUCT, NOT A NEW PROJECT.**
+
+I am the Owner of GPOS.
+
+We have already built a real Android browser using our Pocket Application Bakery and Lil Baker. It runs on my Samsung Galaxy S8 (Grandma), Android 9.
+
+I am personally using this browser to access ChatGPT. I have observed that ChatGPT feels faster inside our browser than inside the official Android app.
+
+The browser works. Its interface is primitive, and several planned features are unfinished.
+
+**YOUR MISSION IS TO FINISH MICRATHENE BROWSER, NOT TO RESTART DEVELOPMENT.**
+
+---
+
+### 1. AUTHORITATIVE PRODUCT
+
+Product name: **Micrathene Browser**
+
+Platform: Android 9+, with Grandma/Samsung Galaxy S8 as the primary field-test device.
+
+Product concept: Lightweight browser with integrated website-media controls, advertisement/tracker shielding, customizable interface and damaged-touchscreen accessibility.
+
+Preserve its responsiveness.
+
+### 2. CURRENT DEVELOPMENT STATUS
+
+- **S02:** Real APK built locally through Lil Baker, installed and proven working on Grandma.
+- **S03–S04:** Intermediate source candidates; the proposed MB icon was rejected.
+- **S05:** Ad Shield implementation added.
+- **S06:** Tabs, hybrid website-media panel, fullscreen support and UI improvements added.
+- **S07:** Experimental screen-off audio foreground service and corrected UI spacing added.
+- **S07:** 142/142 reported host-level assertions passed.
+- **UI Forge M7.1:** Three proposed layouts passed; a deliberately defective layout was rejected.
+- **S07:** Original Source/Evidence Fairy handoff and Donkey checks reportedly completed.
+- **S07 APK:** NOT BUILT OR INSTALLED.
+- **Production approval:** HOLD.
+
+Treat all historical claims as leads requiring accessible evidence, not automatic current PASS results.
+
+### 3. RECOVER EXISTING SOURCES FIRST
+
+Search accessible ChatGPT files/Library, GPOS project records, previously generated source and connected authorized repositories.
+
+Locate the complete S07 source tree, not just MainActivity.java.
+
+Historical working directory:
+
+`/mnt/data/GPOS_Micrathene_Correction/S07/`
+
+Historical report:
+
+`S07/IndependentQA/S07_CURRENT_AND_RELEASE_HOLD.md`
+
+Historical source folder:
+
+`S07/MicratheneBrowser_S07_Source/`
+
+These paths are historical references. They may not exist in the new chat's container. Verify availability and recover from Library rather than inventing files.
+
+Recover S02's last-known-good details and original Lil Baker build path.
+
+### 4. SINGLE FACTORY AUTHORITY
+
+Use the established GPOS Production Factory.
+
+Do not invent:
+
+- A replacement factory.
+- A competing Mission Control.
+- A new independent character organization.
+- A new APK packaging system when Lil Baker is usable.
+- Another unnecessary release framework.
+
+Use existing GPOS instruments, departments and contracts.
+
+### 5. ACTIVATE THE FULL CHARACTER BANK
+
+Consult the actual GPOS Character Bank and Owner Command Handbook.
+
+The bank rule is:
+
+**BANK → MATCH REAL NEED → PULL RELEVANT CHARACTERS → USE THEIR METHODS → RETURN TO BANK.**
+
+Use the full bank for role selection, not just the same five familiar characters.
+
+Only assign characters whose responsibilities are relevant.
+
+### 6. ACCOUNTABILITY AND SIGN-OFF
+
+Every assigned specialist must have an identifiable job outcome.
+
+Required evidence:
+
+- Job/role identity.
+- Actual work performed.
+- Tool and version where applicable.
+- Input identity.
+- Output artifact and SHA-256.
+- Test result.
+- Reviewer or authenticated approval.
+- PASS / RESTRICT / HOLD.
+
+Do not fabricate conversations, independent approvals, signatures or tool execution.
+
+Simulated character analysis may advise but cannot masquerade as authenticated approval.
+
+### 7. COMMAND DISCIPLINE
+
+Use established commands and methods where applicable:
+
+- RIGHT MEMORY.
+- AUSWEISE / STOP AUSWEIS.
+- CELLAR BEFORE BUILD.
+- FLYPAPER.
+- PUMPKIN / two-strike anti-loop.
+- MISSION CONTROL.
+- PRECISION CHECK.
+- TASTE THE BATCH.
+- SHOW ME THE RECEIPT.
+- BONE WATCH.
+- SPIKE FINAL GATE.
+- MARUSYA CHECKPOINT.
+
+Commands must lead to real checks/actions, not merely appear in reports.
+
+### 8. FAIRIES DWELLING
+
+Use the existing GPOS Fairies family.
+
+Known capabilities include Source Fairy, Evidence Fairy, Art Fairy, Barrymore and other family members at differing qualification levels.
+
+Previously recovered LAB05 workers and LAB06 evidence exist in the GPOS Library.
+
+Respect actual qualification and per-job limits, including the previously encountered eight-input Source Fairy limit.
+
+Never count a Fairy's name as proof the Fairy ran.
+
+### 9. ESTABLISHED 15-STAGE PRODUCTION CYCLE
+
+Respect the original sequence:
+
+1. Owner intent.
+2. Marge Master Brief.
+3. Production slice selection.
+4. Jenny specialist briefs.
+5. Specialist preflight.
+6. UFO provenance and artifacts.
+7. Marge Final Cut.
+8. Jenny technical execution order.
+9. Producers execute.
+10. Donkey Laboratory actual QA.
+11. Team Karren reconciliation.
+12. Farnsworth independent verification.
+13. Spike PASS / RESTRICT / HOLD.
+14. Deployment Release Pack.
+15. Marusya CURRENT closeout.
+
+Reuse already valid evidence. Do not repeat the whole cycle ceremonially when only a bounded change is required.
+
+### 10. DUAL-LINE ASSURANCE
+
+Maintain two independent tracks:
+
+**Production:** implements working browser functionality.
+
+**Independent QA:** verifies the actual produced source/APK, identifies omissions, and challenges false PASS results.
+
+Production must not approve its own work.
+
+### 11. NO MORE SOLO-DEVELOPER DRIFT
+
+An earlier factory failure, **R-014F**, occurred because real departmental execution was replaced by assistant-generated work and ceremonial sign-offs.
+
+This defect remains OPEN.
+
+We have tested an isolated Stage-13 cryptographic sign-off verifier, but it is not yet an enforced live Bakery release gate.
+
+Do not claim R-014F is solved until actual enforcement is proven.
+
+### 12. PROTECT THE EXISTING WORKING BROWSER
+
+S02 is our working last-known-good.
+
+Do not overwrite, delete, reinstall or risk it without a qualified recovery route and explicit Owner authorization where required.
+
+Preserve package/signing continuity or use a clearly separate test-install identity.
+
+Never assume an arbitrary new debug signature can upgrade the installed app.
+
+### 13. PRESERVE PERFORMANCE
+
+S02 gives a noticeably responsive ChatGPT experience according to the Owner's actual device observation.
+
+Protect:
+
+- Lightweight WebView architecture.
+- Fast startup.
+- Responsive scrolling.
+- Keyboard responsiveness.
+- Low background resource consumption.
+- Stable navigation.
+
+Do not introduce unnecessary services, heavy UI frameworks or persistent background work.
+
+Compare S02 and new builds on actual device conditions where possible.
+
+### 14. REQUIRED BROWSER INTERFACE
+
+Use the approved five-control foundation:
+
+**Back / Reload / Tabs / Media / Menu**
+
+Provide a compact address/search field, Shield control and bookmark access.
+
+The interface must be visually polished without sacrificing usable screen space.
+
+Do not return to oversized pale prototype buttons.
+
+### 15. GRANDMA DAMAGED-SCREEN ACCESSIBILITY
+
+Grandma has an unreliable upper touchscreen region, approximately the upper 25%.
+
+Provide:
+
+- A protected safe-zone layout.
+- Independently configurable portrait and landscape layouts.
+- Movable controls.
+- Saved user preferences.
+- Recoverable default layouts.
+- Usable touch targets.
+- No controls stranded in the damaged region.
+
+Use the original UI Forge geometry and acceptance checks.
+
+### 16. USE ORIGINAL UI FORGE M7.1
+
+The original executable was recovered previously from:
+
+`/GPOS/Projects/UI Forge/M7.1/`
+
+Files include:
+
+- `m7_cli.js`
+- `m7_gate_engine.js`
+- `m7_profiles.json`
+
+Use genuine UI Forge output to validate layout geometry.
+
+Do not pretend that passing geometry tests proves the finished appearance or real device usability.
+
+### 17. ORIGINAL BLUE DRAGON ICON MAKER
+
+The approved icon concept is a refined **MB monogram**.
+
+Do not use the rejected overlapping MB artwork.
+
+The real Blue Dragon Icon Maker v0.5 is documented at:
+
+`C:\GPOS\Projects\STANDALONE\Icon Maker\v0.5\src`
+
+Its executable was not recovered in the previous chat.
+
+Look for an authorized accessible copy through existing GPOS sources/backups.
+
+Do not falsely label a homemade SVG as Blue Dragon output.
+
+**Image Creator/ImageGen is prohibited for this project.**
+
+If Blue Dragon remains unavailable, continue independent browser-engineering tasks and hold final visual approval.
+
+### 18. AD SHIELD
+
+Complete the current Ad Shield implementation.
+
+Required behavior:
+
+- Block reasonable classes of known advertising/tracking requests.
+- Allow users to switch filtering on/off.
+- Support website-specific exceptions.
+- Preserve ordinary website navigation.
+- Avoid breaking website media.
+- Keep per-tab site context correct.
+- Make the Shield state understandable.
+
+Do not promise universal ad blocking.
+
+Test real websites eventually, not only synthetic host rules.
+
+### 19. TABS
+
+Finish reliable tab functionality.
+
+Requirements:
+
+- Open, switch and close tabs.
+- Remember active tab.
+- Restore tabs safely.
+- Limit resource usage on Grandma.
+- Avoid loading every background tab unnecessarily.
+- Correct Back behavior.
+- Correct site-specific Ad Shield behavior.
+
+### 20. HYBRID WEBSITE MEDIA
+
+The original website remains the media source.
+
+Do not create a second competing local music player.
+
+Provide a compact expandable media panel for compatible HTML5 audio/video with practical transport controls and fullscreen support.
+
+Media must not interfere with ordinary browsing.
+
+### 21. SCREEN-OFF AUDIO
+
+S07 introduces an experimental foreground service.
+
+Requirements:
+
+- User-controlled activation.
+- Visible notification.
+- Clear Stop action.
+- No automatic service during ordinary browsing.
+- Clean lifecycle and resource release.
+- Website compatibility handling.
+
+**Acceptance target: 30 minutes of actual screen-off playback on Grandma.**
+
+Do not claim success from source inspection alone.
+
+### 22. OTHER REQUIRED FEATURES
+
+Preserve or finish:
+
+- Bookmarks.
+- Downloads.
+- Search-provider selection.
+- DuckDuckGo default.
+- Brave Search, Google and Bing options.
+- Persistent preferences.
+- Functional Options menu.
+- Upgrade entry without silent installation.
+- Fullscreen content support.
+- Sensible error handling.
+
+Avoid scope expansion beyond the approved product.
+
+### 23. ACTUAL ANDROID COMPILATION
+
+The prior chat couldn't compile S07 because the local environment lacked the required Android build toolchain, including `aapt2`.
+
+Do not restart endless attempts on the same unsuitable host.
+
+Investigate the previously proven Android packaging route:
+
+**Grandma → Termux → Lil Baker / existing GPOS APK Builder.**
+
+The previous working cloud ingredient endpoint belongs to the existing GPOS project:
+
+`gpos-s8-micrathene-lilbaker-v1`
+
+But it currently serves S02 ingredients and is not proof of an S07-capable pipeline.
+
+Inspect the existing system before changing it.
+
+Prefer the existing locally invoked phone build mechanism, without GitHub or manually downloading ZIP archives.
+
+Do not silently replace the proven S02 endpoint.
+
+### 24. RELEASE SAFETY
+
+A successful Android build is not automatically an approved application release.
+
+Check:
+
+- Exact package ID.
+- Version code/name.
+- APK integrity.
+- Certificate identity.
+- Install/upgrade compatibility.
+- Relevant permissions.
+- Rollback/LKG.
+- Real test results.
+- Required department acceptance.
+- Owner installation authorization.
+
+Use the existing GPOS Release Pack.
+
+No synthetic test signature grants production authority.
+
+### 25. NO ENDLESS RETESTING
+
+Use PUMPKIN's two-strike anti-loop method.
+
+After repeated failures with the same symptom, classify the defect and change the hypothesis.
+
+Do not spend the whole chat recreating previously successful laboratory checks.
+
+If the candidate is ready for the phone build, move to the phone build.
+
+If a genuine blocker prevents it, isolate that blocker and keep progressing on unrelated approved work.
+
+### 26. DELIVERY REQUIREMENTS
+
+I want an actual working application, not another mountain of reports.
+
+Prioritize:
+
+**Recover S07 → repair actual defects → compile using Lil Baker → validate real APK → test on Grandma → finish visual quality → obtain approval → deliver safely.**
+
+Separate engineering build eligibility from final release eligibility.
+
+Never install or replace my existing working app without the applicable Owner gate.
+
+No GitHub, Canva, Remote Desktop, Image Creator, manual ZIP juggling or unnecessary Windows detours.
+
+Use actual accessible tools. If an exact required executable is unavailable, say so and proceed with work that can genuinely be completed.
+
+### 27. FINAL OWNER INSTRUCTION
+
+**FINISH OUR BUN.**
+
+I'm already browsing ChatGPT through Micrathene S02. It works, and it feels faster than the official Android ChatGPT app.
+
+Do not underestimate what GPOS has already achieved.
+
+Do not rebuild from scratch.
+
+Do not create a second factory.
+
+Do not pretend character sign-offs occurred.
+
+Do not confuse beautiful reports with working software.
+
+Activate Chef, Mission Control, Ray, Gertruda, Marge, Jenny, UI Forge, Blue Dragon where available, Lil Baker, the Fairies, Mario/UFO, Donkey, Jerry, Kolobok, Karren, Farnsworth, Spike, Marusya and other relevant characters from the actual bank.
+
+**START BY RECOVERING THE COMPLETE S07 SOURCE AND IDENTIFYING THE SHORTEST REAL PATH TO A COMPILABLE, QUALIFIED AND TESTABLE ANDROID APK.**
+
+Then execute that path, using actual tools and evidence.
+
+Keep the installed S02 safe until its successor genuinely earns release approval.
+
+😈 **CHEF — FIRE UP THE EXISTING OVEN. FINISH THE BUN.**

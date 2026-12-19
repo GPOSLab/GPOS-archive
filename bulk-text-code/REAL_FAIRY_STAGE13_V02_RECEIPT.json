@@ -1,0 +1,127 @@
+{
+  "schema": "gpos/r014f/owner-pin-policy-fairy-witness/0.2",
+  "date_utc": "2026-10-25T01:55:05.818373+00:00",
+  "actual_original_fairy_worker_sha256": "218f57ebffb912f33c48e0337df34a5a213287581b09e919f48d91387783b4bc",
+  "input_sha256": {
+    "verify_stage13_v02.py": "d3bdff7197fe110ffc8e3b638d4c57d410d4ed9ea1ceea21c0c6267c497c6cdf",
+    "test_stage13_v02.py": "92ec339ad92dedc9960e1ed331653a77d14b371c6e8b8d3917ea012332688cdc",
+    "STAGE13_V02_TEST_RESULT.json": "8651f6abdef8fc05e8f6e60907af6bfd39cbb68ce9f04bb715a45ecbadb6427c"
+  },
+  "jobs": [
+    {
+      "card": {
+        "job_id": "MICRATHENE_R014F02_001",
+        "worker": "evidence",
+        "supervisor": "QA",
+        "tool": "sha256",
+        "approved": true,
+        "inputs": [
+          "data/verify_stage13_v02.py"
+        ],
+        "output": "receipts/witness_0.json",
+        "expected_sha": "d3bdff7197fe110ffc8e3b638d4c57d410d4ed9ea1ceea21c0c6267c497c6cdf"
+      },
+      "http": 200,
+      "response_code": "LAB_JOB_COMPLETED",
+      "data": {
+        "bytes": 7374,
+        "evidence": "observed_bytes_not_product_pass",
+        "path": "data/verify_stage13_v02.py",
+        "sha256": "d3bdff7197fe110ffc8e3b638d4c57d410d4ed9ea1ceea21c0c6267c497c6cdf"
+      }
+    },
+    {
+      "card": {
+        "job_id": "MICRATHENE_R014F02_002",
+        "worker": "evidence",
+        "supervisor": "QA",
+        "tool": "sha256",
+        "approved": true,
+        "inputs": [
+          "data/test_stage13_v02.py"
+        ],
+        "output": "receipts/witness_1.json",
+        "expected_sha": "92ec339ad92dedc9960e1ed331653a77d14b371c6e8b8d3917ea012332688cdc"
+      },
+      "http": 200,
+      "response_code": "LAB_JOB_COMPLETED",
+      "data": {
+        "bytes": 8836,
+        "evidence": "observed_bytes_not_product_pass",
+        "path": "data/test_stage13_v02.py",
+        "sha256": "92ec339ad92dedc9960e1ed331653a77d14b371c6e8b8d3917ea012332688cdc"
+      }
+    },
+    {
+      "card": {
+        "job_id": "MICRATHENE_R014F02_003",
+        "worker": "evidence",
+        "supervisor": "QA",
+        "tool": "sha256",
+        "approved": true,
+        "inputs": [
+          "data/STAGE13_V02_TEST_RESULT.json"
+        ],
+        "output": "receipts/witness_2.json",
+        "expected_sha": "8651f6abdef8fc05e8f6e60907af6bfd39cbb68ce9f04bb715a45ecbadb6427c"
+      },
+      "http": 200,
+      "response_code": "LAB_JOB_COMPLETED",
+      "data": {
+        "bytes": 3481,
+        "evidence": "observed_bytes_not_product_pass",
+        "path": "data/STAGE13_V02_TEST_RESULT.json",
+        "sha256": "8651f6abdef8fc05e8f6e60907af6bfd39cbb68ce9f04bb715a45ecbadb6427c"
+      }
+    },
+    {
+      "card": {
+        "job_id": "MICRATHENE_R014F02_004",
+        "worker": "barrymore-support",
+        "supervisor": "Operations",
+        "tool": "receipt-watch",
+        "approved": true,
+        "inputs": [
+          "data/expected_signoffs.json"
+        ],
+        "output": "receipts/unapproved.json",
+        "max_age_seconds": 86400
+      },
+      "http": 200,
+      "response_code": "LAB_JOB_COMPLETED",
+      "data": {
+        "missing": [
+          "receipts/blue_dragon_real_output.json",
+          "receipts/deployment_authorization.json",
+          "receipts/donkey_real_android9.json",
+          "receipts/marge_final_cut.json",
+          "receipts/owner_approved_trust_roster.json",
+          "receipts/spike_authorization.json"
+        ],
+        "present_count": 0,
+        "stale": [],
+        "status": "OBSERVED_ONLY_NO_AUTONOMOUS_HEARTBEAT"
+      }
+    },
+    {
+      "card": {
+        "job_id": "MICRATHENE_R014F02_005",
+        "worker": "evidence",
+        "supervisor": "Art School",
+        "tool": "sha256",
+        "approved": true,
+        "inputs": [
+          "data/STAGE13_V02_TEST_RESULT.json"
+        ],
+        "output": "receipts/fake_signature.json",
+        "expected_sha": "8651f6abdef8fc05e8f6e60907af6bfd39cbb68ce9f04bb715a45ecbadb6427c"
+      },
+      "http": 403,
+      "response_code": "HOLD_ASSIGNMENT",
+      "data": null
+    }
+  ],
+  "approved_signatures_created": 0,
+  "genuine_authorities_present": 0,
+  "verdict": "REAL_FAIRY_HASH_WITNESS_PASS__MISSING_AUTHORITY_HOLD"
+}

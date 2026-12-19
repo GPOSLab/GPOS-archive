@@ -1,0 +1,133 @@
+{
+  "schema": "gpos/r014f/ui_forge_fairy_witness/0.1",
+  "source_worker_sha256": "218f57ebffb912f33c48e0337df34a5a213287581b09e919f48d91387783b4bc",
+  "input_sha256": {
+    "portrait_manifest.json": "8d77d598209ffaf4de14e42db40ff5dff9b07c8c339c118df491a069605437de",
+    "portrait_report.json": "844865cc9cf587ee7b0aab579439c162419c69ae4ab2c56759e3433b0582e8d8",
+    "landscape_manifest.json": "bc4a0cc236d4c435ad654217b2ee784b359d18003c5912ed36b3b56d71f9a136",
+    "landscape_report.json": "19b79014e2df1b1d9d46e47a26ea2f7174e9aa4fc6bd66092367ee4d6d253ebe",
+    "negative_manifest.json": "d75f5f699deca8a3c0f42e8ff22077f2cc052d031d47a792a1f815789de82cff",
+    "negative_report.json": "fd3aa570e9c59cf49ab0be66cdb064b1a848fb8af81b467586881e66d6fa05e7",
+    "UI_FORGE_EXECUTION_RECEIPT.json": "d33d37428830fb7e57fa4f587319c45a799ca698ab1c4f7f17e20a1e36c88391"
+  },
+  "cards": [
+    {
+      "job": {
+        "job_id": "MICRATHENE_UI_M7_001",
+        "worker": "evidence",
+        "supervisor": "QA",
+        "tool": "sha256",
+        "approved": true,
+        "inputs": [
+          "data/portrait_report.json"
+        ],
+        "output": "receipts/evidence_0.json",
+        "expected_sha": "844865cc9cf587ee7b0aab579439c162419c69ae4ab2c56759e3433b0582e8d8"
+      },
+      "status_code": 200,
+      "response_code": "LAB_JOB_COMPLETED",
+      "result": {
+        "bytes": 43583,
+        "evidence": "observed_bytes_not_product_pass",
+        "path": "data/portrait_report.json",
+        "sha256": "844865cc9cf587ee7b0aab579439c162419c69ae4ab2c56759e3433b0582e8d8"
+      }
+    },
+    {
+      "job": {
+        "job_id": "MICRATHENE_UI_M7_002",
+        "worker": "evidence",
+        "supervisor": "QA",
+        "tool": "sha256",
+        "approved": true,
+        "inputs": [
+          "data/landscape_report.json"
+        ],
+        "output": "receipts/evidence_1.json",
+        "expected_sha": "19b79014e2df1b1d9d46e47a26ea2f7174e9aa4fc6bd66092367ee4d6d253ebe"
+      },
+      "status_code": 200,
+      "response_code": "LAB_JOB_COMPLETED",
+      "result": {
+        "bytes": 22053,
+        "evidence": "observed_bytes_not_product_pass",
+        "path": "data/landscape_report.json",
+        "sha256": "19b79014e2df1b1d9d46e47a26ea2f7174e9aa4fc6bd66092367ee4d6d253ebe"
+      }
+    },
+    {
+      "job": {
+        "job_id": "MICRATHENE_UI_M7_003",
+        "worker": "evidence",
+        "supervisor": "QA",
+        "tool": "sha256",
+        "approved": true,
+        "inputs": [
+          "data/negative_report.json"
+        ],
+        "output": "receipts/evidence_2.json",
+        "expected_sha": "fd3aa570e9c59cf49ab0be66cdb064b1a848fb8af81b467586881e66d6fa05e7"
+      },
+      "status_code": 200,
+      "response_code": "LAB_JOB_COMPLETED",
+      "result": {
+        "bytes": 44402,
+        "evidence": "observed_bytes_not_product_pass",
+        "path": "data/negative_report.json",
+        "sha256": "fd3aa570e9c59cf49ab0be66cdb064b1a848fb8af81b467586881e66d6fa05e7"
+      }
+    },
+    {
+      "job": {
+        "job_id": "MICRATHENE_UI_M7_004",
+        "worker": "barrymore-support",
+        "supervisor": "Operations",
+        "tool": "receipt-watch",
+        "approved": true,
+        "inputs": [
+          "data/expected_signoffs.json"
+        ],
+        "output": "receipts/missing_authority.json",
+        "max_age_seconds": 86400
+      },
+      "status_code": 200,
+      "response_code": "LAB_JOB_COMPLETED",
+      "result": {
+        "missing": [
+          "receipts/deployment_owner_gate.json",
+          "receipts/marge_final_cut.json",
+          "receipts/spike_stage13_pass.json",
+          "receipts/ui_forge_operator_approval.json"
+        ],
+        "present_count": 0,
+        "stale": [],
+        "status": "OBSERVED_ONLY_NO_AUTONOMOUS_HEARTBEAT"
+      }
+    },
+    {
+      "job": {
+        "job_id": "MICRATHENE_UI_M7_005",
+        "worker": "evidence",
+        "supervisor": "Art School",
+        "tool": "sha256",
+        "approved": true,
+        "inputs": [
+          "data/portrait_report.json"
+        ],
+        "output": "receipts/impostor.json",
+        "expected_sha": "844865cc9cf587ee7b0aab579439c162419c69ae4ab2c56759e3433b0582e8d8"
+      },
+      "status_code": 403,
+      "response_code": "HOLD_ASSIGNMENT",
+      "result": null
+    }
+  ],
+  "observed_missing_signoffs": [
+    "receipts/deployment_owner_gate.json",
+    "receipts/marge_final_cut.json",
+    "receipts/spike_stage13_pass.json",
+    "receipts/ui_forge_operator_approval.json"
+  ],
+  "result": "FAIRY_EVIDENCE_WITNESS_PASS__ACTUAL_ART_UI_SPIKE_APPROVAL_HOLD",
+  "scope": "existing LAB05 workers via localhost, no product release authority"
+}

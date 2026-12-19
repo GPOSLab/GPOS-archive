@@ -1,0 +1,56 @@
+{
+  "project": "GPOS Key Maker LAB03",
+  "date": "2026-10-20",
+  "actual_local_java17_disk_test": "PASS_10_OF_10",
+  "existing_test_fairy_own_tests": "PASS_6_OF_6",
+  "existing_fairy_direct_keygen_evidence": "INCOMPLETE_EVIDENCE_EXPECTED_FAIL_CLOSED",
+  "new_keygen_auditor_candidate_tests": "PASS_8_OF_8",
+  "original_android_evidence_assessment": "PASS_8_OF_8",
+  "original_android_ci": "HARNESS_FAIL",
+  "second_android_ci": "INFRASTRUCTURE_FAIL",
+  "android9_saf_runtime_test": "NOT_REEXECUTED",
+  "owner_release_gate": "OWNER_HOLD",
+  "sha256_input_original_android_zip": "fcc039f2148be6b8c2a508a906a503e65b7b2d1484c89eea4646b10f12a88baf",
+  "java_original_source_blobs": {
+    "DonkeyEncryptedBackup.java": "6b0dee6364c490c66f57ac401b597f6de83ca5bf",
+    "DonkeyEncryptedDocumentTransport.java": "9def4d33976372a89a001f937369176e09cd67e9"
+  },
+  "test_fairy_original_blobs": {
+    "test-fairy-audit.cjs": "cc8cd501f92bf60f73c3a3d9292b25ed4853cc36",
+    "test-fairy-audit.test.cjs": "1ada3f08d6c962ccf388018bac14e0b7204cfd1c"
+  },
+  "android_evidence_checks": [
+    {
+      "name": "exact six evidence files, no APK or key upload",
+      "pass": true
+    },
+    {
+      "name": "original GitHub artifact checksum",
+      "pass": true
+    },
+    {
+      "name": "LAB03 isolated package with Android 9 minSdk",
+      "pass": true
+    },
+    {
+      "name": "no network or package-install permission",
+      "pass": true
+    },
+    {
+      "name": "genuine non-empty PNG screenshot signature",
+      "pass": true
+    },
+    {
+      "name": "original Recent SAVE was disabled, not safe to tap",
+      "pass": true
+    },
+    {
+      "name": "final Downloads SAVE was enabled, picker still visible",
+      "pass": true
+    },
+    {
+      "name": "no genuine application PASS/FAIL marker in first run",
+      "pass": true
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<title>GPOS · S8 Download Test D-001</title>
+<style>
+:root {color-scheme:dark; font-family: system-ui,-apple-system,Roboto,Arial,sans-serif; background:#101217;color:#f5f7f8}
+* {box-sizing:border-box}
+body {margin:0; min-height:100vh; padding: max(26px,env(safe-area-inset-top)) 18px 38px;}
+main {max-width:480px;margin:auto}
+.top {font-size:12px;font-weight:800;letter-spacing:.12em;color:#b3bbc8;margin-bottom:18px}
+.card {border:1px solid #414650;border-radius:24px;background:#1b1e25;padding:22px 20px;box-shadow:0 12px 35px #0005}
+.logo {width:54px;height:54px;display:grid;place-items:center;font-size:26px;background:#183d31;border-radius:17px;margin-bottom:14px}
+h1 {font-size:27px;line-height:1.15;letter-spacing:-.03em;margin:0 0 8px}
+.subtitle {font-size:15px;color:#bec6d1;line-height:1.55;margin:0 0 18px}
+.pill {display:inline-flex;background:#124b32;border:1px solid #287d53;border-radius:40px;color:#9ff6c1;padding:7px 12px;font-size:12px;font-weight:800;margin-bottom:18px}
+.field {border:1px solid #4c535f;background:#11151b;border-radius:13px;padding:14px 16px;margin-bottom:12px}
+.label {font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:#abb7c2;font-weight:750;margin-bottom:6px}
+.code {font-size:19px;letter-spacing:.04em;font-weight:850;overflow-wrap:anywhere;color:white}
+button {width:100%;min-height:54px;border:0;border-radius:13px;font-size:16px;font-weight:800;background:#bafad0;color:#123323;cursor:pointer;touch-action:manipulation;margin-top:8px}
+button:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.status {margin-top:14px;padding:12px;border-radius:12px;background:#262c35;font-size:14px;line-height:1.5;color:#dce2e8;min-height:46px}
+.status.success {background:#143c2b;color:#b9ffd0}
+.footer{color:#9da9b4;font-size:12px;line-height:1.6;margin:18px 6px 0}
+</style>
+</head>
+<body>
+<main>
+ <div class="top">GPOS · DONKEY LAB · S8-D001</div>
+ <section class="card" aria-labelledby="title">
+  <div class="logo" aria-hidden="true">📦</div>
+  <div class="pill">REAL FILE · LOCAL TEST</div>
+  <h1 id="title">Hello, Grandma! 😈</h1>
+  <p class="subtitle">If you can see this page <strong>outside ChatGPT</strong>, you have opened a genuine downloaded HTML file on your Galaxy S8.</p>
+  <div class="field"><div class="label">Proof phrase</div><div class="code">PUMPKIN–S8–D001</div></div>
+  <div class="field"><div class="label">Artifact type</div><div style="font-size:15px;font-weight:700">Standalone HTML · offline-capable</div></div>
+  <button type="button" id="verify">Tap to verify local controls</button>
+  <div id="status" class="status" role="status" aria-live="polite">Test button has not been pressed.</div>
+ </section>
+ <p class="footer">No installation · No login · No network requests · No phone permissions · No files modified. This page is a temporary test specimen, not an APK or the Pocket Helm application.</p>
+</main>
+<script>
+(function(){
+  var n=0;var b=document.getElementById('verify');var s=document.getElementById('status');
+  b.addEventListener('click',function(){n+=1;s.className='status success';s.textContent='✓ LOCAL CONTROL PASSED · Taps: '+n;b.textContent='Tap again ('+n+')';});
+})();
+</script>
+</body>
+</html>

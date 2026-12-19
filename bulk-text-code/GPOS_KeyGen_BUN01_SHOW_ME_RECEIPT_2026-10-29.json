@@ -1,0 +1,74 @@
+{
+  "schema": "gpos.keygen.bun01.delivery_candidate_receipt/1",
+  "date": "2026-10-29 America/Toronto",
+  "existing_factory": "GPOS Mission Control / KeyGen / Lil Baker",
+  "cloud": {
+    "slug": "gpos-s8-keygen-lilbaker-v1",
+    "status": "ACTIVE",
+    "version": 12,
+    "provider_sha256": "b46f0e274050f4c9db5a86794a7226b7d6dbd38311c5d00ca578c049f32e2913",
+    "prior_v11_provider_sha256": "bf9432b1f8ff5f84cd099dd29132f51769dec622caf2ce4131c20e4deb5700b5",
+    "addition": "authenticated GET /bun01-source",
+    "readback": "exact source byte equality verified via provider",
+    "original_routes": "byte-equivalent by inverse surgical diff"
+  },
+  "candidate": {
+    "purpose": "disposable API28 native Android KeyGen TEST APK",
+    "source_sha256": "a06ac1425fde45fa4eb36fc7804791f1899c1fd4ceceba69ec92277e78513ca2",
+    "package": "com.gpos.keymakerlab.buntrial",
+    "style": "felt green + warm gold",
+    "corrected_keycreator_fix02": true,
+    "official_apk_signer_expected": true,
+    "permanent_creation_enabled": false,
+    "self_signer": false,
+    "auto_install": false
+  },
+  "local_tests": {
+    "runner_selftest": "GPOS_BUN01_SELFTEST=PASS",
+    "source_pin_and_setup_guard_tests": [
+      "PASS setup PASS",
+      "PASS new go pinned",
+      "PASS old go intact backup",
+      "PASS idempotent",
+      "PASS unexpected old GO rejected",
+      "PASS old GO unchanged on HOLD",
+      "PASS wrong backup rejected",
+      "PASS no clobber backup",
+      "PASS no Hands key refuses",
+      "PASS no unauthorized file created",
+      "PASS no args hardcoded inside GO",
+      "PASS SHA pin fixed",
+      "PASS no installer command",
+      "PASS original no destruction",
+      "TOTAL 14 / 14"
+    ],
+    "setup_checks_pass": 14,
+    "setup_checks_total": 14,
+    "runner_selftest_exit": 0,
+    "installer_test_exit": 0
+  },
+  "artifacts": {
+    "GPOS_KeyGen_BUN01_ANDROID9_OneShot.py": {
+      "bytes": 42555,
+      "sha256": "a06ac1425fde45fa4eb36fc7804791f1899c1fd4ceceba69ec92277e78513ca2"
+    },
+    "go.bun01.sh": {
+      "bytes": 1254,
+      "sha256": "b12d4c97d0882612b6233816255e8957ba9df53b91432b6c3ede7f99faa8ad5b"
+    },
+    "install_go_BUN01_ONCE.sh": {
+      "bytes": 2803,
+      "sha256": "2d36ceff2140d0f50fbb66cdd0db78e64e8cc22a5bd5652f8b3586e86c4fa87a"
+    },
+    "test_go_install.py": {
+      "bytes": 2510,
+      "sha256": "396a5e09bd69ca2c64dd83f748c962cc1fb8736da27a609111b359708b82f03f"
+    }
+  },
+  "status": "DELIVERY_SOURCE_DEPLOYED_NOT_PHONE_EXECUTED",
+  "BUN01_apk_created": false,
+  "phone_modified": false,
+  "v13_remote_receipts": false,
+  "owner_release_gate": "HOLD",
+  "note": "Grandma must run the one-time authorized go upgrade, then go; source fetch and native compile remain real-device acceptance gates. Prior synthetic signing proofs are not replayed."
+}

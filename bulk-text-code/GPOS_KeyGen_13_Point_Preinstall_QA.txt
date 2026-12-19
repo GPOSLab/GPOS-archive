@@ -1,0 +1,25 @@
+GPOS KeyGen v0.2 -- 13 PRE-INSTALL PACKAGE/PROVENANCE CHECKS
+TEST DATE: 2026-10-19
+APK SHA256: 3458682ebdfad3f9d6e55497facc3baaf65a44bd7bcd28af4f6fc239c8a3c62d
+Certificate SHA256: 138454b34c3db6ac058149ec1e7f1c66f5af8d54ff06700890772f7212fb23c2
+SOURCE: GitHub Actions run 39266705096
+SCOPE: Only package integrity and provenance; NOT app runtime save/reopen.
+
+ 1) PASS: APK file exists
+ 2) PASS: APK size matches preserved specimen
+ 3) PASS: APK SHA-256 equals archived QA verdict
+ 4) PASS: QA archive SHA-256 matches downloaded evidence
+ 5) PASS: APK identical byte-for-byte to archived CI specimen
+ 6) PASS: APK ZIP CRC integrity
+ 7) PASS: AndroidManifest.xml packaged
+ 8) PASS: Executable classes.dex packaged
+ 9) PASS: APK Signature Scheme v2 block exists
+10) PASS: APK Signature Scheme v3 block exists
+11) PASS: Signer certificate matches GitHub apksigner receipt
+12) PASS: Same certificate in lab v0.1 and v0.2; wrong signer differs
+13) PASS: No private key files or PKCS12 embedded in APK/QA archive
+
+RESULT 13/13 PASSED
+PRODUCTION: OWNER HOLD; disposable temporary laboratory identity.
+SAFETY: If GPOS Key Maker already installed, preserve it; do not uninstall.
+NEXT: Supervised Android9 owner phone functional testing with disposable key ONLY.

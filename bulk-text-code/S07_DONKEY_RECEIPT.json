@@ -1,0 +1,62 @@
+{
+  "schema": "gpos/micrathene/s07/donkey/0.1",
+  "protected_s06_files_verified": 25,
+  "s07_host_test_exit_code": 0,
+  "s07_host_assertions": 142,
+  "mutations": [
+    {
+      "name": "zero-media-accepted",
+      "detected": true,
+      "output": "Exception in thread \"main\" java.lang.AssertionError: case 8\n\tat com.gpos.micrathene.local.BackgroundAudioPolicyTest.check(BackgroundAudioPolicyTest.java:4)\n\tat com.gpos.micrathene.local.BackgroundAudioPolicyTest.main(BackgroundAudioPolicyTest.java:7)\n"
+    },
+    {
+      "name": "plays-everything",
+      "detected": true,
+      "output": "se/jdk.internal.util.Preconditions.checkFromToIndex(Preconditions.java:349)\n\tat java.base/java.lang.String.checkBoundsBeginEnd(String.java:4855)\n\tat java.base/java.lang.String.substring(String.java:2823)\n\tat java.base/java.lang.String.substring(String.java:2796)\n\tat com.gpos.micrathene.local.BackgroundAudioPolicy.mayAssist(BackgroundAudioPolicy.java:7)\n\tat com.gpos.micrathene.local.BackgroundAudioPolicyTest.main(BackgroundAudioPolicyTest.java:7)\n"
+    }
+  ],
+  "source_contract_checks": {
+    "consent_confirmed": true,
+    "probe_requires_actively_playing": true,
+    "foreground_service_not_auto_started": true,
+    "foreground_service_stop_on_tab_close": true,
+    "foreground_service_stop_on_activity_destroy": true,
+    "stop_notification": true,
+    "no_autorestart": true,
+    "no_second_media_engine": true,
+    "no_capture_bridge": true,
+    "correct_android9_permission": true,
+    "service_not_exported": true,
+    "source_integration_two_recovery_points": true,
+    "media_control_gap_from_address": true,
+    "no_new_background_polling": true,
+    "approved_product_name": true,
+    "adshield_and_bookmarks_preserved": true,
+    "no_debug_apk_promoted": true
+  },
+  "original_ui_forge_reports": {
+    "portrait_hidden": "GREEN",
+    "portrait_media_expanded": "GREEN",
+    "landscape_media_expanded": "GREEN",
+    "negative_overlay": "RED"
+  },
+  "source_hashes": 29,
+  "changed_from_s06": [
+    "build-local.sh",
+    "app/src/main/AndroidManifest.xml",
+    "app/src/main/java/com/gpos/micrathene/local/MainActivity.java"
+  ],
+  "added_from_s06": [
+    "tests/BackgroundAudioPolicyTest.java",
+    "tests/run-s07-tests.sh",
+    "app/src/main/java/com/gpos/micrathene/local/BackgroundAudioPolicy.java",
+    "app/src/main/java/com/gpos/micrathene/local/MediaKeepAliveService.java"
+  ],
+  "android_manifest_java_compile": "NOT_EXECUTED_NO_ANDROID_SDK",
+  "android9_runtime": "NOT_RUN",
+  "screen_off_audio_30min": "UNVERIFIED",
+  "authentic_character_signatures": {},
+  "s07_debug_apk": "NOT_BUILT",
+  "rejected_mb_launcher_resources": "STILL_PRESENT_HOLD",
+  "release": "HOLD"
+}

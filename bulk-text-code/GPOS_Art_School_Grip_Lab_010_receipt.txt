@@ -1,0 +1,10 @@
+GPOS ART SCHOOL — FLYPAPER HAND-GRIP LAB 010
+Provenance: hand-authored SVG, rasterized locally with CairoSVG. NO ImageGen/CHA.
+Purpose: detached anatomy studies; NOT a change to approved fairy.
+Original Art Fairy v004 SHA-256: 262475bb1fb3dc06fa1de276214563e1ef996631ea77bfaf1d7a66ac9719f069
+Grip Lab SVG SHA-256: 6606c1b6f2287f7e1556190337d0873b59d1dbba0342ea2be241365fd711f1a7
+Files: GPOS_Art_School_Grip_Lab_010.svg; GPOS_Art_School_Grip_Lab_010_mobile.png
+Independent illustrated hand designs: palette supporting right hand; brush-gripping left hand.
+OWNER STATUS: Not approved, not promoted.
+ARTISTIC SELF-REVIEW: YELLOW/HOLD. Palette hole visibly cut out and thumb emerges; grip anatomy is not yet sufficiently convincing to transplant. Brush resembles a partial mitten; need refine index-thumb opposition and hand-to-object positioning. Existing fairy remains untouched.
+FLYPAPER BLOCK: do not call built-in image-generation for Art School grip exercises, do not substitute a generated illustration for SVG evidence. Check route before tools.
